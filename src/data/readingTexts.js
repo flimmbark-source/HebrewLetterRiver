@@ -520,11 +520,11 @@ export const arabicReadingTexts = [
     ],
     translations: {
       en: {
-        salam: { canonical: 'salam', variants: ['salam', 'salaam', 'peace'] },
+        salam: { canonical: 'salaam', variants: ['salaam', 'salam', 'salaam', 'peace'] },
         shukran: { canonical: 'shukran', variants: ['shukran', 'thanks'] },
-        naam: { canonical: 'naam', variants: ['naam', 'na\'am', 'yes'] },
-        la: { canonical: 'la', variants: ['la', 'laa', 'no'] },
-        kitab: { canonical: 'kitab', variants: ['kitab', 'kitaab', 'book'] }
+        naam: { canonical: "na'am", variants: ["na'am", 'naam', 'na\'am', 'yes'] },
+        la: { canonical: 'laa', variants: ['laa', 'la', 'laa', 'no'] },
+        kitab: { canonical: 'kitaab', variants: ['kitaab', 'kitab', 'kitaab', 'book'] }
       },
       ar: {
         salam: { canonical: 'سلام', variants: ['سلام'] },
@@ -534,70 +534,70 @@ export const arabicReadingTexts = [
         kitab: { canonical: 'كتاب', variants: ['كتاب'] }
       },
       es: {
-        salam: { canonical: 'salam', variants: ['salam', 'paz'] },
+        salam: { canonical: 'salaam', variants: ['salaam', 'salam', 'paz'] },
         shukran: { canonical: 'gracias', variants: ['gracias', 'shukran'] },
         naam: { canonical: 'si', variants: ['si', 'sí', 'naam'] },
         la: { canonical: 'no', variants: ['no', 'la'] },
         kitab: { canonical: 'libro', variants: ['libro', 'kitab'] }
       },
       fr: {
-        salam: { canonical: 'salam', variants: ['salam', 'paix'] },
+        salam: { canonical: 'salaam', variants: ['salaam', 'salam', 'paix'] },
         shukran: { canonical: 'merci', variants: ['merci', 'shukran'] },
         naam: { canonical: 'oui', variants: ['oui', 'naam'] },
         la: { canonical: 'non', variants: ['non', 'la'] },
         kitab: { canonical: 'livre', variants: ['livre', 'kitab'] }
       },
       pt: {
-        salam: { canonical: 'salam', variants: ['salam', 'paz'] },
+        salam: { canonical: 'salaam', variants: ['salaam', 'salam', 'paz'] },
         shukran: { canonical: 'obrigado', variants: ['obrigado', 'shukran'] },
         naam: { canonical: 'sim', variants: ['sim', 'naam'] },
         la: { canonical: 'nao', variants: ['nao', 'não', 'la'] },
         kitab: { canonical: 'livro', variants: ['livro', 'kitab'] }
       },
       ru: {
-        salam: { canonical: 'salam', variants: ['salam', 'мир'] },
+        salam: { canonical: 'salaam', variants: ['salaam', 'salam', 'мир'] },
         shukran: { canonical: 'spasibo', variants: ['spasibo', 'shukran'] },
         naam: { canonical: 'da', variants: ['da', 'naam'] },
         la: { canonical: 'net', variants: ['net', 'la'] },
         kitab: { canonical: 'kniga', variants: ['kniga', 'kitab'] }
       },
       ja: {
-        salam: { canonical: 'salam', variants: ['salam', '平和'] },
+        salam: { canonical: 'salaam', variants: ['salaam', 'salam', '平和'] },
         shukran: { canonical: 'arigatou', variants: ['arigatou', 'shukran'] },
         naam: { canonical: 'hai', variants: ['hai', 'naam'] },
         la: { canonical: 'iie', variants: ['iie', 'la'] },
         kitab: { canonical: 'hon', variants: ['hon', 'kitab'] }
       },
       zh: {
-        salam: { canonical: 'salam', variants: ['salam', '和平'] },
+        salam: { canonical: 'salaam', variants: ['salaam', 'salam', '和平'] },
         shukran: { canonical: 'xiexie', variants: ['xiexie', 'shukran'] },
         naam: { canonical: 'shi', variants: ['shi', 'naam'] },
         la: { canonical: 'bu', variants: ['bu', 'la'] },
         kitab: { canonical: 'shu', variants: ['shu', 'kitab'] }
       },
       hi: {
-        salam: { canonical: 'salam', variants: ['salam', 'shanti'] },
+        salam: { canonical: 'salaam', variants: ['salaam', 'salam', 'shanti'] },
         shukran: { canonical: 'dhanyavaad', variants: ['dhanyavaad', 'shukran'] },
         naam: { canonical: 'haan', variants: ['haan', 'naam'] },
         la: { canonical: 'nahin', variants: ['nahin', 'la'] },
-        kitab: { canonical: 'kitab', variants: ['kitab'] }
+        kitab: { canonical: 'kitaab', variants: ['kitaab', 'kitab'] }
       },
       bn: {
-        salam: { canonical: 'salam', variants: ['salam', 'shanti'] },
+        salam: { canonical: 'salaam', variants: ['salaam', 'salam', 'shanti'] },
         shukran: { canonical: 'dhonnobad', variants: ['dhonnobad', 'shukran'] },
         naam: { canonical: 'hyan', variants: ['hyan', 'naam'] },
         la: { canonical: 'na', variants: ['na', 'la'] },
         kitab: { canonical: 'boi', variants: ['boi', 'kitab'] }
       },
       am: {
-        salam: { canonical: 'salam', variants: ['salam', 'selam'] },
+        salam: { canonical: 'salaam', variants: ['salaam', 'salam', 'selam'] },
         shukran: { canonical: 'ameseginalehu', variants: ['ameseginalehu', 'shukran'] },
         naam: { canonical: 'awo', variants: ['awo', 'naam'] },
         la: { canonical: 'ay', variants: ['ay', 'la'] },
         kitab: { canonical: 'metsihaf', variants: ['metsihaf', 'kitab'] }
       },
       he: {
-        salam: { canonical: 'salam', variants: ['salam', 'shalom'] },
+        salam: { canonical: 'salaam', variants: ['salaam', 'salam', 'shalom'] },
         shukran: { canonical: 'toda', variants: ['toda', 'todah', 'shukran'] },
         naam: { canonical: 'ken', variants: ['ken', 'naam'] },
         la: { canonical: 'lo', variants: ['lo', 'la'] },
@@ -650,11 +650,11 @@ export const mandarinReadingTexts = [
     ],
     translations: {
       en: {
-        nihao: { canonical: 'nihao', variants: ['nihao', 'ni hao', 'hello'] },
-        xiexie: { canonical: 'xiexie', variants: ['xiexie', 'xie xie', 'thanks'] },
-        shi: { canonical: 'shi', variants: ['shi', 'yes', 'is'] },
-        bu: { canonical: 'bu', variants: ['bu', 'no', 'not'] },
-        hao: { canonical: 'hao', variants: ['hao', 'good'] }
+        nihao: { canonical: 'nǐ hǎo', variants: ['nǐ hǎo', 'nihao', 'ni hao', 'hello'] },
+        xiexie: { canonical: 'xièxie', variants: ['xièxie', 'xiexie', 'xie xie', 'thanks'] },
+        shi: { canonical: 'shì', variants: ['shì', 'shi', 'yes', 'is'] },
+        bu: { canonical: 'bù', variants: ['bù', 'bu', 'no', 'not'] },
+        hao: { canonical: 'hǎo', variants: ['hǎo', 'hao', 'good'] }
       },
       zh: {
         nihao: { canonical: '你好', variants: ['你好'] },
@@ -664,74 +664,74 @@ export const mandarinReadingTexts = [
         hao: { canonical: '好', variants: ['好'] }
       },
       es: {
-        nihao: { canonical: 'nihao', variants: ['nihao', 'hola'] },
-        xiexie: { canonical: 'xiexie', variants: ['xiexie', 'gracias'] },
-        shi: { canonical: 'shi', variants: ['shi', 'si', 'sí'] },
-        bu: { canonical: 'bu', variants: ['bu', 'no'] },
-        hao: { canonical: 'hao', variants: ['hao', 'bueno'] }
+        nihao: { canonical: 'nǐ hǎo', variants: ['nǐ hǎo', 'nihao', 'hola'] },
+        xiexie: { canonical: 'xièxie', variants: ['xièxie', 'xiexie', 'gracias'] },
+        shi: { canonical: 'shì', variants: ['shì', 'shi', 'si', 'sí'] },
+        bu: { canonical: 'bù', variants: ['bù', 'bu', 'no'] },
+        hao: { canonical: 'hǎo', variants: ['hǎo', 'hao', 'bueno'] }
       },
       fr: {
-        nihao: { canonical: 'nihao', variants: ['nihao', 'bonjour'] },
-        xiexie: { canonical: 'xiexie', variants: ['xiexie', 'merci'] },
-        shi: { canonical: 'shi', variants: ['shi', 'oui'] },
-        bu: { canonical: 'bu', variants: ['bu', 'non'] },
-        hao: { canonical: 'hao', variants: ['hao', 'bon'] }
+        nihao: { canonical: 'nǐ hǎo', variants: ['nǐ hǎo', 'nihao', 'bonjour'] },
+        xiexie: { canonical: 'xièxie', variants: ['xièxie', 'xiexie', 'merci'] },
+        shi: { canonical: 'shì', variants: ['shì', 'shi', 'oui'] },
+        bu: { canonical: 'bù', variants: ['bù', 'bu', 'non'] },
+        hao: { canonical: 'hǎo', variants: ['hǎo', 'hao', 'bon'] }
       },
       ar: {
-        nihao: { canonical: 'nihao', variants: ['nihao', 'مرحبا'] },
-        xiexie: { canonical: 'xiexie', variants: ['xiexie', 'شكرا'] },
-        shi: { canonical: 'shi', variants: ['shi', 'نعم'] },
-        bu: { canonical: 'bu', variants: ['bu', 'لا'] },
-        hao: { canonical: 'hao', variants: ['hao', 'جيد'] }
+        nihao: { canonical: 'nǐ hǎo', variants: ['nǐ hǎo', 'nihao', 'مرحبا'] },
+        xiexie: { canonical: 'xièxie', variants: ['xièxie', 'xiexie', 'شكرا'] },
+        shi: { canonical: 'shì', variants: ['shì', 'shi', 'نعم'] },
+        bu: { canonical: 'bù', variants: ['bù', 'bu', 'لا'] },
+        hao: { canonical: 'hǎo', variants: ['hǎo', 'hao', 'جيد'] }
       },
       pt: {
-        nihao: { canonical: 'nihao', variants: ['nihao', 'ola', 'olá'] },
-        xiexie: { canonical: 'xiexie', variants: ['xiexie', 'obrigado'] },
-        shi: { canonical: 'shi', variants: ['shi', 'sim'] },
-        bu: { canonical: 'bu', variants: ['bu', 'nao', 'não'] },
-        hao: { canonical: 'hao', variants: ['hao', 'bom'] }
+        nihao: { canonical: 'nǐ hǎo', variants: ['nǐ hǎo', 'nihao', 'ola', 'olá'] },
+        xiexie: { canonical: 'xièxie', variants: ['xièxie', 'xiexie', 'obrigado'] },
+        shi: { canonical: 'shì', variants: ['shì', 'shi', 'sim'] },
+        bu: { canonical: 'bù', variants: ['bù', 'bu', 'nao', 'não'] },
+        hao: { canonical: 'hǎo', variants: ['hǎo', 'hao', 'bom'] }
       },
       ru: {
-        nihao: { canonical: 'nihao', variants: ['nihao', 'привет'] },
-        xiexie: { canonical: 'xiexie', variants: ['xiexie', 'спасибо'] },
-        shi: { canonical: 'shi', variants: ['shi', 'да'] },
-        bu: { canonical: 'bu', variants: ['bu', 'нет'] },
-        hao: { canonical: 'hao', variants: ['hao', 'хорошо'] }
+        nihao: { canonical: 'nǐ hǎo', variants: ['nǐ hǎo', 'nihao', 'привет'] },
+        xiexie: { canonical: 'xièxie', variants: ['xièxie', 'xiexie', 'спасибо'] },
+        shi: { canonical: 'shì', variants: ['shì', 'shi', 'да'] },
+        bu: { canonical: 'bù', variants: ['bù', 'bu', 'нет'] },
+        hao: { canonical: 'hǎo', variants: ['hǎo', 'hao', 'хорошо'] }
       },
       ja: {
-        nihao: { canonical: 'nihao', variants: ['nihao', 'こんにちは'] },
-        xiexie: { canonical: 'xiexie', variants: ['xiexie', 'ありがとう'] },
-        shi: { canonical: 'shi', variants: ['shi', 'はい'] },
-        bu: { canonical: 'bu', variants: ['bu', 'いいえ'] },
-        hao: { canonical: 'hao', variants: ['hao', 'いい'] }
+        nihao: { canonical: 'nǐ hǎo', variants: ['nǐ hǎo', 'nihao', 'こんにちは'] },
+        xiexie: { canonical: 'xièxie', variants: ['xièxie', 'xiexie', 'ありがとう'] },
+        shi: { canonical: 'shì', variants: ['shì', 'shi', 'はい'] },
+        bu: { canonical: 'bù', variants: ['bù', 'bu', 'いいえ'] },
+        hao: { canonical: 'hǎo', variants: ['hǎo', 'hao', 'いい'] }
       },
       hi: {
-        nihao: { canonical: 'nihao', variants: ['nihao', 'नमस्ते'] },
-        xiexie: { canonical: 'xiexie', variants: ['xiexie', 'धन्यवाद'] },
-        shi: { canonical: 'shi', variants: ['shi', 'हाँ'] },
-        bu: { canonical: 'bu', variants: ['bu', 'नहीं'] },
-        hao: { canonical: 'hao', variants: ['hao', 'अच्छा'] }
+        nihao: { canonical: 'nǐ hǎo', variants: ['nǐ hǎo', 'nihao', 'नमस्ते'] },
+        xiexie: { canonical: 'xièxie', variants: ['xièxie', 'xiexie', 'धन्यवाद'] },
+        shi: { canonical: 'shì', variants: ['shì', 'shi', 'हाँ'] },
+        bu: { canonical: 'bù', variants: ['bù', 'bu', 'नहीं'] },
+        hao: { canonical: 'hǎo', variants: ['hǎo', 'hao', 'अच्छा'] }
       },
       bn: {
-        nihao: { canonical: 'nihao', variants: ['nihao', 'নমস্কার'] },
-        xiexie: { canonical: 'xiexie', variants: ['xiexie', 'ধন্যবাদ'] },
-        shi: { canonical: 'shi', variants: ['shi', 'হ্যাঁ'] },
-        bu: { canonical: 'bu', variants: ['bu', 'না'] },
-        hao: { canonical: 'hao', variants: ['hao', 'ভালো'] }
+        nihao: { canonical: 'nǐ hǎo', variants: ['nǐ hǎo', 'nihao', 'নমস্কার'] },
+        xiexie: { canonical: 'xièxie', variants: ['xièxie', 'xiexie', 'ধন্যবাদ'] },
+        shi: { canonical: 'shì', variants: ['shì', 'shi', 'হ্যাঁ'] },
+        bu: { canonical: 'bù', variants: ['bù', 'bu', 'না'] },
+        hao: { canonical: 'hǎo', variants: ['hǎo', 'hao', 'ভালো'] }
       },
       am: {
-        nihao: { canonical: 'nihao', variants: ['nihao', 'ሰላም'] },
-        xiexie: { canonical: 'xiexie', variants: ['xiexie', 'አመሰግናለሁ'] },
-        shi: { canonical: 'shi', variants: ['shi', 'አዎ'] },
-        bu: { canonical: 'bu', variants: ['bu', 'አይ'] },
-        hao: { canonical: 'hao', variants: ['hao', 'ጥሩ'] }
+        nihao: { canonical: 'nǐ hǎo', variants: ['nǐ hǎo', 'nihao', 'ሰላም'] },
+        xiexie: { canonical: 'xièxie', variants: ['xièxie', 'xiexie', 'አመሰግናለሁ'] },
+        shi: { canonical: 'shì', variants: ['shì', 'shi', 'አዎ'] },
+        bu: { canonical: 'bù', variants: ['bù', 'bu', 'አይ'] },
+        hao: { canonical: 'hǎo', variants: ['hǎo', 'hao', 'ጥሩ'] }
       },
       he: {
-        nihao: { canonical: 'nihao', variants: ['nihao', 'שלום'] },
-        xiexie: { canonical: 'xiexie', variants: ['xiexie', 'תודה'] },
-        shi: { canonical: 'shi', variants: ['shi', 'כן'] },
-        bu: { canonical: 'bu', variants: ['bu', 'לא'] },
-        hao: { canonical: 'hao', variants: ['hao', 'טוב'] }
+        nihao: { canonical: 'nǐ hǎo', variants: ['nǐ hǎo', 'nihao', 'שלום'] },
+        xiexie: { canonical: 'xièxie', variants: ['xièxie', 'xiexie', 'תודה'] },
+        shi: { canonical: 'shì', variants: ['shì', 'shi', 'כן'] },
+        bu: { canonical: 'bù', variants: ['bù', 'bu', 'לא'] },
+        hao: { canonical: 'hǎo', variants: ['hǎo', 'hao', 'טוב'] }
       }
     }
   }
@@ -784,7 +784,7 @@ export const hindiReadingTexts = [
         dhanyavaad: { canonical: 'dhanyavaad', variants: ['dhanyavaad', 'dhanyavad', 'thanks'] },
         haan: { canonical: 'haan', variants: ['haan', 'haa', 'yes'] },
         nahin: { canonical: 'nahin', variants: ['nahin', 'nahi', 'no'] },
-        accha: { canonical: 'accha', variants: ['accha', 'acha', 'good'] }
+        accha: { canonical: 'achchha', variants: ['achchha', 'achcha', 'accha', 'acha', 'good'] }
       },
       hi: {
         namaste: { canonical: 'नमस्ते', variants: ['नमस्ते'] },
@@ -798,70 +798,70 @@ export const hindiReadingTexts = [
         dhanyavaad: { canonical: 'dhanyavaad', variants: ['dhanyavaad', 'gracias'] },
         haan: { canonical: 'haan', variants: ['haan', 'si', 'sí'] },
         nahin: { canonical: 'nahin', variants: ['nahin', 'no'] },
-        accha: { canonical: 'accha', variants: ['accha', 'bueno'] }
+        accha: { canonical: 'achchha', variants: ['achchha', 'achcha', 'accha', 'bueno'] }
       },
       fr: {
         namaste: { canonical: 'namaste', variants: ['namaste', 'bonjour'] },
         dhanyavaad: { canonical: 'dhanyavaad', variants: ['dhanyavaad', 'merci'] },
         haan: { canonical: 'haan', variants: ['haan', 'oui'] },
         nahin: { canonical: 'nahin', variants: ['nahin', 'non'] },
-        accha: { canonical: 'accha', variants: ['accha', 'bon'] }
+        accha: { canonical: 'achchha', variants: ['achchha', 'achcha', 'accha', 'bon'] }
       },
       ar: {
         namaste: { canonical: 'namaste', variants: ['namaste', 'مرحبا'] },
         dhanyavaad: { canonical: 'dhanyavaad', variants: ['dhanyavaad', 'شكرا'] },
         haan: { canonical: 'haan', variants: ['haan', 'نعم'] },
         nahin: { canonical: 'nahin', variants: ['nahin', 'لا'] },
-        accha: { canonical: 'accha', variants: ['accha', 'جيد'] }
+        accha: { canonical: 'achchha', variants: ['achchha', 'achcha', 'accha', 'جيد'] }
       },
       pt: {
         namaste: { canonical: 'namaste', variants: ['namaste', 'ola', 'olá'] },
         dhanyavaad: { canonical: 'dhanyavaad', variants: ['dhanyavaad', 'obrigado'] },
         haan: { canonical: 'haan', variants: ['haan', 'sim'] },
         nahin: { canonical: 'nahin', variants: ['nahin', 'nao', 'não'] },
-        accha: { canonical: 'accha', variants: ['accha', 'bom'] }
+        accha: { canonical: 'achchha', variants: ['achchha', 'achcha', 'accha', 'bom'] }
       },
       ru: {
         namaste: { canonical: 'namaste', variants: ['namaste', 'привет'] },
         dhanyavaad: { canonical: 'dhanyavaad', variants: ['dhanyavaad', 'спасибо'] },
         haan: { canonical: 'haan', variants: ['haan', 'да'] },
         nahin: { canonical: 'nahin', variants: ['nahin', 'нет'] },
-        accha: { canonical: 'accha', variants: ['accha', 'хорошо'] }
+        accha: { canonical: 'achchha', variants: ['achchha', 'achcha', 'accha', 'хорошо'] }
       },
       ja: {
         namaste: { canonical: 'namaste', variants: ['namaste', 'こんにちは'] },
         dhanyavaad: { canonical: 'dhanyavaad', variants: ['dhanyavaad', 'ありがとう'] },
         haan: { canonical: 'haan', variants: ['haan', 'はい'] },
         nahin: { canonical: 'nahin', variants: ['nahin', 'いいえ'] },
-        accha: { canonical: 'accha', variants: ['accha', 'いい'] }
+        accha: { canonical: 'achchha', variants: ['achchha', 'achcha', 'accha', 'いい'] }
       },
       zh: {
         namaste: { canonical: 'namaste', variants: ['namaste', '你好'] },
         dhanyavaad: { canonical: 'dhanyavaad', variants: ['dhanyavaad', '谢谢'] },
         haan: { canonical: 'haan', variants: ['haan', '是'] },
         nahin: { canonical: 'nahin', variants: ['nahin', '不'] },
-        accha: { canonical: 'accha', variants: ['accha', '好'] }
+        accha: { canonical: 'achchha', variants: ['achchha', 'achcha', 'accha', '好'] }
       },
       bn: {
         namaste: { canonical: 'namaste', variants: ['namaste', 'নমস্কার'] },
         dhanyavaad: { canonical: 'dhanyavaad', variants: ['dhanyavaad', 'ধন্যবাদ'] },
         haan: { canonical: 'haan', variants: ['haan', 'হ্যাঁ'] },
         nahin: { canonical: 'nahin', variants: ['nahin', 'না'] },
-        accha: { canonical: 'accha', variants: ['accha', 'ভালো'] }
+        accha: { canonical: 'achchha', variants: ['achchha', 'achcha', 'accha', 'ভালো'] }
       },
       am: {
         namaste: { canonical: 'namaste', variants: ['namaste', 'ሰላም'] },
         dhanyavaad: { canonical: 'dhanyavaad', variants: ['dhanyavaad', 'አመሰግናለሁ'] },
         haan: { canonical: 'haan', variants: ['haan', 'አዎ'] },
         nahin: { canonical: 'nahin', variants: ['nahin', 'አይ'] },
-        accha: { canonical: 'accha', variants: ['accha', 'ጥሩ'] }
+        accha: { canonical: 'achchha', variants: ['achchha', 'achcha', 'accha', 'ጥሩ'] }
       },
       he: {
         namaste: { canonical: 'namaste', variants: ['namaste', 'שלום'] },
         dhanyavaad: { canonical: 'dhanyavaad', variants: ['dhanyavaad', 'תודה'] },
         haan: { canonical: 'haan', variants: ['haan', 'כן'] },
         nahin: { canonical: 'nahin', variants: ['nahin', 'לא'] },
-        accha: { canonical: 'accha', variants: ['accha', 'טוב'] }
+        accha: { canonical: 'achchha', variants: ['achchha', 'achcha', 'accha', 'טוב'] }
       }
     }
   }
@@ -1434,7 +1434,7 @@ export const russianReadingTexts = [
         spasibo: { canonical: 'spasibo', variants: ['spasibo', 'thanks'] },
         da: { canonical: 'da', variants: ['da', 'yes'] },
         net: { canonical: 'net', variants: ['net', 'no'] },
-        horosho: { canonical: 'horosho', variants: ['horosho', 'good'] }
+        horosho: { canonical: 'khorosho', variants: ['khorosho', 'horosho', 'good'] }
       },
       es: {
         privet: { canonical: 'hola', variants: ['hola', 'privet'] },
@@ -1824,7 +1824,7 @@ export const amharicReadingTexts = [
         ameseginalehu: { canonical: 'ameseginalehu', variants: ['ameseginalehu', 'thanks'] },
         awo: { canonical: 'awo', variants: ['awo', 'yes'] },
         ay: { canonical: 'ay', variants: ['ay', 'no'] },
-        tiru: { canonical: 'tiru', variants: ['tiru', 'good'] }
+        tiru: { canonical: "t'iru", variants: ["t'iru", 'tiru', 'good'] }
       },
       es: {
         selam: { canonical: 'hola', variants: ['hola', 'selam'] },

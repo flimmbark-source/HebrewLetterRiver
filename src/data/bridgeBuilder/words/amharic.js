@@ -48,14 +48,14 @@ export const bridgeBuilderWordsAmharic = [
   { id: 'bb-am-migib', nativeScript: 'ምግብ', hebrew: 'ምግብ', transliteration: 'migib', translation: 'food', meaning: 'food', theme: 'daily', difficulty: 2, tags: ['nouns'], languageId: 'amharic' },
   { id: 'bb-am-metsihaf', nativeScript: 'መጽሐፍ', hebrew: 'መጽሐፍ', transliteration: 'metsihaf', translation: 'book', meaning: 'book', theme: 'daily', difficulty: 2, tags: ['nouns'], languageId: 'amharic' },
   { id: 'bb-am-guadegna', nativeScript: 'ጓደኛ', hebrew: 'ጓደኛ', transliteration: 'gwadegna', translation: 'friend', meaning: 'friend', theme: 'daily', difficulty: 2, tags: ['nouns'], languageId: 'amharic' },
-  { id: 'bb-am-ken', nativeScript: 'ቀን', hebrew: 'ቀን', transliteration: 'ken', translation: 'day', meaning: 'day', theme: 'daily', difficulty: 2, tags: ['nouns'], languageId: 'amharic' },
+  { id: 'bb-am-ken', nativeScript: 'ቀን', hebrew: 'ቀን', transliteration: 'qen', translation: 'day', meaning: 'day', theme: 'daily', difficulty: 2, tags: ['nouns'], languageId: 'amharic' },
   { id: 'bb-am-lelit', nativeScript: 'ሌሊት', hebrew: 'ሌሊት', transliteration: 'lelit', translation: 'night', meaning: 'night', theme: 'daily', difficulty: 2, tags: ['nouns'], languageId: 'amharic' },
 
   // Theme: Abstract (difficulty 3)
-  { id: 'bb-am-fikir', nativeScript: 'ፍቅር', hebrew: 'ፍቅር', transliteration: 'fikir', translation: 'love', meaning: 'love', theme: 'abstract', difficulty: 3, tags: ['nouns'], languageId: 'amharic' },
+  { id: 'bb-am-fikir', nativeScript: 'ፍቅር', hebrew: 'ፍቅር', transliteration: 'fiqir', translation: 'love', meaning: 'love', theme: 'abstract', difficulty: 3, tags: ['nouns'], languageId: 'amharic' },
   { id: 'bb-am-selam2', nativeScript: 'ሰላም', hebrew: 'ሰላም', transliteration: 'selam', translation: 'peace', meaning: 'peace', theme: 'abstract', difficulty: 3, tags: ['nouns'], languageId: 'amharic' },
   { id: 'bb-am-hayl', nativeScript: 'ኃይል', hebrew: 'ኃይል', transliteration: 'hayl', translation: 'power', meaning: 'power', theme: 'abstract', difficulty: 3, tags: ['nouns'], languageId: 'amharic' },
-  { id: 'bb-am-iwiket', nativeScript: 'እውቀት', hebrew: 'እውቀት', transliteration: 'iwiket', translation: 'knowledge', meaning: 'knowledge', theme: 'abstract', difficulty: 3, tags: ['nouns'], languageId: 'amharic' },
+  { id: 'bb-am-iwiket', nativeScript: 'እውቀት', hebrew: 'እውቀት', transliteration: 'iwqet', translation: 'knowledge', meaning: 'knowledge', theme: 'abstract', difficulty: 3, tags: ['nouns'], languageId: 'amharic' },
   { id: 'bb-am-timhirt', nativeScript: 'ትምህርት', hebrew: 'ትምህርት', transliteration: 'timhirt', translation: 'education', meaning: 'education', theme: 'abstract', difficulty: 3, tags: ['nouns'], languageId: 'amharic' },
   { id: 'bb-am-netsinat', nativeScript: 'ነጻነት', hebrew: 'ነጻነት', transliteration: 'netsinat', translation: 'freedom', meaning: 'freedom', theme: 'abstract', difficulty: 3, tags: ['nouns'], languageId: 'amharic' },
 ];

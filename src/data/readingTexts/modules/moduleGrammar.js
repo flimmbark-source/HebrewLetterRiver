@@ -68,8 +68,8 @@ export const module1Grammar1Text = createReadingText({
       'sameach-masc': { canonical: 'sameach', variants: ['sameach', "same'ach"] },
       'ani-fem': { canonical: 'ani', variants: ['ani'] },
       'smecha': { canonical: 'smecha', variants: ['smecha', "s'mecha"] },
-      'atah-base': { canonical: 'atah', variants: ['atah', 'ata'] },
-      'atah-question': { canonical: 'atah', variants: ['atah', 'ata'] },
+      'atah-base': { canonical: 'ata', variants: ['atah', 'ata'] },
+      'atah-question': { canonical: 'ata', variants: ['atah', 'ata'] },
       'sameach-question': { canonical: 'sameach', variants: ['sameach', "same'ach"] },
       'sameach-base': { canonical: 'sameach', variants: ['sameach', "same'ach"] },
       'smecha-base': { canonical: 'smecha', variants: ['smecha', "s'mecha"] },
@@ -131,8 +131,8 @@ export const module1Grammar2Text = createReadingText({
   },
   translations: {
     en: {
-      'teshuvah-base': { canonical: 'teshuvah', variants: ['teshuvah', 'teshuva'] },
-      'hateshuvah': { canonical: 'ha-teshuvah', variants: ['ha-teshuvah', 'hateshuva'] },
+      'teshuvah-base': { canonical: 'teshuva', variants: ['teshuvah', 'teshuva'] },
+      'hateshuvah': { canonical: 'ha-teshuva', variants: ['ha-teshuva', 'ha-teshuvah', 'hateshuva'] },
       'sheelah-base': { canonical: "she'elah", variants: ["she'elah", 'sheelah', 'shayla'] },
       'hasheelah': { canonical: "ha-she'elah", variants: ["ha-she'elah", 'hasheelah'] },
       'hayom-base': { canonical: 'hayom', variants: ['hayom', 'ha-yom'] },
@@ -206,11 +206,11 @@ export const module1Grammar3Text = createReadingText({
       'lomdim': { canonical: 'lomdim', variants: ['lomdim', "lom'dim"] },
       'ani-study': { canonical: 'ani', variants: ['ani'] },
       'lomed-statement': { canonical: 'lomed', variants: ['lomed'] },
-      'rotze-base': { canonical: 'rotze', variants: ['rotze', 'rotseh', 'rotzeh'] },
-      'rotze-lilmod': { canonical: 'rotze', variants: ['rotze', 'rotseh', 'rotzeh'] },
+      'rotze-base': { canonical: 'rotzeh', variants: ['rotze', 'rotseh', 'rotzeh'] },
+      'rotze-lilmod': { canonical: 'rotzeh', variants: ['rotze', 'rotseh', 'rotzeh'] },
       'lilmod': { canonical: 'lilmod', variants: ['lilmod'] },
       'lishol-base': { canonical: "lish'ol", variants: ["lish'ol", 'lishol'] },
-      'rotze-ask': { canonical: 'rotze', variants: ['rotze', 'rotseh', 'rotzeh'] },
+      'rotze-ask': { canonical: 'rotzeh', variants: ['rotze', 'rotseh', 'rotzeh'] },
       'lishol': { canonical: "lish'ol", variants: ["lish'ol", 'lishol'] },
       'ozer': { canonical: 'ozer', variants: ['ozer', "'ozer"] },
       'lehatchil': { canonical: 'lehatchil', variants: ['lehatchil', "lehat'hil"] }
@@ -271,7 +271,7 @@ export const module2GrammarText = createReadingText({
       'shaket-grammar': { canonical: 'shaket', variants: ['shaket', 'sheket'] },
       'maleh-grammar': { canonical: 'maleh', variants: ['maleh', 'male'] },
       'leyad-grammar': { canonical: 'leyad', variants: ['leyad', 'le-yad'] },
-      'mishpachah-grammar': { canonical: 'mishpachah', variants: ['mishpachah', 'mishpacha'] }
+      'mishpachah-grammar': { canonical: 'mishpacha', variants: ['mishpachah', 'mishpacha'] }
     }
   }
 });
@@ -384,10 +384,10 @@ export const module4GrammarText = createReadingText({
       'machar-grammar-3': { canonical: 'machar', variants: ['machar'] },
       'baim-grammar': { canonical: 'ba\'im', variants: ['ba\'im', 'baim'] },
       'magiim-grammar': { canonical: 'magi\'im', variants: ['magi\'im', 'magiim'] },
-      'mechakeh-grammar': { canonical: 'mechakeh', variants: ['mechakeh', 'mekhakeh'] },
+      'mechakeh-grammar': { canonical: 'mechakeh', variants: ['mechake', 'mechakeh', 'mekhakeh'] },
       'ir-grammar': { canonical: 'ir', variants: ['ir', '\'ir'] },
-      'pgishah-grammar': { canonical: 'p\'gishah', variants: ['p\'gishah', 'pgishah'] },
-      'shaah-grammar': { canonical: 'sha\'ah', variants: ['sha\'ah', 'shaah'] }
+      'pgishah-grammar': { canonical: 'pegisha', variants: ['pegisha', 'p\'gishah', 'pgishah'] },
+      'shaah-grammar': { canonical: "sha'a", variants: ["sha'a", 'sha\'ah', 'shaah'] }
     }
   }
 });

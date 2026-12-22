@@ -85,14 +85,7 @@ Also recommended: a full native pass over **Amharic, Bengali and Hindi** (see th
 1. **The Letter River alphabet is incomplete in 11 of 12 languages** (10 symbols each; Amharic 28 of 33). **Done:** these are now labeled as previews. Each shows "· Preview" in the practice-language pickers and "Preview: this course teaches N of M letters so far" on the Letter River setup screen. Practice modes that had no content of their own were removed; they had been repeating the same letters under other names (e.g. Japanese "Katakana" showed hiragana). Completing the alphabets is still open: each new letter also needs sound-association entries, and the language must then be removed from `LETTER_PREVIEW_TOTALS` in `src/data/languages/index.js` (a test fails as a reminder).
 2. **Hebrew Letter River:** **Sin (שׂ) is now added** (it shares the S box with Samekh). Still open: only 4 niqqud are taught (no kamatz, tzere, shva, kubutz or shuruk). Aleph/Ayin labels: see above.
 3. **Cafe Talk generator:** **fixed.** It now sends lowercase words with part-of-speech context, fills only missing or placeholder entries (`--overwrite` retranslates everything), and keeps the transliterations. The old version would also have deleted the transliteration list the app imports. Output still needs human review. Separately, the generator requests European Portuguese (`PT-PT`) while the app's speech uses Brazilian (`pt-BR`); pick one.
-4. **Mixed romanization within a language:**
-   - Hebrew: ch/kh, and ' for aleph/ayin used inconsistently
-   - Russian: h/kh
-   - Hindi/Bengali: long vowels written inconsistently
-   - Japanese: Kunrei and Hepburn mixed
-   - Mandarin Cafe Talk: pinyin has no tone marks (kept as-is because typed answers are checked against it)
-
-   Each language should settle on one scheme.
+4. **Mixed romanization within a language: fixed.** Each language now follows one scheme, documented in `ROMANIZATION.md` and enforced by `src/data/romanization.test.js`. About 400 values changed across every game and reading module. Mandarin Cafe Talk got tone marks (138 entries had none, and several had wrong readings). Hebrew got consistent tz, final-ה, apostrophe and glide rules, and Russian, Japanese, Hindi, Bengali, Amharic and the Arabic/Hindi/Bengali/Amharic letter packs were aligned with their word lists. An adversarial pass found 7 errors in the first draft; all were fixed, and the Hebrew final -eh rule was adopted at its suggestion. Typed answers accept the common alternatives, so no learner is marked wrong by the change. Open: Amharic writes 1st- and 5th-order vowels the same way ("e"); this matters if vowel-order drills are added.
 5. **Mandarin Letter River:** **the characters now carry meanings** (学 → "study"). Still open: whether to teach whole characters, radicals or pinyin.
 6. **Spanish letters:** LL is presented as a letter (the Real Academia Española dropped it in 2010). The labels give letter names, not sounds.
 

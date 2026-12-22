@@ -158,7 +158,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-cafe',
     hebrew: 'קפה',
-    transliteration: 'kafe',
+    transliteration: 'kafeh',
     translation: 'coffee',
     theme: 'food',
     difficulty: 2,
@@ -205,7 +205,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-yafe',
     hebrew: 'יפה',
-    transliteration: 'yafe',
+    transliteration: 'yafeh',
     translation: 'beautiful',
     theme: 'adjectives',
     difficulty: 2,
@@ -446,7 +446,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-shaah',
     hebrew: 'שעה',
-    transliteration: 'sha\'ah',
+    transliteration: "sha'a",
     translation: 'hour',
     theme: 'time',
     difficulty: 2,
@@ -609,7 +609,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-moreh',
     hebrew: 'מורה',
-    transliteration: 'more',
+    transliteration: 'moreh',
     translation: 'teacher',
     theme: 'school',
     difficulty: 2,
@@ -859,7 +859,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-rotzeh',
     hebrew: 'רוצה',
-    transliteration: 'rotze',
+    transliteration: 'rotzeh',
     translation: 'want',
     theme: 'helping',
     difficulty: 2,
@@ -1149,7 +1149,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-harbeh',
     hebrew: 'הרבה',
-    transliteration: 'harbe',
+    transliteration: 'harbeh',
     translation: 'many / a lot',
     theme: 'quantity',
     difficulty: 2,
