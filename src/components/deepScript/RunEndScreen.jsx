@@ -1,6 +1,6 @@
 import React from 'react';
 import { getWordById } from '../../data/deepScript/words.js';
-import { getNativeScript, getTextDirection } from '../../lib/vocabLanguageAdapter.js';
+import { getDisplayScript, getTextDirection } from '../../lib/vocabLanguageAdapter.js';
 
 export default function RunEndScreen({
   result,
@@ -66,7 +66,7 @@ export default function RunEndScreen({
               const w = getWordById(wId);
               return w ? (
                 <span key={wId} className="ds-end-word-tag">
-                  {getNativeScript(w)}
+                  {getDisplayScript(w)}
                 </span>
               ) : null;
             })}

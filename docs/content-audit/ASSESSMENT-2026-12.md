@@ -47,8 +47,8 @@ Hebrew is fully aligned. In the preview languages, the word games are almost ent
 
 ## Design findings
 
-1. **Hebrew words are shown without vowel points.** Letter River teaches vowel points, but Bridge Builder, Deep Script and the sentence bank show no word with them (0 of 274 in Bridge Builder). Only the reading modules use them. A beginner can't sound out unpointed Hebrew, so they read these words through the romanization rather than the script. Beginner Hebrew materials almost always point their text. This pairs with the open item of teaching only 4 of the vowel points.
-2. **"Type the transliteration" also accepts the English meaning.** In word practice, typing "thanks" for תודה is marked correct, which is deliberate in `ReadingArea.jsx`. That lets a learner skip the decoding the exercise exists to practice. A better response would be to accept the meaning but then ask "now, how is it said?"
+1. **(Fixed)** **Hebrew words are shown without vowel points.** Letter River teaches vowel points, but Bridge Builder, Deep Script and the sentence bank show no word with them (0 of 274 in Bridge Builder). Only the reading modules use them. A beginner can't sound out unpointed Hebrew, so they read these words through the romanization rather than the script. Beginner Hebrew materials almost always point their text. This pairs with the open item of teaching only 4 of the vowel points.
+2. **(Fixed)** **"Type the transliteration" also accepts the English meaning.** In word practice, typing "thanks" for תודה is marked correct, which is deliberate in `ReadingArea.jsx`. That lets a learner skip the decoding the exercise exists to practice. A better response would be to accept the meaning but then ask "now, how is it said?"
 3. **Cafe Talk headwords have no stated meaning.** "too", "yet", "do/make" and "home/house" are bare English words, so translators chose different senses. Portuguese and Hebrew rendered "too" as "also", so those lists teach the same word twice. Hebrew rendered "yet" as עדיין ("still"). None of these are wrong, but they're redundant and uneven across languages. Adding a short sense note to each headword in `cafeTalkCanonical.js` would settle it, and the generator could send that note as context.
 4. **Speech and translation disagree on Portuguese:** speech uses pt-BR, while the generator requests PT-PT.
 
@@ -67,3 +67,10 @@ Hebrew is fully aligned. In the preview languages, the word games are almost ent
 3. **Preview languages:** either complete the alphabets, or keep the Words and Sentences steps locked and say why, until the letters are taught.
 4. **Cafe Talk:** add sense notes to the headwords.
 5. **Native-speaker pass** on the 6 open items, then translate the three hidden lists.
+
+## Follow-up (same month)
+
+- **Vowel points.** All 317 distinct Hebrew vocabulary words (377 entries) now have a pointed display form in `src/data/hebrewPointed.js`. It appears in Bridge Builder, Deep Script and the matching game. The unpointed word is still used for lookups and letter games. A first agent pointed the words, and a script confirmed the letters are unchanged. An adversarial reviewer then caught 7 of 8 planted errors; the one miss was a loanword dagesh, which its brief had told it to treat as optional. It found no real pointing errors, and one form was changed to the standard pointing (בֵּינְתַיִים). Eight romanizations were corrected to match the vowels (kim'at, lir'ot, mud'ag, beintayim…).
+- **Letter River** now teaches kamatz, tsere, kubutz, shva, shuruk, holam male and hirik male alongside patach, segol, hirik and holam: 11 vowels instead of 4. The shin carrier is dotted.
+- **Word practice.** Typing the meaning, which is shown on screen, no longer counts as the pronunciation. The learner is asked to type how the word is said, and it is neither marked right nor wrong.
+- Still open: the sentence bank and conversation lines are unpointed, and there is no setting to hide the points for learners who want to practise unpointed reading.

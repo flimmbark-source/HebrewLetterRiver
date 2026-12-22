@@ -4,6 +4,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { getReadingTextById } from '../data/readingTexts/index.js';
 import { getTextDirection, getFontClass, normalizeForLanguage } from '../lib/readingUtils';
 import { gradeWithGhostSequence, calculateWordBoxWidth } from '../lib/readingGrader';
+import { meaningForms, pronunciationOnly, isMeaningInsteadOfPronunciation } from '../lib/wordAnswerClassifier';
 import { TRANSLATION_KEY_MAP, getLocalizedTitle, getLocalizedSubtitle, getLanguageCode, getLocaleForTts } from '../lib/languageUtils';
 import { saveReadingResults } from '../lib/readingResultsStorage';
 import SpeakButton from './SpeakButton';
@@ -526,9 +527,26 @@ export default function ReadingArea({ textId, onBack, mode = 'word' }) {
     console.log('[DEBUG] Starting grading...');
     setIsGrading(true);
 
-    const wordDef = translation || (currentWord
+    let wordDef = translation || (currentWord
       ? { canonical: currentWord.text, variants: [currentWord.text] }
       : { canonical: '', variants: [] });
+
+    // Word practice asks for the pronunciation, and the meaning is shown on
+    // screen, so typing the meaning neither passes nor fails: ask again.
+    if (!isSentenceMode) {
+      const meanings = meaningForms([
+        readingText.meaningKeys?.[currentWord.id] ? t(readingText.meaningKeys[currentWord.id]) : null,
+        readingText.glosses?.[getLanguageCode(appLanguageId)]?.[currentWord.id],
+        readingText.glosses?.en?.[currentWord.id]
+      ], appLanguageId);
+      if (isMeaningInsteadOfPronunciation(typedWord, wordDef, meanings, appLanguageId)) {
+        setHelperHint(t('reading.meaningNotPronunciation', "That's the meaning. Now type how the word is pronounced."));
+        setTypedWord('');
+        setIsGrading(false);
+        return;
+      }
+      wordDef = pronunciationOnly(wordDef, meanings, appLanguageId);
+    }
 
     const result = gradeWithGhostSequence(
       typedWord,
@@ -610,7 +628,7 @@ export default function ReadingArea({ textId, onBack, mode = 'word' }) {
       // Don't need to refocus - input should stay focused (just changes from readOnly to editable)
     }, revealDuration);
 
-  }, [isGrading, currentWord, typedWord, wordIndex, words.length, getTranslation, practiceLanguageId, appLanguageId, isSentenceMode]);
+  }, [isGrading, currentWord, typedWord, wordIndex, words.length, getTranslation, practiceLanguageId, appLanguageId, isSentenceMode, readingText, t]);
 
   // Handle input change (for mobile typing)
   const handleInputChange = useCallback((e) => {

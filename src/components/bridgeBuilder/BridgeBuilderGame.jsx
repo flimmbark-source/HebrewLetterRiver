@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import useBridgeBuilderGame from './useBridgeBuilderGame.js';
 import { useFontSettings } from '../../hooks/useFontSettings.js';
-import { getNativeScript } from '../../lib/vocabLanguageAdapter.js';
+import { getDisplayScript } from '../../lib/vocabLanguageAdapter.js';
 import { getTextDirection } from '../../lib/vocabLanguageAdapter.js';
 import './BridgeBuilder.css';
 
@@ -260,7 +260,7 @@ export default function BridgeBuilderGame({ sessionConfig, wordPool, onBack, onR
       <div className="bb-prompt-zone">
         {currentWord && (
           <div className={`bb-prompt ${promptVisible ? 'bb-prompt--visible' : ''}`} dir={getTextDirection(currentWord.languageId || 'hebrew')}>
-            <span className={`bb-prompt-hebrew ${getNativeScriptFontClass(`${currentWord.id}-hebrew`, currentWord.languageId)}`}>{getNativeScript(currentWord)}</span>
+            <span className={`bb-prompt-hebrew ${getNativeScriptFontClass(`${currentWord.id}-hebrew`, currentWord.languageId)}`}>{getDisplayScript(currentWord)}</span>
           </div>
         )}
       </div>

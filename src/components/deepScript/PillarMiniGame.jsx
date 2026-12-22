@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { deepScriptWords } from '../../data/deepScript/words.js';
 import { useFontSettings } from '../../hooks/useFontSettings.js';
-import { getNativeScript, getMeaning, getTextDirection } from '../../lib/vocabLanguageAdapter.js';
+import { getNativeScript, getDisplayScript, getMeaning, getTextDirection } from '../../lib/vocabLanguageAdapter.js';
 
 function shuffle(items) {
   const copy = [...items];
@@ -138,7 +138,7 @@ export default function PillarMiniGame({
       {rows.map((row) => (
         <React.Fragment key={row.id}>
           <div className="ds-pillar-slat ds-pillar-slat--fixed" dir={getTextDirection(row.languageId || 'hebrew')} aria-label={`Word ${row.nativeScript || row.hebrew}`}>
-            <span className={getNativeScriptFontClass(`${row.id}-hebrew`, row.languageId)}>{row.nativeScript || row.hebrew}</span>
+            <span className={getNativeScriptFontClass(`${row.id}-hebrew`, row.languageId)}>{getDisplayScript(row)}</span>
           </div>
           <button
             type="button"

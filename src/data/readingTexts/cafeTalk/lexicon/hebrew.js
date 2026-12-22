@@ -175,7 +175,7 @@ export const cafeTalkTransliterations = {
   'well': 'nu',
   'actually': "be'etzem",
   'maybe': 'ulai',
-  'probably': 'kanireh',
+  'probably': "kanir'eh",
   'basically': 'be-ikaron',
   'anyway': 'bechol mikreh',
   'also': 'gam',
@@ -184,7 +184,7 @@ export const cafeTalkTransliterations = {
   'neither': 'lo zeh velo zeh',
   'however': 'im zot',
   'therefore': 'lachen',
-  'meanwhile': 'benatayim',
+  'meanwhile': 'beintayim',
   'besides': 'chutz mizeh',
   'instead': 'bimkom',
   'otherwise': 'acheret',
@@ -193,7 +193,7 @@ export const cafeTalkTransliterations = {
   'just': 'rak',
   'even': 'afilu',
   'already': 'kvar',
-  'almost': 'kimat',
+  'almost': "kim'at",
   'quite': 'dai',
 
   // Time Sequencing (20)
@@ -215,7 +215,7 @@ export const cafeTalkTransliterations = {
   'late': "me'uchar",
   'always': 'tamid',
   'never': "af pa'am",
-  'sometimes': 'lifamim',
+  'sometimes': "lif'amim",
   'often': "le'itim krovot",
 
   // Personal Pronouns (18)
@@ -241,11 +241,11 @@ export const cafeTalkTransliterations = {
   // Common Actions (30)
   'go': 'lalechet',
   'come': 'lavo',
-  'see': 'lirot',
+  'see': "lir'ot",
   'hear': 'lishmoa',
   'say': 'lomar',
   'tell': 'lesaper',
-  'ask': 'lishol',
+  'ask': "lish'ol",
   'think': 'lachshov',
   'know': "lada'at",
   'want': 'lirtzot',
@@ -302,7 +302,7 @@ export const cafeTalkTransliterations = {
   'problem': "be'aya",
   'question': "she'ela",
   'answer': 'teshuva',
-  'idea': 'rayon',
+  'idea': "ra'yon",
 
   // Feelings & States (20)
   'happy': 'sameach',
@@ -313,7 +313,7 @@ export const cafeTalkTransliterations = {
   'tired': 'ayef',
   'excited': 'mitragesh',
   'bored': "meshu'amam",
-  'worried': 'modag',
+  'worried': "mud'ag",
   'confused': 'mevulbal',
   'okay': 'beseder',
   'fine': 'tov',

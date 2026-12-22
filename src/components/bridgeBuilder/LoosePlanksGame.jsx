@@ -2,7 +2,7 @@ import React, { useState, useMemo, useCallback, useRef, useEffect } from 'react'
 import { bridgeBuilderWords } from '../../data/bridgeBuilderWords.js';
 import { markLoosePlanksComplete } from '../../lib/bridgeBuilderStorage.js';
 import { useFontSettings } from '../../hooks/useFontSettings.js';
-import { getNativeScript, getTextDirection } from '../../lib/vocabLanguageAdapter.js';
+import { getNativeScript, getDisplayScript, getTextDirection } from '../../lib/vocabLanguageAdapter.js';
 import './LoosePlanks.css';
 
 function shuffle(arr) {
@@ -257,7 +257,7 @@ export default function LoosePlanksGame({ sessionConfig, wordPool, onBack, onNex
             <div className="lp-end-words">
               {allWords.map(w => (
                 <div key={w.id} className="lp-end-word">
-                  <span className={`lp-end-hebrew ${getNativeScriptFontClass(`${w.id}-hebrew`, w.languageId)}`} dir={getTextDirection(w.languageId || 'hebrew')}>{getNativeScript(w)}</span>
+                  <span className={`lp-end-hebrew ${getNativeScriptFontClass(`${w.id}-hebrew`, w.languageId)}`} dir={getTextDirection(w.languageId || 'hebrew')}>{getDisplayScript(w)}</span>
                   <span className={`lp-end-translit ${getGameFontClass(`${w.id}-translit`)}`}>{w.transliteration}</span>
                 </div>
               ))}

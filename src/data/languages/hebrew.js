@@ -36,12 +36,25 @@ export const hebrewVowelMarkers = [
   { id: 'patach', name: 'Patach', mark: '\u05B7', soundSuffix: 'a' },
   { id: 'holam', name: 'Holam', mark: '\u05B9', soundSuffix: 'o' },
   { id: 'segol', name: 'Segol', mark: '\u05B6', soundSuffix: 'e' },
-  { id: 'hirik', name: 'Hirik', mark: '\u05B4', soundSuffix: 'i' }
+  { id: 'hirik', name: 'Hirik', mark: '\u05B4', soundSuffix: 'i' },
+  // Kamatz and tsere sound the same as patach and segol in modern Hebrew,
+  // so they share those sound boxes; learners still need to recognise them.
+  { id: 'kamatz', name: 'Kamatz', mark: '\u05B8', soundSuffix: 'a' },
+  { id: 'tsere', name: 'Tsere', mark: '\u05B5', soundSuffix: 'e' },
+  { id: 'kubutz', name: 'Kubutz', mark: '\u05BB', soundSuffix: 'u' },
+  // Shva is a short "e" or silent depending on position.
+  { id: 'shva', name: 'Shva', mark: '\u05B0', soundSuffix: '(e)' },
+  // Vowels written with a letter (vav or yud) after the consonant
+  { id: 'shuruk', name: 'Shuruk', mark: '\u05D5\u05BC', soundSuffix: 'u', fullLetter: true },
+  { id: 'holam-male', name: 'Holam Male', mark: '\u05D5\u05B9', soundSuffix: 'o', fullLetter: true },
+  { id: 'hirik-male', name: 'Hirik Male', mark: '\u05B4\u05D9', soundSuffix: 'i', fullLetter: true }
 ];
 
 export const hebrewVowelGroups = [
   { id: 'vowels1', markerIds: ['patach', 'holam'] },
-  { id: 'vowels2', markerIds: ['segol', 'hirik'] }
+  { id: 'vowels2', markerIds: ['segol', 'hirik'] },
+  { id: 'vowels3', markerIds: ['kamatz', 'tsere', 'kubutz'] },
+  { id: 'vowels4', markerIds: ['shva', 'shuruk', 'holam-male', 'hirik-male'] }
 ];
 
 export const hebrewSyllableBases = [
@@ -63,7 +76,7 @@ export const hebrewSyllableBases = [
   { id: 'tzadi-base', symbol: 'צ', name: 'Tzadi', baseSound: 'Tz' },
   { id: 'kuf-base', symbol: 'ק', name: 'Kuf', baseSound: 'K' },
   { id: 'resh-base', symbol: 'ר', name: 'Resh', baseSound: 'R' },
-  { id: 'shin-base', symbol: 'ש', name: 'Shin/Sin', baseSound: 'Sh' },
+  { id: 'shin-base', symbol: 'שׁ', name: 'Shin', baseSound: 'Sh' },
   { id: 'tav-base', symbol: 'ת', name: 'Tav', baseSound: 'T' }
 ];
 
@@ -82,8 +95,12 @@ function randomFrom(arr) {
 }
 
 // Niqqud with a random carrier letter (using hebrewSyllableBases as the pool)
+// Vav and yud are not used as carriers for the vowels that are themselves
+// written with a vav or yud (וּ, וֹ, ִי), which would look doubled.
+const fullLetterCarriers = hebrewSyllableBases.filter((b) => b.id !== 'vav-base' && b.id !== 'yud-base');
+
 export const hebrewNiqqudWithCarrier = hebrewVowelMarkers.map((marker) => {
-  const base = randomFrom(hebrewSyllableBases); // pick a random base consonant
+  const base = randomFrom(marker.fullLetter ? fullLetterCarriers : hebrewSyllableBases);
 
   return {
     id: `carrier-${base.id}-${marker.id}`,
@@ -107,7 +124,7 @@ export const hebrewPracticeModes = [
   {
     id: 'niqqud',
     label: 'Vowels (Niqqud)',
-    description: 'Practice vowel marks on a carrier letter.',
+    description: 'Practice all the basic vowel marks on a carrier letter.',
     type: 'niqqud',
     noun: 'vowel'
   },

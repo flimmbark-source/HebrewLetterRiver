@@ -6,7 +6,7 @@ import {
   ACTIONS,
 } from './deepScriptEngine.js';
 import { allDeepScriptLetters, getLetterPoolForWords } from '../../data/deepScript/words.js';
-import { getNativeScript, getMeaning, getTextDirection, getVowelLetters, getVowelSymbol, getConsonantSymbol } from '../../lib/vocabLanguageAdapter.js';
+import { getDisplayScript, getMeaning, getTextDirection, getVowelLetters, getVowelSymbol, getConsonantSymbol } from '../../lib/vocabLanguageAdapter.js';
 import { celebrate } from '../../lib/celebration.js';
 import {
   playSelect, playCorrect, playWrong,
@@ -485,7 +485,7 @@ export default function CombatScreen({
       {!isGuardianSigil && combat.phase === 'victory' && (
         <div className="ds-phase-overlay ds-phase-victory">
           <div className="ds-phase-message">Word Vanquished!</div>
-          <div className={`ds-phase-word ${getNativeScriptFontClass(`${word.id}-phase-hebrew`, word.languageId)}`} dir={getTextDirection(word.languageId || 'hebrew')}>{getNativeScript(word)}</div>
+          <div className={`ds-phase-word ${getNativeScriptFontClass(`${word.id}-phase-hebrew`, word.languageId)}`} dir={getTextDirection(word.languageId || 'hebrew')}>{getDisplayScript(word)}</div>
           {getMeaning(word) && (
             <div className={`ds-phase-translation ${getGameFontClass(`${word.id}-phase-translation`)}`}>{getMeaning(word)}</div>
           )}
@@ -501,7 +501,7 @@ export default function CombatScreen({
       {!isGuardianSigil && combat.phase === 'defeat' && (
         <div className="ds-phase-overlay ds-phase-defeat">
           <div className="ds-phase-message">Overwhelmed...</div>
-          <div className={`ds-phase-word ${getNativeScriptFontClass(`${word.id}-defeat`, word.languageId)}`} dir={getTextDirection(word.languageId || 'hebrew')}>{getNativeScript(word)} — {getMeaning(word)}</div>
+          <div className={`ds-phase-word ${getNativeScriptFontClass(`${word.id}-defeat`, word.languageId)}`} dir={getTextDirection(word.languageId || 'hebrew')}>{getDisplayScript(word)} — {getMeaning(word)}</div>
         </div>
       )}
 

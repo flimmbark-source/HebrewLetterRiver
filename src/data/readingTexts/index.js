@@ -98,7 +98,7 @@ const wordDictionary = {
   'language': { meaning: 'language', transliteration: 'safa', variants: ['safa', 'safah'] },
   'word': { meaning: 'word', transliteration: 'mila', variants: ['mila', 'milah'] },
   'home': { meaning: 'home', transliteration: 'bayit', variants: ['bayit', 'bait'] },
-  'idea': { meaning: 'idea', transliteration: 'rayon', variants: ['rayon', 'ra\'ayon'] },
+  'idea': { meaning: 'idea', transliteration: "ra'yon", variants: ["ra'yon", 'rayon', 'ra\'ayon'] },
   'question': { meaning: 'question', transliteration: 'she\'ela', variants: ['she\'ela', 'sheela'] },
   'answer': { meaning: 'answer', transliteration: 'teshuva', variants: ['tshuva', 'teshuva'] },
   'book': { meaning: 'book', transliteration: 'sefer', variants: ['sefer'] },
@@ -119,7 +119,7 @@ const wordDictionary = {
   'early': { meaning: 'early', transliteration: 'mukdam', variants: ['mukdam'] },
   'late': { meaning: 'late', transliteration: "me'uchar", variants: ['meuchar', 'me\'uchar'] },
   'always': { meaning: 'always', transliteration: 'tamid', variants: ['tamid'] },
-  'sometimes': { meaning: 'sometimes', transliteration: 'lifamim', variants: ['lifamim', 'lif\'amim'] },
+  'sometimes': { meaning: 'sometimes', transliteration: "lif'amim", variants: ["lif'amim", 'lifamim', 'lif\'amim'] },
 
   // Verbs
   'meet': { meaning: 'meet', transliteration: 'lehakir', variants: ['meet', 'to meet'] },

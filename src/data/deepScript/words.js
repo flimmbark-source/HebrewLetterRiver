@@ -163,7 +163,7 @@ export const deepScriptWords = [
 
   { id: 'ds-yerushalayim', hebrew: 'ירושלים', letters: ['י','ר','ו','ש','ל','י','ם'], transliteration: 'yerushalayim', english: 'Jerusalem', difficulty: 5, tags: ['place','proper'], isMiniboss: true, enemyType: 'corruptor' },
   { id: 'ds-mashiach',     hebrew: 'משיח',    letters: ['מ','ש','י','ח'],             transliteration: 'mashiach',     english: 'messiah / anointed', difficulty: 5, tags: ['person','abstract'], isMiniboss: true, enemyType: 'amplifier' },
-  { id: 'ds-beresheet2',   hebrew: 'התחלה',   letters: ['ה','ת','ח','ל','ה'],         transliteration: 'hatchala',    english: 'the beginning', difficulty: 5, tags: ['abstract','literary'], isMiniboss: true, enemyType: 'spawner' },
+  { id: 'ds-beresheet2',   hebrew: 'התחלה',   letters: ['ה','ת','ח','ל','ה'],         transliteration: 'hatchala',    english: 'beginning', difficulty: 5, tags: ['abstract','literary'], isMiniboss: true, enemyType: 'spawner' },
 ];
 
 // ─── Enrich all words with language-agnostic fields ─────────

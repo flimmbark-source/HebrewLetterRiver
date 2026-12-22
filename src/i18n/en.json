@@ -627,7 +627,8 @@
       "sorry": "sorry; excuse me",
       "yes": "yes",
       "no": "no"
-    }
+    },
+    "meaningNotPronunciation": "That's the meaning. Now type how the word is pronounced."
   },
   "settings": {
     "title": "Settings",

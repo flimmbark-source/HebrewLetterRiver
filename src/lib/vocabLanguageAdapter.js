@@ -1,3 +1,4 @@
+import { hebrewPointedById } from '../data/hebrewPointed.js';
 /**
  * vocabLanguageAdapter.js
  *
@@ -20,6 +21,15 @@ import { getLanguageDefinition } from '../data/languages/index.js';
  */
 export function getNativeScript(word) {
   return word?.nativeScript ?? word?.hebrew ?? '';
+}
+
+/**
+ * Text to show a learner for a word: the vowel-pointed form when one exists
+ * (Hebrew vocabulary), otherwise the native script. Use only for display;
+ * lookups, spelling and letter games keep using getNativeScript.
+ */
+export function getDisplayScript(word) {
+  return (word?.id && hebrewPointedById[word.id]) || getNativeScript(word);
 }
 
 /**

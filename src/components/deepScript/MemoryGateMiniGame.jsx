@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { useFontSettings } from '../../hooks/useFontSettings.js';
-import { getNativeScript, getMeaning, getTextDirection } from '../../lib/vocabLanguageAdapter.js';
+import { getDisplayScript, getMeaning, getTextDirection } from '../../lib/vocabLanguageAdapter.js';
 
 function shuffle(items) {
   const copy = [...items];
@@ -240,7 +240,7 @@ export default function MemoryGateMiniGame({ wordPool = [], onSolved, compact = 
             <>
               <div className="ds-memory-gate__prompt">
                 <div className={`ds-memory-gate__word ${getNativeScriptFontClass(`${current.word.id}-mg-word`, current.word.languageId)}`} dir={getTextDirection(current.word.languageId || 'hebrew')}>
-                  {getNativeScript(current.word)}
+                  {getDisplayScript(current.word)}
                 </div>
                 <div className="ds-memory-gate__ask">Choose the correct {current.askFor}</div>
               </div>

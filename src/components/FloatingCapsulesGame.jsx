@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { useFontSettings } from '../hooks/useFontSettings.js';
-import { getTextDirection } from '../lib/vocabLanguageAdapter.js';
+import { getTextDirection, getDisplayScript } from '../lib/vocabLanguageAdapter.js';
 
 /**
  * FloatingCapsulesGame - A word-matching mini-game with floating capsules
@@ -293,7 +293,7 @@ export default function FloatingCapsulesGame({ wordPairs, onComplete, bubbleMode
 
     // Create ALL native script capsules in left column (grid positions, randomized order)
     uniquePairs.forEach((pair, pairIndex) => {
-      const nativeText = pair.nativeScript || pair.hebrew;
+      const nativeText = getDisplayScript(pair);
       const radius = getCapsuleRadius(nativeText, true);
       const positionIndex = hebrewOrder[pairIndex];
       const y = gridYPositions[positionIndex];
@@ -742,7 +742,7 @@ export default function FloatingCapsulesGame({ wordPairs, onComplete, bubbleMode
           <div className="mt-6 space-y-2 text-sm">
             <p className="text-slate-400">Words learned:</p>
             {wordPairs.map((pair, i) => {
-              const native = pair.nativeScript || pair.hebrew;
+              const native = getDisplayScript(pair);
               return (
                 <div key={i} className="flex gap-3 justify-center items-center">
                   <span className={`text-white ${getNativeScriptFontClass(`${native}-${i}-h`, wordLanguageId)}`} dir={nativeScriptDir}>{native}</span>
