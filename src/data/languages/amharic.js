@@ -23,7 +23,7 @@ const amharicLetters = [
   { id: 'de', symbol: 'ደ', name: 'De', transliteration: 'dä', pronunciation: 'de', sound: 'de' },
   { id: 'je', symbol: 'ጀ', name: 'Je', transliteration: 'ǧä', pronunciation: 'je', sound: 'je' },
   { id: 'ge', symbol: 'ገ', name: 'Ge', transliteration: 'gä', pronunciation: 'ge', sound: 'ge' },
-  { id: 'te2', symbol: 'ጠ', name: 'Te2', transliteration: 'ṭä', pronunciation: 'te', sound: 'te' },
+  { id: 'te2', symbol: 'ጠ', name: 'Ṭe', transliteration: 'ṭä', pronunciation: 't\'e', sound: 't\'e' },
   { id: 'pe', symbol: 'ፐ', name: 'Pe', transliteration: 'pä', pronunciation: 'pe', sound: 'pe' },
   { id: 'tse', symbol: 'ጸ', name: 'Tse', transliteration: 'ṣä', pronunciation: 'tse', sound: 'tse' },
   { id: 'fe', symbol: 'ፈ', name: 'Fe', transliteration: 'fä', pronunciation: 'fe', sound: 'fe' }

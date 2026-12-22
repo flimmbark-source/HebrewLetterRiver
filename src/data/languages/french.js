@@ -3,11 +3,11 @@ const frenchLetters = [
   { id: 'e', symbol: 'E', name: 'E', transliteration: 'e', pronunciation: 'uh', sound: 'uh' },
   { id: 'i', symbol: 'I', name: 'I', transliteration: 'i', pronunciation: 'ee', sound: 'ee' },
   { id: 'o', symbol: 'O', name: 'O', transliteration: 'o', pronunciation: 'oh', sound: 'oh' },
-  { id: 'u', symbol: 'U', name: 'U', transliteration: 'u', pronunciation: 'oo', sound: 'oo' },
+  { id: 'u', symbol: 'U', name: 'U', transliteration: 'u', pronunciation: 'ü', sound: 'ü' },
   { id: 'c-cedille', symbol: 'Ç', name: 'Ç', transliteration: 'ç', pronunciation: 'seh', sound: 'seh' },
   { id: 'ch', symbol: 'CH', name: 'CH', transliteration: 'ch', pronunciation: 'sh', sound: 'sh' },
   { id: 'gn', symbol: 'GN', name: 'GN', transliteration: 'gn', pronunciation: 'ny', sound: 'ny' },
-  { id: 'r', symbol: 'R', name: 'R', transliteration: 'r', pronunciation: 'air', sound: 'air' },
+  { id: 'r', symbol: 'R', name: 'R', transliteration: 'r', pronunciation: 'r', sound: 'r' },
   { id: 'l', symbol: 'L', name: 'L', transliteration: 'l', pronunciation: 'ell', sound: 'ell' }
 ];
 

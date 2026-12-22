@@ -90,6 +90,8 @@ export const deepScriptWords = [
   { id: 'ds-gvul',   hebrew: 'גבול', letters: ['ג','ב','ו','ל'], transliteration: 'gvul', english: 'border',  difficulty: 2, tags: ['place','abstract'] },
   { id: 'ds-anan',   hebrew: 'ענן',  letters: ['ע','נ','ן'],   transliteration: 'anan',   english: 'cloud',   difficulty: 2, tags: ['nature','concrete'] },
   { id: 'ds-geshem', hebrew: 'גשם',  letters: ['ג','ש','ם'],   transliteration: 'geshem', english: 'rain',    difficulty: 2, tags: ['nature','concrete'] },
+  { id: 'ds-yareach', hebrew: 'ירח',  letters: ['י','ר','ח'],   transliteration: 'yareach', english: 'moon',    difficulty: 2, tags: ['nature','concrete'] },
+  { id: 'ds-perach', hebrew: 'פרח',  letters: ['פ','ר','ח'],   transliteration: 'perach', english: 'flower',  difficulty: 2, tags: ['nature','concrete'] },
 
   /* ═══════════════════════════════════════════════════════════
      Difficulty 3 — 3-4 letter words, common vocabulary
@@ -113,7 +115,7 @@ export const deepScriptWords = [
   { id: 'ds-cherev',    hebrew: 'חרב',   letters: ['ח','ר','ב'],           transliteration: 'cherev',    english: 'sword',      difficulty: 3, tags: ['object','concrete'], root: 'חרב', enemyType: 'amplifier' },
   { id: 'ds-magen',     hebrew: 'מגן',   letters: ['מ','ג','ן'],           transliteration: 'magen',     english: 'shield',     difficulty: 3, tags: ['object','concrete'] },
   { id: 'ds-keter',     hebrew: 'כתר',   letters: ['כ','ת','ר'],           transliteration: 'keter',     english: 'crown',      difficulty: 3, tags: ['object','concrete'] },
-  { id: 'ds-shulchan',  hebrew: 'שלחן',  letters: ['ש','ל','ח','ן'],       transliteration: 'shulchan',  english: 'table',      difficulty: 3, tags: ['object','concrete'], enemyType: 'spawner' },
+  { id: 'ds-shulchan',  hebrew: 'שולחן',  letters: ['ש','ו','ל','ח','ן'],       transliteration: 'shulchan',  english: 'table',      difficulty: 3, tags: ['object','concrete'], enemyType: 'spawner' },
   { id: 'ds-kiseh',     hebrew: 'כסא',   letters: ['כ','ס','א'],           transliteration: 'kiseh',     english: 'chair / throne', difficulty: 3, tags: ['object','concrete'] },
   { id: 'ds-lechem2',   hebrew: 'מלח',   letters: ['מ','ל','ח'],           transliteration: 'melach',    english: 'salt',       difficulty: 3, tags: ['food','concrete'] },
   { id: 'ds-yayin',     hebrew: 'יין',   letters: ['י','י','ן'],           transliteration: 'yayin',     english: 'wine',       difficulty: 3, tags: ['food','concrete'], enemyType: 'amplifier' },
@@ -153,9 +155,7 @@ export const deepScriptWords = [
   { id: 'ds-mitbach',   hebrew: 'מטבח',  letters: ['מ','ט','ב','ח'],       transliteration: 'mitbach',  english: 'kitchen',     difficulty: 4, tags: ['place','concrete'], enemyType: 'amplifier' },
   { id: 'ds-omanut',   hebrew: 'אמנות', letters: ['א','מ','נ','ו','ת'],   transliteration: 'omanut',   english: 'art',         difficulty: 4, tags: ['abstract','culture'], enemyType: 'spawner' },
   { id: 'ds-chofesh',  hebrew: 'חופש',  letters: ['ח','ו','פ','ש'],       transliteration: 'chofesh',  english: 'freedom / vacation', difficulty: 4, tags: ['abstract','common'], enemyType: 'amplifier' },
-  { id: 'ds-regel',    hebrew: 'רגל',   letters: ['ר','ג','ל'],           transliteration: 'regel',    english: 'foot / leg',  difficulty: 3, tags: ['body','concrete'] },
   { id: 'ds-sheket',   hebrew: 'שקט',   letters: ['ש','ק','ט'],           transliteration: 'sheket',   english: 'quiet',       difficulty: 3, tags: ['abstract','common'] },
-  { id: 'ds-kochav',   hebrew: 'כוכב',  letters: ['כ','ו','כ','ב'],       transliteration: 'kochav',   english: 'star',        difficulty: 3, tags: ['nature','concrete'] },
 
   /* ═══════════════════════════════════════════════════════════
      Difficulty 5 — Long/complex words, challenge tier

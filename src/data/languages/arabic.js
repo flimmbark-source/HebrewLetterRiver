@@ -4,7 +4,7 @@ const arabicLetters = [
   { id: 'ta', symbol: 'ت', name: 'Ta', transliteration: 'tāʼ', pronunciation: 'ta', sound: 'ta' },
   { id: 'tha', symbol: 'ث', name: 'Tha', transliteration: 'thāʼ', pronunciation: 'tha', sound: 'tha' },
   { id: 'jeem', symbol: 'ج', name: 'Jeem', transliteration: 'jīm', pronunciation: 'jeem', sound: 'jeem' },
-  { id: 'ha', symbol: 'ح', name: 'Ha', transliteration: 'ḥāʼ', pronunciation: 'ha', sound: 'ha' },
+  { id: 'ha', symbol: 'ح', name: 'Ha', transliteration: 'ḥāʼ', pronunciation: 'ḥa', sound: 'ḥa' },
   { id: 'kha', symbol: 'خ', name: 'Kha', transliteration: 'khāʼ', pronunciation: 'kha', sound: 'kha' },
   { id: 'dal', symbol: 'د', name: 'Dal', transliteration: 'dāl', pronunciation: 'dal', sound: 'dal' },
   { id: 'dhal', symbol: 'ذ', name: 'Dhal', transliteration: 'dhāl', pronunciation: 'dhal', sound: 'dhal' },

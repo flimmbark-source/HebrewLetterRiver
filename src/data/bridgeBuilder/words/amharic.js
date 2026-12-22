@@ -36,7 +36,7 @@ export const bridgeBuilderWordsAmharic = [
   { id: 'bb-am-bet', nativeScript: 'ቤት', hebrew: 'ቤት', transliteration: 'bet', translation: 'house', meaning: 'house', theme: 'places', difficulty: 2, tags: ['nouns'], languageId: 'amharic' },
   { id: 'bb-am-ketema', nativeScript: 'ከተማ', hebrew: 'ከተማ', transliteration: 'ketema', translation: 'city', meaning: 'city', theme: 'places', difficulty: 2, tags: ['nouns'], languageId: 'amharic' },
   { id: 'bb-am-hager', nativeScript: 'ሀገር', hebrew: 'ሀገር', transliteration: 'hager', translation: 'country', meaning: 'country', theme: 'places', difficulty: 2, tags: ['nouns'], languageId: 'amharic' },
-  { id: 'bb-am-mengist', nativeScript: 'መንግስት', hebrew: 'መንግስት', transliteration: 'mengist', translation: 'kingdom', meaning: 'kingdom', theme: 'places', difficulty: 2, tags: ['nouns'], languageId: 'amharic' },
+  { id: 'bb-am-mengist', nativeScript: 'መንግስት', hebrew: 'መንግስት', transliteration: 'mengist', translation: 'government / kingdom', meaning: 'government / kingdom', theme: 'places', difficulty: 2, tags: ['nouns'], languageId: 'amharic' },
 
   // Theme: Body (difficulty 2)
   { id: 'bb-am-ij', nativeScript: 'እጅ', hebrew: 'እጅ', transliteration: 'ij', translation: 'hand', meaning: 'hand', theme: 'body', difficulty: 2, tags: ['nouns'], languageId: 'amharic' },

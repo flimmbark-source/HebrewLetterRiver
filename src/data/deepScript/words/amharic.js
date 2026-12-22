@@ -31,7 +31,7 @@ export const deepScriptWordsAmharic = [
   { id: 'ds-am-guadegna', nativeScript: 'ጓደኛ', hebrew: 'ጓደኛ', letters: ['ጓ','ደ','ኛ'], transliteration: 'gwadegna', english: 'friend', meaning: 'friend', languageId: 'amharic', difficulty: 2, tags: ['person','concrete'] },
   { id: 'ds-am-tsehay', nativeScript: 'ፀሐይ', hebrew: 'ፀሐይ', letters: ['ፀ','ሐ','ይ'], transliteration: 'tsehay', english: 'sun', meaning: 'sun', languageId: 'amharic', difficulty: 2, tags: ['nature','concrete'] },
   { id: 'ds-am-kokeb', nativeScript: 'ኮከብ', hebrew: 'ኮከብ', letters: ['ኮ','ከ','ብ'], transliteration: 'kokeb', english: 'star', meaning: 'star', languageId: 'amharic', difficulty: 2, tags: ['nature','concrete'] },
-  { id: 'ds-am-mengist', nativeScript: 'መንግስት', hebrew: 'መንግስት', letters: ['መ','ን','ግ','ስ','ት'], transliteration: 'mengist', english: 'kingdom', meaning: 'kingdom', languageId: 'amharic', difficulty: 2, tags: ['place','abstract'] },
+  { id: 'ds-am-mengist', nativeScript: 'መንግስት', hebrew: 'መንግስት', letters: ['መ','ን','ግ','ስ','ት'], transliteration: 'mengist', english: 'government / kingdom', meaning: 'government / kingdom', languageId: 'amharic', difficulty: 2, tags: ['place','abstract'] },
   { id: 'ds-am-fikir', nativeScript: 'ፍቅር', hebrew: 'ፍቅር', letters: ['ፍ','ቅ','ር'], transliteration: 'fikir', english: 'love', meaning: 'love', languageId: 'amharic', difficulty: 2, tags: ['abstract','common'] },
   { id: 'ds-am-wenz', nativeScript: 'ወንዝ', hebrew: 'ወንዝ', letters: ['ወ','ን','ዝ'], transliteration: 'wenz', english: 'river', meaning: 'river', languageId: 'amharic', difficulty: 2, tags: ['nature','concrete'] },
   { id: 'ds-am-hayl', nativeScript: 'ኃይል', hebrew: 'ኃይል', letters: ['ኃ','ይ','ል'], transliteration: 'hayl', english: 'power', meaning: 'power', languageId: 'amharic', difficulty: 2, tags: ['abstract'] },
@@ -54,7 +54,7 @@ export const deepScriptWordsAmharic = [
 
   { id: 'ds-am-timhirtbet', nativeScript: 'ትምህርትቤት', hebrew: 'ትምህርትቤት', letters: ['ት','ም','ህ','ር','ት','ቤ','ት'], transliteration: 'timhirt bet', english: 'school', meaning: 'school', languageId: 'amharic', difficulty: 4, tags: ['place','concrete'], enemyType: 'spawner' },
   { id: 'ds-am-netsinat', nativeScript: 'ነጻነት', hebrew: 'ነጻነት', letters: ['ነ','ጻ','ነ','ት'], transliteration: 'netsinat', english: 'freedom', meaning: 'freedom', languageId: 'amharic', difficulty: 4, tags: ['abstract'], enemyType: 'amplifier' },
-  { id: 'ds-am-yemetsihaft', nativeScript: 'የመጽሐፍትቤት', hebrew: 'የመጽሐፍትቤት', letters: ['የ','መ','ጽ','ሐ','ፍ','ት','ቤ','ት'], transliteration: 'ye-metsihaft bet', english: 'library', meaning: 'library', languageId: 'amharic', difficulty: 5, tags: ['place','concrete'], isMiniboss: true, enemyType: 'corruptor' },
+  { id: 'ds-am-yemetsihaft', nativeScript: 'ቤተመጻሕፍት', hebrew: 'ቤተመጻሕፍት', letters: ['ቤ','ተ','መ','ጻ','ሕ','ፍ','ት'], transliteration: 'betemetsahift', english: 'library', meaning: 'library', languageId: 'amharic', difficulty: 5, tags: ['place','concrete'], isMiniboss: true, enemyType: 'corruptor' },
   { id: 'ds-am-siltane', nativeScript: 'ስልጣኔ', hebrew: 'ስልጣኔ', letters: ['ስ','ል','ጣ','ኔ'], transliteration: 'siltane', english: 'civilization', meaning: 'civilization', languageId: 'amharic', difficulty: 5, tags: ['abstract','literary'], isMiniboss: true, enemyType: 'amplifier' },
   { id: 'ds-am-universiti', nativeScript: 'ዩኒቨርሲቲ', hebrew: 'ዩኒቨርሲቲ', letters: ['ዩ','ኒ','ቨ','ር','ሲ','ቲ'], transliteration: 'yuniversiti', english: 'university', meaning: 'university', languageId: 'amharic', difficulty: 5, tags: ['place','concrete'], isMiniboss: true, enemyType: 'spawner' },
 ];
