@@ -11,8 +11,15 @@ function shuffleArray(arr) {
   return copy;
 }
 
-function getItemLabel(item) {
-  return item.name || item.sound || item.id;
+export function getItemLabel(item) {
+  // A "name" that is just the glyph again (common for kana, Devanagari,
+  // Bengali) would make the answer identical to the prompt, so fall back to
+  // the romanization instead.
+  // Latin-script packs repeat the letter as its romanization, so compare
+  // case-insensitively and fall through to the sound (e.g. "bee").
+  const glyph = String(item.symbol ?? '').toLowerCase();
+  const candidates = [item.name, item.transliteration, item.sound, item.pronunciation];
+  return candidates.find((c) => c && String(c).toLowerCase() !== glyph) || item.name || item.id;
 }
 
 function getItemSymbol(item) {

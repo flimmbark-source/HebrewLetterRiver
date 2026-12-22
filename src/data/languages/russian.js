@@ -1,14 +1,14 @@
 const russianLetters = [
-  { id: 'a', symbol: 'А', name: 'А', transliteration: 'a', pronunciation: 'ah', sound: 'ah' },
-  { id: 'be', symbol: 'Б', name: 'Б', transliteration: 'b', pronunciation: 'beh', sound: 'beh' },
-  { id: 've', symbol: 'В', name: 'В', transliteration: 'v', pronunciation: 'veh', sound: 'veh' },
-  { id: 'ge', symbol: 'Г', name: 'Г', transliteration: 'g', pronunciation: 'geh', sound: 'geh' },
-  { id: 'de', symbol: 'Д', name: 'Д', transliteration: 'd', pronunciation: 'deh', sound: 'deh' },
-  { id: 'ye', symbol: 'Е', name: 'Е', transliteration: 'ye', pronunciation: 'yeh', sound: 'yeh' },
-  { id: 'zhe', symbol: 'Ж', name: 'Ж', transliteration: 'zh', pronunciation: 'zh', sound: 'zh' },
-  { id: 'ze', symbol: 'З', name: 'З', transliteration: 'z', pronunciation: 'zeh', sound: 'zeh' },
-  { id: 'i', symbol: 'И', name: 'И', transliteration: 'i', pronunciation: 'ee', sound: 'ee' },
-  { id: 'short-i', symbol: 'Й', name: 'Й', transliteration: 'y', pronunciation: 'yot', sound: 'yot' }
+  { id: 'a', symbol: 'А', name: 'A', transliteration: 'a', pronunciation: 'ah', sound: 'ah' },
+  { id: 'be', symbol: 'Б', name: 'Be', transliteration: 'b', pronunciation: 'beh', sound: 'beh' },
+  { id: 've', symbol: 'В', name: 'Ve', transliteration: 'v', pronunciation: 'veh', sound: 'veh' },
+  { id: 'ge', symbol: 'Г', name: 'Ge', transliteration: 'g', pronunciation: 'geh', sound: 'geh' },
+  { id: 'de', symbol: 'Д', name: 'De', transliteration: 'd', pronunciation: 'deh', sound: 'deh' },
+  { id: 'ye', symbol: 'Е', name: 'Ye', transliteration: 'ye', pronunciation: 'yeh', sound: 'yeh' },
+  { id: 'zhe', symbol: 'Ж', name: 'Zhe', transliteration: 'zh', pronunciation: 'zh', sound: 'zh' },
+  { id: 'ze', symbol: 'З', name: 'Ze', transliteration: 'z', pronunciation: 'zeh', sound: 'zeh' },
+  { id: 'i', symbol: 'И', name: 'I', transliteration: 'i', pronunciation: 'ee', sound: 'ee' },
+  { id: 'short-i', symbol: 'Й', name: 'I kratkoye', transliteration: 'y', pronunciation: 'y', sound: 'y' }
 ];
 
 const russianPracticeModes = [

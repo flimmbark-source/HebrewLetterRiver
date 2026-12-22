@@ -7,7 +7,7 @@ const frenchLetters = [
   { id: 'c-cedille', symbol: 'Ç', name: 'Ç', transliteration: 'ç', pronunciation: 'seh', sound: 'seh' },
   { id: 'ch', symbol: 'CH', name: 'CH', transliteration: 'ch', pronunciation: 'sh', sound: 'sh' },
   { id: 'gn', symbol: 'GN', name: 'GN', transliteration: 'gn', pronunciation: 'ny', sound: 'ny' },
-  { id: 'r', symbol: 'R', name: 'R', transliteration: 'r', pronunciation: 'r', sound: 'r' },
+  { id: 'r', symbol: 'R', name: 'R', transliteration: 'r', pronunciation: 'r (in the throat)', sound: 'ʁ' },
   { id: 'l', symbol: 'L', name: 'L', transliteration: 'l', pronunciation: 'ell', sound: 'ell' }
 ];
 
