@@ -299,9 +299,27 @@ function convertSentenceToReadingText(sentence) {
 }
 
 /**
- * Cafe Talk texts by language
+ * Practice languages whose Cafe Talk lexicon is still an English placeholder
+ * (see cafeTalk/lexicon/<lang>.js). Their Cafe Talk texts are withheld from
+ * learners until a real translation lands; remove a language from this set
+ * once its lexicon is translated and reviewed.
  */
-const cafeTalkByLanguage = {
+export const CAFE_TALK_PENDING_TRANSLATION = new Set(['hindi', 'bengali', 'amharic']);
+
+/**
+ * @param {string} practiceLanguage - Language ID
+ * @returns {boolean} Whether Cafe Talk texts are offered for this language
+ */
+export function isCafeTalkAvailable(practiceLanguage) {
+  const normalized = normalizeLanguageId(practiceLanguage);
+  return Boolean(allCafeTalkByLanguage[normalized]) && !CAFE_TALK_PENDING_TRANSLATION.has(normalized);
+}
+
+/**
+ * Cafe Talk texts by language, including languages pending translation
+ * (used for structural validation only)
+ */
+const allCafeTalkByLanguage = {
   hebrew: hebrewCafeTalkTexts,
   arabic: arabicCafeTalkTexts,
   mandarin: mandarinCafeTalkTexts,
@@ -316,11 +334,18 @@ const cafeTalkByLanguage = {
   amharic: amharicCafeTalkTexts
 };
 
+/**
+ * Cafe Talk texts offered to learners
+ */
+const cafeTalkByLanguage = Object.fromEntries(
+  Object.entries(allCafeTalkByLanguage).filter(([language]) => !CAFE_TALK_PENDING_TRANSLATION.has(language))
+);
+
 // Validation: Run in development to ensure Cafe Talk texts are complete
 if (import.meta.env?.DEV || import.meta.env?.MODE === 'test') {
   import('./cafeTalk/validateCafeTalk.js').then(({ assertCafeTalkValid }) => {
     try {
-      assertCafeTalkValid(cafeTalkByLanguage);
+      assertCafeTalkValid(allCafeTalkByLanguage);
       console.log('✓ Cafe Talk validation passed');
     } catch (error) {
       console.error('✗ Cafe Talk validation failed:', error.message);
