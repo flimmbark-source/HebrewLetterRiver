@@ -148,7 +148,7 @@ export const cafeTalkLexicon = {
   'work': 'работа',
   'worried': 'обеспокоенный',
   'yesterday': 'вчера',
-  'yet': 'и все же',
+  'yet': 'и всё же',
   'you': 'вы'
 };
 
@@ -297,6 +297,6 @@ export const cafeTalkTransliterations = {
   "work": "rabota",
   "worried": "obespokoyennyy",
   "yesterday": "vchera",
-  "yet": "i vse zhe",
+  "yet": "i vsyo zhe",
   "you": "vy"
 };
