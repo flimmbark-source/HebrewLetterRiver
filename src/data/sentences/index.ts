@@ -371,7 +371,7 @@ export const sentencesByTheme: Record<string, Sentence[]> = {
     createSentence({
       id: 'greetings-10',
       hebrew: 'שמי אורי ואני אוהב ללמוד שפה עם חברים.',
-      english: 'My name is Ori and I love to study the language with friends.',
+      english: 'My name is Ori and I love to study a language with friends.',
       theme: 'Greetings & Introductions',
       difficulty: 3,
       grammarPoints: ['coordination', 'infinitive phrase']

@@ -17,7 +17,7 @@ export const module1Vocab1Text = createReadingText({
   },
   subtitle: {
     en: 'Essential words for introductions',
-    he: 'מילים חיוניות להצגות'
+    he: 'מילים חיוניות להיכרות'
   },
   practiceLanguage: 'hebrew',
   sectionId: 'modules',
