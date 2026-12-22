@@ -83,8 +83,8 @@ Also recommended: a full native pass over **Amharic, Bengali and Hindi** (see th
 
 ## Course-level issues (not fixable by correcting single items)
 1. **The Letter River alphabet is incomplete in 11 of 12 languages** (10 symbols each; Amharic 28 of 33). **Done:** these are now labeled as previews. Each shows "· Preview" in the practice-language pickers and "Preview: this course teaches N of M letters so far" on the Letter River setup screen. Practice modes that had no content of their own were removed; they had been repeating the same letters under other names (e.g. Japanese "Katakana" showed hiragana). Completing the alphabets is still open: each new letter also needs sound-association entries, and the language must then be removed from `LETTER_PREVIEW_TOTALS` in `src/data/languages/index.js` (a test fails as a reminder).
-2. **Hebrew Letter River:** no Sin (שׂ), and only 4 niqqud. Aleph/Ayin labels: see above.
-3. **Cafe Talk word list format:** a bare English headword can't be translated reliably. *Recommendation:* store part of speech and form in `cafeTalkCanonical.js` (e.g. `{id:'go', pos:'verb', form:'infinitive'}`) and fix the generator to send those hints without capitalizing.
+2. **Hebrew Letter River:** **Sin (שׂ) is now added** (it shares the S box with Samekh). Still open: only 4 niqqud are taught (no kamatz, tzere, shva, kubutz or shuruk). Aleph/Ayin labels: see above.
+3. **Cafe Talk generator:** **fixed.** It now sends lowercase words with part-of-speech context, fills only missing or placeholder entries (`--overwrite` retranslates everything), and keeps the transliterations. The old version would also have deleted the transliteration list the app imports. Output still needs human review. Separately, the generator requests European Portuguese (`PT-PT`) while the app's speech uses Brazilian (`pt-BR`); pick one.
 4. **Mixed romanization within a language:**
    - Hebrew: ch/kh, and ' for aleph/ayin used inconsistently
    - Russian: h/kh
@@ -93,8 +93,10 @@ Also recommended: a full native pass over **Amharic, Bengali and Hindi** (see th
    - Mandarin Cafe Talk: pinyin has no tone marks (kept as-is because typed answers are checked against it)
 
    Each language should settle on one scheme.
-5. **Mandarin Letter River** teaches 10 whole characters glossed as themselves (学 → "学"). It needs meanings, and possibly radicals.
+5. **Mandarin Letter River:** **the characters now carry meanings** (学 → "study"). Still open: whether to teach whole characters, radicals or pinyin.
 6. **Spanish letters:** LL is presented as a letter (the Real Academia Española dropped it in 2010). The labels give letter names, not sounds.
+
+7. **Skill-check quiz bug (fixed).** "What is this letter?" offered the letter itself as the answer in Japanese, Hindi, Bengali, Russian, Mandarin and the Latin-script languages. Answers now use the romanization or sound. Russian letters also got their real names, and Й's sound label is now "y" instead of "yot".
 
 ## Coverage
 Reviewed:
