@@ -58,7 +58,7 @@ export const hebrewSentenceConnectors = [
   { word: 'אוכל',  transliteration: 'ochel',   meaning: 'eats',       role: 'verb' },
   { word: 'אוכלת', transliteration: 'ochelet', meaning: 'eats (f)',   role: 'verb' },
   { word: 'שותה',  transliteration: 'shoteh',  meaning: 'drinks',     role: 'verb' },
-  { word: 'לעזור', transliteration: 'la`azor', meaning: 'to help',    role: 'verb' },
+  { word: 'לעזור', transliteration: "la'azor", meaning: 'to help',    role: 'verb' },
 
   // Adjectives / adverbs that function as connectors in short sentences
   { word: 'טוב',   transliteration: 'tov',    meaning: 'good',        role: 'adjective' },
