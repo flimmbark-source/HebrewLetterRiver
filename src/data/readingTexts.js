@@ -68,7 +68,7 @@ export const hebrewReadingTexts = [
     translations: {
       en: {
         shalom: { canonical: 'shalom', variants: ['shalom'] },
-        todah: { canonical: 'todah', variants: ['todah', 'toda'] },
+        todah: { canonical: 'toda', variants: ['todah', 'toda'] },
         ken: { canonical: 'ken', variants: ['ken'] },
         torah: { canonical: 'torah', variants: ['torah', 'tora'] },
         emet: { canonical: 'emet', variants: ['emet'] }
@@ -96,7 +96,7 @@ export const hebrewReadingTexts = [
       },
       ar: {
         shalom: { canonical: 'shalom', variants: ['shalom', 'سلام'] },
-        todah: { canonical: 'todah', variants: ['todah', 'شكرا'] },
+        todah: { canonical: 'toda', variants: ['toda', 'todah', 'شكرا'] },
         ken: { canonical: 'ken', variants: ['ken', 'نعم'] },
         torah: { canonical: 'torah', variants: ['torah', 'tora'] },
         emet: { canonical: 'emet', variants: ['emet', 'حقيقة'] }
@@ -285,7 +285,7 @@ export const hebrewReadingTexts = [
         tov: { canonical: 'tov', variants: ['tov', 'good'] },
         erev: { canonical: 'erev', variants: ['erev', 'evening'] },
         tov2: { canonical: 'tov', variants: ['tov', 'good'] },
-        lehitraot: { canonical: 'lehitraot', variants: ['lehitraot', 'goodbye', 'bye'] }
+        lehitraot: { canonical: "lehitra'ot", variants: ["lehitra'ot", 'lehitraot', 'goodbye', 'bye'] }
       },
       he: {
         shalom: { canonical: 'שלום', variants: ['שלום'] },
@@ -301,7 +301,7 @@ export const hebrewReadingTexts = [
         tov: { canonical: 'tov', variants: ['tov', 'bueno'] },
         erev: { canonical: 'erev', variants: ['erev', 'noche'] },
         tov2: { canonical: 'tov', variants: ['tov', 'bueno'] },
-        lehitraot: { canonical: 'lehitraot', variants: ['lehitraot', 'adios', 'adiós'] }
+        lehitraot: { canonical: "lehitra'ot", variants: ["lehitra'ot", 'lehitraot', 'adios', 'adiós'] }
       },
       fr: {
         shalom: { canonical: 'shalom', variants: ['shalom', 'bonjour'] },
@@ -309,7 +309,7 @@ export const hebrewReadingTexts = [
         tov: { canonical: 'tov', variants: ['tov', 'bon'] },
         erev: { canonical: 'erev', variants: ['erev', 'soir'] },
         tov2: { canonical: 'tov', variants: ['tov', 'bon'] },
-        lehitraot: { canonical: 'lehitraot', variants: ['lehitraot', 'au revoir'] }
+        lehitraot: { canonical: "lehitra'ot", variants: ["lehitra'ot", 'lehitraot', 'au revoir'] }
       },
       ar: {
         shalom: { canonical: 'shalom', variants: ['shalom', 'مرحبا'] },
@@ -317,7 +317,7 @@ export const hebrewReadingTexts = [
         tov: { canonical: 'tov', variants: ['tov', 'جيد'] },
         erev: { canonical: 'erev', variants: ['erev', 'مساء'] },
         tov2: { canonical: 'tov', variants: ['tov', 'جيد'] },
-        lehitraot: { canonical: 'lehitraot', variants: ['lehitraot', 'وداعا'] }
+        lehitraot: { canonical: "lehitra'ot", variants: ["lehitra'ot", 'lehitraot', 'وداعا'] }
       },
       pt: {
         shalom: { canonical: 'shalom', variants: ['shalom', 'ola', 'olá'] },
@@ -325,7 +325,7 @@ export const hebrewReadingTexts = [
         tov: { canonical: 'tov', variants: ['tov', 'bom'] },
         erev: { canonical: 'erev', variants: ['erev', 'noite'] },
         tov2: { canonical: 'tov', variants: ['tov', 'bom'] },
-        lehitraot: { canonical: 'lehitraot', variants: ['lehitraot', 'adeus'] }
+        lehitraot: { canonical: "lehitra'ot", variants: ["lehitra'ot", 'lehitraot', 'adeus'] }
       },
       ru: {
         shalom: { canonical: 'shalom', variants: ['shalom', 'привет'] },
@@ -333,7 +333,7 @@ export const hebrewReadingTexts = [
         tov: { canonical: 'tov', variants: ['tov', 'хороший'] },
         erev: { canonical: 'erev', variants: ['erev', 'вечер'] },
         tov2: { canonical: 'tov', variants: ['tov', 'хороший'] },
-        lehitraot: { canonical: 'lehitraot', variants: ['lehitraot', 'до свидания'] }
+        lehitraot: { canonical: "lehitra'ot", variants: ["lehitra'ot", 'lehitraot', 'до свидания'] }
       },
       ja: {
         shalom: { canonical: 'shalom', variants: ['shalom', 'こんにちは'] },
@@ -341,7 +341,7 @@ export const hebrewReadingTexts = [
         tov: { canonical: 'tov', variants: ['tov', 'いい'] },
         erev: { canonical: 'erev', variants: ['erev', '夕'] },
         tov2: { canonical: 'tov', variants: ['tov', 'いい'] },
-        lehitraot: { canonical: 'lehitraot', variants: ['lehitraot', 'さようなら'] }
+        lehitraot: { canonical: "lehitra'ot", variants: ["lehitra'ot", 'lehitraot', 'さようなら'] }
       },
       zh: {
         shalom: { canonical: 'shalom', variants: ['shalom', '你好'] },
@@ -349,7 +349,7 @@ export const hebrewReadingTexts = [
         tov: { canonical: 'tov', variants: ['tov', '好'] },
         erev: { canonical: 'erev', variants: ['erev', '晚上'] },
         tov2: { canonical: 'tov', variants: ['tov', '好'] },
-        lehitraot: { canonical: 'lehitraot', variants: ['lehitraot', '再见'] }
+        lehitraot: { canonical: "lehitra'ot", variants: ["lehitra'ot", 'lehitraot', '再见'] }
       },
       hi: {
         shalom: { canonical: 'shalom', variants: ['shalom', 'नमस्ते'] },
@@ -357,7 +357,7 @@ export const hebrewReadingTexts = [
         tov: { canonical: 'tov', variants: ['tov', 'अच्छा'] },
         erev: { canonical: 'erev', variants: ['erev', 'शाम'] },
         tov2: { canonical: 'tov', variants: ['tov', 'अच्छा'] },
-        lehitraot: { canonical: 'lehitraot', variants: ['lehitraot', 'अलविदा'] }
+        lehitraot: { canonical: "lehitra'ot", variants: ["lehitra'ot", 'lehitraot', 'अलविदा'] }
       },
       bn: {
         shalom: { canonical: 'shalom', variants: ['shalom', 'নমস্কার'] },
@@ -365,7 +365,7 @@ export const hebrewReadingTexts = [
         tov: { canonical: 'tov', variants: ['tov', 'ভালো'] },
         erev: { canonical: 'erev', variants: ['erev', 'সন্ধ্যা'] },
         tov2: { canonical: 'tov', variants: ['tov', 'ভালো'] },
-        lehitraot: { canonical: 'lehitraot', variants: ['lehitraot', 'বিদায়'] }
+        lehitraot: { canonical: "lehitra'ot", variants: ["lehitra'ot", 'lehitraot', 'বিদায়'] }
       },
       am: {
         shalom: { canonical: 'shalom', variants: ['shalom', 'ሰላም'] },
@@ -373,7 +373,7 @@ export const hebrewReadingTexts = [
         tov: { canonical: 'tov', variants: ['tov', 'ጥሩ'] },
         erev: { canonical: 'erev', variants: ['erev', 'ማታ'] },
         tov2: { canonical: 'tov', variants: ['tov', 'ጥሩ'] },
-        lehitraot: { canonical: 'lehitraot', variants: ['lehitraot', 'ቻው'] }
+        lehitraot: { canonical: "lehitra'ot", variants: ["lehitra'ot", 'lehitraot', 'ቻው'] }
       }
     },
     glosses: {
@@ -598,7 +598,7 @@ export const arabicReadingTexts = [
       },
       he: {
         salam: { canonical: 'salam', variants: ['salam', 'shalom'] },
-        shukran: { canonical: 'todah', variants: ['todah', 'shukran'] },
+        shukran: { canonical: 'toda', variants: ['toda', 'todah', 'shukran'] },
         naam: { canonical: 'ken', variants: ['ken', 'naam'] },
         la: { canonical: 'lo', variants: ['lo', 'la'] },
         kitab: { canonical: 'sefer', variants: ['sefer', 'kitab'] }

@@ -266,7 +266,7 @@ export const CAFE_TALK_CONVERSATION_GLUE = {
     fr: 'encore',
     ar: 'لا يزال',
     pt: 'ainda',
-    ru: 'все еще',
+    ru: 'всё ещё',
     ja: 'まだ',
     zh: '仍然',
     hi: 'अभी भी',

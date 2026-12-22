@@ -179,8 +179,8 @@ export const bridgeBuilderWordsRussian = [
   },
   {
     id: 'bb-ru-child',
-    nativeScript: 'ребенок',
-    hebrew: 'ребенок',
+    nativeScript: 'ребёнок',
+    hebrew: 'ребёнок',
     transliteration: 'rebyonok',
     translation: 'child',
     meaning: 'child',

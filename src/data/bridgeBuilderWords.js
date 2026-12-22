@@ -35,7 +35,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-todah',
     hebrew: 'תודה',
-    transliteration: 'todah',
+    transliteration: 'toda',
     translation: 'thank you',
     theme: 'greetings',
     difficulty: 1,
@@ -53,7 +53,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-layla-tov',
     hebrew: 'לילה טוב',
-    transliteration: 'layla tov',
+    transliteration: 'laila tov',
     translation: 'good night',
     theme: 'greetings',
     difficulty: 1,
@@ -82,7 +82,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-atah',
     hebrew: 'אתה',
-    transliteration: 'atah',
+    transliteration: 'ata',
     translation: 'you (m)',
     theme: 'pronouns',
     difficulty: 1,
@@ -290,7 +290,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-tsahov',
     hebrew: 'צהוב',
-    transliteration: 'tsahov',
+    transliteration: 'tzahov',
     translation: 'yellow',
     theme: 'colors',
     difficulty: 1,
@@ -361,7 +361,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-mitah',
     hebrew: 'מיטה',
-    transliteration: 'mitah',
+    transliteration: 'mita',
     translation: 'bed',
     theme: 'home',
     difficulty: 2,
@@ -381,7 +381,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-chultsa',
     hebrew: 'חולצה',
-    transliteration: 'chultsa',
+    transliteration: 'chultza',
     translation: 'shirt',
     theme: 'clothing',
     difficulty: 2,
@@ -399,7 +399,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-naalayim',
     hebrew: 'נעליים',
-    transliteration: 'naalayim',
+    transliteration: "na'alayim",
     translation: 'shoes',
     theme: 'clothing',
     difficulty: 2,
@@ -551,7 +551,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-kamah',
     hebrew: 'כמה',
-    transliteration: 'kamah',
+    transliteration: 'kama',
     translation: 'how much / how many',
     theme: 'shopping',
     difficulty: 2,
@@ -598,7 +598,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-mapah',
     hebrew: 'מפה',
-    transliteration: 'mapah',
+    transliteration: 'mapa',
     translation: 'map',
     theme: 'transport',
     difficulty: 2,
@@ -609,7 +609,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-moreh',
     hebrew: 'מורה',
-    transliteration: 'moreh',
+    transliteration: 'more',
     translation: 'teacher',
     theme: 'school',
     difficulty: 2,
@@ -727,7 +727,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-mah',
     hebrew: 'מה',
-    transliteration: 'mah',
+    transliteration: 'ma',
     translation: 'what',
     theme: 'questions',
     difficulty: 1,
@@ -783,7 +783,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-tsair',
     hebrew: 'צעיר',
-    transliteration: 'tsa\'ir',
+    transliteration: 'tza\'ir',
     translation: 'young',
     theme: 'describing',
     difficulty: 2,
@@ -841,7 +841,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-ezrah',
     hebrew: 'עזרה',
-    transliteration: 'ezrah',
+    transliteration: 'ezra',
     translation: 'help',
     theme: 'helping',
     difficulty: 2,
@@ -850,7 +850,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-tsarich',
     hebrew: 'צריך',
-    transliteration: 'tsarich',
+    transliteration: 'tzarich',
     translation: 'need',
     theme: 'helping',
     difficulty: 2,
@@ -859,7 +859,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-rotzeh',
     hebrew: 'רוצה',
-    transliteration: 'rotzeh',
+    transliteration: 'rotze',
     translation: 'want',
     theme: 'helping',
     difficulty: 2,
@@ -1024,7 +1024,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-shelah',
     hebrew: 'שלה',
-    transliteration: 'shelah',
+    transliteration: 'shela',
     translation: 'her / hers',
     theme: 'possession',
     difficulty: 2,
@@ -1138,7 +1138,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-ha-yaldah',
     hebrew: 'הילדה',
-    transliteration: 'ha-yaldah',
+    transliteration: 'ha-yalda',
     translation: 'the girl',
     theme: 'article',
     difficulty: 2,
@@ -1149,7 +1149,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-harbeh',
     hebrew: 'הרבה',
-    transliteration: 'harbeh',
+    transliteration: 'harbe',
     translation: 'many / a lot',
     theme: 'quantity',
     difficulty: 2,
@@ -1187,7 +1187,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-mah-nishma',
     hebrew: 'מה נשמע',
-    transliteration: 'mah nishma',
+    transliteration: 'ma nishma',
     translation: 'what\'s up',
     theme: 'chunks',
     difficulty: 1,
@@ -1234,7 +1234,7 @@ export const bridgeBuilderWords = [
   {
     id: 'bb-yaldah',
     hebrew: 'ילדה',
-    transliteration: 'yaldah',
+    transliteration: 'yalda',
     translation: 'girl',
     theme: 'variations',
     difficulty: 2,

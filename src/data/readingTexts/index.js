@@ -69,12 +69,12 @@ const wordDictionary = {
 
   // Greetings & basic words
   'shalom': { meaning: 'hello, peace', transliteration: 'shalom', variants: ['shalom', 'hello'] },
-  'todah': { meaning: 'thank you', transliteration: 'todah', variants: ['todah', 'toda'] },
+  'todah': { meaning: 'thank you', transliteration: 'toda', variants: ['todah', 'toda'] },
 
   // Pronouns
   'I': { meaning: 'I', transliteration: 'ani', variants: ['ani'] },
-  'you': { meaning: 'you', transliteration: 'atah', variants: ['atah', 'ata', 'at'] },
-  'you-m': { meaning: 'you (m)', transliteration: 'atah', variants: ['atah', 'ata'] },
+  'you': { meaning: 'you', transliteration: 'ata', variants: ['atah', 'ata', 'at'] },
+  'you-m': { meaning: 'you (m)', transliteration: 'ata', variants: ['atah', 'ata'] },
   'you-f': { meaning: 'you (f)', transliteration: 'at', variants: ['at'] },
   'he': { meaning: 'he', transliteration: 'hu', variants: ['hu'] },
   'she': { meaning: 'she', transliteration: 'hi', variants: ['hi'] },
@@ -100,7 +100,7 @@ const wordDictionary = {
   'home': { meaning: 'home', transliteration: 'bayit', variants: ['bayit', 'bait'] },
   'idea': { meaning: 'idea', transliteration: 'rayon', variants: ['rayon', 'ra\'ayon'] },
   'question': { meaning: 'question', transliteration: 'she\'ela', variants: ['she\'ela', 'sheela'] },
-  'answer': { meaning: 'answer', transliteration: 'tshuva', variants: ['tshuva', 'teshuva'] },
+  'answer': { meaning: 'answer', transliteration: 'teshuva', variants: ['tshuva', 'teshuva'] },
   'book': { meaning: 'book', transliteration: 'sefer', variants: ['sefer'] },
   'food': { meaning: 'food', transliteration: 'ochel', variants: ['ochel'] },
   'water': { meaning: 'water', transliteration: 'mayim', variants: ['mayim'] },
@@ -117,7 +117,7 @@ const wordDictionary = {
   'boker': { meaning: 'morning', transliteration: 'boker', variants: ['boker'] },
   'erev': { meaning: 'evening', transliteration: 'erev', variants: ['erev'] },
   'early': { meaning: 'early', transliteration: 'mukdam', variants: ['mukdam'] },
-  'late': { meaning: 'late', transliteration: 'meuchar', variants: ['meuchar', 'me\'uchar'] },
+  'late': { meaning: 'late', transliteration: "me'uchar", variants: ['meuchar', 'me\'uchar'] },
   'always': { meaning: 'always', transliteration: 'tamid', variants: ['tamid'] },
   'sometimes': { meaning: 'sometimes', transliteration: 'lifamim', variants: ['lifamim', 'lif\'amim'] },
 
