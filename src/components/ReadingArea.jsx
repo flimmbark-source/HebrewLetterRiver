@@ -17,6 +17,7 @@ import { isLayoutLearned, hasShownSystemIntro, setShownSystemIntro } from '../li
 import WordHelperModal from './WordHelperModal.jsx';
 import { matchesPattern } from '../lib/patternMatcher.js';
 import { allSentences } from '../data/sentences/index.ts';
+import { getDisplayWord } from '../lib/hebrewSentenceDisplay.js';
 
 const WORD_BOX_PADDING_CH = 0.35;
 const WORD_GAP_CH = 3.25;
@@ -1112,7 +1113,7 @@ useEffect(() => {
                       }
                     } : undefined}
                   >
-                    {token.text}
+                    {getDisplayWord(token.text)}
                   </span>
                 );
               })}

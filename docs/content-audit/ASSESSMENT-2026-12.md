@@ -75,4 +75,4 @@ Hebrew is fully aligned. In the preview languages, the word games are almost ent
 - **Word practice.** Typing the meaning, which is shown on screen, no longer counts as the pronunciation. The learner is asked to type how the word is said, and it is neither marked right nor wrong.
 - **Sentences.** All 79 sentence-bank texts, which also supply the conversation lines, now have pointed display forms (`src/data/hebrewPointedSentences.js`), shown in sentence practice, conversation and skill checks. The adversarial reviewer caught 6 of 6 planted errors and found no real ones. Four unnatural sentences were rewritten: גר קרוב, הולך הביתה, אחרי העבודה (was "after the book"), ואז אתה בא.
 - **Setting.** Settings → "Hebrew Vowel Points" (on by default) lets learners switch to unpointed Hebrew.
-- Still open: the word-practice reading texts (Learn tab) are unpointed.
+- **Reading texts.** The 91 Hebrew words in the Learn tab's reading texts are pointed too (`src/data/hebrewPointedReading.js`). The forms come from the reviewed vocabulary and sentences, and 11 were pointed by hand. Every Hebrew word the app teaches now has vowel points.

@@ -1,4 +1,5 @@
 import { hebrewPointedSentences } from '../data/hebrewPointedSentences.js';
+import { hebrewPointedReadingWords } from '../data/hebrewPointedReading.js';
 import { showVowelPoints } from './vocabLanguageAdapter.js';
 
 const MARK = /[\u0591-\u05C7]/;
@@ -30,4 +31,10 @@ export function pointedSlice(unpointed, pointed, start, end) {
 /** Display slice of a sentence (pointed when available and enabled). */
 export function displaySlice(text, start, end) {
   return pointedSlice(text, getDisplaySentence(text), start, end);
+}
+
+/** Pointed form of a single reading-text word (unchanged if none or setting off). */
+export function getDisplayWord(text) {
+  if (!text || !showVowelPoints()) return text;
+  return hebrewPointedReadingWords[text] || text;
 }

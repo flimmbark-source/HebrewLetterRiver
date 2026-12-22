@@ -26,3 +26,14 @@ describe('pointed sentence bank', () => {
     expect(bad).toEqual([]);
   });
 });
+
+describe('pointed reading words', () => {
+  it('covers every Hebrew reading-text word without changing letters', async () => {
+    const { hebrewReadingTexts } = await import('../data/readingTexts.js');
+    const { hebrewPointedReadingWords } = await import('../data/hebrewPointedReading.js');
+    const strip = (s) => s.replace(/[\u0591-\u05C7]/g, '');
+    const words = hebrewReadingTexts.flatMap((t) => (t.tokens || []).filter((x) => x.type === 'word').map((x) => x.text));
+    expect(words.filter((w) => !hebrewPointedReadingWords[w])).toEqual([]);
+    expect(Object.entries(hebrewPointedReadingWords).filter(([k, v]) => strip(v) !== k)).toEqual([]);
+  });
+});
