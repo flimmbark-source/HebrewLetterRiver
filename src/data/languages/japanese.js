@@ -12,26 +12,14 @@ const japaneseCharacters = [
 ];
 
 const japanesePracticeModes = [
+  // Other practice modes return once they have their own content;
+  // until then they would only repeat these letters under another name.
   {
     id: 'hiragana',
     label: 'Hiragana',
     description: 'Practice basic hiragana characters.',
     type: 'consonants',
     noun: 'character'
-  },
-  {
-    id: 'katakana',
-    label: 'Katakana',
-    description: 'Practice katakana for foreign words.',
-    type: 'consonants',
-    noun: 'character'
-  },
-  {
-    id: 'romaji',
-    label: 'Romaji',
-    description: 'Practice romanized Japanese sounds.',
-    type: 'consonants',
-    noun: 'sound'
   }
 ];
 

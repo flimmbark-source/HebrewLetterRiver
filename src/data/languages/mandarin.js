@@ -12,26 +12,14 @@ const mandarinCharacters = [
 ];
 
 const mandarinPracticeModes = [
-  {
-    id: 'pinyin',
-    label: 'Pinyin',
-    description: 'Practice romanized pronunciation system.',
-    type: 'consonants',
-    noun: 'sound'
-  },
+  // Other practice modes return once they have their own content;
+  // until then they would only repeat these letters under another name.
   {
     id: 'characters',
     label: 'Basic Characters',
     description: 'Learn essential Chinese characters.',
     type: 'consonants',
     noun: 'character'
-  },
-  {
-    id: 'radicals',
-    label: 'Radicals',
-    description: 'Practice character building blocks.',
-    type: 'consonants',
-    noun: 'radical'
   }
 ];
 

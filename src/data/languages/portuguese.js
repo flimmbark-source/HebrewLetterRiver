@@ -12,26 +12,14 @@ const portugueseLetters = [
 ];
 
 const portuguesePracticeModes = [
+  // Other practice modes return once they have their own content;
+  // until then they would only repeat these letters under another name.
   {
     id: 'letters',
     label: 'Alphabet',
     description: 'Practice Portuguese letters and sounds.',
     type: 'consonants',
     noun: 'letter'
-  },
-  {
-    id: 'accents',
-    label: 'Accents & Til',
-    description: 'Learn ã, õ, á, and accent marks.',
-    type: 'consonants',
-    noun: 'accent'
-  },
-  {
-    id: 'nasals',
-    label: 'Nasal Sounds',
-    description: 'Practice nh, lh, and nasal vowels.',
-    type: 'consonants',
-    noun: 'sound'
   }
 ];
 

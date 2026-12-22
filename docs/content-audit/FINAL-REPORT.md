@@ -82,7 +82,7 @@ By language (applied): Japanese 158, Arabic 57, Mandarin 44, Spanish 44, Russian
 Also recommended: a full native pass over **Amharic, Bengali and Hindi** (see the caveat above).
 
 ## Course-level issues (not fixable by correcting single items)
-1. **The Letter River alphabet is incomplete in 9 of 12 languages**: 10 symbols each, and Amharic is missing ጨ and others. *Recommendation:* label these as previews now. Expanding them is real content work, and every new letter also needs sound-association entries.
+1. **The Letter River alphabet is incomplete in 11 of 12 languages** (10 symbols each; Amharic 28 of 33). **Done:** these are now labeled as previews. Each shows "· Preview" in the practice-language pickers and "Preview: this course teaches N of M letters so far" on the Letter River setup screen. Practice modes that had no content of their own were removed; they had been repeating the same letters under other names (e.g. Japanese "Katakana" showed hiragana). Completing the alphabets is still open: each new letter also needs sound-association entries, and the language must then be removed from `LETTER_PREVIEW_TOTALS` in `src/data/languages/index.js` (a test fails as a reminder).
 2. **Hebrew Letter River:** no Sin (שׂ), and only 4 niqqud. Aleph/Ayin labels: see above.
 3. **Cafe Talk word list format:** a bare English headword can't be translated reliably. *Recommendation:* store part of speech and form in `cafeTalkCanonical.js` (e.g. `{id:'go', pos:'verb', form:'infinitive'}`) and fix the generator to send those hints without capitalizing.
 4. **Mixed romanization within a language:**

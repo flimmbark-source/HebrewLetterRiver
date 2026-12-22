@@ -1,3 +1,4 @@
+import { getLetterPreview } from '../data/languages/index.js';
 /**
  * Map full language IDs to two-letter ISO codes
  * Used for accessing translations and localized content
@@ -72,6 +73,17 @@ export function getFormattedLanguageName(option, t) {
   const nativeName = option.name;
   const translatedName = t(`languageNames.${option.id}`);
   return formatLanguageName(nativeName, translatedName);
+}
+
+/**
+ * Formatted practice-language name, marked when its alphabet is still a preview
+ * @param {Object} option - Language option with id and name
+ * @param {Function} t - Translation function from useLocalization
+ * @returns {string}
+ */
+export function getPracticeLanguageLabel(option, t) {
+  const name = getFormattedLanguageName(option, t);
+  return getLetterPreview(option.id) ? `${name} · ${t('app.languagePreview', 'Preview')}` : name;
 }
 
 /**

@@ -12,26 +12,14 @@ const frenchLetters = [
 ];
 
 const frenchPracticeModes = [
+  // Other practice modes return once they have their own content;
+  // until then they would only repeat these letters under another name.
   {
     id: 'letters',
     label: 'Alphabet',
     description: 'Practice French letters and sounds.',
     type: 'consonants',
     noun: 'letter'
-  },
-  {
-    id: 'accents',
-    label: 'Accents & Diacritics',
-    description: 'Learn é, è, ê, ç, and more.',
-    type: 'consonants',
-    noun: 'accent'
-  },
-  {
-    id: 'liaison',
-    label: 'Silent Letters',
-    description: 'Practice French pronunciation rules.',
-    type: 'consonants',
-    noun: 'pattern'
   }
 ];
 

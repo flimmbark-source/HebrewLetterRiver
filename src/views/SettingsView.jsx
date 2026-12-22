@@ -4,7 +4,7 @@ import Icon from '../components/Icon.jsx';
 import { useLocalization } from '../context/LocalizationContext.jsx';
 import { useLanguage } from '../context/LanguageContext.jsx';
 import { useProgress, STAR_LEVEL_SIZE } from '../context/ProgressContext.jsx';
-import { getFormattedLanguageName } from '../lib/languageUtils.js';
+import { getFormattedLanguageName, getPracticeLanguageLabel } from '../lib/languageUtils.js';
 import ProfileEditorModal from '../components/ProfileEditorModal.jsx';
 import { DEFAULT_PROFILE_NAME, PROFILE_AVATARS } from '../data/profileAvatars.js';
 import { setSoundEnabled, isSoundEnabled, setSoundVolume, getSoundVolume } from '../lib/soundLibrary.js';
@@ -152,6 +152,10 @@ export default function SettingsView() {
 
   const displayLanguageOptions = useMemo(
     () => languageOptions.map((option) => ({ ...option, name: getFormattedLanguageName(option, t) })),
+    [languageOptions, t]
+  );
+  const displayPracticeLanguageOptions = useMemo(
+    () => languageOptions.map((option) => ({ ...option, name: getPracticeLanguageLabel(option, t) })),
     [languageOptions, t]
   );
 
@@ -322,13 +326,13 @@ export default function SettingsView() {
                   <div className="flex h-6 w-8 items-center justify-center overflow-hidden rounded text-base" style={{ border: '1px solid var(--app-card-border)', background: 'var(--app-surface)' }}>{LANGUAGE_FLAGS[languageId] ?? '🌐'}</div>
                   <div>
                     <p className="line-clamp-1-stable text-xs font-medium" style={{ color: 'var(--app-muted)' }}>I'm Learning</p>
-                    <p className="line-clamp-1-stable font-bold" style={{ color: 'var(--app-on-surface)' }}>{displayLanguageOptions.find((option) => option.id === languageId)?.name}</p>
+                    <p className="line-clamp-1-stable font-bold" style={{ color: 'var(--app-on-surface)' }}>{displayPracticeLanguageOptions.find((option) => option.id === languageId)?.name}</p>
                   </div>
                 </div>
                 <span className="rounded-md px-2 py-1 text-[10px] font-black" style={{ background: 'var(--app-primary)', color: 'var(--app-on-primary)' }}>ACTIVE</span>
               </label>
               <select id="settings-practice-language-select" value={languageId} onChange={(event) => selectLanguage(event.target.value)} className="mt-3 w-full rounded-lg px-3 py-2 text-sm font-semibold" style={{ border: '1px solid var(--app-input-border)', background: 'var(--app-input-bg)', color: 'var(--app-on-surface)' }}>
-                {displayLanguageOptions.map((option) => (
+                {displayPracticeLanguageOptions.map((option) => (
                   <option key={option.id} value={option.id}>{option.name}</option>
                 ))}
               </select>

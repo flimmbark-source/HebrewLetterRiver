@@ -12,26 +12,14 @@ const arabicLetters = [
 ];
 
 const arabicPracticeModes = [
+  // Other practice modes return once they have their own content;
+  // until then they would only repeat these letters under another name.
   {
     id: 'letters',
     label: 'Arabic Letters',
     description: 'Practice basic Arabic alphabet.',
     type: 'consonants',
     noun: 'letter'
-  },
-  {
-    id: 'letterforms',
-    label: 'Letter Forms',
-    description: 'Learn isolated, initial, medial, and final forms.',
-    type: 'consonants',
-    noun: 'form'
-  },
-  {
-    id: 'harakat',
-    label: 'Harakat (Diacritics)',
-    description: 'Practice vowel marks and diacritics.',
-    type: 'consonants',
-    noun: 'mark'
   }
 ];
 

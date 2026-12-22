@@ -12,26 +12,14 @@ const russianLetters = [
 ];
 
 const russianPracticeModes = [
+  // Other practice modes return once they have their own content;
+  // until then they would only repeat these letters under another name.
   {
     id: 'letters',
     label: 'Cyrillic Letters',
     description: 'Practice basic Cyrillic alphabet.',
     type: 'consonants',
     noun: 'letter'
-  },
-  {
-    id: 'cursive',
-    label: 'Cursive Script',
-    description: 'Practice Russian cursive writing.',
-    type: 'consonants',
-    noun: 'letter'
-  },
-  {
-    id: 'phonetics',
-    label: 'Phonetics',
-    description: 'Learn pronunciation patterns.',
-    type: 'consonants',
-    noun: 'sound'
   }
 ];
 

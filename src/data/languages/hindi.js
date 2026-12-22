@@ -12,26 +12,14 @@ const hindiLetters = [
 ];
 
 const hindiPracticeModes = [
+  // Other practice modes return once they have their own content;
+  // until then they would only repeat these letters under another name.
   {
     id: 'letters',
     label: 'Devanagari Letters',
     description: 'Practice basic Hindi consonants.',
     type: 'consonants',
     noun: 'letter'
-  },
-  {
-    id: 'matras',
-    label: 'Vowels & Matras',
-    description: 'Learn vowel signs and marks.',
-    type: 'consonants',
-    noun: 'mark'
-  },
-  {
-    id: 'conjuncts',
-    label: 'Conjunct Letters',
-    description: 'Practice combined consonants.',
-    type: 'consonants',
-    noun: 'conjunct'
   }
 ];
 

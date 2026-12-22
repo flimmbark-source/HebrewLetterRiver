@@ -30,19 +30,14 @@ const amharicLetters = [
 ];
 
 const amharicPracticeModes = [
+  // Other practice modes return once they have their own content;
+  // until then they would only repeat these letters under another name.
   {
     id: 'letters',
     label: 'Amharic Letters',
     description: 'Practice basic Ge\'ez alphabet (Fidel).',
     type: 'consonants',
     noun: 'letter'
-  },
-  {
-    id: 'characters',
-    label: 'Characters',
-    description: 'Practice essential Amharic characters.',
-    type: 'consonants',
-    noun: 'character'
   }
 ];
 

@@ -28,7 +28,7 @@ These lexicons were generated word by word with DeepL (`scripts/generateCafeTalk
 
 The pattern of web-UI phrasing and imperatives means **every generated lexicon (11 languages) needs a full review**. Phase 1 should treat them as untrusted rather than spot-check them.
 
-### Critical: the letter game teaches only 10 symbols in 9 of 12 languages
+### Critical: the letter game teaches only 10 symbols in 10 of 12 languages (Amharic: 28 of 33)
 | Language | Taught | Full inventory |
 |---|---|---|
 | Arabic | ا–ر (10) | 28 letters (+ letter forms; "Letter Forms" and "Harakat" modes exist but have no data) |

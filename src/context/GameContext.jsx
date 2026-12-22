@@ -14,6 +14,7 @@ import { useTutorial } from './TutorialContext.jsx';
 import { ErrorBoundary } from '../ErrorBoundary.jsx';
 import { on } from '../lib/eventBus.js';
 import PostGameReview from '../components/PostGameReview.jsx';
+import { getLetterPreview } from '../data/languages/index.js';
 
 const GameContext = createContext({ openGame: () => {}, closeGame: () => {}, showPlayModal: false, setShowPlayModal: () => {} });
 
@@ -302,7 +303,8 @@ export function GameProvider({ children }) {
 }
 
 function GameCanvas({ fontClass, loadedSettings }) {
-  const { t } = useLocalization();
+  const { t, languagePack } = useLocalization();
+  const letterPreview = getLetterPreview(languagePack?.id);
   const { closeGame } = useContext(GameContext);
 
   // Info popup state (mirrors SettingsView behaviour)
@@ -638,6 +640,17 @@ function GameCanvas({ fontClass, loadedSettings }) {
                   >
                     {t('game.setup.subtitleFallback')}
                   </p>
+                  {letterPreview && (
+                    <p
+                      id="letter-preview-note"
+                      className="text-xs font-semibold rounded-md px-2 py-1"
+                      style={{ background: 'var(--app-primary-container)', color: 'var(--app-on-surface)' }}
+                    >
+                      {letterPreview.total
+                        ? t('game.setup.letterPreview', 'Preview: this course teaches {{taught}} of {{total}} letters so far.', letterPreview)
+                        : t('game.setup.letterPreviewOpen', 'Preview: this course teaches {{taught}} starter characters so far.', letterPreview)}
+                    </p>
+                  )}
                 </div>
               </div>
               <div className="setup-body px-4">

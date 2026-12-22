@@ -12,26 +12,14 @@ const spanishLetters = [
 ];
 
 const spanishPracticeModes = [
+  // Other practice modes return once they have their own content;
+  // until then they would only repeat these letters under another name.
   {
     id: 'letters',
     label: 'Alphabet',
     description: 'Practice Spanish letters and sounds.',
     type: 'consonants',
     noun: 'letter'
-  },
-  {
-    id: 'accents',
-    label: 'Accents & Tildes',
-    description: 'Learn accent marks and ñ.',
-    type: 'consonants',
-    noun: 'accent'
-  },
-  {
-    id: 'pronunciation',
-    label: 'Pronunciation',
-    description: 'Practice special sound patterns.',
-    type: 'consonants',
-    noun: 'sound'
   }
 ];
 
