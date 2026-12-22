@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { useLocalization } from '../context/LocalizationContext.jsx';
-import { getNativeScript, getMeaning } from '../lib/vocabLanguageAdapter.js';
+import { getNativeScript, getDisplayScript, getMeaning } from '../lib/vocabLanguageAdapter.js';
+import { getDisplaySentence } from '../lib/hebrewSentenceDisplay.js';
 
 function shuffleArray(arr) {
   const copy = [...arr];
@@ -80,7 +81,7 @@ function buildVocabQuestions(words, count = 3) {
     const correctMeaning = correctWord.translation || correctWord.meaning || correctWord.id;
     return {
       type: 'vocab',
-      display: getNativeScript(correctWord) || correctWord.id,
+      display: getDisplayScript(correctWord) || correctWord.id,
       prompt: 'What does this word mean?',
       correctId: correctWord.id,
       choices: choices.map((c) => ({
@@ -115,7 +116,7 @@ function buildSentenceQuestions(sentences, count = 2) {
     const choices = shuffleArray([correctSentence, ...distractors]);
     return {
       type: 'sentence',
-      display: correctSentence.nativeScript ?? correctSentence.hebrew,
+      display: getDisplaySentence(correctSentence.nativeScript ?? correctSentence.hebrew),
       prompt: 'What does this sentence mean?',
       correctId: correctSentence.id,
       choices: choices.map((s) => ({

@@ -561,7 +561,7 @@ export const sentencesByTheme: Record<string, Sentence[]> = {
     // Pair 10: Friend lives nearby
     createSentence({
       id: 'home-10-short',
-      hebrew: 'החבר גר ליד.',
+      hebrew: 'החבר גר קרוב.',
       english: 'The friend lives nearby.',
       pattern: 'The friend lives nearby.',
       theme: 'At Home',
@@ -852,12 +852,13 @@ export const sentencesByTheme: Record<string, Sentence[]> = {
     }),
     createSentence({
       id: 'time-4',
-      hebrew: 'עכשיו אני הולך לבית כדי לנוח.',
+      hebrew: 'עכשיו אני הולך הביתה כדי לנוח.',
       english: 'Now I am going home to rest.',
       pattern: 'Now I am going home to rest.',
       theme: 'Numbers & Time',
       difficulty: 2,
-      grammarPoints: ['present progressive', 'direction']
+      grammarPoints: ['present progressive', 'direction'],
+      wordIdOverrides: { הביתה: 'home' }
     }),
 
     // Pair 5: We arrive early
@@ -912,9 +913,9 @@ export const sentencesByTheme: Record<string, Sentence[]> = {
     }),
     createSentence({
       id: 'time-7',
-      hebrew: 'אנחנו מסיימים מאוחר בערב אחרי הספר.',
-      english: 'We finish late in the evening after the book.',
-      pattern: 'We finish late in the evening after the book.',
+      hebrew: 'אנחנו מסיימים מאוחר בערב אחרי העבודה.',
+      english: 'We finish late in the evening after work.',
+      pattern: 'We finish late in the evening after work.',
       theme: 'Numbers & Time',
       difficulty: 2,
       grammarPoints: ['time phrases', 'adverbs']
@@ -932,9 +933,9 @@ export const sentencesByTheme: Record<string, Sentence[]> = {
     }),
     createSentence({
       id: 'time-8',
-      hebrew: 'אני מחכה עשר דקות ואתה בא',
-      english: 'I wait ten minutes and you come.',
-      pattern: 'I wait ten minutes and you come.',
+      hebrew: 'אני מחכה עשר דקות ואז אתה בא.',
+      english: 'I wait ten minutes and then you come.',
+      pattern: 'I wait ten minutes and then you come.',
       theme: 'Numbers & Time',
       difficulty: 3,
       grammarPoints: ['numbers', 'coordinated clauses']

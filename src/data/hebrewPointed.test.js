@@ -27,3 +27,16 @@ describe('Hebrew vowel-pointed display forms', () => {
     expect(getDisplayScript({ id: 'bb-es-x', nativeScript: 'hola' })).toBe('hola');
   });
 });
+
+describe('Hebrew vowel points setting', () => {
+  it('shows unpointed words when the learner turns points off', async () => {
+    const { showVowelPoints } = await import('../lib/vocabLanguageAdapter.js');
+    localStorage.setItem('gameSettings', JSON.stringify({ showVowelPoints: false }));
+    window.dispatchEvent(new Event('gameSettingsChanged'));
+    expect(showVowelPoints()).toBe(false);
+    expect(getDisplayScript({ id: 'bb-shalom', hebrew: 'שלום' })).toBe('שלום');
+    localStorage.removeItem('gameSettings');
+    window.dispatchEvent(new Event('gameSettingsChanged'));
+    expect(getDisplayScript({ id: 'bb-shalom', hebrew: 'שלום' })).toBe(hebrewPointedById['bb-shalom']);
+  });
+});

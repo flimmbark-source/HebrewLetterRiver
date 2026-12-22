@@ -267,7 +267,7 @@ export const hebrewPointedById = {
   "bbct-wait": "לְחַכּוֹת",
   "bbct-leave": "לַעֲזוֹב",
   "bbct-arrive": "לְהַגִּיעַ",
-  "bbct-start": "לְהַתְחִיל",
+  "bbct-start": "לְהַתְּחִיל",
   "bbct-finish": "לְסַיֵּים",
   "bbct-stop": "לַעֲצוֹר",
   "bbct-scared": "מְפוּחָד",

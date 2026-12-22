@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import SpeakButton from '../../SpeakButton.jsx';
 import { useLocalization } from '../../../context/LocalizationContext.jsx';
+import { getDisplaySentence } from '../../../lib/hebrewSentenceDisplay.js';
 
 export default function GuidedReplyChoice({ line, distractorLines = [], onResult }) {
   const { t } = useLocalization();
@@ -122,7 +123,7 @@ export default function GuidedReplyChoice({ line, distractorLines = [], onResult
 
                 <div className="flex min-w-0 flex-1 flex-col gap-1">
                   <div className="text-lg font-bold text-[#183d2e]" dir="rtl">
-                    {choice.he}
+                    {getDisplaySentence(choice.he)}
                   </div>
 
                   {choice.tl && showTransliterations && (

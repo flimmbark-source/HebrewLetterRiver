@@ -45,6 +45,7 @@ export default function SettingsView() {
   const [gameFont, setGameFont] = useState('default');
   const [appFont, setAppFont] = useState('default');
   const [fontShuffle, setFontShuffle] = useState(false);
+  const [showVowelPoints, setShowVowelPoints] = useState(true);
   const [slowRiver, setSlowRiver] = useState(false);
   const [clickMode, setClickMode] = useState(false);
   const [associationMode, setAssociationMode] = useState(false);
@@ -85,6 +86,7 @@ export default function SettingsView() {
           setGameFont(savedFont);
           setAppFont(savedAppFont);
           setFontShuffle(settings.fontShuffle ?? false);
+          setShowVowelPoints(settings.showVowelPoints ?? true);
           setSlowRiver(settings.slowRiver ?? false);
           setClickMode(settings.clickMode ?? false);
           setAssociationMode(settings.associationMode ?? false);
@@ -112,6 +114,7 @@ export default function SettingsView() {
         gameFont,
         appFont,
         fontShuffle,
+        showVowelPoints,
         slowRiver,
         clickMode,
         associationMode,
@@ -128,7 +131,7 @@ export default function SettingsView() {
     } catch (e) {
       console.error('Failed to save game settings', e);
     }
-  }, [hasLoadedSettings, showIntroductions, darkMode, randomLetters, reducedMotion, gameFont, appFont, fontShuffle, slowRiver, clickMode, associationMode, startingLetters]);
+  }, [hasLoadedSettings, showIntroductions, darkMode, randomLetters, reducedMotion, gameFont, appFont, fontShuffle, showVowelPoints, slowRiver, clickMode, associationMode, startingLetters]);
 
   const starsPerLevel = starLevelSize ?? STAR_LEVEL_SIZE;
   const totalStarsEarned = player.totalStarsEarned ?? player.stars ?? 0;
@@ -175,6 +178,10 @@ export default function SettingsView() {
     showIntroductions: {
       title: t('game.accessibility.showIntroductions'),
       description: 'Shows an intro screen for each new letter before gameplay so you can preview sounds and shapes first.'
+    },
+    showVowelPoints: {
+      title: 'Hebrew Vowel Points',
+      description: 'Shows Hebrew words with vowel points (niqqud), as beginner books do. Turn it off to practise reading unpointed Hebrew, as it appears in everyday text.'
     },
     fontShuffle: {
       title: 'Font Shuffle',
@@ -382,8 +389,9 @@ export default function SettingsView() {
                     </select>
                   </div>
                 </div>
-                <div className="p-4">
+                <div className="space-y-6 p-4">
                   <Toggle id="settings-font-shuffle-toggle" label={<InfoButton settingKey="fontShuffle">Font Shuffle</InfoButton>} icon="shuffle" checked={fontShuffle} onChange={setFontShuffle} />
+                  <Toggle id="settings-vowel-points-toggle" label={<InfoButton settingKey="showVowelPoints">Hebrew Vowel Points</InfoButton>} icon="format_shapes" checked={showVowelPoints} onChange={setShowVowelPoints} />
                 </div>
               </div>
 
