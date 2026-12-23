@@ -3,6 +3,7 @@ import FloatingCapsulesGame from './FloatingCapsulesGame';
 import './deepScript/DeepScript.css';
 import { markSentenceIntroduced } from '../lib/introducedSentenceStorage';
 import { markWordsSeen } from '../lib/seenWordsStorage';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 export default function SentenceIntroPopup({
   sentenceId,
@@ -11,6 +12,7 @@ export default function SentenceIntroPopup({
   onClose,
   onComplete
 }) {
+  const { t } = useLocalization();
   const [isClosing, setIsClosing] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
   const overlayRef = useRef(null);
@@ -114,16 +116,16 @@ export default function SentenceIntroPopup({
           <div className="flex items-start justify-between gap-4">
             <div className="flex-1 min-w-0">
               <h2 id="intro-popup-title" className="text-lg font-bold text-white">
-                Learn These Words
+                {t('ui.sentenceIntroPopup.title', 'Learn These Words')}
               </h2>
             </div>
 
             <button
               onClick={handleClose}
               className="pointer-events-auto px-3 py-1.5 text-xs text-slate-400 hover:text-white transition-colors rounded-lg hover:bg-slate-700/50 flex-shrink-0"
-              aria-label="Skip introduction"
+              aria-label={t('ui.sentenceIntroPopup.skipAria', 'Skip introduction')}
             >
-              Skip
+              {t('ui.sentenceIntroPopup.skip', 'Skip')}
             </button>
           </div>
         </div>

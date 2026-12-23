@@ -3,6 +3,7 @@ import { useProgress } from '../context/ProgressContext.jsx';
 import { useLanguage } from '../context/LanguageContext.jsx';
 import { generateWeeklyRecap } from '../lib/weeklyRecapData.js';
 import ShareButton from './ShareButton.jsx';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 /**
  * WeeklyRecapCard (SHARE-05)
@@ -18,6 +19,16 @@ const LANGUAGE_FLAGS = {
   bengali: '🇧🇩', mandarin: '🇨🇳', japanese: '🇯🇵', amharic: '🇪🇹',
 };
 
+// Keys for the mode labels produced by generateWeeklyRecap().
+const TOP_MODE_KEYS = {
+  'Letter River': 'letterRiver',
+  'Bridge Builder': 'bridgeBuilder',
+  'Loose Planks': 'loosePlanks',
+  'Deep Script': 'deepScript',
+  Vocabulary: 'vocabulary',
+  Unknown: 'unknown',
+};
+
 function RecapStat({ icon, label, value, accent }) {
   return (
     <div className="flex items-center gap-3 rounded-xl p-3" style={{ background: 'rgba(255,255,255,0.06)' }}>
@@ -31,6 +42,7 @@ function RecapStat({ icon, label, value, accent }) {
 }
 
 export default function WeeklyRecapCard({ onDismiss }) {
+  const { t } = useLocalization();
   const { player, streak } = useProgress();
   const { languageId } = useLanguage();
 
@@ -72,14 +84,14 @@ export default function WeeklyRecapCard({ onDismiss }) {
               className="text-lg font-extrabold text-white"
               style={{ fontFamily: '"Baloo 2", system-ui, sans-serif' }}
             >
-              Weekly Recap
+              {t('ui.weeklyRecapCard.title', 'Weekly Recap')}
             </h3>
           </div>
-          <p className="text-xs font-bold text-white/40">Your progress this week</p>
+          <p className="text-xs font-bold text-white/40">{t('ui.weeklyRecapCard.subtitle', 'Your progress this week')}</p>
         </div>
         <div className="flex items-center gap-1.5 rounded-full px-3 py-1" style={{ background: 'rgba(255,255,255,0.08)' }}>
           <span>{flag}</span>
-          <span className="text-xs font-bold text-white/60">Lv. {player?.level ?? 1}</span>
+          <span className="text-xs font-bold text-white/60">{t('ui.weeklyRecapCard.levelShort', 'Lv. {{level}}', { level: player?.level ?? 1 })}</span>
         </div>
       </div>
 
@@ -87,26 +99,26 @@ export default function WeeklyRecapCard({ onDismiss }) {
       <div className="mb-5 space-y-2">
         <RecapStat
           icon="🎮"
-          label="Sessions Played"
+          label={t('ui.weeklyRecapCard.sessionsPlayed', 'Sessions Played')}
           value={recap.sessionsThisWeek}
           accent="#4ae898"
         />
         <RecapStat
           icon="📝"
-          label="Letters Practiced"
+          label={t('ui.weeklyRecapCard.lettersPracticed', 'Letters Practiced')}
           value={recap.lettersImproved}
           accent="#80b3ff"
         />
         <div className="grid grid-cols-2 gap-2">
           <RecapStat
             icon="🔥"
-            label="Streak"
-            value={recap.streakCurrent > 0 ? `${recap.streakCurrent} days` : 'Build one!'}
+            label={t('ui.weeklyRecapCard.streak', 'Streak')}
+            value={recap.streakCurrent > 0 ? t('ui.weeklyRecapCard.streakDays', '{{count}} days', { count: recap.streakCurrent }) : t('ui.weeklyRecapCard.buildOne', 'Build one!')}
             accent="#ff9500"
           />
           <RecapStat
             icon="⭐"
-            label="Stars Earned"
+            label={t('ui.weeklyRecapCard.starsEarned', 'Stars Earned')}
             value={recap.starsEarnedThisWeek}
             accent="#ffd700"
           />
@@ -114,8 +126,10 @@ export default function WeeklyRecapCard({ onDismiss }) {
         {recap.topMode && (
           <RecapStat
             icon="🏆"
-            label="Most Played"
-            value={recap.topMode}
+            label={t('ui.weeklyRecapCard.mostPlayed', 'Most Played')}
+            value={TOP_MODE_KEYS[recap.topMode]
+              ? t(`ui.weeklyRecapCard.modes.${TOP_MODE_KEYS[recap.topMode]}`, recap.topMode)
+              : recap.topMode}
             accent="#c084fc"
           />
         )}
@@ -132,13 +146,13 @@ export default function WeeklyRecapCard({ onDismiss }) {
             onClick={onDismiss}
             className="rounded-full px-4 py-3 text-xs font-bold text-white/40 transition-colors hover:text-white/60"
           >
-            Dismiss
+            {t('ui.weeklyRecapCard.dismiss', 'Dismiss')}
           </button>
         )}
       </div>
 
       {/* Brand line */}
-      <p className="mt-4 text-center text-[10px] font-bold text-white/15">Letter River</p>
+      <p className="mt-4 text-center text-[10px] font-bold text-white/15">{t('ui.weeklyRecapCard.brand', 'Letter River')}</p>
     </div>
   );
 }

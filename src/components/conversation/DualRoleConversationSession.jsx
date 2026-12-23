@@ -13,12 +13,14 @@ import {
   getCurrentStep
 } from '../../data/conversation/dualRoleConversation.ts';
 import { buildRouteStopBeatPlan } from '../../data/conversation/routeBeatPlanner.js';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 export default function DualRoleConversationSession({
   scenario,
   script,
   onExit
 }) {
+  const { t } = useLocalization();
   const [sessionId, setSessionId] = useState(null);
   const [screen, setScreen] = useState('brief');
   const [currentBeatIndex, setCurrentBeatIndex] = useState(0);
@@ -183,7 +185,7 @@ export default function DualRoleConversationSession({
       <div className="min-h-screen bg-[#fbf4e4] text-[#173d2e] flex items-center justify-center">
         <div className="text-center">
           <div className="text-4xl mb-4">⌛</div>
-          <p className="text-lg text-[#4e665b]">Loading conversation...</p>
+          <p className="text-lg text-[#4e665b]">{t('ui.dualRoleSession.loading', 'Loading conversation...')}</p>
         </div>
       </div>
     );

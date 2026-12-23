@@ -237,10 +237,42 @@ export const interfaceTranslations = {
         "unlockedBanner": "አዲስ ደረጃ ተከፍቷል!",
         "whatTitle": "ምን እንደሚማሩ"
       },
+      "modes": {
+        "bridgeBuilder": "ድልድይ ገንቢ",
+        "conversation": "Cafe Talk",
+        "dailyReview": "ዕለታዊ ክለሳ",
+        "deepScript": "Deep Script",
+        "letterRiver": "የፊደል ወንዝ",
+        "loosePlanks": "የተለቀቁ ሰሌዳዎች",
+        "reading": "የንባብ ትዕይንቶች",
+        "sentences": "የአረፍተ ነገር ልምምድ"
+      },
       "nextStep": {
         "nextUp": "ቀጣይ ደረጃ፦ {{label}}",
         "startCta": "{{label}} ጀምር",
         "unlockedTitle": "ወደ ፊት ለመሄድ ዝግጁ ነዎት፦ {{label}} ተከፍቷል!"
+      },
+      "reinforcement": {
+        "dailyReview": "የተማሩትን ሁሉ በየጊዜ ልዩነት ይከልሱ",
+        "deepScript": "ፊደላትን፣ ቃላትን እና አረፍተ ነገሮችን የሚያጠናክሩ የዋሻ ጉዞዎች"
+      },
+      "stages": {
+        "conversation": {
+          "label": "ውይይት",
+          "tagline": "በንግግር ውስጥ ይጠቀሙበት"
+        },
+        "letters": {
+          "label": "ፊደላት",
+          "tagline": "ፊደላትን ይለዩ"
+        },
+        "reading": {
+          "label": "አረፍተ ነገሮች እና ንባብ",
+          "tagline": "አረፍተ ነገሮችን ያንብቡ እና ይገንቡ"
+        },
+        "words": {
+          "label": "ቃላት",
+          "tagline": "ይናገሩ እና የቃላት እውቀትዎን ያስፉ"
+        }
       },
       "testOut": {
         "failedBody": "ልምምድዎን ይቀጥሉ — በቅርቡ ይደርሳሉ።",
@@ -430,6 +462,878 @@ export const interfaceTranslations = {
         "learning": "በመማር ላይ",
         "mature": "የበሰለ",
         "young": "አዲስ"
+      }
+    },
+    "ui": {
+      "achievementShareCard": {
+        "brand": "የፊደል ወንዝ",
+        "continue": "ቀጥል",
+        "dismiss": "አሰናብት",
+        "languages": {
+          "amharic": "አማርኛ",
+          "arabic": "ዓረብኛ",
+          "bengali": "ቤንጋሊ",
+          "english": "እንግሊዝኛ",
+          "french": "ፈረንሳይኛ",
+          "hebrew": "ዕብራይስጥ",
+          "hindi": "ሂንዲ",
+          "japanese": "ጃፓንኛ",
+          "mandarin": "ማንዳሪን",
+          "portuguese": "ፖርቹጋልኛ",
+          "russian": "ሩሲያኛ",
+          "spanish": "ስፓኒሽ"
+        },
+        "levelShort": "ደረጃ {{level}}",
+        "player": "ተጫዋች"
+      },
+      "achievementsView": {
+        "allAchievements": "ሁሉም ስኬቶች ({{count}})",
+        "claimStars": "+{{stars}} ተቀበል",
+        "claimableAwards": "ለመቀበል የተዘጋጁ ሽልማቶች",
+        "claimingReward": "ሽልማቱን በመቀበል ላይ...",
+        "completeMilestones": "{{count}} ምዕራፎችን ያጠናቅቁ።",
+        "completeOneMilestone": "{{count}} ምዕራፍ ያጠናቅቁ።",
+        "currentMilestone": "የአሁኑ ምዕራፍ • {{name}}",
+        "groups": {
+          "bridgeBuilder": "ድልድይ ገንቢ",
+          "deepScript": "ጥልቅ ጽሕፈት",
+          "letterRiver": "የፊደል ወንዝ",
+          "moreAchievements": "ተጨማሪ ስኬቶች"
+        },
+        "level": "ደረጃ {{level}}",
+        "mostRecent": "የቅርብ ጊዜ",
+        "noAchievements": "እስካሁን ምንም ስኬቶች የሉም።",
+        "noClaimable": "አሁን ለመቀበል የሚቻል ስኬት የለም።",
+        "noInProgress": "እስካሁን በሂደት ላይ ያለ ምዕራፍ የለም።",
+        "noInProgressSection": "በዚህ ክፍል በሂደት ላይ ያለ ምዕራፍ የለም።",
+        "percentCompleted": "{{percent}}% ተጠናቋል",
+        "polyglotPioneer": "የብዙ ቋንቋ ፈር ቀዳጅ",
+        "polyglotPioneerSummary": "5 የተለያዩ የቋንቋ መንገዶችን አጠናቅቀዋል።",
+        "upcomingMilestones": "ቀጣይ ምዕራፎች",
+        "xpToLevel": "ለደረጃ {{level}} {{current}} / {{total}} XP"
+      },
+      "app": {
+        "skipToContent": "ወደ ይዘቱ ዝለል"
+      },
+      "archiveScreen": {
+        "addedToCombat": "ወደ ቀጣዩ ውጊያዎ ታክሏል",
+        "collect": "ሰብስብ",
+        "collected": "ተሰብስቧል",
+        "insight": "ጥንታዊ ጽሑፎችን ያጠናሉ፣ የፊደላት ቅጦችንም ይረዳሉ።",
+        "title": "የመዝገብ ክፍል"
+      },
+      "battleTransition": {
+        "bossEncounter": "ከአለቃ ጋር ፍልሚያ",
+        "encounter": "ፍልሚያ"
+      },
+      "bridgeBuilderGame": {
+        "back": "ተመለስ",
+        "bridgeCollapsed": "ድልድዩ ፈረሰ!",
+        "bridgeComplete": "ድልድዩ ተጠናቋል!",
+        "bridgeGaveOut": "ድልድዩ ፈርሷል። ወደ ውይይቱ ከመሄድዎ በፊት እንደገና ይዘጋጁ።",
+        "buildAgain": "እንደገና ገንባ",
+        "continueToChat": "ወደ ውይይት ቀጥል",
+        "heartsLabel": "ከ{{maxHearts}} ልቦች {{hearts}}",
+        "next": "ቀጣይ",
+        "points": "{{count}} ነጥቦች",
+        "pts": "ነጥብ"
+      },
+      "bridgeBuilderSetup": {
+        "alreadyKnow": "ቀድሞውንም {{language}} በመጠኑ ያውቃሉ?",
+        "backToGuided": "ወደ ተመራው ተመለስ",
+        "bridgeBuilder": "ድልድይ ገንቢ",
+        "bridgeBuilderComplete": "ድልድይ ገንቢ ተጠናቋል",
+        "bridgeBuilderNotComplete": "ድልድይ ገንቢ አልተጠናቀቀም",
+        "complete": "ተጠናቋል",
+        "continue": "ቀጥል",
+        "continueDeepScript": "ጥልቅ ጽሕፈትን ቀጥል",
+        "continueVocabBuilder": "የቃላት ገንቢን ቀጥል",
+        "deepScript": "ጥልቅ ጽሕፈት",
+        "deepScriptComplete": "ጥልቅ ጽሕፈት ተጠናቋል",
+        "deepScriptDone": "ጥልቅ ጽሕፈት አልቋል",
+        "deepScriptFloor": "የጥልቅ ጽሕፈት ወለል",
+        "deepScriptFloorDesc": "ከዚህ ጥቅል የተገነባ የዋሻ ወለል",
+        "deepScriptNotComplete": "ጥልቅ ጽሕፈት አልተጠናቀቀም",
+        "difficultyBand": {
+          "Advanced": "የላቀ",
+          "Core": "ዋና",
+          "Starter": "ጀማሪ"
+        },
+        "expertTitle": "ቤተ-መጽሐፍትዎን ይፈልጉ እና ያጣሩ",
+        "floatingPlanksComplete": "ተንሳፋፊ ሰሌዳዎች ተጠናቋል",
+        "floatingPlanksNotComplete": "ተንሳፋፊ ሰሌዳዎች አልተጠናቀቀም",
+        "fullyCompleted": "ሙሉ በሙሉ ተጠናቋል",
+        "goalTitle": "ዛሬ ምን ማድረግ ይፈልጋሉ?",
+        "goals": {
+          "all": "ሁሉም ግቦች",
+          "ask-questions": "ጥያቄዎችን መጠየቅ",
+          "connect-ideas": "ሐሳቦችን ማያያዝ",
+          "reading-patterns": "የንባብ ቅጦች",
+          "sound-natural": "ተፈጥሯዊ አነጋገር",
+          "time-and-sequence": "ጊዜ እና ቅደም ተከተል"
+        },
+        "lastUsedDeepScript": "መጨረሻ የተጠቀሙት፦ ጥልቅ ጽሕፈት",
+        "lastUsedVocabBuilder": "መጨረሻ የተጠቀሙት፦ የቃላት ገንቢ",
+        "loosePlanks": "የተለቀቁ ሰሌዳዎች",
+        "minutes": "{{count}} ደቂቃ",
+        "newCount": "{{count}} አዲስ",
+        "notCompleted": "አልተጠናቀቀም",
+        "packCheckComplete": "የ{{pack}} የቃላት ፍተሻ ተጠናቋል — መለማመድዎን ይቀጥሉ!",
+        "packCount": "{{count}} ጥቅሎች",
+        "partiallyCompleted": "በከፊል ተጠናቋል",
+        "planksDone": "ሰሌዳዎቹ አልቀዋል",
+        "play": "ተጫወት",
+        "primaryType": {
+          "connector": "አያያዥ",
+          "mixed": "ድብልቅ",
+          "noun": "ስም",
+          "phrase": "ሐረግ",
+          "reading-pattern": "የንባብ ቅጥ",
+          "verb": "ግስ"
+        },
+        "progressDots": "የሂደት ነጥቦች",
+        "quickWordCheck": "ፈጣን የቃላት ፍተሻ",
+        "quickWordCheckDesc": "እነዚህን ቀድሞ ያውቃሉ? መግቢያውን ይዝለሉ",
+        "quizCovered": "በችሎታ ፍተሻ ጥያቄ ተሸፍኗል",
+        "quizPassed": "ፈተናውን አልፈዋል!",
+        "readyForSentences": "ለአረፍተ ነገር ልምምድ ዝግጁ፦ {{packs}}",
+        "reviewCount": "{{count}} ለክለሳ",
+        "reviewDueNow": "የክለሳ ጊዜ ደርሷል",
+        "reviewLocked": "ክለሳን ለመክፈት መጀመሪያ አንድ ጥቅል ያጠናቅቁ።",
+        "reviewSummary": "{{due}} ለክለሳ · {{weak}} ደካማ ንጥሎች",
+        "searchPlaceholder": "ጥቅሎችን ወይም ግቦችን ፈልግ",
+        "sentenceReady": "አሁን ለአረፍተ ነገር ዝግጁ!",
+        "skillCheckComplete": "የችሎታ ፍተሻ ተጠናቋል — ተጨማሪ ቃላትን ለማረጋገጥ መለማመድዎን ይቀጥሉ!",
+        "skillCheckDesc": "የተካኗቸውን ጥቅሎች ለመክፈት ፈጣን የችሎታ ፍተሻ ይውሰዱ",
+        "sortDifficulty": "ክብደት",
+        "sortRecommended": "የሚመከር",
+        "sortTime": "አጭሩ ጊዜ",
+        "start": "ጀምር",
+        "startDueReview": "የደረሰውን ክለሳ ጀምር",
+        "statusDone": "ተጠናቋል",
+        "statusLocked": "ተቆልፏል",
+        "statusNew": "አዲስ",
+        "statusStarted": "ተጀምሯል",
+        "tabAdvancedTools": "የላቁ መሣሪያዎች",
+        "tabAllPacks": "ሁሉም ጥቅሎች",
+        "tabBrowseByGoal": "በግብ አስስ",
+        "tabJourney": "ጉዞ",
+        "vocabBuilder": "የቃላት ገንቢ",
+        "vocabBuilderDesc": "የተዋቀረ የጥቅል ልምምድ",
+        "vocabularyViews": "የቃላት እይታዎች",
+        "wordConfirmed": "ከችሎታ ፍተሻዎ {{count}} ቃል ተረጋግጧል",
+        "wordConfirmedInPack": "በ{{pack}} {{correct}}/{{total}} ቃል ተረጋግጧል",
+        "wordCount": "{{count}} ቃላት",
+        "wordsConfirmed": "ከችሎታ ፍተሻዎ {{count}} ቃላት ተረጋግጠዋል",
+        "wordsConfirmedInPack": "በ{{pack}} {{correct}}/{{total}} ቃላት ተረጋግጠዋል"
+      },
+      "combatScreen": {
+        "battle": "ውጊያ",
+        "chooseRune": "ሩን ይምረጡ",
+        "consonants": "ተነባቢዎች",
+        "generateLetter": "ፊደል ፍጠር",
+        "letterTray": "የፊደል ሰሌዳ",
+        "loading": "በመጫን ላይ...",
+        "openGameMenu": "የጨዋታ ምናሌን ክፈት",
+        "overwhelmed": "ከአቅም በላይ ሆኗል...",
+        "proceed": "ቀጥል",
+        "vowels": "አናባቢዎች",
+        "wordVanquished": "ቃሉ ተሸንፏል!"
+      },
+      "conversationRecap": {
+        "againShort": "እንደገና"
+      },
+      "dailyView": {
+        "claimAll": "ሁሉንም ተቀበል +{{stars}}",
+        "claimReward": "+{{reward}} ተቀበል",
+        "claimedOn": "{{date}} ላይ ተቀብለዋል",
+        "claimedToday": "ዛሬ ተቀብለዋል",
+        "claiming": "በመቀበል ላይ…",
+        "complete": "ተጠናቋል",
+        "inProgress": "በሂደት ላይ",
+        "inProgressEllipsis": "በሂደት ላይ…",
+        "keepGoing": "ይቀጥሉ!",
+        "loading": "ዕለታዊ ፍለጋዎችን በመጫን ላይ…",
+        "modes": {
+          "bridgeBuilder": "የቃላት ገንቢ",
+          "deepScript": "ጥልቅ ጽሕፈት",
+          "letterRiver": "የፊደል ወንዝ"
+        },
+        "questComplete": "ፍለጋ ተጠናቋል",
+        "questReward": "የፍለጋ ሽልማት",
+        "rewardCollected": "ሽልማት ተሰብስቧል",
+        "tipFocus": "ትኩረት የሚቆጥረው {{letter}} የያዙ ፍጹም መያዣዎችን ነው — በጥንቃቄ ይጣሉ።",
+        "tipSpice": "ቅመም ገደብዎን ይፈትሻል — ጀምርን ከመጫንዎ በፊት ቅንብሩን ያብሩ እና እሱን ለማሟላት አንድ ክፍለ ጊዜ ይጨርሱ።",
+        "tipWarmup": "ማሞቂያ የሚጠናቀቀው ሁለት ሙሉ የጨዋታ ክፍለ ጊዜዎችን ሲጨርሱ ነው።",
+        "tipsTitle": "ለዛሬው ሩጫ ጠቃሚ ምክሮች"
+      },
+      "deepScriptMode": {
+        "gameMenu": "የጨዋታ ምናሌ",
+        "menu": "ምናሌ",
+        "resume": "ቀጥል",
+        "settings": "ቅንብሮች"
+      },
+      "dualRoleModeSelector": {
+        "back": "ተመለስ",
+        "dualRoleDescription": "በአጫጭር ውይይቶች ውስጥ ተናጋሪ ሀ እና ተናጋሪ ለ ሆነው በመጫወት ይማሩ። እያንዳንዱ ተራ በማዳመጥ/በመናገር እና በመጻፍ/በመምረጥ መካከል ይፈራረቃል።",
+        "dualRoleSubtitle": "የውይይቱን ሁለቱንም ወገኖች ይጫወቱ",
+        "dualRoleTitle": "የሁለት ሚና ውይይት",
+        "featureAlternating": "ተፈራራቂ የሞጁል ጥንዶች (አዳምጥ→ተከትለህ ድገም፣ ጻፍ→ምረጥ)",
+        "featureProgression": "ውይይት መሰል እድገት",
+        "featureReinforcement": "አዳዲስ ሐረጎችን ማጠናከሪያ",
+        "featureShortSessions": "አጭር እና ትኩረት ያላቸው ክፍለ ጊዜዎች (4 ተራዎች)",
+        "recommended": "★ የሚመከር"
+      },
+      "dualRoleSession": {
+        "loading": "ውይይቱን በመጫን ላይ..."
+      },
+      "emptyState": {
+        "noAchievementsDescription": "የመጀመሪያ ስኬትዎን ለማግኘት መጫወት ይጀምሩ!",
+        "noAchievementsTitle": "እስካሁን ምንም ስኬቶች የሉም",
+        "nothingToReviewDescription": "ግሩም ሥራ! ሁሉንም ጨርሰዋል።",
+        "nothingToReviewTitle": "የሚከለስ ነገር የለም",
+        "questsCompleteDescription": "ለአዳዲስ ዕለታዊ ፈተናዎች ነገ ይመለሱ።",
+        "questsCompleteTitle": "ሁሉም ፍለጋዎች ተጠናቀዋል!",
+        "startPlaying": "መጫወት ጀምር"
+      },
+      "errorBoundary": {
+        "crashed": "የሆነ ነገር ተበላሽቷል።"
+      },
+      "explorationScreen": {
+        "bubbleMinigame": "የአረፋ ማዛመጃ ትንሽ ጨዋታ",
+        "clearMoreWords": "የማስታወስ በር ከመከፈቱ በፊት ተጨማሪ {{count}} የጥቅል ቃላትን ያጽዱ።",
+        "clearOneMoreWord": "የማስታወስ በር ከመከፈቱ በፊት ተጨማሪ 1 የጥቅል ቃል ያጽዱ።",
+        "cleared": "ጸድቷል",
+        "compassNorth": "ሰ",
+        "memorySeal": "ይህን በር የማስታወስ ማኅተም ዘግቶታል። ለመግባት በማስታወስ በር 80%+ ያስመዝግቡ።",
+        "openGameMenu": "የጨዋታ ምናሌን ክፈት",
+        "pillarObject": "የዓምድ የጨዋታ ዕቃ",
+        "unexploredBehind": "ከኋላዎ ያልተዳሰሰ መተላለፊያ",
+        "unexploredPassage": "ያልተዳሰሰ መተላለፊያ"
+      },
+      "featureErrorBoundary": {
+        "tryAgain": "እንደገና ሞክር",
+        "unableToLoad": "{{feature}}ን መጫን አልተቻለም",
+        "unableToLoadFeature": "ይህን ባህሪ መጫን አልተቻለም"
+      },
+      "firstSessionSuccess": {
+        "continue": "ቀጥል",
+        "dailyQuests": "ለዕለታዊ ፍለጋዎችዎ ነገ ይመለሱ",
+        "lettersLearned": "የተማሯቸው ፊደላት",
+        "message": "የመጀመሪያ ክፍለ ጊዜዎን አጠናቅቀዋል። ይቀጥሉ!",
+        "starsEarned": "የተገኙ ኮከቦች",
+        "title": "ግሩም ጅማሮ!",
+        "tryVocabBuilder": "ለቃላት ልምምድ የቃላት ገንቢን ይሞክሩ",
+        "whatsNext": "ቀጥሎ ምን አለ"
+      },
+      "floatingCapsules": {
+        "completed": "ተጠናቋል!",
+        "continue": "ቀጥል",
+        "mismatches": "ያልተዛመዱ፦ {{count}}",
+        "showHint": "ፍንጭ አሳይ",
+        "time": "ጊዜ፦ {{seconds}} ሰ",
+        "wordsLearned": "የተማሯቸው ቃላት፦"
+      },
+      "gameContext": {
+        "adjustGoal": "ግብ አስተካክል",
+        "associationModeDescription": "መያዣዎቹ ምስሎችን ያሳያሉ፤ በፊደሉ ድምፅ ወደሚጀምረው ምስል ይጎትቱ።",
+        "associationModeLabel": "የማህበር ሁነታ",
+        "associationModeTitle": "የማህበር ሁነታ",
+        "clickModeDescription": "ከመጎተት ይልቅ ፊደሉን ጠቅ አድርገው ይምረጡ፣ ከዚያ ለማስቀመጥ መያዣውን ጠቅ ያድርጉ። መጎተት የሚያስቸግርዎት ከሆነ ይህ ጨዋታውን ያቀልልዎታል።",
+        "clickModeLabel": "የጠቅታ ሁነታ",
+        "clickModeTitle": "የጠቅታ ሁነታ",
+        "close": "ዝጋ",
+        "darkModeDescription": "ብርሃን አነስተኛ በሆነበት ቦታ ለዓይን ወደማይከብድ ጨለማ የቀለም ገጽታ ይቀይሩ።",
+        "darkModeLabel": "ጨለማ ሁነታ",
+        "darkModeTitle": "ጨለማ ሁነታ",
+        "decreaseGoal": "ግብ ቀንስ",
+        "fontDefault": "ነባሪ",
+        "fontLexendDyslexia": "Lexend / Noto Sans (ለዲስሌክሲያ ተስማሚ)",
+        "gameFontDescription": "ለዲስሌክሲያ ተስማሚ አማራጮችን ጨምሮ ከተለያዩ የፊደል ቅርጾች ይምረጡ። አንዳንዶቹ ፊደላትን በቀላሉ ለመለየት ተብለው የተሠሩ ናቸው።",
+        "gameFontLabel": "የጨዋታ ፊደል ቅርጽ",
+        "gameFontTitle": "የጨዋታ ፊደል ቅርጽ",
+        "gameSpeedDescription": "ፊደላት በማያ ገጹ ላይ የሚንቀሳቀሱበትን ፍጥነት ይቆጣጠራል። ዝግ ያለ ፍጥነት ፊደላትን ለመለየት እና ለመጎተት ተጨማሪ ጊዜ ይሰጥዎታል።",
+        "goalInformation": "ስለ ግቡ መረጃ",
+        "goalProgress": "የግብ እድገት",
+        "goalSettings": "የግብ ቅንብሮች",
+        "increaseGoal": "ግብ ጨምር",
+        "pauseGame": "ጨዋታውን ለአፍታ አቁም",
+        "randomLettersDescription": "ፊደላት ከመደበኛው የፊደል ቅደም ተከተል ይልቅ በዘፈቀደ ይታያሉ፤ ይህም የተለያየ ልምምድ ይሰጣል።",
+        "reducedMotionDescription": "ማሽከርከርን እና ውስብስብ እንቅስቃሴዎችን በማስወገድ እነማዎችን ያቀላል፤ በቀላሉ ለመከታተል ፊደላት በቀጥታ መስመር ይንቀሳቀሳሉ።",
+        "showIntroductionsDescription": "እያንዳንዱ አዲስ ፊደል በጨዋታው ውስጥ ከመታየቱ በፊት የመግቢያ ማያ ያሳያል፤ ከመጫወትዎ በፊት ፊደሉን ለመማር ይረዳዎታል።",
+        "shuffle": "ቀላቅል",
+        "slowRiverDescription": "ፊደላት ከማያ ገጹ ወጥተው ከመሄድ ይልቅ ወደ መሃል መጥተው እዚያ ይቆያሉ። ይህም እያንዳንዱን ፊደል ለመለየት እና ለማስቀመጥ ያልተገደበ ጊዜ ይሰጥዎታል።",
+        "slowRiverLabel": "የቀርፋፋ ወንዝ ሁነታ",
+        "slowRiverTitle": "የቀርፋፋ ወንዝ ሁነታ"
+      },
+      "guardianSigilEncounter": {
+        "answerPool": "የጠባቂው የመልስ ምርጫዎች",
+        "meaning": "ትርጉም",
+        "title": "የጠባቂ ምልክት",
+        "transliteration": "አጠራር በላቲን ፊደል"
+      },
+      "inspectPanel": {
+        "close": "ዝጋ",
+        "defaultText": {
+          "altar": "ከተወለወለ ጥቁር ድንጋይ የተሠራ መሠዊያ። በጠርዙ የተቀረጹት ሩኖች ትኩረትን እንደ መሥዋዕት እየጠበቁ በደብዛዛ ያበራሉ።",
+          "bookshelf": "በረድፍ የተደረደሩ ጥንታዊ ጽሑፎች፤ ጀርባቸው በዕድሜ ተሰነጣጥቋል። አንዱ ጥራዝ ደብዛዛ ብርሃን የሚነዝር ይመስላል።",
+          "chest": "አቧራ የለበሰ ሳጥን ግድግዳውን ተደግፎ ተቀምጧል። ውስጡ የሆነ ነገር ያብለጨልጫል። ትንሽ የፈውስ መጠጥ ያገኛሉ።",
+          "mural": "እንደ ትልቅ ዛፍ የሚዘረጉ ጥንታዊ የሥር ቅጦችን የሚያሳይ የግድግዳ ሥዕል።",
+          "other": "ዕቃውን በቅርበት ይመረምራሉ።",
+          "scrollStand": "በነሐስ ማስደገፊያ ላይ የተዘረጋ ጥቅልል። ቀለሙ አሁን የተጻፈ ይመስል አሁንም ያብለጨልጫል።",
+          "sigil": "አንድ ምልክት ከፊትዎ አየር ላይ ይነዳል — የቃል ፍጡር እየጠበቀዎት ነው።"
+        },
+        "take": "ውሰድ"
+      },
+      "journeyMap": {
+        "completedStageAria": "{{stage}} (ተጠናቋል)",
+        "current": "የአሁኑ",
+        "currentStageAria": "{{stage}} (የአሁኑ)",
+        "stages": {
+          "conversation": "ውይይት",
+          "letters": "ፊደላት",
+          "reading": "ንባብ",
+          "words": "ቃላት"
+        },
+        "title": "የትምህርት ጉዞ"
+      },
+      "kitSelectScreen": {
+        "beginExpedition": "ጉዞውን ጀምር",
+        "chooseSource": "የቃላት ምንጭዎን ይምረጡ",
+        "chooseType": "የጉዞ ዓይነትዎን ይምረጡ",
+        "noSeenPacks": "እዚህ ለመክፈት መጀመሪያ በቃላት ገንቢ ውስጥ አንድ ጥቅል ይጫወቱ።",
+        "packSentencesDesc": "ከተማሩት ጥቅል ቃላትን ይጠቀሙ",
+        "packWordsDesc": "ከተመረጠ ጥቅል ቃላትን ውሰድ",
+        "random": "በዘፈቀደ",
+        "randomSeenPack": "በዘፈቀደ የታየ ጥቅል",
+        "randomSentencesDesc": "ከተማሯቸው ቃላት ሁሉ ውሰድ",
+        "randomWordsDesc": "ከሙሉው የቃላት ክምችት ውሰድ",
+        "sentenceExpedition": "የአረፍተ ነገር ጉዞ",
+        "sentences": "አረፍተ ነገሮች",
+        "sentencesDesc": "ከቃላት ብሎኮች አረፍተ ነገሮችን ይገንቡ",
+        "sentencesLocked": "ለመክፈት አንድ የቃላት ጥቅል ያጠናቅቁ",
+        "title": "ጥልቅ ጽሕፈት",
+        "wordExpedition": "የቃላት ጉዞ",
+        "wordPack": "የቃላት ጥቅል",
+        "words": "ቃላት",
+        "wordsDesc": "ቃላትን ፊደል በፊደል ይጻፉ"
+      },
+      "loosePlanksGame": {
+        "back": "ተመለስ",
+        "done": "ጨርስ",
+        "next": "ቀጣይ",
+        "planksSecured": "ሰሌዳዎቹ ጸንተዋል!",
+        "tapMatching": "አሁን የሚዛመደውን ሰሌዳ ይንኩ",
+        "tapToSelect": "ለመምረጥ ሰሌዳ ይንኩ"
+      },
+      "memoryGateMiniGame": {
+        "chooseMeaning": "ትክክለኛውን ትርጉም ይምረጡ",
+        "chooseTransliteration": "ትክክለኛውን አጠራር ይምረጡ",
+        "correct": "ትክክል።",
+        "correctCheckMeaning": "ትክክል። አሁን ትርጉሙን ይመልከቱ።",
+        "correctCheckTransliteration": "ትክክል። አሁን አጠራሩን ይመልከቱ።",
+        "gateUnsealed": "በሩ ተከፈተ",
+        "mistakes": "{{count}} ስህተቶች",
+        "notYet": "ገና አይደለም። ይህ ቃል ወደ መጨረሻው አካባቢ ይመለሳል።",
+        "proceed": "ቀጥል",
+        "sealRejects": "ማኅተሙ ሙከራዎን አልተቀበለም",
+        "success": "{{percent}}% ስኬት",
+        "title": "የማስታወስ በር",
+        "tryAgain": "እንደገና ሞክር"
+      },
+      "moduleCard": {
+        "back": "ተመለስ",
+        "dictionary": "መዝገበ ቃላት",
+        "grammar": "ሰዋሰው",
+        "grammarPart": "ሰዋሰው ክፍል {{number}}",
+        "locked": "ይህን ትምህርት ለመክፈት ቀዳሚውን ሞጁል ያጠናቅቁ",
+        "matchEmojis": "ቃላትን ከኢሞጂዎቻቸው ጋር ያዛምዱ",
+        "noSentences": "ምንም አረፍተ ነገሮች የሉም",
+        "percentComplete": "{{percent}}% ተጠናቋል",
+        "playGame": "ጨዋታ ተጫወት",
+        "practice": "ተለማመድ",
+        "practiceGrammar": "ሰዋሰውን ከቃላት ጋር ይለማመዱ",
+        "practiceVocabulary": "ቃላትን ይለማመዱ",
+        "sentenceCount": "{{count}} አረፍተ ነገሮች",
+        "sentenceReading": "የአረፍተ ነገር ንባብ",
+        "startGame": "ጨዋታ ጀምር",
+        "startGrammar": "ሰዋሰው ጀምር",
+        "startReading": "ንባብ ጀምር",
+        "vocabPractice": "የቃላት ልምምድ",
+        "vocabularyPart": "ቃላት ክፍል {{number}}"
+      },
+      "moduleDictionary": {
+        "close": "ዝጋ",
+        "grammarCount": "ሰዋሰው ({{count}} ቃላት)",
+        "title": "የ{{module}} መዝገበ ቃላት",
+        "transliteration": "አጠራር በላቲን ፊደል",
+        "vocabularyCount": "ቃላት ({{count}} ቃላት)"
+      },
+      "onboardingGoal": {
+        "goals": {
+          "beginner": {
+            "description": "ከዜሮ ይጀምሩ እና ፊደላትን ደረጃ በደረጃ ይማሩ።",
+            "title": "ሙሉ በሙሉ አዲስ ነኝ"
+          },
+          "familiar": {
+            "description": "አንዳንድ ፊደላትን እለያለሁ፣ ደረጃዬን ማሳደግ እፈልጋለሁ።",
+            "title": "ትንሽ አውቃለሁ"
+          },
+          "returning": {
+            "description": "መሠረታዊውን አውቃለሁ፣ ብቃቴንም መጠበቅ እፈልጋለሁ።",
+            "title": "ዕለታዊ ልምምድ እፈልጋለሁ"
+          }
+        },
+        "subtitle": "ይህ የመጀመሪያ ተሞክሮዎን ከእርስዎ ጋር ለማስማማት ይረዳናል።",
+        "title": "ምን አመጣዎት?"
+      },
+      "packVowelLayoutsIntro": {
+        "beatOne": "{{count}} ምት",
+        "beatOther": "{{count}} ምቶች",
+        "empty": "በዚህ ጥቅል ውስጥ እስካሁን ምልክት የተደረገባቸው የአናባቢ አቀማመጦች የሉም።",
+        "instructions": "የአናባቢ ቅጡን ለመማር ምልክቱን ይንኩ።",
+        "startPractice": "ልምምድ ጀምር",
+        "title": "የአናባቢ ቅጦች"
+      },
+      "paywallModal": {
+        "badges": {
+          "annual": "ምርጥ ዋጋ",
+          "lifetime": "የአንድ ጊዜ"
+        },
+        "features": {
+          "all_inclusive": "ለሁሉም ሁነታዎች ያልተገደበ መዳረሻ",
+          "bar_chart": "የላቀ የትምህርት ስታቲስቲክስ",
+          "explore": "ያልተገደበ የጥልቅ ጽሕፈት ሩጫዎች",
+          "extension": "ሁሉም የቃላት ጥቅሎች ተከፍተዋል"
+        },
+        "monthlyEquivalent": "($3.99/ወር)",
+        "notNow": "አሁን አይደለም",
+        "plans": {
+          "annual": "ዓመታዊ",
+          "lifetime": "የዕድሜ ልክ",
+          "monthly": "ወርሃዊ"
+        },
+        "priceOneTime": "${{amount}} የአንድ ጊዜ",
+        "pricePerMonth": "${{amount}}/ወር",
+        "pricePerYear": "${{amount}}/ዓመት",
+        "startPremium": "ፕሪሚየም ጀምር",
+        "trialNote": "የ7 ቀን ነፃ ሙከራ። በማንኛውም ጊዜ መሰረዝ ይችላሉ።",
+        "unlockFeature": "{{feature}}ን ክፈት",
+        "upgrade": "ወደ ፕሪሚየም አሻሽል"
+      },
+      "pillarMiniGame": {
+        "aligned": "ዓምዱ ተስተካክሏል",
+        "proceed": "ቀጥል",
+        "wordLabel": "ቃል {{word}}"
+      },
+      "premiumValueScreen": {
+        "benefits": {
+          "bar_chart": {
+            "desc": "ስለ ትምህርት እድገትዎ ጥልቅ ግንዛቤ",
+            "title": "የላቀ ስታቲስቲክስ"
+          },
+          "block": {
+            "desc": "ያለ ማቋረጥ፣ ትምህርት ብቻ",
+            "title": "ከማስታወቂያ ነፃ ተሞክሮ"
+          },
+          "explore": {
+            "desc": "የዕለት የሩጫ ገደብ የለም — ያለማቋረጥ ያስሱ",
+            "title": "ያልተገደበ ጥልቅ ጽሕፈት"
+          },
+          "extension": {
+            "desc": "በድልድይ ገንቢ ውስጥ ያለውን እያንዳንዱን የቃላት ጥቅል ይክፈቱ",
+            "title": "ሁሉም የቃላት ጥቅሎች"
+          },
+          "favorite": {
+            "desc": "አዳዲስ ቋንቋዎችን እና ባህሪያትን እንድንጨምር ያግዙን",
+            "title": "ልማቱን ይደግፉ"
+          },
+          "forum": {
+            "desc": "እያንዳንዱን የውይይት ሁኔታ ይለማመዱ",
+            "title": "ያልተገደበ ውይይቶች"
+          },
+          "palette": {
+            "desc": "የመማሪያ አካባቢዎን ለራስዎ ያበጁ",
+            "title": "ብጁ ገጽታዎች"
+          },
+          "waves": {
+            "desc": "ሁልጊዜ ነፃ — መቼም ገደብ የለም",
+            "title": "ያልተገደበ የፊደል ወንዝ"
+          }
+        },
+        "bestValue": "ምርጥ ዋጋ",
+        "continueLearning": "መማር ቀጥል",
+        "maybeLater": "ምናልባት በኋላ",
+        "monthlyEquivalent": "($3.99/ወር)",
+        "plans": {
+          "annual": "ዓመታዊ",
+          "lifetime": "የዕድሜ ልክ",
+          "monthly": "ወርሃዊ"
+        },
+        "priceOneTime": "${{amount}} የአንድ ጊዜ",
+        "pricePerMonth": "${{amount}}/ወር",
+        "pricePerYear": "${{amount}}/ዓመት",
+        "startPremium": "ፕሪሚየም ጀምር",
+        "subtitle": "ሙሉውን የመማር ተሞክሮ ይክፈቱ",
+        "thankYou": "የፊደል ወንዝን ስለደገፉ እናመሰግናለን። ሁሉም ባህሪያት ተከፍተዋል።",
+        "title": "የፊደል ወንዝ ፕሪሚየም",
+        "trialNote": "የ7 ቀን ነፃ ሙከራ። በማንኛውም ጊዜ መሰረዝ ይችላሉ። ዋጋዎች በአሜሪካ ዶላር ናቸው።",
+        "youArePremium": "ፕሪሚየም አለዎት!"
+      },
+      "premiumWelcomeModal": {
+        "continue": "ቀጥል",
+        "features": {
+          "bar_chart": "የላቀ የትምህርት ስታቲስቲክስ ተዘጋጅቷል",
+          "explore": "ያልተገደበ የጥልቅ ጽሕፈት የዋሻ ሩጫዎች",
+          "extension": "ሁሉም የቃላት ጥቅሎች አሁን ተከፍተዋል",
+          "forum": "እያንዳንዱ የውይይት ሁኔታ ይገኛል"
+        },
+        "suggestion": "በድልድይ ገንቢ አዲስ የቃላት ጥቅል ያስሱ — ሁሉም ጥቅሎች አሁን ተከፍተዋል!",
+        "thankYou": "የፊደል ወንዝን ስለደገፉ እናመሰግናለን። አሁን የተከፈቱልዎት እነዚህ ናቸው፦",
+        "title": "እንኳን ወደ ፕሪሚየም በደህና መጡ!",
+        "tryThisFirst": "መጀመሪያ ይህን ይሞክሩ"
+      },
+      "profileEditorModal": {
+        "avatarOption": "የአምሳያ አማራጭ",
+        "cancel": "ይቅር",
+        "chooseAvatar": "አምሳያ ይምረጡ",
+        "close": "ዝጋ",
+        "displayName": "የሚታይ ስም",
+        "save": "አስቀምጥ",
+        "title": "መገለጫ አርትዕ"
+      },
+      "progressContext": {
+        "allTiersComplete": "ሁሉም እርከኖች ተጠናቀዋል! +{{stars}} ⭐ አዲስ ስኬት አሁን ይገኛል።",
+        "claimErrorDescription": "ኮከቦቹ ወደ መገለጫዎ መጨመር አልቻሉም። እባክዎ እንደገና ይሞክሩ።",
+        "claimErrorTitle": "ሽልማቱን በመቀበል ላይ ስህተት ተፈጥሯል",
+        "claimFromQuest": "ከዚህ ፍለጋ +{{count}} ⭐ ይቀበሉ!",
+        "claimedStars": "+{{stars}} ⭐ ተቀብለዋል",
+        "dailyRewardClaimed": "ዕለታዊ ሽልማት ተቀብለዋል",
+        "dailyRewardsClaimed": "ዕለታዊ ሽልማቶችን ተቀብለዋል",
+        "freezePurchased": "በ{{count}} ኮከቦች መጠበቂያ ገዝተዋል። ተከታታይነትዎ ለ1 ላመለጠ ቀን ተጠብቋል።",
+        "freezeTitle": "መጠበቂያው ነቅቷል!",
+        "freezeUsedFree": "ነፃ መጠበቂያ ተጠቅመዋል። ተከታታይነትዎ ለ1 ላመለጠ ቀን ተጠብቋል።",
+        "levelUpDescription": "ደረጃ {{level}} ደርሰዋል!",
+        "levelUpTitle": "ደረጃ ጨምረዋል!",
+        "mastered": "ተክነውታል! +{{stars}} ⭐ አዲስ ስኬት ተከፍቷል!",
+        "milestone100": "የመቶ ቀን ገሞራ",
+        "milestone14": "የሁለት ሳምንት እሳት",
+        "milestone3": "የ3 ቀን ብልጭታ",
+        "milestone30": "ወርሃዊ ነበልባል",
+        "milestone7": "ሳምንታዊ ነበልባል",
+        "milestoneDescription": "ለ{{days}} ቀናት ተከታታይነትዎ +{{stars}} ኮከቦች!",
+        "questCompleteClaim": "ፍለጋ ተጠናቋል! ሽልማትዎን ይቀበሉ።",
+        "questCompleteTitle": "{{title}} ተጠናቋል",
+        "starsAdded": "+{{stars}} ⭐ ወደ መገለጫዎ ተጨምሯል",
+        "streakRestoredDescription": "ተከታታይነትዎ በ{{count}} ኮከቦች ተጠግኗል።",
+        "streakRestoredTitle": "ተከታታይነት ተመልሷል!",
+        "tierNumber": "እርከን {{tier}}",
+        "tierReady": "እርከን {{tier}} ለመቀበል ተዘጋጅቷል! +{{stars}} ⭐"
+      },
+      "pwaInstallPrompt": {
+        "description": "በፍጥነት ለመክፈት እና ከመስመር ውጭ ለመጫወት ወደ መነሻ ማያ ገጽዎ ያክሉ!",
+        "install": "ጫን",
+        "notNow": "አሁን አይደለም",
+        "title": "የፊደል ወንዝን ይጫኑ"
+      },
+      "readingArea": {
+        "closeCorrectAnswer": "ተቃርበዋል! ትክክለኛው መልስ፦",
+        "perfect": "ፍጹም!",
+        "pressEnterNext": "ወደ ቀጣዩ አረፍተ ነገር ለመቀጠል Enter ይጫኑ",
+        "reviewingPrevious": "ቀዳሚውን ቃል በመከለስ ላይ",
+        "typeFullSentence": "ሙሉውን አረፍተ ነገር ይጻፉ...",
+        "vowelLayoutHint": "የአናባቢ አቀማመጥ ፍንጭ"
+      },
+      "reminderPrompt": {
+        "enable": "አንቃ",
+        "gentleNudge": "በየቀኑ ለስለስ ያለ ማስታወሻ እንልክልዎታለን።",
+        "notNow": "በኋላ",
+        "personalReminder": "በየቀኑ ለመለማመድ የግል ማስታወሻ ያዘጋጁ።",
+        "question": "ተከታታይነትዎን ለማስቀጠል ዕለታዊ ማስታወሻ ይፈልጋሉ?"
+      },
+      "roomChoiceScreen": {
+        "choosePath": "መንገድዎን ይምረጡ",
+        "guardianAwaits": "ጠባቂው እየጠበቀዎት ነው",
+        "retreat": "አፈግፍግ",
+        "roomProgress": "ክፍል {{current}} / {{total}}",
+        "won": "{{count}} አሸንፈዋል"
+      },
+      "runEndScreen": {
+        "backToMenu": "ወደ ምናሌ ተመለስ",
+        "defeat": "መዝገቡ ሌላ ፈላጊን ወሰደ...",
+        "encountersCleared": "የተጠናቀቁ ፍልሚያዎች",
+        "expeditionComplete": "ጉዞው ተጠናቋል!",
+        "floorCleared": "ወለል {{floor}} ተጠናቋል!",
+        "guardianFallenDescend": "ጠባቂው ወድቋል። ወደ ቀጣዩ ወለል ይውረዱ ወይም ወደ ድልድዩ ይመለሱ።",
+        "guardianFallenDone": "ጠባቂው ወድቋል። የዚህ ጥቅል ጉዞ ተጠናቋል።",
+        "newExpedition": "አዲስ ጉዞ",
+        "nextFloor": "ቀጣይ ወለል",
+        "roomsExplored": "የተዳሰሱ ክፍሎች",
+        "runEnded": "ሩጫው አብቅቷል",
+        "sentencesBuilt": "የተገነቡ አረፍተ ነገሮች",
+        "sentencesLost": "አረፍተ ነገሮቹ እጅግ ፈታኝ ሆኑ...",
+        "sentencesWon": "ሁሉንም አረፍተ ነገሮች አሸንፈዋል። ጎበዝ!",
+        "wordsDefeated": "የተሸነፉ ቃላት",
+        "wordsLearned": "የተማሯቸው ቃላት"
+      },
+      "runStatusBar": {
+        "won": "{{count}} አሸንፈዋል"
+      },
+      "sentenceCombatScreen": {
+        "connectorSlot": "የአያያዥ ቦታ፦ ትርጉሙን ለማየት ይንኩ",
+        "connectors": "አያያዦች",
+        "expeditionComplete": "ጉዞው ተጠናቋል!",
+        "finish": "ጨርስ",
+        "loading": "በመጫን ላይ...",
+        "openGameMenu": "የጨዋታ ምናሌን ክፈት",
+        "overwhelmed": "ከአቅም በላይ ሆኗል...",
+        "packWord": "የጥቅል ቃል",
+        "packWords": "የጥቅል ቃላት",
+        "proceed": "ቀጥል",
+        "sentenceComplete": "አረፍተ ነገሩ ተጠናቋል!",
+        "wordBlocks": "የቃላት ብሎኮች",
+        "wordBreakdown": "ቃል በቃል ዝርዝር"
+      },
+      "sentenceIntroPopup": {
+        "skip": "ዝለል",
+        "skipAria": "መግቢያውን ዝለል",
+        "title": "እነዚህን ቃላት ይማሩ"
+      },
+      "sessionNextStep": {
+        "needsPracticeOne": "{{letters}} ተጨማሪ ልምምድ ይፈልጋል",
+        "needsPracticeOther": "{{letters}} ተጨማሪ ልምምድ ይፈልጋሉ",
+        "practicedImprovedOne": "{{count}} ፊደል ተለማምደዋል፣ {{improved}} ተሻሽሏል",
+        "practicedImprovedOther": "{{count}} ፊደላት ተለማምደዋል፣ {{improved}} ተሻሽለዋል",
+        "practicedOne": "{{count}} ፊደል ተለማምደዋል",
+        "practicedOther": "{{count}} ፊደላት ተለማምደዋል",
+        "whatsNext": "ቀጥሎ ምን አለ"
+      },
+      "settingsView": {
+        "active": "ንቁ",
+        "appFontDescription": "የመተግበሪያውን በይነገጽ የፊደል ቅርጽ ብቻ ይቀይራል። የጨዋታ ሁነታ ጽሑፍ የተለየውን የጨዋታ ፊደል ቅርጽ ቅንብር ይጠቀማል።",
+        "appFontHeading": "የመተግበሪያ ፊደል ቅርጽ",
+        "appFontLabel": "የመተግበሪያ ፊደል ቅርጽ",
+        "appFontTitle": "የመተግበሪያ ፊደል ቅርጽ",
+        "appLanguage": "የመተግበሪያ ቋንቋ",
+        "associationModeDescription": "በእይታ ማህበራት ፊደልን ከድምፅ ጋር ማዛመድን ለማገዝ ምስል ላይ የተመሠረቱ ፍንጮችን ያሳያል።",
+        "associationModeLabel": "የማህበር ሁነታ",
+        "associationModeTitle": "የማህበር ሁነታ",
+        "backToHome": "ወደ ዋና ገጽ ተመለስ",
+        "clickModeDescription": "ከመጎተት ይልቅ ጠቅ አድርገው ፊደላትን ለመምረጥ እና ለማስቀመጥ ያስችልዎታል።",
+        "clickModeLabel": "የጠቅታ ሁነታ",
+        "clickModeTitle": "የጠቅታ ሁነታ",
+        "darkModeDescription": "ብርሃን አነስተኛ በሆነበት ቦታ ለዓይን ወደማይከብድ ጨለማ የቀለም ገጽታ ይቀይሩ።",
+        "darkModeLabel": "ጨለማ ሁነታ",
+        "darkModeTitle": "ጨለማ ሁነታ",
+        "fontDefault": "ነባሪ",
+        "fontShuffleDescription": "የተለያዩ የፊደል አጻጻፍ ቅርጾችን የመለየት ችሎታ ለማዳበር በጨዋታ ወቅት የፊደል ቅርጾችን በዘፈቀደ ይለዋውጣል።",
+        "fontShuffleLabel": "የፊደል ቅርጽ ቅይጥ",
+        "fontShuffleTitle": "የፊደል ቅርጽ ቅይጥ",
+        "gameFontDescription": "ለማንበብ ምቾት ለዲስሌክሲያ ተስማሚ አማራጮችን ጨምሮ ከተለያዩ የፊደል ቅርጾች ይምረጡ።",
+        "gameFontHeading": "የጨዋታ ፊደል ቅርጽ",
+        "gameFontLabel": "የጨዋታ ፊደል ቅርጽ",
+        "gameFontTitle": "የጨዋታ ፊደል ቅርጽ",
+        "gameSettings": "የጨዋታ ቅንብሮች",
+        "gameSounds": "የጨዋታ ድምፆች",
+        "imLearning": "የምማረው",
+        "languagePreferences": "የቋንቋ ምርጫዎች",
+        "letterRiverSettings": "የፊደል ወንዝ ቅንብሮች",
+        "levelBadge": "ደረጃ {{level}}",
+        "logOut": "ውጣ",
+        "profileAvatar": "የመገለጫ አምሳያ",
+        "progress": "እድገት",
+        "pronunciationAudio": "የአጠራር ድምፅ",
+        "randomLettersDescription": "ለተለያየ ልምምድ ፊደላትን ከተወሰነ ቅደም ተከተል ይልቅ በዘፈቀደ ያቀርባል።",
+        "reducedMotionDescription": "ለተረጋጋ እይታ እና በቀላሉ ለመከታተል የእነማዎችን ውስብስብነት ይቀንሳል።",
+        "showInfoFor": "{{name}}፦ መረጃ አሳይ",
+        "showIntroductionsDescription": "ድምፆቹን እና ቅርጾቹን አስቀድመው እንዲያዩ ከጨዋታው በፊት የእያንዳንዱን አዲስ ፊደል መግቢያ ያሳያል።",
+        "showVowelPointsDescription": "በጀማሪ መጻሕፍት እንደሚደረገው የዕብራይስጥ ቃላትን ከአናባቢ ነጥቦች (ኒቁድ) ጋር ያሳያል። በዕለት ተዕለት ጽሑፍ እንደሚታየው ነጥብ የሌለውን ዕብራይስጥ ማንበብ ለመለማመድ ያጥፉት።",
+        "showVowelPointsTitle": "የዕብራይስጥ አናባቢ ነጥቦች",
+        "slowRiverDescription": "እያንዳንዱን ለመለየት እና ለማስቀመጥ ተጨማሪ ጊዜ እንዲኖርዎ ፊደላትን በማያ ገጹ ላይ ረዘም ላለ ጊዜ ያቆያል።",
+        "slowRiverLabel": "የቀርፋፋ ወንዝ ሁነታ",
+        "slowRiverTitle": "የቀርፋፋ ወንዝ ሁነታ",
+        "soundAudio": "ድምፅ",
+        "startingLettersDescription": "በልምምድ መጀመሪያ ላይ ስንት ፊደላት እንደሚተዋወቁ ይወስናል። ዝቅተኛ ቁጥር ጅማሮን ሊያቀል ይችላል።",
+        "startingLettersLabel": "የመጀመሪያ ፊደላት",
+        "startingLettersTitle": "የመጀመሪያ ፊደላት",
+        "title": "ቅንብሮች",
+        "version": "River Mint የቋንቋ መተግበሪያ — ስሪት {{version}}",
+        "volume": "የድምፅ መጠን",
+        "vowelPointsLabel": "የዕብራይስጥ አናባቢ ነጥቦች",
+        "xpProgress": "{{current}} / {{total}} XP"
+      },
+      "shareButton": {
+        "copiedDescription": "ውጤትዎ ለመለጠፍ እና ለማጋራት ተዘጋጅቷል።",
+        "copiedTitle": "ወደ ቅንጥብ ሰሌዳ ተቀድቷል!",
+        "copyResult": "ውጤት ቅዳ",
+        "couldNotShareDescription": "በምትኩ የካርዱን ቅጽበታዊ ገጽ እይታ ለማንሳት ይሞክሩ!",
+        "couldNotShareTitle": "ማጋራት አልተቻለም",
+        "failedDescription": "የሆነ ችግር ተፈጥሯል። እንደገና ይሞክሩ!",
+        "failedTitle": "ማጋራት አልተሳካም",
+        "share": "አጋራ",
+        "shared": "ተጋርቷል!"
+      },
+      "shareCard": {
+        "accuracy": "ትክክለኛነት",
+        "brand": "የፊደል ወንዝ",
+        "floors": "ወለሎች",
+        "languages": {
+          "amharic": "አማርኛ",
+          "arabic": "ዓረብኛ",
+          "bengali": "ቤንጋሊ",
+          "english": "እንግሊዝኛ",
+          "french": "ፈረንሳይኛ",
+          "hebrew": "ዕብራይስጥ",
+          "hindi": "ሂንዲ",
+          "japanese": "ጃፓንኛ",
+          "mandarin": "ማንዳሪን",
+          "portuguese": "ፖርቹጋልኛ",
+          "russian": "ሩሲያኛ",
+          "spanish": "ስፓኒሽ"
+        },
+        "letters": "ፊደላት",
+        "modes": {
+          "bridgeBuilder": "ድልድይ ገንቢ",
+          "deepScript": "ጥልቅ ጽሕፈት",
+          "letterRiver": "የፊደል ወንዝ"
+        },
+        "pack": "ጥቅል",
+        "player": "ተጫዋች",
+        "result": "ውጤት",
+        "score": "ነጥብ",
+        "streak": "ተከታታይ",
+        "words": "ቃላት"
+      },
+      "shrineScreen": {
+        "accept": "በረከቱን ተቀበል",
+        "blessed": "ተባርከዋል",
+        "subtitle": "ይዘው የሚቀጥሉትን በረከት ይምረጡ",
+        "title": "ጥንታዊ መቅደስ"
+      },
+      "skillCheck": {
+        "progress": "{{current}} ከ{{total}}",
+        "prompts": {
+          "letter": "ይህ ፊደል ምንድን ነው?",
+          "sentence": "ይህ አረፍተ ነገር ምን ማለት ነው?",
+          "vocab": "ይህ ቃል ምን ማለት ነው?"
+        },
+        "skip": "ዝለል",
+        "title": "ፈጣን የችሎታ ፍተሻ",
+        "types": {
+          "letter": "ፊደል",
+          "sentence": "አረፍተ ነገር",
+          "vocab": "ቃላት"
+        }
+      },
+      "speakButton": {
+        "speak": "ተናገር",
+        "speakText": "ጽሑፉን አንብብ",
+        "speakWord": "ቃሉን ተናገር",
+        "speaking": "በመናገር ላይ..."
+      },
+      "streakMilestoneModal": {
+        "bonusStars": "+{{stars}} ኮከቦች",
+        "claimLater": "በኋላ ተቀበል",
+        "claimReward": "ሽልማት ተቀበል",
+        "claimed": "ተቀብለዋል!",
+        "streakAchieved": "የ{{days}} ቀን ተከታታይነት አሳክተዋል!"
+      },
+      "toastContext": {
+        "dismissNotification": "ማሳወቂያውን አሰናብት"
+      },
+      "vowelLayoutIcon": {
+        "ariaLabel": "የአናባቢ አቀማመጥ፦ {{vowels}}",
+        "newLayout": "አዲስ አቀማመጥ"
+      },
+      "vowelLayoutSystem": {
+        "beatOne": "{{count}} ምት",
+        "beatOther": "{{count}} ምቶች",
+        "colorsBody": "እያንዳንዱ ቀለም የተለየ የአናባቢ ድምፅን ይወክላል። ባለቀለሞቹ ክፍሎች የአናባቢዎቹን ቅደም ተከተል ያሳያሉ፦",
+        "colorsHeading": "ቀለሞች = የአናባቢ ድምፆች",
+        "gotIt": "ገባኝ!",
+        "howToAppear": "ምልክቶቹ በንባቡ ቦታ ከእያንዳንዱ ቃል አጠገብ ይታያሉ",
+        "howToClick": "የቃሉን ዝርዝር የአናባቢ ቅጥ ለማየት ማንኛውንም ምልክት ጠቅ ያድርጉ",
+        "howToGuide": "በሚያነቡበት ጊዜ ምልክቶቹን እንደ ምስላዊ መመሪያ ይጠቀሙ",
+        "howToHeading": "ምልክቶቹን እንዴት መጠቀም ይቻላል",
+        "howToNewDot": "\"NEW\" የሚል ነጥብ ያንን ቅጥ ገና አልተማሩትም ማለት ነው",
+        "shapes": {
+          "circle": "ክብ",
+          "diamond": "አልማዝ",
+          "square": "ካሬ",
+          "triangle": "ሦስት ማዕዘን"
+        },
+        "shapesBody": "ቅርጹ ቃሉ ስንት የአናባቢ ድምፆች (ምቶች) እንዳሉት ይነግርዎታል፦",
+        "shapesHeading": "ቅርጾች = የአናባቢ ድምፆች ብዛት",
+        "sounds": {
+          "A": "\"a\" (አ)",
+          "E": "\"e\" (ኤ)",
+          "I": "\"i\" (ኢ)",
+          "O": "\"o\" (ኦ)",
+          "U": "\"u\" (ኡ)",
+          "Y": "\"y\" (አይ)"
+        },
+        "subtitle": "ምስላዊ ሥርዓቱን መረዳት",
+        "title": "የአናባቢ ቅጦች",
+        "whatAreIconsBody": "ቃላት የአናባቢ ቅጦችን ይከተላሉ። እነዚህ ባለቀለም ምልክቶች የእያንዳንዱን ቃል የአናባቢ ቅደም ተከተል በዓይነ ሕሊና ለማየት እና ለመማር ይረዱዎታል። በእያንዳንዱ ቅርጽ አናት 12 ሰዓት ላይ ጀምሮ በሰዓት አቅጣጫ ይነበባሉ። በንባብ ልምምድ ወቅት እያንዳንዱ ምልክት ከዒላማው ጽሑፍ አጠገብ ይታያል።",
+        "whatAreIconsHeading": "እነዚህ ምልክቶች ምንድን ናቸው?"
+      },
+      "vowelLayoutTeaching": {
+        "close": "ዝጋ",
+        "gotIt": "ገባኝ! ✓",
+        "sequenceLabel": "የአናባቢ ቅደም ተከተል፦",
+        "sounds": {
+          "A": "\"a\" (አ)",
+          "E": "\"e\" (ኤ)",
+          "I": "\"i\" (ኢ)",
+          "O": "\"o\" (ኦ)",
+          "U": "\"u\" (ኡ)",
+          "Y": "\"y\" (አይ)"
+        },
+        "soundsHeading": "የአናባቢ ድምፆች፦",
+        "title": "{{sequence}} ቅጥ",
+        "tokenVowel": "{{token}} አናባቢ"
+      },
+      "weeklyRecapCard": {
+        "brand": "የፊደል ወንዝ",
+        "buildOne": "አንድ ይገንቡ!",
+        "dismiss": "አሰናብት",
+        "lettersPracticed": "የተለማመዷቸው ፊደላት",
+        "levelShort": "ደረጃ {{level}}",
+        "modes": {
+          "bridgeBuilder": "ድልድይ ገንቢ",
+          "deepScript": "ጥልቅ ጽሕፈት",
+          "letterRiver": "የፊደል ወንዝ",
+          "loosePlanks": "የተለቀቁ ሰሌዳዎች",
+          "unknown": "ያልታወቀ",
+          "vocabulary": "ቃላት"
+        },
+        "mostPlayed": "በብዛት የተጫወቱት",
+        "sessionsPlayed": "የተጫወቷቸው ክፍለ ጊዜዎች",
+        "starsEarned": "የተገኙ ኮከቦች",
+        "streak": "ተከታታይ",
+        "streakDays": "{{count}} ቀናት",
+        "subtitle": "የዚህ ሳምንት እድገትዎ",
+        "title": "ሳምንታዊ ማጠቃለያ"
+      },
+      "whyLetterRiver": {
+        "blocks": {
+          "letters": {
+            "description": "ፊደላት በወንዙ ሲፈሱ ይያዙ እና በተፈጥሯዊ መንገድ መለየትን ያዳብሩ።",
+            "title": "በጨዋታ ፊደላትን ይማሩ"
+          },
+          "reading": {
+            "description": "በራስዎ ፍጥነት ከፊደላት ወደ አረፍተ ነገሮች፣ ከዚያም ወደ እውነተኛ የንባብ ቅልጥፍና ይሂዱ።",
+            "title": "ወደ ንባብ እና ውይይት ይሸጋገሩ"
+          },
+          "words": {
+            "description": "በቃላት ጨዋታዎች እና በድልድይ ግንባታ ፈተናዎች ፊደላትን ወደ ቃላት ያጣምሩ።",
+            "title": "በተመራ ልምምድ ቃላትን ይገንቡ"
+          }
+        },
+        "dontShowAgain": "ይህን ዳግም አታሳይ",
+        "start": "እንጀምር!",
+        "subtitle": "ወደ ቅልጥፍና ሦስት እርምጃዎች",
+        "title": "የፊደል ወንዝ እንዴት እንደሚሠራ"
       }
     }
   },
@@ -665,10 +1569,42 @@ export const interfaceTranslations = {
         "unlockedBanner": "فُتحت مرحلة جديدة!",
         "whatTitle": "ماذا ستتعلّم"
       },
+      "modes": {
+        "bridgeBuilder": "بناء الجسر",
+        "conversation": "Cafe Talk",
+        "dailyReview": "المراجعة اليومية",
+        "deepScript": "Deep Script",
+        "letterRiver": "نهر الحروف",
+        "loosePlanks": "ألواح سائبة",
+        "reading": "مشاهد القراءة",
+        "sentences": "تدريب الجمل"
+      },
       "nextStep": {
         "nextUp": "المرحلة التالية: {{label}}",
         "startCta": "ابدأ {{label}}",
         "unlockedTitle": "أنت جاهز للتقدّم: فُتحت مرحلة {{label}}!"
+      },
+      "reinforcement": {
+        "dailyReview": "تكرار متباعد لكل ما تعلّمته",
+        "deepScript": "جولات في الزنزانة تقوّي الحروف والكلمات والجمل"
+      },
+      "stages": {
+        "conversation": {
+          "label": "المحادثة",
+          "tagline": "استخدمها في الحوار"
+        },
+        "letters": {
+          "label": "الحروف",
+          "tagline": "تعرّف على الأبجدية"
+        },
+        "reading": {
+          "label": "الجمل والقراءة",
+          "tagline": "اقرأ وكوّن الجمل"
+        },
+        "words": {
+          "label": "الكلمات",
+          "tagline": "انطق وابنِ مفرداتك"
+        }
       },
       "testOut": {
         "failedBody": "واصل التدرّب — ستصل قريبًا.",
@@ -858,6 +1794,878 @@ export const interfaceTranslations = {
         "learning": "قيد التعلّم",
         "mature": "راسخ",
         "young": "حديث"
+      }
+    },
+    "ui": {
+      "achievementShareCard": {
+        "brand": "Letter River",
+        "continue": "متابعة",
+        "dismiss": "إغلاق",
+        "languages": {
+          "amharic": "الأمهرية",
+          "arabic": "العربية",
+          "bengali": "البنغالية",
+          "english": "الإنجليزية",
+          "french": "الفرنسية",
+          "hebrew": "العبرية",
+          "hindi": "الهندية",
+          "japanese": "اليابانية",
+          "mandarin": "الماندرين",
+          "portuguese": "البرتغالية",
+          "russian": "الروسية",
+          "spanish": "الإسبانية"
+        },
+        "levelShort": "مستوى {{level}}",
+        "player": "اللاعب"
+      },
+      "achievementsView": {
+        "allAchievements": "كل الإنجازات ({{count}})",
+        "claimStars": "استلم +{{stars}}",
+        "claimableAwards": "جوائز جاهزة للاستلام",
+        "claimingReward": "جارٍ استلام المكافأة...",
+        "completeMilestones": "أكمل {{count}} من المراحل.",
+        "completeOneMilestone": "أكمل مرحلة واحدة ({{count}}).",
+        "currentMilestone": "المرحلة الحالية • {{name}}",
+        "groups": {
+          "bridgeBuilder": "بناء الجسر",
+          "deepScript": "الكتابة العميقة",
+          "letterRiver": "نهر الحروف",
+          "moreAchievements": "إنجازات أخرى"
+        },
+        "level": "المستوى {{level}}",
+        "mostRecent": "الأحدث",
+        "noAchievements": "لا توجد إنجازات متاحة بعد.",
+        "noClaimable": "لا توجد إنجازات جاهزة للاستلام حاليًا.",
+        "noInProgress": "لا توجد مراحل قيد التقدم بعد.",
+        "noInProgressSection": "لا توجد مراحل قيد التقدم في هذا القسم.",
+        "percentCompleted": "مكتمل بنسبة {{percent}}%",
+        "polyglotPioneer": "رائد تعدد اللغات",
+        "polyglotPioneerSummary": "أكملت 5 مسارات لغوية مختلفة.",
+        "upcomingMilestones": "المراحل القادمة",
+        "xpToLevel": "{{current}} / {{total}} XP للمستوى {{level}}"
+      },
+      "app": {
+        "skipToContent": "تخطَّ إلى المحتوى"
+      },
+      "archiveScreen": {
+        "addedToCombat": "أُضيف إلى معركتك القادمة",
+        "collect": "اجمع",
+        "collected": "تم الجمع",
+        "insight": "تدرس النصوص القديمة وتكتسب فهمًا لأنماط الحروف.",
+        "title": "قاعة المحفوظات"
+      },
+      "battleTransition": {
+        "bossEncounter": "مواجهة الزعيم",
+        "encounter": "مواجهة"
+      },
+      "bridgeBuilderGame": {
+        "back": "رجوع",
+        "bridgeCollapsed": "انهار الجسر!",
+        "bridgeComplete": "اكتمل الجسر!",
+        "bridgeGaveOut": "انهار الجسر. استعد قبل الانتقال إلى المحادثة.",
+        "buildAgain": "ابنِ مجددًا",
+        "continueToChat": "تابع إلى المحادثة",
+        "heartsLabel": "{{hearts}} من {{maxHearts}} قلوب",
+        "next": "التالي",
+        "points": "{{count}} نقطة",
+        "pts": "نقطة"
+      },
+      "bridgeBuilderSetup": {
+        "alreadyKnow": "تعرف بعض {{language}} بالفعل؟",
+        "backToGuided": "العودة إلى المسار الموجَّه",
+        "bridgeBuilder": "بناء الجسر",
+        "bridgeBuilderComplete": "اكتمل بناء الجسر",
+        "bridgeBuilderNotComplete": "لم يكتمل بناء الجسر",
+        "complete": "مكتمل",
+        "continue": "متابعة",
+        "continueDeepScript": "تابع الكتابة العميقة",
+        "continueVocabBuilder": "تابع باني المفردات",
+        "deepScript": "الكتابة العميقة",
+        "deepScriptComplete": "اكتملت الكتابة العميقة",
+        "deepScriptDone": "انتهت الكتابة العميقة",
+        "deepScriptFloor": "طابق الكتابة العميقة",
+        "deepScriptFloorDesc": "طابق زنزانة مبني من هذه الحزمة",
+        "deepScriptNotComplete": "لم تكتمل الكتابة العميقة",
+        "difficultyBand": {
+          "Advanced": "متقدم",
+          "Core": "أساسي",
+          "Starter": "مبتدئ"
+        },
+        "expertTitle": "ابحث وصفِّ في مكتبتك",
+        "floatingPlanksComplete": "اكتملت الألواح العائمة",
+        "floatingPlanksNotComplete": "لم تكتمل الألواح العائمة",
+        "fullyCompleted": "مكتمل بالكامل",
+        "goalTitle": "ماذا تريد أن تفعل اليوم؟",
+        "goals": {
+          "all": "كل الأهداف",
+          "ask-questions": "طرح الأسئلة",
+          "connect-ideas": "ربط الأفكار",
+          "reading-patterns": "أنماط القراءة",
+          "sound-natural": "تحدّث بشكل طبيعي",
+          "time-and-sequence": "الزمن والتسلسل"
+        },
+        "lastUsedDeepScript": "آخر استخدام: الكتابة العميقة",
+        "lastUsedVocabBuilder": "آخر استخدام: باني المفردات",
+        "loosePlanks": "ألواح سائبة",
+        "minutes": "{{count}} د",
+        "newCount": "{{count}} جديدة",
+        "notCompleted": "غير مكتمل",
+        "packCheckComplete": "اكتمل فحص كلمات {{pack}} — واصل التدرب!",
+        "packCount": "{{count}} حزمة",
+        "partiallyCompleted": "مكتمل جزئيًا",
+        "planksDone": "انتهت الألواح",
+        "play": "العب",
+        "primaryType": {
+          "connector": "أداة ربط",
+          "mixed": "متنوع",
+          "noun": "اسم",
+          "phrase": "عبارة",
+          "reading-pattern": "نمط قراءة",
+          "verb": "فعل"
+        },
+        "progressDots": "نقاط التقدم",
+        "quickWordCheck": "فحص سريع للكلمات",
+        "quickWordCheckDesc": "تعرفها بالفعل؟ تخطَّ المقدمة",
+        "quizCovered": "ضمن اختبار فحص المهارة",
+        "quizPassed": "اجتزت الاختبار!",
+        "readyForSentences": "جاهزة لتدريب الجمل: {{packs}}",
+        "reviewCount": "{{count}} للمراجعة",
+        "reviewDueNow": "حان وقت المراجعة",
+        "reviewLocked": "أكمل حزمة أولًا لفتح المراجعة.",
+        "reviewSummary": "{{due}} مستحقة · {{weak}} عناصر ضعيفة",
+        "searchPlaceholder": "ابحث في الحزم أو الأهداف",
+        "sentenceReady": "جاهز الآن للجمل!",
+        "skillCheckComplete": "اكتمل فحص المهارة — واصل التدرب لتأكيد المزيد من الكلمات!",
+        "skillCheckDesc": "أجرِ فحص مهارة سريعًا لفتح الحزم التي تتقنها",
+        "sortDifficulty": "الصعوبة",
+        "sortRecommended": "موصى به",
+        "sortTime": "الأقصر وقتًا",
+        "start": "ابدأ",
+        "startDueReview": "ابدأ المراجعة المستحقة",
+        "statusDone": "تم",
+        "statusLocked": "مقفل",
+        "statusNew": "جديد",
+        "statusStarted": "قيد التعلم",
+        "tabAdvancedTools": "أدوات متقدمة",
+        "tabAllPacks": "كل الحزم",
+        "tabBrowseByGoal": "تصفح حسب الهدف",
+        "tabJourney": "الرحلة",
+        "vocabBuilder": "باني المفردات",
+        "vocabBuilderDesc": "تدريب منظّم بالحزم",
+        "vocabularyViews": "طرق عرض المفردات",
+        "wordConfirmed": "تم تأكيد {{count}} كلمة من فحص مهارتك",
+        "wordConfirmedInPack": "تم تأكيد {{correct}}/{{total}} كلمة في {{pack}}",
+        "wordCount": "{{count}} كلمات",
+        "wordsConfirmed": "تم تأكيد {{count}} كلمات من فحص مهارتك",
+        "wordsConfirmedInPack": "تم تأكيد {{correct}}/{{total}} كلمات في {{pack}}"
+      },
+      "combatScreen": {
+        "battle": "معركة",
+        "chooseRune": "اختر رمزًا سحريًا",
+        "consonants": "الحروف الساكنة",
+        "generateLetter": "ولّد حرفًا",
+        "letterTray": "صينية الحروف",
+        "loading": "جارٍ التحميل...",
+        "openGameMenu": "فتح قائمة اللعبة",
+        "overwhelmed": "غلبتك المعركة...",
+        "proceed": "متابعة",
+        "vowels": "الحركات",
+        "wordVanquished": "هُزمت الكلمة!"
+      },
+      "conversationRecap": {
+        "againShort": "مجددًا"
+      },
+      "dailyView": {
+        "claimAll": "استلم الكل +{{stars}}",
+        "claimReward": "استلم +{{reward}}",
+        "claimedOn": "استُلمت في {{date}}",
+        "claimedToday": "استُلمت اليوم",
+        "claiming": "جارٍ الاستلام…",
+        "complete": "مكتمل",
+        "inProgress": "قيد التقدم",
+        "inProgressEllipsis": "قيد التقدم…",
+        "keepGoing": "واصل!",
+        "loading": "جارٍ تحميل المهام اليومية…",
+        "modes": {
+          "bridgeBuilder": "باني المفردات",
+          "deepScript": "الكتابة العميقة",
+          "letterRiver": "نهر الحروف"
+        },
+        "questComplete": "اكتملت المهمة",
+        "questReward": "مكافأة المهمة",
+        "rewardCollected": "تم استلام المكافأة",
+        "tipFocus": "مهمة التركيز تحتسب الالتقاطات المثالية لـ {{letter}} — أفلت بدقة.",
+        "tipSpice": "مهمة التوابل تتحقق من القيد المطلوب — فعّل الإعداد قبل أن تضغط على البدء وأنهِ جلسة لإتمامها.",
+        "tipWarmup": "تكتمل مهمة الإحماء عند إنهاء جلستَي لعب كاملتين.",
+        "tipsTitle": "نصائح لجولة اليوم"
+      },
+      "deepScriptMode": {
+        "gameMenu": "قائمة اللعبة",
+        "menu": "القائمة",
+        "resume": "استئناف",
+        "settings": "الإعدادات"
+      },
+      "dualRoleModeSelector": {
+        "back": "رجوع",
+        "dualRoleDescription": "تعلّم بأداء دورَي المتحدث أ والمتحدث ب في محادثات قصيرة. يتناوب كل دور بين الاستماع/التحدث والكتابة/الاختيار.",
+        "dualRoleSubtitle": "أدِّ طرفَي الحوار",
+        "dualRoleTitle": "محادثة بدورين",
+        "featureAlternating": "أزواج تمارين متناوبة (استماع←ترديد، كتابة←اختيار)",
+        "featureProgression": "تقدّم يشبه المحادثة",
+        "featureReinforcement": "تعزيز العبارات الجديدة",
+        "featureShortSessions": "جلسات أقصر وأكثر تركيزًا (4 أدوار)",
+        "recommended": "★ موصى به"
+      },
+      "dualRoleSession": {
+        "loading": "جارٍ تحميل المحادثة..."
+      },
+      "emptyState": {
+        "noAchievementsDescription": "ابدأ اللعب لتحصل على أول إنجاز!",
+        "noAchievementsTitle": "لا إنجازات بعد",
+        "nothingToReviewDescription": "عمل رائع! لقد أنجزت كل شيء.",
+        "nothingToReviewTitle": "لا شيء للمراجعة",
+        "questsCompleteDescription": "عُد غدًا لتحديات يومية جديدة.",
+        "questsCompleteTitle": "اكتملت كل المهام!",
+        "startPlaying": "ابدأ اللعب"
+      },
+      "errorBoundary": {
+        "crashed": "حدث عطل ما."
+      },
+      "explorationScreen": {
+        "bubbleMinigame": "لعبة مصغرة لمطابقة الفقاعات",
+        "clearMoreWords": "أنجز {{count}} كلمات أخرى من الحزمة قبل أن تُفتح بوابة الذاكرة.",
+        "clearOneMoreWord": "أنجز كلمة واحدة أخرى من الحزمة قبل أن تُفتح بوابة الذاكرة.",
+        "cleared": "تم التطهير",
+        "compassNorth": "ش",
+        "memorySeal": "ختم ذاكرة يسد هذا الباب. أحرز 80%+ في بوابة الذاكرة للدخول.",
+        "openGameMenu": "فتح قائمة اللعبة",
+        "pillarObject": "عنصر لعبة: عمود",
+        "unexploredBehind": "ممر غير مستكشف خلفك",
+        "unexploredPassage": "ممر غير مستكشف"
+      },
+      "featureErrorBoundary": {
+        "tryAgain": "حاول مجددًا",
+        "unableToLoad": "تعذّر تحميل {{feature}}",
+        "unableToLoadFeature": "تعذّر تحميل هذه الميزة"
+      },
+      "firstSessionSuccess": {
+        "continue": "متابعة",
+        "dailyQuests": "عُد غدًا لمهامك اليومية",
+        "lettersLearned": "الحروف المتعلَّمة",
+        "message": "أكملت جلستك الأولى. واصل!",
+        "starsEarned": "النجوم المكتسبة",
+        "title": "بداية رائعة!",
+        "tryVocabBuilder": "جرّب باني المفردات للتدرب على الكلمات",
+        "whatsNext": "ما التالي"
+      },
+      "floatingCapsules": {
+        "completed": "اكتمل!",
+        "continue": "متابعة",
+        "mismatches": "حالات عدم التطابق: {{count}}",
+        "showHint": "إظهار تلميح",
+        "time": "الوقت: {{seconds}} ث",
+        "wordsLearned": "الكلمات المتعلَّمة:"
+      },
+      "gameContext": {
+        "adjustGoal": "تعديل الهدف",
+        "associationModeDescription": "تعرض السلال صورًا، اسحب إلى الصورة التي تبدأ بصوت الحرف.",
+        "associationModeLabel": "نمط الربط",
+        "associationModeTitle": "نمط الربط",
+        "clickModeDescription": "انقر على حرف لتحديده، ثم انقر على سلة لوضعه بدلًا من السحب. يجعل هذا اللعب أسهل إذا كان السحب صعبًا عليك.",
+        "clickModeLabel": "نمط النقر",
+        "clickModeTitle": "نمط النقر",
+        "close": "إغلاق",
+        "darkModeDescription": "التبديل إلى ألوان داكنة أريح للعين في الإضاءة الخافتة.",
+        "darkModeLabel": "الوضع الداكن",
+        "darkModeTitle": "الوضع الداكن",
+        "decreaseGoal": "تقليل الهدف",
+        "fontDefault": "الافتراضي",
+        "fontLexendDyslexia": "Lexend / Noto Sans (مناسب لعسر القراءة)",
+        "gameFontDescription": "اختر من خطوط مختلفة تشمل خيارات مناسبة لعسر القراءة. بعض الخطوط مصممة خصيصًا لتسهيل التمييز بين الحروف.",
+        "gameFontLabel": "خط اللعبة",
+        "gameFontTitle": "خط اللعبة",
+        "gameSpeedDescription": "يتحكم في سرعة حركة الحروف على الشاشة. السرعات الأبطأ تمنحك وقتًا أطول للتعرف على الحروف وسحبها.",
+        "goalInformation": "معلومات الهدف",
+        "goalProgress": "تقدم الهدف",
+        "goalSettings": "إعدادات الهدف",
+        "increaseGoal": "زيادة الهدف",
+        "pauseGame": "إيقاف اللعبة مؤقتًا",
+        "randomLettersDescription": "تظهر الحروف بترتيب عشوائي بدلًا من التسلسل الأبجدي المعتاد، لتدريب متنوع.",
+        "reducedMotionDescription": "يبسّط الرسوم المتحركة بإزالة الدوران وأنماط الحركة المعقدة، فتتحرك الحروف في خطوط مستقيمة يسهل تتبعها.",
+        "showIntroductionsDescription": "يعرض شاشة تعريف لكل حرف جديد قبل ظهوره في اللعبة، لتتعلمه قبل اللعب.",
+        "shuffle": "خلط",
+        "slowRiverDescription": "تتحرك الحروف إلى وسط الشاشة وتبقى هناك بدلًا من الخروج من الحافة. يمنحك هذا وقتًا غير محدود للتعرف على كل حرف ووضعه.",
+        "slowRiverLabel": "نمط النهر البطيء",
+        "slowRiverTitle": "نمط النهر البطيء"
+      },
+      "guardianSigilEncounter": {
+        "answerPool": "مجموعة إجابات الحارس",
+        "meaning": "المعنى",
+        "title": "ختم الحارس",
+        "transliteration": "النقحرة"
+      },
+      "inspectPanel": {
+        "close": "إغلاق",
+        "defaultText": {
+          "altar": "مذبح من السَّبَج المصقول. تتوهج رموز منقوشة على حافته بهدوء، في انتظار شيء من انتباهك.",
+          "bookshelf": "صفوف من النصوص القديمة تشققت كعوبها مع الزمن. يبدو أن أحد المجلدات ينبض بضوء خافت.",
+          "chest": "صندوق مغبرّ عند الحائط. شيء ما يلمع بداخله. تعثر على جرعة شفاء صغيرة.",
+          "mural": "رسم جداري يصوّر أنماط جذور قديمة تتفرع كشجرة عظيمة.",
+          "other": "تفحص الشيء عن قرب.",
+          "scrollStand": "لفيفة مفرودة على حامل برونزي. لا يزال حبرها يلمع كأنه كُتب للتو.",
+          "sigil": "ختم يشتعل في الهواء أمامك — مخلوق من الكلمات في انتظارك."
+        },
+        "take": "خذ"
+      },
+      "journeyMap": {
+        "completedStageAria": "{{stage}} (مكتملة)",
+        "current": "الحالية",
+        "currentStageAria": "{{stage}} (الحالية)",
+        "stages": {
+          "conversation": "المحادثة",
+          "letters": "الحروف",
+          "reading": "القراءة",
+          "words": "الكلمات"
+        },
+        "title": "رحلة التعلم"
+      },
+      "kitSelectScreen": {
+        "beginExpedition": "ابدأ الرحلة الاستكشافية",
+        "chooseSource": "اختر مصدر الكلمات",
+        "chooseType": "اختر نوع الرحلة الاستكشافية",
+        "noSeenPacks": "العب حزمة في باني المفردات أولًا لفتحها هنا.",
+        "packSentencesDesc": "استخدم كلمات من حزمة تعلمتها",
+        "packWordsDesc": "اسحب كلمات من حزمة منتقاة",
+        "random": "عشوائي",
+        "randomSeenPack": "حزمة عشوائية سبق رؤيتها",
+        "randomSentencesDesc": "من جميع الكلمات المتعلَّمة",
+        "randomWordsDesc": "من مجموعة الكلمات الكاملة",
+        "sentenceExpedition": "رحلة الجمل",
+        "sentences": "الجمل",
+        "sentencesDesc": "كوّن جملًا من قطع الكلمات",
+        "sentencesLocked": "أكمل حزمة مفردات لفتحها",
+        "title": "الكتابة العميقة",
+        "wordExpedition": "رحلة الكلمات",
+        "wordPack": "حزمة كلمات",
+        "words": "الكلمات",
+        "wordsDesc": "تهجَّ الكلمات حرفًا حرفًا"
+      },
+      "loosePlanksGame": {
+        "back": "رجوع",
+        "done": "تم",
+        "next": "التالي",
+        "planksSecured": "ثُبّتت الألواح!",
+        "tapMatching": "الآن اضغط على اللوح المطابق",
+        "tapToSelect": "اضغط على لوح لتحديده"
+      },
+      "memoryGateMiniGame": {
+        "chooseMeaning": "اختر المعنى الصحيح",
+        "chooseTransliteration": "اختر النقحرة الصحيحة",
+        "correct": "صحيح.",
+        "correctCheckMeaning": "صحيح. الآن تحقق من المعنى.",
+        "correctCheckTransliteration": "صحيح. الآن تحقق من النقحرة.",
+        "gateUnsealed": "فُكّ ختم البوابة",
+        "mistakes": "{{count}} أخطاء",
+        "notYet": "ليس بعد. ستعود هذه الكلمة قرب النهاية.",
+        "proceed": "متابعة",
+        "sealRejects": "الختم يرفض محاولتك",
+        "success": "نسبة النجاح {{percent}}%",
+        "title": "بوابة الذاكرة",
+        "tryAgain": "حاول مجددًا"
+      },
+      "moduleCard": {
+        "back": "رجوع",
+        "dictionary": "القاموس",
+        "grammar": "القواعد",
+        "grammarPart": "القواعد – الجزء {{number}}",
+        "locked": "أكمل الوحدة السابقة لفتح هذا الدرس",
+        "matchEmojis": "طابق الكلمات مع رموزها التعبيرية",
+        "noSentences": "لا توجد جمل متاحة",
+        "percentComplete": "مكتمل {{percent}}%",
+        "playGame": "العب",
+        "practice": "تدرّب",
+        "practiceGrammar": "تدرب على القواعد بكلمات المفردات",
+        "practiceVocabulary": "تدرب على كلمات المفردات",
+        "sentenceCount": "{{count}} جمل",
+        "sentenceReading": "قراءة الجمل",
+        "startGame": "ابدأ اللعبة",
+        "startGrammar": "ابدأ القواعد",
+        "startReading": "ابدأ القراءة",
+        "vocabPractice": "تدريب المفردات",
+        "vocabularyPart": "المفردات – الجزء {{number}}"
+      },
+      "moduleDictionary": {
+        "close": "إغلاق",
+        "grammarCount": "القواعد ({{count}} كلمات)",
+        "title": "قاموس {{module}}",
+        "transliteration": "النقحرة",
+        "vocabularyCount": "المفردات ({{count}} كلمات)"
+      },
+      "onboardingGoal": {
+        "goals": {
+          "beginner": {
+            "description": "ابدأ من الصفر وتعلّم الأبجدية خطوة بخطوة.",
+            "title": "أنا مبتدئ تمامًا"
+          },
+          "familiar": {
+            "description": "أتعرف على بعض الحروف وأريد التقدم.",
+            "title": "أعرف القليل"
+          },
+          "returning": {
+            "description": "أعرف الأساسيات وأريد الحفاظ على مستواي.",
+            "title": "أريد تدريبًا يوميًا"
+          }
+        },
+        "subtitle": "يساعدنا هذا على تخصيص تجربتك الأولى.",
+        "title": "ما الذي أتى بك إلى هنا؟"
+      },
+      "packVowelLayoutsIntro": {
+        "beatOne": "{{count}} نبضة",
+        "beatOther": "{{count}} نبضات",
+        "empty": "لا توجد أنماط حركات مصنفة في هذه الحزمة بعد.",
+        "instructions": "اضغط على أيقونة لتتعلم نمط حركاتها.",
+        "startPractice": "ابدأ التدريب",
+        "title": "أنماط الحركات"
+      },
+      "paywallModal": {
+        "badges": {
+          "annual": "أفضل قيمة",
+          "lifetime": "دفعة واحدة"
+        },
+        "features": {
+          "all_inclusive": "وصول غير محدود لكل الأنماط",
+          "bar_chart": "إحصاءات تعلم متقدمة",
+          "explore": "جولات غير محدودة في الكتابة العميقة",
+          "extension": "كل حزم المفردات مفتوحة"
+        },
+        "monthlyEquivalent": "($3.99/شهريًا)",
+        "notNow": "ليس الآن",
+        "plans": {
+          "annual": "سنوي",
+          "lifetime": "مدى الحياة",
+          "monthly": "شهري"
+        },
+        "priceOneTime": "${{amount}} دفعة واحدة",
+        "pricePerMonth": "${{amount}}/شهر",
+        "pricePerYear": "${{amount}}/سنة",
+        "startPremium": "ابدأ بريميوم",
+        "trialNote": "تجربة مجانية 7 أيام. ألغِ في أي وقت.",
+        "unlockFeature": "افتح {{feature}}",
+        "upgrade": "الترقية إلى بريميوم"
+      },
+      "pillarMiniGame": {
+        "aligned": "تمت محاذاة العمود",
+        "proceed": "متابعة",
+        "wordLabel": "الكلمة {{word}}"
+      },
+      "premiumValueScreen": {
+        "benefits": {
+          "bar_chart": {
+            "desc": "رؤى معمقة حول تقدمك في التعلم",
+            "title": "إحصاءات متقدمة"
+          },
+          "block": {
+            "desc": "بلا مقاطعات، تعلُّم فقط",
+            "title": "تجربة بلا إعلانات"
+          },
+          "explore": {
+            "desc": "بلا حد يومي للجولات — استكشف بلا نهاية",
+            "title": "الكتابة العميقة بلا حدود"
+          },
+          "extension": {
+            "desc": "افتح كل حزم الكلمات في بناء الجسر",
+            "title": "كل حزم المفردات"
+          },
+          "favorite": {
+            "desc": "ساعدنا في إضافة لغات وميزات جديدة",
+            "title": "ادعم التطوير"
+          },
+          "forum": {
+            "desc": "تدرب على كل سيناريوهات الحوار",
+            "title": "محادثات بلا حدود"
+          },
+          "palette": {
+            "desc": "خصص بيئة تعلمك",
+            "title": "سمات مخصصة"
+          },
+          "waves": {
+            "desc": "مجاني دائمًا — بلا أي حدود",
+            "title": "نهر الحروف بلا حدود"
+          }
+        },
+        "bestValue": "أفضل قيمة",
+        "continueLearning": "تابع التعلم",
+        "maybeLater": "ربما لاحقًا",
+        "monthlyEquivalent": "($3.99/شهريًا)",
+        "plans": {
+          "annual": "سنوي",
+          "lifetime": "مدى الحياة",
+          "monthly": "شهري"
+        },
+        "priceOneTime": "${{amount}} دفعة واحدة",
+        "pricePerMonth": "${{amount}}/شهر",
+        "pricePerYear": "${{amount}}/سنة",
+        "startPremium": "ابدأ بريميوم",
+        "subtitle": "افتح تجربة التعلم الكاملة",
+        "thankYou": "شكرًا لدعمك نهر الحروف. كل الميزات مفتوحة.",
+        "title": "نهر الحروف بريميوم",
+        "trialNote": "تجربة مجانية 7 أيام. ألغِ في أي وقت. الأسعار بالدولار الأمريكي.",
+        "youArePremium": "لديك بريميوم!"
+      },
+      "premiumWelcomeModal": {
+        "continue": "متابعة",
+        "features": {
+          "bar_chart": "إحصاءات التعلم المتقدمة جاهزة",
+          "explore": "جولات زنزانة غير محدودة في الكتابة العميقة",
+          "extension": "كل حزم المفردات مفتوحة الآن",
+          "forum": "كل سيناريوهات المحادثة متاحة"
+        },
+        "suggestion": "استكشف حزمة مفردات جديدة في بناء الجسر — كل الحزم مفتوحة الآن!",
+        "thankYou": "شكرًا لدعمك نهر الحروف. إليك ما فُتح للتو:",
+        "title": "مرحبًا بك في بريميوم!",
+        "tryThisFirst": "جرّب هذا أولًا"
+      },
+      "profileEditorModal": {
+        "avatarOption": "خيار الصورة الرمزية",
+        "cancel": "إلغاء",
+        "chooseAvatar": "اختر صورة رمزية",
+        "close": "إغلاق",
+        "displayName": "اسم العرض",
+        "save": "حفظ",
+        "title": "تعديل الملف الشخصي"
+      },
+      "progressContext": {
+        "allTiersComplete": "اكتملت كل الدرجات! +{{stars}} ⭐ يتوفر الآن إنجاز جديد.",
+        "claimErrorDescription": "تعذرت إضافة النجوم إلى ملفك. حاول مجددًا.",
+        "claimErrorTitle": "خطأ في استلام المكافأة",
+        "claimFromQuest": "استلم +{{count}} ⭐ من هذه المهمة!",
+        "claimedStars": "استلمت +{{stars}} ⭐",
+        "dailyRewardClaimed": "تم استلام المكافأة اليومية",
+        "dailyRewardsClaimed": "تم استلام المكافآت اليومية",
+        "freezePurchased": "اشتريت تجميدًا مقابل {{count}} نجمة. سلسلتك محمية ليوم فائت واحد.",
+        "freezeTitle": "تم تفعيل التجميد!",
+        "freezeUsedFree": "استخدمت تجميدًا مجانيًا. سلسلتك محمية ليوم فائت واحد.",
+        "levelUpDescription": "وصلت إلى المستوى {{level}}!",
+        "levelUpTitle": "ارتقيت مستوى!",
+        "mastered": "أتقنتها! +{{stars}} ⭐ فُتح إنجاز جديد!",
+        "milestone100": "جحيم المئة",
+        "milestone14": "نار الأسبوعين",
+        "milestone3": "شرارة 3 أيام",
+        "milestone30": "وهج الشهر",
+        "milestone7": "شعلة الأسبوع",
+        "milestoneDescription": "+{{stars}} نجمة لسلسلتك البالغة {{days}} يومًا!",
+        "questCompleteClaim": "اكتملت المهمة! استلم مكافأتك.",
+        "questCompleteTitle": "اكتملت {{title}}",
+        "starsAdded": "أُضيفت +{{stars}} ⭐ إلى ملفك",
+        "streakRestoredDescription": "أُصلحت سلسلتك مقابل {{count}} نجمة.",
+        "streakRestoredTitle": "استُعيدت السلسلة!",
+        "tierNumber": "الدرجة {{tier}}",
+        "tierReady": "الدرجة {{tier}} جاهزة للاستلام! +{{stars}} ⭐"
+      },
+      "pwaInstallPrompt": {
+        "description": "أضفه إلى الشاشة الرئيسية للوصول السريع واللعب دون اتصال!",
+        "install": "تثبيت",
+        "notNow": "ليس الآن",
+        "title": "ثبّت نهر الحروف"
+      },
+      "readingArea": {
+        "closeCorrectAnswer": "اقتربت! الإجابة الصحيحة هي:",
+        "perfect": "ممتاز!",
+        "pressEnterNext": "اضغط Enter للمتابعة إلى الجملة التالية",
+        "reviewingPrevious": "مراجعة الكلمة السابقة",
+        "typeFullSentence": "اكتب الجملة كاملة...",
+        "vowelLayoutHint": "تلميح نمط الحركات"
+      },
+      "reminderPrompt": {
+        "enable": "تفعيل",
+        "gentleNudge": "سنرسل لك تذكيرًا لطيفًا كل يوم.",
+        "notNow": "ليس الآن",
+        "personalReminder": "اضبط تذكيرًا شخصيًا للتدرب كل يوم.",
+        "question": "أتريد تذكيرًا يوميًا للحفاظ على سلسلتك؟"
+      },
+      "roomChoiceScreen": {
+        "choosePath": "اختر طريقك",
+        "guardianAwaits": "الحارس في انتظارك",
+        "retreat": "انسحاب",
+        "roomProgress": "الغرفة {{current}} / {{total}}",
+        "won": "{{count}} انتصارات"
+      },
+      "runEndScreen": {
+        "backToMenu": "العودة إلى القائمة",
+        "defeat": "ابتلعت المحفوظات باحثًا آخر...",
+        "encountersCleared": "المواجهات المنجزة",
+        "expeditionComplete": "اكتملت الرحلة الاستكشافية!",
+        "floorCleared": "تم تطهير الطابق {{floor}}!",
+        "guardianFallenDescend": "سقط الحارس. انزل إلى الطابق التالي أو عُد إلى الجسر.",
+        "guardianFallenDone": "سقط الحارس. اكتملت رحلة هذه الحزمة.",
+        "newExpedition": "رحلة جديدة",
+        "nextFloor": "الطابق التالي",
+        "roomsExplored": "الغرف المستكشفة",
+        "runEnded": "انتهت الجولة",
+        "sentencesBuilt": "الجمل المكوَّنة",
+        "sentencesLost": "كانت الجمل صعبة للغاية...",
+        "sentencesWon": "أتقنت كل الجمل. أحسنت!",
+        "wordsDefeated": "الكلمات المهزومة",
+        "wordsLearned": "الكلمات المتعلَّمة"
+      },
+      "runStatusBar": {
+        "won": "{{count}} انتصارات"
+      },
+      "sentenceCombatScreen": {
+        "connectorSlot": "خانة أداة الربط: اضغط لكشف المعنى",
+        "connectors": "أدوات الربط",
+        "expeditionComplete": "اكتملت الرحلة الاستكشافية!",
+        "finish": "إنهاء",
+        "loading": "جارٍ التحميل...",
+        "openGameMenu": "فتح قائمة اللعبة",
+        "overwhelmed": "غلبتك المعركة...",
+        "packWord": "كلمة من الحزمة",
+        "packWords": "كلمات الحزمة",
+        "proceed": "متابعة",
+        "sentenceComplete": "اكتملت الجملة!",
+        "wordBlocks": "قطع الكلمات",
+        "wordBreakdown": "تحليل كلمة بكلمة"
+      },
+      "sentenceIntroPopup": {
+        "skip": "تخطّي",
+        "skipAria": "تخطي المقدمة",
+        "title": "تعلّم هذه الكلمات"
+      },
+      "sessionNextStep": {
+        "needsPracticeOne": "{{letters}} يحتاج إلى مزيد من التدريب",
+        "needsPracticeOther": "{{letters}} تحتاج إلى مزيد من التدريب",
+        "practicedImprovedOne": "تدربت على {{count}} حرف، وتحسّن {{improved}}",
+        "practicedImprovedOther": "تدربت على {{count}} أحرف، وتحسّن {{improved}}",
+        "practicedOne": "تدربت على {{count}} حرف",
+        "practicedOther": "تدربت على {{count}} أحرف",
+        "whatsNext": "ما التالي"
+      },
+      "settingsView": {
+        "active": "نشط",
+        "appFontDescription": "يغيّر خط واجهة التطبيق فقط. نصوص أنماط اللعب تستخدم إعداد خط اللعبة المنفصل.",
+        "appFontHeading": "خط التطبيق",
+        "appFontLabel": "خط التطبيق",
+        "appFontTitle": "خط التطبيق",
+        "appLanguage": "لغة التطبيق",
+        "associationModeDescription": "يعرض إشارات مصورة تساعد على ربط الحرف بصوته عبر التداعيات البصرية.",
+        "associationModeLabel": "نمط الربط",
+        "associationModeTitle": "نمط الربط",
+        "backToHome": "العودة إلى الرئيسية",
+        "clickModeDescription": "يتيح لك النقر لتحديد الحروف ووضعها بدلًا من السحب.",
+        "clickModeLabel": "نمط النقر",
+        "clickModeTitle": "نمط النقر",
+        "darkModeDescription": "التبديل إلى ألوان داكنة أريح للعين في الإضاءة الخافتة.",
+        "darkModeLabel": "الوضع الداكن",
+        "darkModeTitle": "الوضع الداكن",
+        "fontDefault": "الافتراضي",
+        "fontShuffleDescription": "يبدّل أنماط خط الحروف عشوائيًا أثناء اللعب لتعتاد التعرف على أشكالها المطبعية المختلفة.",
+        "fontShuffleLabel": "خلط الخطوط",
+        "fontShuffleTitle": "خلط الخطوط",
+        "gameFontDescription": "اختر من خطوط مختلفة تشمل خيارات مناسبة لعسر القراءة لتحسين الوضوح والراحة.",
+        "gameFontHeading": "خط اللعبة",
+        "gameFontLabel": "خط اللعبة",
+        "gameFontTitle": "خط اللعبة",
+        "gameSettings": "إعدادات اللعبة",
+        "gameSounds": "أصوات اللعبة",
+        "imLearning": "أتعلم",
+        "languagePreferences": "تفضيلات اللغة",
+        "letterRiverSettings": "إعدادات نهر الحروف",
+        "levelBadge": "مستوى {{level}}",
+        "logOut": "تسجيل الخروج",
+        "profileAvatar": "الصورة الرمزية للملف",
+        "progress": "التقدم",
+        "pronunciationAudio": "صوت النطق",
+        "randomLettersDescription": "يعرض الحروف بترتيب عشوائي بدلًا من تسلسل ثابت لتدريب أكثر تنوعًا.",
+        "reducedMotionDescription": "يقلل تعقيد الرسوم المتحركة لتجربة أهدأ وتتبع أسهل.",
+        "showInfoFor": "{{name}}: عرض المعلومات",
+        "showIntroductionsDescription": "يعرض شاشة تعريف لكل حرف جديد قبل اللعب لتطّلع على الأصوات والأشكال أولًا.",
+        "showVowelPointsDescription": "يعرض الكلمات العبرية بالتشكيل (النيقود) كما في كتب المبتدئين. أوقفه للتدرب على قراءة العبرية دون تشكيل كما تظهر في النصوص اليومية.",
+        "showVowelPointsTitle": "التشكيل العبري",
+        "slowRiverDescription": "يُبقي الحروف على الشاشة مدة أطول لتحظى بوقت أكبر للتعرف عليها ووضعها.",
+        "slowRiverLabel": "نمط النهر البطيء",
+        "slowRiverTitle": "نمط النهر البطيء",
+        "soundAudio": "الصوت",
+        "startingLettersDescription": "يحدد عدد الحروف المقدَّمة في بداية التدريب. القيم الأقل تسهّل البداية.",
+        "startingLettersLabel": "حروف البداية",
+        "startingLettersTitle": "حروف البداية",
+        "title": "الإعدادات",
+        "version": "تطبيق River Mint للغات — الإصدار {{version}}",
+        "volume": "مستوى الصوت",
+        "vowelPointsLabel": "التشكيل العبري",
+        "xpProgress": "{{current}} / {{total}} XP"
+      },
+      "shareButton": {
+        "copiedDescription": "نتيجتك جاهزة للصق والمشاركة.",
+        "copiedTitle": "نُسخ إلى الحافظة!",
+        "copyResult": "نسخ النتيجة",
+        "couldNotShareDescription": "جرّب التقاط صورة شاشة للبطاقة بدلًا من ذلك!",
+        "couldNotShareTitle": "تعذرت المشاركة",
+        "failedDescription": "حدث خطأ ما. حاول مجددًا!",
+        "failedTitle": "فشلت المشاركة",
+        "share": "مشاركة",
+        "shared": "تمت المشاركة!"
+      },
+      "shareCard": {
+        "accuracy": "الدقة",
+        "brand": "نهر الحروف",
+        "floors": "الطوابق",
+        "languages": {
+          "amharic": "الأمهرية",
+          "arabic": "العربية",
+          "bengali": "البنغالية",
+          "english": "الإنجليزية",
+          "french": "الفرنسية",
+          "hebrew": "العبرية",
+          "hindi": "الهندية",
+          "japanese": "اليابانية",
+          "mandarin": "الماندرين",
+          "portuguese": "البرتغالية",
+          "russian": "الروسية",
+          "spanish": "الإسبانية"
+        },
+        "letters": "الحروف",
+        "modes": {
+          "bridgeBuilder": "بناء الجسر",
+          "deepScript": "الكتابة العميقة",
+          "letterRiver": "نهر الحروف"
+        },
+        "pack": "الحزمة",
+        "player": "اللاعب",
+        "result": "النتيجة",
+        "score": "النقاط",
+        "streak": "السلسلة",
+        "words": "الكلمات"
+      },
+      "shrineScreen": {
+        "accept": "اقبل البركة",
+        "blessed": "نلت البركة",
+        "subtitle": "اختر بركة تحملها معك",
+        "title": "مزار قديم"
+      },
+      "skillCheck": {
+        "progress": "{{current}} من {{total}}",
+        "prompts": {
+          "letter": "ما هذا الحرف؟",
+          "sentence": "ماذا تعني هذه الجملة؟",
+          "vocab": "ماذا تعني هذه الكلمة؟"
+        },
+        "skip": "تخطّي",
+        "title": "فحص سريع للمهارة",
+        "types": {
+          "letter": "حرف",
+          "sentence": "جملة",
+          "vocab": "مفردات"
+        }
+      },
+      "speakButton": {
+        "speak": "انطق",
+        "speakText": "انطق النص",
+        "speakWord": "انطق الكلمة",
+        "speaking": "جارٍ النطق..."
+      },
+      "streakMilestoneModal": {
+        "bonusStars": "+{{stars}} نجمة",
+        "claimLater": "استلام لاحقًا",
+        "claimReward": "استلم المكافأة",
+        "claimed": "تم الاستلام!",
+        "streakAchieved": "حققت سلسلة {{days}} يومًا!"
+      },
+      "toastContext": {
+        "dismissNotification": "إغلاق الإشعار"
+      },
+      "vowelLayoutIcon": {
+        "ariaLabel": "نمط الحركات: {{vowels}}",
+        "newLayout": "نمط جديد"
+      },
+      "vowelLayoutSystem": {
+        "beatOne": "{{count}} نبضة",
+        "beatOther": "{{count}} نبضات",
+        "colorsBody": "يمثل كل لون صوت حركة مختلفًا. تُظهر الأجزاء الملونة تسلسل الحركات بالترتيب:",
+        "colorsHeading": "الألوان = أصوات الحركات",
+        "gotIt": "فهمت!",
+        "howToAppear": "تظهر الأيقونات في منطقة القراءة بجانب كل كلمة",
+        "howToClick": "انقر على أي أيقونة لترى نمط الحركات المفصّل لتلك الكلمة",
+        "howToGuide": "استخدم الأيقونات دليلًا بصريًا أثناء القراءة",
+        "howToHeading": "كيفية استخدام الأيقونات",
+        "howToNewDot": "تعني نقطة \"NEW\" أنك لم تتعلم ذلك النمط بعد",
+        "shapes": {
+          "circle": "دائرة",
+          "diamond": "معيّن",
+          "square": "مربع",
+          "triangle": "مثلث"
+        },
+        "shapesBody": "يدلك الشكل على عدد أصوات الحركات (النبضات) في الكلمة:",
+        "shapesHeading": "الأشكال = عدد أصوات الحركات",
+        "sounds": {
+          "A": "\"a\" (آ)",
+          "E": "\"e\" (إيه)",
+          "I": "\"i\" (إي)",
+          "O": "\"o\" (أو المفتوحة)",
+          "U": "\"u\" (أُو)",
+          "Y": "\"y\" (آي)"
+        },
+        "subtitle": "فهم النظام البصري",
+        "title": "أنماط الحركات",
+        "whatAreIconsBody": "تتبع الكلمات أنماط حركات. تساعدك هذه الأيقونات الملونة على تصوّر تسلسل الحركات في كل كلمة وتعلمه. تُقرأ باتجاه عقارب الساعة بدءًا من أعلى كل شكل عند الساعة 12. تظهر كل أيقونة بجانب النص أثناء تدربك على القراءة.",
+        "whatAreIconsHeading": "ما هذه الأيقونات؟"
+      },
+      "vowelLayoutTeaching": {
+        "close": "إغلاق",
+        "gotIt": "فهمت! ✓",
+        "sequenceLabel": "تسلسل الحركات:",
+        "sounds": {
+          "A": "\"a\" (آ)",
+          "E": "\"e\" (إيه)",
+          "I": "\"i\" (إي)",
+          "O": "\"o\" (أو المفتوحة)",
+          "U": "\"u\" (أُو)",
+          "Y": "\"y\" (آي)"
+        },
+        "soundsHeading": "أصوات الحركات:",
+        "title": "نمط {{sequence}}",
+        "tokenVowel": "حركة {{token}}"
+      },
+      "weeklyRecapCard": {
+        "brand": "Letter River",
+        "buildOne": "ابنِ واحدة!",
+        "dismiss": "إغلاق",
+        "lettersPracticed": "الحروف المتدرَّب عليها",
+        "levelShort": "مستوى {{level}}",
+        "modes": {
+          "bridgeBuilder": "بناء الجسر",
+          "deepScript": "الكتابة العميقة",
+          "letterRiver": "نهر الحروف",
+          "loosePlanks": "ألواح سائبة",
+          "unknown": "غير معروف",
+          "vocabulary": "المفردات"
+        },
+        "mostPlayed": "الأكثر لعبًا",
+        "sessionsPlayed": "الجلسات المكتملة",
+        "starsEarned": "النجوم المكتسبة",
+        "streak": "السلسلة",
+        "streakDays": "{{count}} أيام",
+        "subtitle": "تقدمك هذا الأسبوع",
+        "title": "ملخص الأسبوع"
+      },
+      "whyLetterRiver": {
+        "blocks": {
+          "letters": {
+            "description": "التقط الحروف وهي تنساب في النهر وابنِ القدرة على تمييزها بشكل طبيعي.",
+            "title": "تعلّم الحروف باللعب"
+          },
+          "reading": {
+            "description": "انتقل من الحروف إلى الجمل ثم إلى طلاقة قراءة حقيقية بالسرعة التي تناسبك.",
+            "title": "تقدّم إلى القراءة والمحادثة"
+          },
+          "words": {
+            "description": "اجمع الحروف في كلمات عبر ألعاب المفردات وتحديات بناء الجسور.",
+            "title": "كوّن الكلمات بتدريب موجّه"
+          }
+        },
+        "dontShowAgain": "لا تعرض هذا مجددًا",
+        "start": "هيا نبدأ!",
+        "subtitle": "ثلاث خطوات نحو الطلاقة",
+        "title": "كيف يعمل نهر الحروف"
       }
     }
   },
@@ -1145,10 +2953,42 @@ export const interfaceTranslations = {
         "unlockedBanner": "নতুন ধাপ আনলক হয়েছে!",
         "whatTitle": "কী শিখবেন"
       },
+      "modes": {
+        "bridgeBuilder": "ব্রিজ বিল্ডার",
+        "conversation": "Cafe Talk",
+        "dailyReview": "দৈনিক পুনরাবৃত্তি",
+        "deepScript": "Deep Script",
+        "letterRiver": "লেটার রিভার",
+        "loosePlanks": "আলগা তক্তা",
+        "reading": "পড়ার দৃশ্য",
+        "sentences": "বাক্য অনুশীলন"
+      },
       "nextStep": {
         "nextUp": "পরবর্তী ধাপ: {{label}}",
         "startCta": "{{label}} শুরু করুন",
         "unlockedTitle": "আপনি এগোতে প্রস্তুত: {{label}} আনলক হয়েছে!"
+      },
+      "reinforcement": {
+        "dailyReview": "যা শিখেছেন তার সবকিছুর বিরতি দিয়ে পুনরাবৃত্তি",
+        "deepScript": "ডানজন রান, যা অক্ষর, শব্দ ও বাক্য পাকা করে"
+      },
+      "stages": {
+        "conversation": {
+          "label": "কথোপকথন",
+          "tagline": "সংলাপে ব্যবহার করুন"
+        },
+        "letters": {
+          "label": "অক্ষর",
+          "tagline": "বর্ণমালা চিনুন"
+        },
+        "reading": {
+          "label": "বাক্য ও পড়া",
+          "tagline": "বাক্য পড়ুন ও তৈরি করুন"
+        },
+        "words": {
+          "label": "শব্দ",
+          "tagline": "উচ্চারণ করুন, শব্দভান্ডার গড়ুন"
+        }
       },
       "testOut": {
         "failedBody": "অনুশীলন চালিয়ে যান — শিগগিরই পেরে যাবেন।",
@@ -1350,6 +3190,878 @@ export const interfaceTranslations = {
       "startJourney": "আপনার যাত্রা শুরু করুন!",
       "todayComplete": "আজ: সম্পূর্ণ",
       "todayNotYet": "আজ: এখনও হয়নি"
+    },
+    "ui": {
+      "achievementShareCard": {
+        "brand": "লেটার রিভার",
+        "continue": "চালিয়ে যান",
+        "dismiss": "সরিয়ে দিন",
+        "languages": {
+          "amharic": "আমহারিক",
+          "arabic": "আরবি",
+          "bengali": "বাংলা",
+          "english": "ইংরেজি",
+          "french": "ফরাসি",
+          "hebrew": "হিব্রু",
+          "hindi": "হিন্দি",
+          "japanese": "জাপানি",
+          "mandarin": "ম্যান্ডারিন",
+          "portuguese": "পর্তুগিজ",
+          "russian": "রুশ",
+          "spanish": "স্প্যানিশ"
+        },
+        "levelShort": "লেভেল {{level}}",
+        "player": "খেলোয়াড়"
+      },
+      "achievementsView": {
+        "allAchievements": "সব অর্জন ({{count}})",
+        "claimStars": "+{{stars}} দাবি করুন",
+        "claimableAwards": "দাবি করার মতো পুরস্কার",
+        "claimingReward": "পুরস্কার দাবি করা হচ্ছে...",
+        "completeMilestones": "{{count}}টি মাইলস্টোন সম্পূর্ণ করুন।",
+        "completeOneMilestone": "{{count}}টি মাইলস্টোন সম্পূর্ণ করুন।",
+        "currentMilestone": "বর্তমান মাইলস্টোন • {{name}}",
+        "groups": {
+          "bridgeBuilder": "ব্রিজ বিল্ডার",
+          "deepScript": "Deep Script",
+          "letterRiver": "লেটার রিভার",
+          "moreAchievements": "আরও অর্জন"
+        },
+        "level": "লেভেল {{level}}",
+        "mostRecent": "সাম্প্রতিকতম",
+        "noAchievements": "এখনও কোনো অর্জন নেই।",
+        "noClaimable": "এই মুহূর্তে দাবি করার মতো কোনো অর্জন নেই।",
+        "noInProgress": "এখনও কোনো মাইলস্টোন চলছে না।",
+        "noInProgressSection": "এই সেকশনে কোনো মাইলস্টোন চলছে না।",
+        "percentCompleted": "{{percent}}% সম্পূর্ণ",
+        "polyglotPioneer": "বহুভাষী পথিকৃৎ",
+        "polyglotPioneerSummary": "৫টি আলাদা ভাষার পথ সম্পূর্ণ করেছেন।",
+        "upcomingMilestones": "আসন্ন মাইলস্টোন",
+        "xpToLevel": "লেভেল {{level}}-এর জন্য {{current}} / {{total}} XP"
+      },
+      "app": {
+        "skipToContent": "মূল কনটেন্টে যান"
+      },
+      "archiveScreen": {
+        "addedToCombat": "আপনার পরের লড়াইয়ে যোগ হয়েছে",
+        "collect": "সংগ্রহ করুন",
+        "collected": "সংগৃহীত",
+        "insight": "আপনি প্রাচীন পুঁথি পড়েন এবং অক্ষরের প্যাটার্ন বুঝতে শেখেন।",
+        "title": "মহাফেজ কক্ষ"
+      },
+      "battleTransition": {
+        "bossEncounter": "বসের মুখোমুখি",
+        "encounter": "মুখোমুখি"
+      },
+      "bridgeBuilderGame": {
+        "back": "ফিরে যান",
+        "bridgeCollapsed": "সেতু ভেঙে পড়েছে!",
+        "bridgeComplete": "সেতু সম্পূর্ণ!",
+        "bridgeGaveOut": "সেতুটি টিকল না। চ্যাটে যাওয়ার আগে আবার প্রস্তুত হয়ে নিন।",
+        "buildAgain": "আবার গড়ুন",
+        "continueToChat": "চ্যাটে যান",
+        "heartsLabel": "{{maxHearts}}টির মধ্যে {{hearts}}টি হার্ট",
+        "next": "পরবর্তী",
+        "points": "{{count}} পয়েন্ট",
+        "pts": "পয়েন্ট"
+      },
+      "bridgeBuilderSetup": {
+        "alreadyKnow": "কিছুটা {{language}} আগে থেকেই জানেন?",
+        "backToGuided": "গাইডেডে ফিরে যান",
+        "bridgeBuilder": "ব্রিজ বিল্ডার",
+        "bridgeBuilderComplete": "ব্রিজ বিল্ডার সম্পূর্ণ",
+        "bridgeBuilderNotComplete": "ব্রিজ বিল্ডার অসম্পূর্ণ",
+        "complete": "সম্পূর্ণ",
+        "continue": "চালিয়ে যান",
+        "continueDeepScript": "Deep Script চালিয়ে যান",
+        "continueVocabBuilder": "ভোক্যাব বিল্ডার চালিয়ে যান",
+        "deepScript": "Deep Script",
+        "deepScriptComplete": "Deep Script সম্পূর্ণ",
+        "deepScriptDone": "Deep Script হয়ে গেছে",
+        "deepScriptFloor": "Deep Script ফ্লোর",
+        "deepScriptFloorDesc": "এই প্যাক দিয়ে তৈরি একটি ডানজন ফ্লোর",
+        "deepScriptNotComplete": "Deep Script অসম্পূর্ণ",
+        "difficultyBand": {
+          "Advanced": "উন্নত",
+          "Core": "মূল",
+          "Starter": "প্রাথমিক"
+        },
+        "expertTitle": "আপনার লাইব্রেরিতে খুঁজুন ও ফিল্টার করুন",
+        "floatingPlanksComplete": "ভাসমান তক্তা সম্পূর্ণ",
+        "floatingPlanksNotComplete": "ভাসমান তক্তা অসম্পূর্ণ",
+        "fullyCompleted": "পুরোপুরি সম্পূর্ণ",
+        "goalTitle": "আজ আপনি কী করতে চান?",
+        "goals": {
+          "all": "সব লক্ষ্য",
+          "ask-questions": "প্রশ্ন করা",
+          "connect-ideas": "ভাবনা জোড়া",
+          "reading-patterns": "পড়ার প্যাটার্ন",
+          "sound-natural": "স্বাভাবিকভাবে বলা",
+          "time-and-sequence": "সময় ও ক্রম"
+        },
+        "lastUsedDeepScript": "শেষ ব্যবহার: Deep Script",
+        "lastUsedVocabBuilder": "শেষ ব্যবহার: ভোক্যাব বিল্ডার",
+        "loosePlanks": "আলগা তক্তা",
+        "minutes": "{{count}} মিনিট",
+        "newCount": "{{count}}টি নতুন",
+        "notCompleted": "অসম্পূর্ণ",
+        "packCheckComplete": "{{pack}}-এর শব্দ যাচাই সম্পূর্ণ — অনুশীলন চালিয়ে যান!",
+        "packCount": "{{count}}টি প্যাক",
+        "partiallyCompleted": "আংশিক সম্পূর্ণ",
+        "planksDone": "তক্তা শেষ",
+        "play": "খেলুন",
+        "primaryType": {
+          "connector": "সংযোজক",
+          "mixed": "মিশ্র",
+          "noun": "বিশেষ্য",
+          "phrase": "বাক্যাংশ",
+          "reading-pattern": "পড়ার প্যাটার্ন",
+          "verb": "ক্রিয়া"
+        },
+        "progressDots": "অগ্রগতির বিন্দু",
+        "quickWordCheck": "চটজলদি শব্দ যাচাই",
+        "quickWordCheckDesc": "এগুলো আগে থেকেই জানেন? পরিচিতি এড়িয়ে যান",
+        "quizCovered": "দক্ষতা যাচাই কুইজে ছিল",
+        "quizPassed": "কুইজে পাস!",
+        "readyForSentences": "বাক্য অনুশীলনের জন্য প্রস্তুত: {{packs}}",
+        "reviewCount": "{{count}}টি পুনরাবৃত্তি",
+        "reviewDueNow": "এখনই পুনরাবৃত্তি করুন",
+        "reviewLocked": "পুনরাবৃত্তি আনলক করতে আগে একটি প্যাক সম্পূর্ণ করুন।",
+        "reviewSummary": "{{due}}টি বাকি · {{weak}}টি দুর্বল আইটেম",
+        "searchPlaceholder": "প্যাক বা লক্ষ্য খুঁজুন",
+        "sentenceReady": "এখন বাক্যের জন্য প্রস্তুত!",
+        "skillCheckComplete": "দক্ষতা যাচাই সম্পূর্ণ — আরও শব্দ পাকা করতে অনুশীলন চালিয়ে যান!",
+        "skillCheckDesc": "যে প্যাকগুলো আয়ত্তে আছে, সেগুলো আনলক করতে চটজলদি দক্ষতা যাচাই দিন",
+        "sortDifficulty": "কঠিনতা",
+        "sortRecommended": "প্রস্তাবিত",
+        "sortTime": "সবচেয়ে কম সময়",
+        "start": "শুরু করুন",
+        "startDueReview": "বাকি পুনরাবৃত্তি শুরু করুন",
+        "statusDone": "শেষ",
+        "statusLocked": "লক করা",
+        "statusNew": "নতুন",
+        "statusStarted": "শুরু হয়েছে",
+        "tabAdvancedTools": "অ্যাডভান্সড টুল",
+        "tabAllPacks": "সব প্যাক",
+        "tabBrowseByGoal": "লক্ষ্য অনুযায়ী দেখুন",
+        "tabJourney": "যাত্রা",
+        "vocabBuilder": "ভোক্যাব বিল্ডার",
+        "vocabBuilderDesc": "ধাপে ধাপে প্যাক অনুশীলন",
+        "vocabularyViews": "শব্দভান্ডারের ভিউ",
+        "wordConfirmed": "আপনার দক্ষতা যাচাই থেকে {{count}}টি শব্দ নিশ্চিত হয়েছে",
+        "wordConfirmedInPack": "{{pack}}-এ {{correct}}/{{total}}টি শব্দ নিশ্চিত",
+        "wordCount": "{{count}}টি শব্দ",
+        "wordsConfirmed": "আপনার দক্ষতা যাচাই থেকে {{count}}টি শব্দ নিশ্চিত হয়েছে",
+        "wordsConfirmedInPack": "{{pack}}-এ {{correct}}/{{total}}টি শব্দ নিশ্চিত"
+      },
+      "combatScreen": {
+        "battle": "লড়াই",
+        "chooseRune": "একটি রুন বেছে নিন",
+        "consonants": "ব্যঞ্জনবর্ণ",
+        "generateLetter": "অক্ষর তৈরি করুন",
+        "letterTray": "অক্ষরের ট্রে",
+        "loading": "লোড হচ্ছে...",
+        "openGameMenu": "গেম মেনু খুলুন",
+        "overwhelmed": "কুলিয়ে ওঠা গেল না...",
+        "proceed": "এগিয়ে যান",
+        "vowels": "স্বরবর্ণ",
+        "wordVanquished": "শব্দ পরাস্ত!"
+      },
+      "conversationRecap": {
+        "againShort": "আবার"
+      },
+      "dailyView": {
+        "claimAll": "সব দাবি করুন +{{stars}}",
+        "claimReward": "+{{reward}} দাবি করুন",
+        "claimedOn": "{{date}} তারিখে দাবি করা",
+        "claimedToday": "আজ দাবি করা হয়েছে",
+        "claiming": "দাবি করা হচ্ছে…",
+        "complete": "সম্পূর্ণ",
+        "inProgress": "চলছে",
+        "inProgressEllipsis": "চলছে…",
+        "keepGoing": "চালিয়ে যান!",
+        "loading": "দৈনিক কোয়েস্ট লোড হচ্ছে…",
+        "modes": {
+          "bridgeBuilder": "ভোক্যাব বিল্ডার",
+          "deepScript": "Deep Script",
+          "letterRiver": "লেটার রিভার"
+        },
+        "questComplete": "কোয়েস্ট সম্পূর্ণ",
+        "questReward": "কোয়েস্টের পুরস্কার",
+        "rewardCollected": "পুরস্কার সংগ্রহ করা হয়েছে",
+        "tipFocus": "ফোকাসে {{letter}} থাকা নিখুঁত ক্যাচ গোনা হয় — সাবধানে সঠিক জায়গায় ফেলুন।",
+        "tipSpice": "মসলা আপনার শর্ত যাচাই করে — শুরু চাপার আগে সেটিংটি চালু করুন এবং কোয়েস্ট শেষ করতে একটি সেশন সম্পূর্ণ করুন।",
+        "tipWarmup": "দুটি পুরো গেম সেশন শেষ করলে ওয়ার্ম-আপ সম্পূর্ণ হয়।",
+        "tipsTitle": "আজকের রানের জন্য টিপস"
+      },
+      "deepScriptMode": {
+        "gameMenu": "গেম মেনু",
+        "menu": "মেনু",
+        "resume": "আবার শুরু করুন",
+        "settings": "সেটিংস"
+      },
+      "dualRoleModeSelector": {
+        "back": "ফিরে যান",
+        "dualRoleDescription": "ছোট কথোপকথনে বক্তা A ও বক্তা B দুজনের ভূমিকাতেই খেলে শিখুন। প্রতিটি পালা শোনা/বলা এবং টাইপ করা/বেছে নেওয়ার মধ্যে বদলায়।",
+        "dualRoleSubtitle": "সংলাপের দুই পক্ষই খেলুন",
+        "dualRoleTitle": "দুই ভূমিকার কথোপকথন",
+        "featureAlternating": "পালাক্রমে মডিউল জোড়া (শুনুন→সঙ্গে বলুন, টাইপ করুন→বেছে নিন)",
+        "featureProgression": "কথোপকথনের মতো অগ্রগতি",
+        "featureReinforcement": "নতুন বাক্যাংশ ঝালিয়ে নেওয়া",
+        "featureShortSessions": "ছোট, মনোযোগী সেশন (৪টি পালা)",
+        "recommended": "★ প্রস্তাবিত"
+      },
+      "dualRoleSession": {
+        "loading": "কথোপকথন লোড হচ্ছে..."
+      },
+      "emptyState": {
+        "noAchievementsDescription": "আপনার প্রথম অর্জন পেতে খেলা শুরু করুন!",
+        "noAchievementsTitle": "এখনও কোনো অর্জন নেই",
+        "nothingToReviewDescription": "দারুণ! আপনার সব শেষ।",
+        "nothingToReviewTitle": "পুনরাবৃত্তি করার কিছু নেই",
+        "questsCompleteDescription": "নতুন দৈনিক চ্যালেঞ্জের জন্য কাল আবার আসুন।",
+        "questsCompleteTitle": "সব কোয়েস্ট সম্পূর্ণ!",
+        "startPlaying": "খেলা শুরু করুন"
+      },
+      "errorBoundary": {
+        "crashed": "কিছু একটা ক্র্যাশ করেছে।"
+      },
+      "explorationScreen": {
+        "bubbleMinigame": "বাবল মেলানোর মিনিগেম",
+        "clearMoreWords": "মেমোরি গেট খোলার আগে প্যাকের আরও {{count}}টি শব্দ শেষ করুন।",
+        "clearOneMoreWord": "মেমোরি গেট খোলার আগে প্যাকের আরও ১টি শব্দ শেষ করুন।",
+        "cleared": "পার হয়েছে",
+        "compassNorth": "উ",
+        "memorySeal": "এই দরজায় স্মৃতির সিল লাগানো। ঢুকতে মেমোরি গেটে ৮০%+ স্কোর করুন।",
+        "openGameMenu": "গেম মেনু খুলুন",
+        "pillarObject": "স্তম্ভ গেম অবজেক্ট",
+        "unexploredBehind": "আপনার পিছনে অনাবিষ্কৃত পথ",
+        "unexploredPassage": "অনাবিষ্কৃত পথ"
+      },
+      "featureErrorBoundary": {
+        "tryAgain": "আবার চেষ্টা করুন",
+        "unableToLoad": "{{feature}} লোড করা যায়নি",
+        "unableToLoadFeature": "এই ফিচারটি লোড করা যায়নি"
+      },
+      "firstSessionSuccess": {
+        "continue": "চালিয়ে যান",
+        "dailyQuests": "আপনার দৈনিক কোয়েস্টের জন্য কাল আবার আসুন",
+        "lettersLearned": "শেখা অক্ষর",
+        "message": "আপনি আপনার প্রথম সেশন সম্পূর্ণ করেছেন। চালিয়ে যান!",
+        "starsEarned": "অর্জিত তারা",
+        "title": "দারুণ শুরু!",
+        "tryVocabBuilder": "শব্দ অনুশীলনের জন্য ভোক্যাব বিল্ডার চেষ্টা করুন",
+        "whatsNext": "এরপর কী"
+      },
+      "floatingCapsules": {
+        "completed": "সম্পূর্ণ!",
+        "continue": "চালিয়ে যান",
+        "mismatches": "ভুল জোড়া: {{count}}",
+        "showHint": "ইঙ্গিত দেখুন",
+        "time": "সময়: {{seconds}} সে.",
+        "wordsLearned": "শেখা শব্দ:"
+      },
+      "gameContext": {
+        "adjustGoal": "লক্ষ্য বদলান",
+        "associationModeDescription": "ঝুড়িতে ছবি দেখায়; যে ছবির নাম অক্ষরটির ধ্বনি দিয়ে শুরু, অক্ষরটি সেখানে টেনে আনুন।",
+        "associationModeLabel": "অ্যাসোসিয়েশন মোড",
+        "associationModeTitle": "অ্যাসোসিয়েশন মোড",
+        "clickModeDescription": "টেনে আনার বদলে অক্ষরে ক্লিক করে বেছে নিন, তারপর ঝুড়িতে ক্লিক করে রাখুন। টানতে অসুবিধা হলে এতে খেলা সহজ হয়।",
+        "clickModeLabel": "ক্লিক মোড",
+        "clickModeTitle": "ক্লিক মোড",
+        "close": "বন্ধ করুন",
+        "darkModeDescription": "গাঢ় রঙের থিমে যান, যা কম আলোতে চোখের জন্য আরামদায়ক।",
+        "darkModeLabel": "ডার্ক মোড",
+        "darkModeTitle": "ডার্ক মোড",
+        "decreaseGoal": "লক্ষ্য কমান",
+        "fontDefault": "ডিফল্ট",
+        "fontLexendDyslexia": "Lexend / Noto Sans (ডিসলেক্সিয়া-বান্ধব)",
+        "gameFontDescription": "ডিসলেক্সিয়া-বান্ধব অপশনসহ নানা ফন্ট থেকে বেছে নিন। কিছু ফন্ট অক্ষর সহজে আলাদা করে চেনার জন্যই তৈরি।",
+        "gameFontLabel": "গেম ফন্ট",
+        "gameFontTitle": "গেম ফন্ট",
+        "gameSpeedDescription": "স্ক্রিনে অক্ষর কত দ্রুত চলবে তা ঠিক করে। গতি কম হলে অক্ষর চেনা ও টেনে আনার বেশি সময় পাওয়া যায়।",
+        "goalInformation": "লক্ষ্যের তথ্য",
+        "goalProgress": "লক্ষ্যের অগ্রগতি",
+        "goalSettings": "লক্ষ্যের সেটিংস",
+        "increaseGoal": "লক্ষ্য বাড়ান",
+        "pauseGame": "গেম থামান",
+        "randomLettersDescription": "অক্ষর বর্ণমালার ক্রমে না এসে এলোমেলোভাবে আসে, ফলে অনুশীলনে বৈচিত্র্য আসে।",
+        "reducedMotionDescription": "ঘোরা ও জটিল চলন বাদ দিয়ে অ্যানিমেশন সরল করে; অক্ষর সোজা পথে চলে, তাই চোখে রাখা সহজ হয়।",
+        "showIntroductionsDescription": "গেমে প্রতিটি নতুন অক্ষর আসার আগে তার পরিচিতি স্ক্রিন দেখায়, যাতে খেলার আগেই অক্ষরটি শিখে নিতে পারেন।",
+        "shuffle": "এলোমেলো করুন",
+        "slowRiverDescription": "অক্ষর কিনারা দিয়ে ভেসে না গিয়ে স্ক্রিনের মাঝখানে এসে থেমে থাকে। ফলে প্রতিটি অক্ষর চিনে রাখার জন্য যত খুশি সময় পান।",
+        "slowRiverLabel": "ধীর নদী মোড",
+        "slowRiverTitle": "ধীর নদী মোড"
+      },
+      "guardianSigilEncounter": {
+        "answerPool": "রক্ষকের উত্তরের বিকল্প",
+        "meaning": "অর্থ",
+        "title": "রক্ষক চিহ্ন",
+        "transliteration": "উচ্চারণ"
+      },
+      "inspectPanel": {
+        "close": "বন্ধ করুন",
+        "defaultText": {
+          "altar": "পালিশ করা কালো পাথরের একটি বেদি। কিনারে খোদাই করা রুনগুলো মৃদু জ্বলছে, যেন আপনার মনোযোগের অপেক্ষায়।",
+          "bookshelf": "সারি সারি প্রাচীন পুঁথি, বয়সের ভারে বাঁধাই ফেটে গেছে। একটি খণ্ড থেকে যেন মৃদু আলো ধুকপুক করছে।",
+          "chest": "দেয়ালের পাশে একটি ধুলোমাখা সিন্দুক। ভিতরে কিছু চিকচিক করছে। আপনি শক্তি ফেরানোর ওষুধের একটি ছোট শিশি পেলেন।",
+          "mural": "একটি দেয়ালচিত্র, যাতে প্রাচীন ধাতুরূপের নকশা বিশাল গাছের মতো ডালপালা মেলেছে।",
+          "other": "আপনি জিনিসটি ভালো করে খুঁটিয়ে দেখলেন।",
+          "scrollStand": "ব্রোঞ্জের স্ট্যান্ডে মেলে রাখা একটি পাকানো পুঁথি। কালি এখনও চকচক করছে, যেন সদ্য লেখা।",
+          "sigil": "আপনার সামনে শূন্যে একটি চিহ্ন জ্বলছে — একটি শব্দ-প্রাণী অপেক্ষা করছে।"
+        },
+        "take": "নিন"
+      },
+      "journeyMap": {
+        "completedStageAria": "{{stage}} (সম্পূর্ণ)",
+        "current": "বর্তমান",
+        "currentStageAria": "{{stage}} (বর্তমান)",
+        "stages": {
+          "conversation": "কথোপকথন",
+          "letters": "অক্ষর",
+          "reading": "পড়া",
+          "words": "শব্দ"
+        },
+        "title": "শেখার যাত্রা"
+      },
+      "kitSelectScreen": {
+        "beginExpedition": "অভিযান শুরু করুন",
+        "chooseSource": "শব্দের উৎস বেছে নিন",
+        "chooseType": "অভিযানের ধরন বেছে নিন",
+        "noSeenPacks": "এখানে আনলক করতে আগে ভোক্যাব বিল্ডারে একটি প্যাক খেলুন।",
+        "packSentencesDesc": "শেখা কোনো প্যাকের শব্দ ব্যবহার করুন",
+        "packWordsDesc": "বাছাই করা প্যাক থেকে শব্দ নিন",
+        "random": "এলোমেলো",
+        "randomSeenPack": "দেখা যেকোনো প্যাক",
+        "randomSentencesDesc": "সব শেখা শব্দ থেকে",
+        "randomWordsDesc": "পুরো শব্দভান্ডার থেকে",
+        "sentenceExpedition": "বাক্য অভিযান",
+        "sentences": "বাক্য",
+        "sentencesDesc": "শব্দ ব্লক দিয়ে বাক্য গড়ুন",
+        "sentencesLocked": "আনলক করতে একটি শব্দভান্ডার প্যাক সম্পূর্ণ করুন",
+        "title": "Deep Script",
+        "wordExpedition": "শব্দ অভিযান",
+        "wordPack": "শব্দ প্যাক",
+        "words": "শব্দ",
+        "wordsDesc": "অক্ষর ধরে ধরে শব্দ বানান করুন"
+      },
+      "loosePlanksGame": {
+        "back": "ফিরে যান",
+        "done": "হয়ে গেছে",
+        "next": "পরবর্তী",
+        "planksSecured": "তক্তা পাকা হয়েছে!",
+        "tapMatching": "এবার মিলে যাওয়া তক্তায় ট্যাপ করুন",
+        "tapToSelect": "বেছে নিতে একটি তক্তায় ট্যাপ করুন"
+      },
+      "memoryGateMiniGame": {
+        "chooseMeaning": "সঠিক অর্থ বেছে নিন",
+        "chooseTransliteration": "সঠিক উচ্চারণ বেছে নিন",
+        "correct": "সঠিক।",
+        "correctCheckMeaning": "সঠিক। এবার অর্থ দেখুন।",
+        "correctCheckTransliteration": "সঠিক। এবার উচ্চারণ দেখুন।",
+        "gateUnsealed": "গেট খুলে গেছে",
+        "mistakes": "{{count}}টি ভুল",
+        "notYet": "এখনও হয়নি। শব্দটি শেষের দিকে আবার আসবে।",
+        "proceed": "এগিয়ে যান",
+        "sealRejects": "সিল আপনার চেষ্টা ফিরিয়ে দিল",
+        "success": "{{percent}}% সফল",
+        "title": "মেমোরি গেট",
+        "tryAgain": "আবার চেষ্টা করুন"
+      },
+      "moduleCard": {
+        "back": "ফিরে যান",
+        "dictionary": "অভিধান",
+        "grammar": "ব্যাকরণ",
+        "grammarPart": "ব্যাকরণ পর্ব {{number}}",
+        "locked": "এই পাঠটি আনলক করতে আগের মডিউল সম্পূর্ণ করুন",
+        "matchEmojis": "শব্দের সঙ্গে ইমোজি মেলান",
+        "noSentences": "কোনো বাক্য নেই",
+        "percentComplete": "{{percent}}% সম্পূর্ণ",
+        "playGame": "গেম খেলুন",
+        "practice": "অনুশীলন",
+        "practiceGrammar": "শব্দভান্ডারের শব্দ দিয়ে ব্যাকরণ অনুশীলন করুন",
+        "practiceVocabulary": "শব্দভান্ডারের শব্দ অনুশীলন করুন",
+        "sentenceCount": "{{count}}টি বাক্য",
+        "sentenceReading": "বাক্য পড়া",
+        "startGame": "গেম শুরু করুন",
+        "startGrammar": "ব্যাকরণ শুরু করুন",
+        "startReading": "পড়া শুরু করুন",
+        "vocabPractice": "শব্দভান্ডার অনুশীলন",
+        "vocabularyPart": "শব্দভান্ডার পর্ব {{number}}"
+      },
+      "moduleDictionary": {
+        "close": "বন্ধ করুন",
+        "grammarCount": "ব্যাকরণ ({{count}}টি শব্দ)",
+        "title": "{{module}} অভিধান",
+        "transliteration": "উচ্চারণ",
+        "vocabularyCount": "শব্দভান্ডার ({{count}}টি শব্দ)"
+      },
+      "onboardingGoal": {
+        "goals": {
+          "beginner": {
+            "description": "একদম গোড়া থেকে ধাপে ধাপে বর্ণমালা শিখুন।",
+            "title": "আমি একেবারে নতুন"
+          },
+          "familiar": {
+            "description": "আমি কিছু অক্ষর চিনি এবং আরও এগোতে চাই।",
+            "title": "অল্প কিছু জানি"
+          },
+          "returning": {
+            "description": "আমি মূল বিষয়গুলো জানি এবং চর্চা ধরে রাখতে চাই।",
+            "title": "রোজ অনুশীলন চাই"
+          }
+        },
+        "subtitle": "এতে আপনার প্রথম অভিজ্ঞতা আপনার মতো করে সাজাতে পারি।",
+        "title": "আপনি কী জন্য এসেছেন?"
+      },
+      "packVowelLayoutsIntro": {
+        "beatOne": "{{count}}টি বিট",
+        "beatOther": "{{count}}টি বিট",
+        "empty": "এই প্যাকে এখনও কোনো স্বর বিন্যাস ট্যাগ করা নেই।",
+        "instructions": "আইকনের স্বর প্যাটার্ন শিখতে তাতে ট্যাপ করুন।",
+        "startPractice": "অনুশীলন শুরু করুন",
+        "title": "স্বর প্যাটার্ন"
+      },
+      "paywallModal": {
+        "badges": {
+          "annual": "সেরা সাশ্রয়",
+          "lifetime": "এককালীন"
+        },
+        "features": {
+          "all_inclusive": "সব মোডে সীমাহীন অ্যাক্সেস",
+          "bar_chart": "শেখার বিস্তারিত পরিসংখ্যান",
+          "explore": "সীমাহীন Deep Script রান",
+          "extension": "সব শব্দভান্ডার প্যাক আনলক"
+        },
+        "monthlyEquivalent": "($3.99/মাস)",
+        "notNow": "এখন নয়",
+        "plans": {
+          "annual": "বার্ষিক",
+          "lifetime": "আজীবন",
+          "monthly": "মাসিক"
+        },
+        "priceOneTime": "${{amount}} এককালীন",
+        "pricePerMonth": "${{amount}}/মাস",
+        "pricePerYear": "${{amount}}/বছর",
+        "startPremium": "প্রিমিয়াম শুরু করুন",
+        "trialNote": "৭ দিনের ফ্রি ট্রায়াল। যেকোনো সময় বাতিল করুন।",
+        "unlockFeature": "{{feature}} আনলক করুন",
+        "upgrade": "প্রিমিয়ামে আপগ্রেড করুন"
+      },
+      "pillarMiniGame": {
+        "aligned": "স্তম্ভ সারিবদ্ধ হয়েছে",
+        "proceed": "এগিয়ে যান",
+        "wordLabel": "শব্দ {{word}}"
+      },
+      "premiumValueScreen": {
+        "benefits": {
+          "bar_chart": {
+            "desc": "আপনার শেখার অগ্রগতির গভীর বিশ্লেষণ",
+            "title": "বিস্তারিত পরিসংখ্যান"
+          },
+          "block": {
+            "desc": "কোনো বাধা নেই, শুধু শেখা",
+            "title": "বিজ্ঞাপনমুক্ত অভিজ্ঞতা"
+          },
+          "explore": {
+            "desc": "দৈনিক রানের কোনো সীমা নেই — যত খুশি ঘুরে দেখুন",
+            "title": "সীমাহীন Deep Script"
+          },
+          "extension": {
+            "desc": "ব্রিজ বিল্ডারের প্রতিটি শব্দ প্যাক আনলক করুন",
+            "title": "সব শব্দভান্ডার প্যাক"
+          },
+          "favorite": {
+            "desc": "নতুন ভাষা ও ফিচার যোগ করতে আমাদের সাহায্য করুন",
+            "title": "ডেভেলপমেন্টে সহায়তা করুন"
+          },
+          "forum": {
+            "desc": "সংলাপের প্রতিটি পরিস্থিতি অনুশীলন করুন",
+            "title": "সীমাহীন কথোপকথন"
+          },
+          "palette": {
+            "desc": "শেখার পরিবেশ নিজের মতো সাজান",
+            "title": "কাস্টম থিম"
+          },
+          "waves": {
+            "desc": "সবসময় বিনামূল্যে — কখনও কোনো সীমা নেই",
+            "title": "সীমাহীন লেটার রিভার"
+          }
+        },
+        "bestValue": "সেরা সাশ্রয়",
+        "continueLearning": "শেখা চালিয়ে যান",
+        "maybeLater": "পরে দেখব",
+        "monthlyEquivalent": "($3.99/মাস)",
+        "plans": {
+          "annual": "বার্ষিক",
+          "lifetime": "আজীবন",
+          "monthly": "মাসিক"
+        },
+        "priceOneTime": "${{amount}} এককালীন",
+        "pricePerMonth": "${{amount}}/মাস",
+        "pricePerYear": "${{amount}}/বছর",
+        "startPremium": "প্রিমিয়াম শুরু করুন",
+        "subtitle": "শেখার পুরো অভিজ্ঞতা আনলক করুন",
+        "thankYou": "লেটার রিভারকে সমর্থন করার জন্য ধন্যবাদ। সব ফিচার আনলক করা আছে।",
+        "title": "লেটার রিভার প্রিমিয়াম",
+        "trialNote": "৭ দিনের ফ্রি ট্রায়াল। যেকোনো সময় বাতিল করুন। দাম USD-তে।",
+        "youArePremium": "আপনি প্রিমিয়াম সদস্য!"
+      },
+      "premiumWelcomeModal": {
+        "continue": "চালিয়ে যান",
+        "features": {
+          "bar_chart": "শেখার বিস্তারিত পরিসংখ্যান প্রস্তুত",
+          "explore": "সীমাহীন Deep Script ডানজন রান",
+          "extension": "সব শব্দভান্ডার প্যাক এখন আনলক",
+          "forum": "কথোপকথনের প্রতিটি পরিস্থিতি খোলা"
+        },
+        "suggestion": "ব্রিজ বিল্ডারে একটি নতুন শব্দভান্ডার প্যাক দেখুন — সব প্যাক এখন আনলক!",
+        "thankYou": "লেটার রিভারকে সমর্থন করার জন্য ধন্যবাদ। এইমাত্র যা যা আনলক হলো:",
+        "title": "প্রিমিয়ামে স্বাগতম!",
+        "tryThisFirst": "আগে এটি চেষ্টা করুন"
+      },
+      "profileEditorModal": {
+        "avatarOption": "অবতার অপশন",
+        "cancel": "বাতিল",
+        "chooseAvatar": "অবতার বেছে নিন",
+        "close": "বন্ধ করুন",
+        "displayName": "প্রদর্শিত নাম",
+        "save": "সেভ করুন",
+        "title": "প্রোফাইল সম্পাদনা"
+      },
+      "progressContext": {
+        "allTiersComplete": "সব স্তর সম্পূর্ণ! +{{stars}} ⭐ এখন একটি নতুন অর্জন খুলেছে।",
+        "claimErrorDescription": "আপনার প্রোফাইলে তারা যোগ করা যায়নি। আবার চেষ্টা করুন।",
+        "claimErrorTitle": "পুরস্কার দাবি করতে সমস্যা",
+        "claimFromQuest": "এই কোয়েস্ট থেকে +{{count}} ⭐ দাবি করুন!",
+        "claimedStars": "+{{stars}} ⭐ পেয়েছেন",
+        "dailyRewardClaimed": "দৈনিক পুরস্কার পেয়েছেন",
+        "dailyRewardsClaimed": "দৈনিক পুরস্কারগুলো পেয়েছেন",
+        "freezePurchased": "{{count}}টি তারা দিয়ে একটি ফ্রিজ কিনেছেন। ১ দিন বাদ গেলেও আপনার ধারাবাহিকতা সুরক্ষিত।",
+        "freezeTitle": "ফ্রিজ চালু হয়েছে!",
+        "freezeUsedFree": "একটি ফ্রি ফ্রিজ ব্যবহার হয়েছে। ১ দিন বাদ গেলেও আপনার ধারাবাহিকতা সুরক্ষিত।",
+        "levelUpDescription": "আপনি লেভেল {{level}}-এ পৌঁছেছেন!",
+        "levelUpTitle": "লেভেল আপ!",
+        "mastered": "আয়ত্ত হয়েছে! +{{stars}} ⭐ নতুন অর্জন আনলক!",
+        "milestone100": "শতদিনের দাবানল",
+        "milestone14": "দুই সপ্তাহের আগুন",
+        "milestone3": "৩ দিনের স্ফুলিঙ্গ",
+        "milestone30": "মাসব্যাপী অগ্নিশিখা",
+        "milestone7": "সাপ্তাহিক শিখা",
+        "milestoneDescription": "আপনার {{days}} দিনের ধারাবাহিকতার জন্য +{{stars}}টি তারা!",
+        "questCompleteClaim": "কোয়েস্ট সম্পূর্ণ! আপনার পুরস্কার নিন।",
+        "questCompleteTitle": "{{title}} সম্পূর্ণ",
+        "starsAdded": "আপনার প্রোফাইলে +{{stars}} ⭐ যোগ হয়েছে",
+        "streakRestoredDescription": "{{count}}টি তারা দিয়ে আপনার ধারাবাহিকতা ফেরানো হয়েছে।",
+        "streakRestoredTitle": "ধারাবাহিকতা ফিরে এসেছে!",
+        "tierNumber": "স্তর {{tier}}",
+        "tierReady": "স্তর {{tier}}-এর পুরস্কার দাবির জন্য প্রস্তুত! +{{stars}} ⭐"
+      },
+      "pwaInstallPrompt": {
+        "description": "দ্রুত খুলতে ও অফলাইনে খেলতে হোম স্ক্রিনে যোগ করুন!",
+        "install": "ইনস্টল করুন",
+        "notNow": "এখন নয়",
+        "title": "লেটার রিভার ইনস্টল করুন"
+      },
+      "readingArea": {
+        "closeCorrectAnswer": "প্রায় হয়ে গিয়েছিল! সঠিক উত্তর:",
+        "perfect": "একদম ঠিক!",
+        "pressEnterNext": "পরের বাক্যে যেতে Enter চাপুন",
+        "reviewingPrevious": "আগের শব্দটি আবার দেখছেন",
+        "typeFullSentence": "পুরো বাক্যটি টাইপ করুন...",
+        "vowelLayoutHint": "স্বর বিন্যাসের ইঙ্গিত"
+      },
+      "reminderPrompt": {
+        "enable": "চালু করুন",
+        "gentleNudge": "আমরা প্রতিদিন আলতো করে মনে করিয়ে দেব।",
+        "notNow": "এখন নয়",
+        "personalReminder": "প্রতিদিন অনুশীলনের জন্য নিজের রিমাইন্ডার সেট করুন।",
+        "question": "ধারাবাহিকতা ধরে রাখতে দৈনিক রিমাইন্ডার চান?"
+      },
+      "roomChoiceScreen": {
+        "choosePath": "আপনার পথ বেছে নিন",
+        "guardianAwaits": "রক্ষক অপেক্ষা করছে",
+        "retreat": "পিছু হটুন",
+        "roomProgress": "কক্ষ {{current}} / {{total}}",
+        "won": "{{count}}টি জয়"
+      },
+      "runEndScreen": {
+        "backToMenu": "মেনুতে ফিরুন",
+        "defeat": "মহাফেজখানা আরেক অনুসন্ধানীকে গ্রাস করল...",
+        "encountersCleared": "জেতা মুখোমুখি",
+        "expeditionComplete": "অভিযান সম্পূর্ণ!",
+        "floorCleared": "ফ্লোর {{floor}} পার!",
+        "guardianFallenDescend": "রক্ষক পরাজিত। পরের ফ্লোরে নামুন অথবা সেতুতে ফিরে যান।",
+        "guardianFallenDone": "রক্ষক পরাজিত। এই প্যাকের অভিযান সম্পূর্ণ।",
+        "newExpedition": "নতুন অভিযান",
+        "nextFloor": "পরের ফ্লোর",
+        "roomsExplored": "ঘোরা কক্ষ",
+        "runEnded": "রান শেষ",
+        "sentencesBuilt": "গড়া বাক্য",
+        "sentencesLost": "বাক্যগুলো বেশ কঠিন ছিল...",
+        "sentencesWon": "সব বাক্য জয় করেছেন। সাবাশ!",
+        "wordsDefeated": "পরাস্ত শব্দ",
+        "wordsLearned": "শেখা শব্দ"
+      },
+      "runStatusBar": {
+        "won": "{{count}}টি জয়"
+      },
+      "sentenceCombatScreen": {
+        "connectorSlot": "সংযোজকের ঘর: অর্থ দেখতে ট্যাপ করুন",
+        "connectors": "সংযোজক",
+        "expeditionComplete": "অভিযান সম্পূর্ণ!",
+        "finish": "শেষ করুন",
+        "loading": "লোড হচ্ছে...",
+        "openGameMenu": "গেম মেনু খুলুন",
+        "overwhelmed": "কুলিয়ে ওঠা গেল না...",
+        "packWord": "প্যাকের শব্দ",
+        "packWords": "প্যাকের শব্দ",
+        "proceed": "এগিয়ে যান",
+        "sentenceComplete": "বাক্য সম্পূর্ণ!",
+        "wordBlocks": "শব্দ ব্লক",
+        "wordBreakdown": "শব্দে শব্দে বিশ্লেষণ"
+      },
+      "sentenceIntroPopup": {
+        "skip": "এড়িয়ে যান",
+        "skipAria": "পরিচিতি এড়িয়ে যান",
+        "title": "এই শব্দগুলো শিখুন"
+      },
+      "sessionNextStep": {
+        "needsPracticeOne": "{{letters}}-এর আরও অনুশীলন দরকার",
+        "needsPracticeOther": "{{letters}}-এর আরও অনুশীলন দরকার",
+        "practicedImprovedOne": "{{count}}টি অক্ষর অনুশীলন, {{improved}}টিতে উন্নতি",
+        "practicedImprovedOther": "{{count}}টি অক্ষর অনুশীলন, {{improved}}টিতে উন্নতি",
+        "practicedOne": "{{count}}টি অক্ষর অনুশীলন করেছেন",
+        "practicedOther": "{{count}}টি অক্ষর অনুশীলন করেছেন",
+        "whatsNext": "এরপর কী"
+      },
+      "settingsView": {
+        "active": "সক্রিয়",
+        "appFontDescription": "শুধু অ্যাপ ইন্টারফেসের ফন্ট বদলায়। গেম মোডের লেখায় আলাদা গেম ফন্ট সেটিং ব্যবহার হয়।",
+        "appFontHeading": "অ্যাপ ফন্ট",
+        "appFontLabel": "অ্যাপ ফন্ট",
+        "appFontTitle": "অ্যাপ ফন্ট",
+        "appLanguage": "অ্যাপের ভাষা",
+        "associationModeDescription": "ছবিভিত্তিক ইঙ্গিত দেখায়, যা দিয়ে অক্ষর ও ধ্বনি মিলিয়ে মনে রাখা সহজ হয়।",
+        "associationModeLabel": "অ্যাসোসিয়েশন মোড",
+        "associationModeTitle": "অ্যাসোসিয়েশন মোড",
+        "backToHome": "হোমে ফিরুন",
+        "clickModeDescription": "টেনে আনার বদলে ক্লিক করে অক্ষর বেছে রাখতে দেয়।",
+        "clickModeLabel": "ক্লিক মোড",
+        "clickModeTitle": "ক্লিক মোড",
+        "darkModeDescription": "গাঢ় রঙের থিমে যান, যা কম আলোতে চোখের জন্য আরামদায়ক।",
+        "darkModeLabel": "ডার্ক মোড",
+        "darkModeTitle": "ডার্ক মোড",
+        "fontDefault": "ডিফল্ট",
+        "fontShuffleDescription": "খেলার সময় অক্ষরের ফন্ট বদলাতে থাকে, যাতে নানা চেহারায় অক্ষর চিনতে পারেন।",
+        "fontShuffleLabel": "ফন্ট শাফল",
+        "fontShuffleTitle": "ফন্ট শাফল",
+        "gameFontDescription": "পড়ার সুবিধা ও আরামের জন্য ডিসলেক্সিয়া-বান্ধব অপশনসহ নানা ফন্ট থেকে বেছে নিন।",
+        "gameFontHeading": "গেম ফন্ট",
+        "gameFontLabel": "গেম ফন্ট",
+        "gameFontTitle": "গেম ফন্ট",
+        "gameSettings": "গেম সেটিংস",
+        "gameSounds": "গেমের শব্দ",
+        "imLearning": "আমি শিখছি",
+        "languagePreferences": "ভাষার পছন্দ",
+        "letterRiverSettings": "লেটার রিভার সেটিংস",
+        "levelBadge": "লেভেল {{level}}",
+        "logOut": "লগ আউট",
+        "profileAvatar": "প্রোফাইল অবতার",
+        "progress": "অগ্রগতি",
+        "pronunciationAudio": "উচ্চারণের অডিও",
+        "randomLettersDescription": "নির্দিষ্ট ক্রমের বদলে এলোমেলোভাবে অক্ষর দেখায়, ফলে অনুশীলনে বৈচিত্র্য আসে।",
+        "reducedMotionDescription": "অ্যানিমেশন কম জটিল করে, যাতে দেখতে আরাম লাগে ও চোখে রাখা সহজ হয়।",
+        "showInfoFor": "{{name}}: তথ্য দেখুন",
+        "showIntroductionsDescription": "খেলার আগে প্রতিটি নতুন অক্ষরের পরিচিতি স্ক্রিন দেখায়, যাতে আগে ধ্বনি ও আকৃতি দেখে নিতে পারেন।",
+        "showVowelPointsDescription": "শুরুর পাঠ্যবইয়ের মতো হিব্রু শব্দ স্বরচিহ্ন (নিক্কুদ) সহ দেখায়। দৈনন্দিন লেখার মতো স্বরচিহ্ন ছাড়া হিব্রু পড়ার অনুশীলন করতে এটি বন্ধ করুন।",
+        "showVowelPointsTitle": "হিব্রু স্বরচিহ্ন",
+        "slowRiverDescription": "অক্ষর স্ক্রিনে বেশিক্ষণ থাকে, তাই প্রতিটি চিনে রাখার বেশি সময় পান।",
+        "slowRiverLabel": "ধীর নদী মোড",
+        "slowRiverTitle": "ধীর নদী মোড",
+        "soundAudio": "সাউন্ড ও অডিও",
+        "startingLettersDescription": "অনুশীলনের শুরুতে কয়টি অক্ষর আসবে তা ঠিক করে। সংখ্যা কম হলে শুরু করা সহজ হতে পারে।",
+        "startingLettersLabel": "শুরুর অক্ষর",
+        "startingLettersTitle": "শুরুর অক্ষর",
+        "title": "সেটিংস",
+        "version": "River Mint Language App — ভার্সন {{version}}",
+        "volume": "ভলিউম",
+        "vowelPointsLabel": "হিব্রু স্বরচিহ্ন",
+        "xpProgress": "{{current}} / {{total}} XP"
+      },
+      "shareButton": {
+        "copiedDescription": "আপনার ফলাফল পেস্ট করে শেয়ার করার জন্য প্রস্তুত।",
+        "copiedTitle": "ক্লিপবোর্ডে কপি হয়েছে!",
+        "copyResult": "ফলাফল কপি করুন",
+        "couldNotShareDescription": "এর বদলে কার্ডটির স্ক্রিনশট নিয়ে দেখুন!",
+        "couldNotShareTitle": "শেয়ার করা যায়নি",
+        "failedDescription": "কিছু একটা সমস্যা হয়েছে। আবার চেষ্টা করুন!",
+        "failedTitle": "শেয়ার ব্যর্থ",
+        "share": "শেয়ার করুন",
+        "shared": "শেয়ার হয়েছে!"
+      },
+      "shareCard": {
+        "accuracy": "নির্ভুলতা",
+        "brand": "লেটার রিভার",
+        "floors": "ফ্লোর",
+        "languages": {
+          "amharic": "আমহারিক",
+          "arabic": "আরবি",
+          "bengali": "বাংলা",
+          "english": "ইংরেজি",
+          "french": "ফরাসি",
+          "hebrew": "হিব্রু",
+          "hindi": "হিন্দি",
+          "japanese": "জাপানি",
+          "mandarin": "ম্যান্ডারিন",
+          "portuguese": "পর্তুগিজ",
+          "russian": "রুশ",
+          "spanish": "স্প্যানিশ"
+        },
+        "letters": "অক্ষর",
+        "modes": {
+          "bridgeBuilder": "ব্রিজ বিল্ডার",
+          "deepScript": "Deep Script",
+          "letterRiver": "লেটার রিভার"
+        },
+        "pack": "প্যাক",
+        "player": "খেলোয়াড়",
+        "result": "ফলাফল",
+        "score": "স্কোর",
+        "streak": "ধারাবাহিকতা",
+        "words": "শব্দ"
+      },
+      "shrineScreen": {
+        "accept": "আশীর্বাদ গ্রহণ করুন",
+        "blessed": "আশীর্বাদ পেয়েছেন",
+        "subtitle": "সঙ্গে নিয়ে যেতে একটি আশীর্বাদ বেছে নিন",
+        "title": "প্রাচীন মন্দির"
+      },
+      "skillCheck": {
+        "progress": "{{total}}টির মধ্যে {{current}}",
+        "prompts": {
+          "letter": "এটি কোন অক্ষর?",
+          "sentence": "এই বাক্যটির অর্থ কী?",
+          "vocab": "এই শব্দটির অর্থ কী?"
+        },
+        "skip": "এড়িয়ে যান",
+        "title": "চটজলদি দক্ষতা যাচাই",
+        "types": {
+          "letter": "অক্ষর",
+          "sentence": "বাক্য",
+          "vocab": "শব্দভান্ডার"
+        }
+      },
+      "speakButton": {
+        "speak": "শুনুন",
+        "speakText": "লেখাটি শুনুন",
+        "speakWord": "শব্দটি শুনুন",
+        "speaking": "বলা হচ্ছে..."
+      },
+      "streakMilestoneModal": {
+        "bonusStars": "+{{stars}}টি তারা",
+        "claimLater": "পরে দাবি করুন",
+        "claimReward": "পুরস্কার নিন",
+        "claimed": "পেয়েছেন!",
+        "streakAchieved": "{{days}} দিনের ধারাবাহিকতা অর্জিত!"
+      },
+      "toastContext": {
+        "dismissNotification": "বিজ্ঞপ্তি সরান"
+      },
+      "vowelLayoutIcon": {
+        "ariaLabel": "স্বর বিন্যাস: {{vowels}}",
+        "newLayout": "নতুন বিন্যাস"
+      },
+      "vowelLayoutSystem": {
+        "beatOne": "{{count}}টি বিট",
+        "beatOther": "{{count}}টি বিট",
+        "colorsBody": "প্রতিটি রং আলাদা স্বরধ্বনি বোঝায়। রঙিন অংশগুলো পরপর স্বরের ক্রম দেখায়:",
+        "colorsHeading": "রং = স্বরধ্বনি",
+        "gotIt": "বুঝেছি!",
+        "howToAppear": "পড়ার অংশে প্রতিটি শব্দের পাশে আইকন দেখা যায়",
+        "howToClick": "কোনো শব্দের স্বর প্যাটার্ন বিস্তারিত দেখতে আইকনে ক্লিক করুন",
+        "howToGuide": "পড়ার সময় আইকনগুলোকে চোখের সহায়ক হিসেবে ব্যবহার করুন",
+        "howToHeading": "আইকন কীভাবে ব্যবহার করবেন",
+        "howToNewDot": "\"NEW\" বিন্দু মানে প্যাটার্নটি আপনি এখনও শেখেননি",
+        "shapes": {
+          "circle": "বৃত্ত",
+          "diamond": "রম্বস",
+          "square": "বর্গ",
+          "triangle": "ত্রিভুজ"
+        },
+        "shapesBody": "আকৃতি বলে দেয় শব্দে কয়টি স্বরধ্বনি (বিট) আছে:",
+        "shapesHeading": "আকৃতি = স্বরধ্বনির সংখ্যা",
+        "sounds": {
+          "A": "\"a\" (আ)",
+          "E": "\"e\" (এ)",
+          "I": "\"i\" (ই)",
+          "O": "\"o\" (ও)",
+          "U": "\"u\" (উ)",
+          "Y": "\"y\" (আই)"
+        },
+        "subtitle": "ভিজ্যুয়াল পদ্ধতিটি বুঝে নিন",
+        "title": "স্বর প্যাটার্ন",
+        "whatAreIconsBody": "শব্দ স্বর প্যাটার্ন মেনে চলে। রঙিন আইকনগুলো প্রতিটি শব্দের স্বরের ক্রম চোখে দেখে শিখতে সাহায্য করে। প্রতিটি আকৃতির উপরে ১২টার জায়গা থেকে শুরু করে ঘড়ির কাঁটার দিকে পড়তে হয়। পড়ার অনুশীলনের সময় প্রতিটি আইকন লেখার পাশে দেখা যায়।",
+        "whatAreIconsHeading": "এই আইকনগুলো কী?"
+      },
+      "vowelLayoutTeaching": {
+        "close": "বন্ধ করুন",
+        "gotIt": "বুঝেছি! ✓",
+        "sequenceLabel": "স্বরের ক্রম:",
+        "sounds": {
+          "A": "\"a\" (আ)",
+          "E": "\"e\" (এ)",
+          "I": "\"i\" (ই)",
+          "O": "\"o\" (ও)",
+          "U": "\"u\" (উ)",
+          "Y": "\"y\" (আই)"
+        },
+        "soundsHeading": "স্বরধ্বনি:",
+        "title": "{{sequence}} প্যাটার্ন",
+        "tokenVowel": "{{token}} স্বর"
+      },
+      "weeklyRecapCard": {
+        "brand": "লেটার রিভার",
+        "buildOne": "একটি গড়ুন!",
+        "dismiss": "সরিয়ে দিন",
+        "lettersPracticed": "অনুশীলন করা অক্ষর",
+        "levelShort": "লেভেল {{level}}",
+        "modes": {
+          "bridgeBuilder": "ব্রিজ বিল্ডার",
+          "deepScript": "Deep Script",
+          "letterRiver": "লেটার রিভার",
+          "loosePlanks": "আলগা তক্তা",
+          "unknown": "অজানা",
+          "vocabulary": "শব্দভান্ডার"
+        },
+        "mostPlayed": "সবচেয়ে বেশি খেলা",
+        "sessionsPlayed": "খেলা সেশন",
+        "starsEarned": "অর্জিত তারা",
+        "streak": "ধারাবাহিকতা",
+        "streakDays": "{{count}} দিন",
+        "subtitle": "এই সপ্তাহে আপনার অগ্রগতি",
+        "title": "সাপ্তাহিক সারসংক্ষেপ"
+      },
+      "whyLetterRiver": {
+        "blocks": {
+          "letters": {
+            "description": "নদীতে ভেসে আসা অক্ষর ধরুন, আর সহজেই চিনতে শিখুন।",
+            "title": "খেলতে খেলতে অক্ষর শিখুন"
+          },
+          "reading": {
+            "description": "নিজের গতিতে অক্ষর থেকে বাক্য, তারপর সাবলীল পড়ায় পৌঁছান।",
+            "title": "পড়া ও কথোপকথনে এগিয়ে যান"
+          },
+          "words": {
+            "description": "শব্দভান্ডার গেম ও সেতু গড়ার চ্যালেঞ্জে অক্ষর জুড়ে শব্দ বানান।",
+            "title": "গাইডেড অনুশীলনে শব্দ গড়ুন"
+          }
+        },
+        "dontShowAgain": "এটি আর দেখাবেন না",
+        "start": "চলুন শুরু করি!",
+        "subtitle": "সাবলীল হওয়ার তিন ধাপ",
+        "title": "লেটার রিভার কীভাবে কাজ করে"
+      }
     }
   },
   "french": {
@@ -1591,10 +4303,42 @@ export const interfaceTranslations = {
         "unlockedBanner": "Nouvelle étape débloquée !",
         "whatTitle": "Ce que tu apprends"
       },
+      "modes": {
+        "bridgeBuilder": "Bridge Builder",
+        "conversation": "Conversation café",
+        "dailyReview": "Révision quotidienne",
+        "deepScript": "Deep Script",
+        "letterRiver": "Rivière des Lettres",
+        "loosePlanks": "Planches libres",
+        "reading": "Scènes de lecture",
+        "sentences": "Pratique de phrases"
+      },
       "nextStep": {
         "nextUp": "Étape suivante : {{label}}",
         "startCta": "Commencer {{label}}",
         "unlockedTitle": "Tu peux avancer : {{label}} est débloqué !"
+      },
+      "reinforcement": {
+        "dailyReview": "Répétition espacée de tout ce que tu as appris",
+        "deepScript": "Des donjons pour renforcer lettres, mots et phrases"
+      },
+      "stages": {
+        "conversation": {
+          "label": "Conversation",
+          "tagline": "Utilise-les en dialogue"
+        },
+        "letters": {
+          "label": "Lettres",
+          "tagline": "Reconnais l’alphabet"
+        },
+        "reading": {
+          "label": "Phrases et lecture",
+          "tagline": "Lis et construis des phrases"
+        },
+        "words": {
+          "label": "Mots",
+          "tagline": "Prononce et enrichis ton vocabulaire"
+        }
       },
       "testOut": {
         "failedBody": "Continue à pratiquer, tu y arriveras bientôt.",
@@ -1784,6 +4528,878 @@ export const interfaceTranslations = {
         "learning": "En apprentissage",
         "mature": "Mature",
         "young": "Jeune"
+      }
+    },
+    "ui": {
+      "achievementShareCard": {
+        "brand": "Rivière des Lettres",
+        "continue": "Continuer",
+        "dismiss": "Ignorer",
+        "languages": {
+          "amharic": "Amharique",
+          "arabic": "Arabe",
+          "bengali": "Bengali",
+          "english": "Anglais",
+          "french": "Français",
+          "hebrew": "Hébreu",
+          "hindi": "Hindi",
+          "japanese": "Japonais",
+          "mandarin": "Mandarin",
+          "portuguese": "Portugais",
+          "russian": "Russe",
+          "spanish": "Espagnol"
+        },
+        "levelShort": "Niv. {{level}}",
+        "player": "Joueur"
+      },
+      "achievementsView": {
+        "allAchievements": "Tous les succès ({{count}})",
+        "claimStars": "RÉCLAMER +{{stars}}",
+        "claimableAwards": "Récompenses à réclamer",
+        "claimingReward": "Réclamation en cours...",
+        "completeMilestones": "Termine {{count}} paliers.",
+        "completeOneMilestone": "Termine {{count}} palier.",
+        "currentMilestone": "PALIER ACTUEL • {{name}}",
+        "groups": {
+          "bridgeBuilder": "Bridge Builder",
+          "deepScript": "Deep Script",
+          "letterRiver": "Rivière des Lettres",
+          "moreAchievements": "Autres succès"
+        },
+        "level": "Niveau {{level}}",
+        "mostRecent": "Plus récentes",
+        "noAchievements": "Aucun succès disponible pour le moment.",
+        "noClaimable": "Aucun succès à récupérer pour le moment.",
+        "noInProgress": "Aucun palier en cours pour le moment.",
+        "noInProgressSection": "Aucun palier en cours dans cette section.",
+        "percentCompleted": "{{percent}} % TERMINÉ",
+        "polyglotPioneer": "Pionnier polyglotte",
+        "polyglotPioneerSummary": "5 parcours de langues différents terminés.",
+        "upcomingMilestones": "Prochains paliers",
+        "xpToLevel": "{{current}} / {{total}} XP AVANT LE NIVEAU {{level}}"
+      },
+      "app": {
+        "skipToContent": "Aller au contenu"
+      },
+      "archiveScreen": {
+        "addedToCombat": "Ajouté à ton prochain combat",
+        "collect": "Ramasser",
+        "collected": "Ramassé",
+        "insight": "Tu étudies les textes anciens et comprends mieux les motifs des lettres.",
+        "title": "Chambre des archives"
+      },
+      "battleTransition": {
+        "bossEncounter": "COMBAT DE BOSS",
+        "encounter": "RENCONTRE"
+      },
+      "bridgeBuilderGame": {
+        "back": "Retour",
+        "bridgeCollapsed": "Le pont s’est effondré !",
+        "bridgeComplete": "Pont terminé !",
+        "bridgeGaveOut": "Le pont a cédé. Reprends tes forces avant de passer au chat.",
+        "buildAgain": "Reconstruire",
+        "continueToChat": "Passer au chat",
+        "heartsLabel": "{{hearts}} cœurs sur {{maxHearts}}",
+        "next": "Suivant",
+        "points": "{{count}} points",
+        "pts": "pts"
+      },
+      "bridgeBuilderSetup": {
+        "alreadyKnow": "Tu connais déjà un peu de {{language}} ?",
+        "backToGuided": "Retour au mode guidé",
+        "bridgeBuilder": "Bridge Builder",
+        "bridgeBuilderComplete": "Bridge Builder terminé",
+        "bridgeBuilderNotComplete": "Bridge Builder non terminé",
+        "complete": "Terminé",
+        "continue": "Continuer",
+        "continueDeepScript": "Continuer Deep Script",
+        "continueVocabBuilder": "Continuer le Constructeur de vocabulaire",
+        "deepScript": "Deep Script",
+        "deepScriptComplete": "Deep Script terminé",
+        "deepScriptDone": "Deep Script fait",
+        "deepScriptFloor": "Étage Deep Script",
+        "deepScriptFloorDesc": "Un étage de donjon créé à partir de ce pack",
+        "deepScriptNotComplete": "Deep Script non terminé",
+        "difficultyBand": {
+          "Advanced": "Avancé",
+          "Core": "Essentiel",
+          "Starter": "Débutant"
+        },
+        "expertTitle": "Rechercher et filtrer ta bibliothèque",
+        "floatingPlanksComplete": "Planches flottantes terminé",
+        "floatingPlanksNotComplete": "Planches flottantes non terminé",
+        "fullyCompleted": "Entièrement terminé",
+        "goalTitle": "Que veux-tu faire aujourd’hui ?",
+        "goals": {
+          "all": "Tous les objectifs",
+          "ask-questions": "Poser des questions",
+          "connect-ideas": "Relier des idées",
+          "reading-patterns": "Schémas de lecture",
+          "sound-natural": "Parler naturellement",
+          "time-and-sequence": "Temps et chronologie"
+        },
+        "lastUsedDeepScript": "Dernier utilisé : Deep Script",
+        "lastUsedVocabBuilder": "Dernier utilisé : Constructeur de vocabulaire",
+        "loosePlanks": "Planches libres",
+        "minutes": "{{count}} min",
+        "newCount": "{{count}} nouveaux",
+        "notCompleted": "Non terminé",
+        "packCheckComplete": "Test de mots terminé pour {{pack}} — continue à pratiquer !",
+        "packCount": "{{count}} packs",
+        "partiallyCompleted": "Partiellement terminé",
+        "planksDone": "Planches faites",
+        "play": "Jouer",
+        "primaryType": {
+          "connector": "connecteur",
+          "mixed": "mixte",
+          "noun": "nom",
+          "phrase": "expression",
+          "reading-pattern": "schéma de lecture",
+          "verb": "verbe"
+        },
+        "progressDots": "Points de progression",
+        "quickWordCheck": "Test rapide de mots",
+        "quickWordCheckDesc": "Tu les connais déjà ? Passe l’intro",
+        "quizCovered": "Couvert par le test de niveau",
+        "quizPassed": "Test réussi !",
+        "readyForSentences": "Prêt pour la pratique de phrases : {{packs}}",
+        "reviewCount": "{{count}} à réviser",
+        "reviewDueNow": "Révision à faire maintenant",
+        "reviewLocked": "Termine d’abord un pack pour débloquer la révision.",
+        "reviewSummary": "{{due}} à réviser · {{weak}} éléments fragiles",
+        "searchPlaceholder": "Rechercher des packs ou objectifs",
+        "sentenceReady": "Tu peux passer aux phrases !",
+        "skillCheckComplete": "Test de niveau terminé — continue à pratiquer pour confirmer d’autres mots !",
+        "skillCheckDesc": "Fais un test de niveau rapide pour débloquer les packs que tu maîtrises",
+        "sortDifficulty": "Difficulté",
+        "sortRecommended": "Recommandés",
+        "sortTime": "Les plus courts",
+        "start": "Commencer",
+        "startDueReview": "Lancer la révision due",
+        "statusDone": "Terminé",
+        "statusLocked": "Verrouillé",
+        "statusNew": "Nouveau",
+        "statusStarted": "Commencé",
+        "tabAdvancedTools": "Outils avancés",
+        "tabAllPacks": "Tous les packs",
+        "tabBrowseByGoal": "Par objectif",
+        "tabJourney": "Parcours",
+        "vocabBuilder": "Constructeur de vocabulaire",
+        "vocabBuilderDesc": "Pratique structurée par packs",
+        "vocabularyViews": "Vues du vocabulaire",
+        "wordConfirmed": "{{count}} mot confirmé par ton test de niveau",
+        "wordConfirmedInPack": "{{correct}}/{{total}} mot confirmé dans {{pack}}",
+        "wordCount": "{{count}} mots",
+        "wordsConfirmed": "{{count}} mots confirmés par ton test de niveau",
+        "wordsConfirmedInPack": "{{correct}}/{{total}} mots confirmés dans {{pack}}"
+      },
+      "combatScreen": {
+        "battle": "Combat",
+        "chooseRune": "Choisis une rune",
+        "consonants": "Consonnes",
+        "generateLetter": "Générer une lettre",
+        "letterTray": "Plateau de lettres",
+        "loading": "Chargement...",
+        "openGameMenu": "Ouvrir le menu du jeu",
+        "overwhelmed": "Submergé...",
+        "proceed": "Continuer",
+        "vowels": "Voyelles",
+        "wordVanquished": "Mot vaincu !"
+      },
+      "conversationRecap": {
+        "againShort": "Encore"
+      },
+      "dailyView": {
+        "claimAll": "Tout réclamer +{{stars}}",
+        "claimReward": "Réclamer +{{reward}}",
+        "claimedOn": "Réclamé le {{date}}",
+        "claimedToday": "Récupéré aujourd'hui",
+        "claiming": "Réclamation…",
+        "complete": "Terminé",
+        "inProgress": "En cours",
+        "inProgressEllipsis": "En cours…",
+        "keepGoing": "Continue comme ça !",
+        "loading": "Chargement des quêtes quotidiennes…",
+        "modes": {
+          "bridgeBuilder": "Constructeur de vocabulaire",
+          "deepScript": "Deep Script",
+          "letterRiver": "Rivière des Lettres"
+        },
+        "questComplete": "Quête terminée",
+        "questReward": "Récompense de quête",
+        "rewardCollected": "Récompense récupérée",
+        "tipFocus": "Focus compte les captures parfaites avec {{letter}} — dépose avec précision.",
+        "tipSpice": "Piment vérifie ta contrainte — active le réglage avant de démarrer, puis termine une session pour la valider.",
+        "tipWarmup": "Échauffement est validé quand tu termines deux parties complètes.",
+        "tipsTitle": "Conseils pour la partie du jour"
+      },
+      "deepScriptMode": {
+        "gameMenu": "Menu du jeu",
+        "menu": "Menu",
+        "resume": "Reprendre",
+        "settings": "Paramètres"
+      },
+      "dualRoleModeSelector": {
+        "back": "Retour",
+        "dualRoleDescription": "Apprends en jouant à la fois la personne A et la personne B dans de courtes conversations. Chaque tour alterne entre écouter/parler et écrire/choisir.",
+        "dualRoleSubtitle": "Joue les deux côtés d’un dialogue",
+        "dualRoleTitle": "Conversation à deux rôles",
+        "featureAlternating": "Paires de modules en alternance (Écouter→Répéter, Écrire→Choisir)",
+        "featureProgression": "Progression comme dans une vraie conversation",
+        "featureReinforcement": "Renforcement des nouvelles phrases",
+        "featureShortSessions": "Sessions courtes et ciblées (4 tours)",
+        "recommended": "★ RECOMMANDÉ"
+      },
+      "dualRoleSession": {
+        "loading": "Chargement de la conversation..."
+      },
+      "emptyState": {
+        "noAchievementsDescription": "Joue pour obtenir ton premier succès !",
+        "noAchievementsTitle": "Aucun succès pour l'instant",
+        "nothingToReviewDescription": "Beau travail ! Tu es à jour.",
+        "nothingToReviewTitle": "Rien à réviser",
+        "questsCompleteDescription": "Reviens demain pour de nouveaux défis quotidiens.",
+        "questsCompleteTitle": "Toutes les quêtes sont terminées !",
+        "startPlaying": "Commencer à jouer"
+      },
+      "errorBoundary": {
+        "crashed": "Une erreur a fait planter l’appli."
+      },
+      "explorationScreen": {
+        "bubbleMinigame": "Mini-jeu d’association de bulles",
+        "clearMoreWords": "Valide encore {{count}} mots du pack avant que la Porte de la mémoire s’ouvre.",
+        "clearOneMoreWord": "Valide encore 1 mot du pack avant que la Porte de la mémoire s’ouvre.",
+        "cleared": "EXPLORÉ",
+        "compassNorth": "N",
+        "memorySeal": "Un sceau de mémoire bloque cette porte. Obtiens 80 % ou plus à la Porte de la mémoire pour entrer.",
+        "openGameMenu": "Ouvrir le menu du jeu",
+        "pillarObject": "Objet de jeu : pilier",
+        "unexploredBehind": "Passage inexploré derrière toi",
+        "unexploredPassage": "Passage inexploré"
+      },
+      "featureErrorBoundary": {
+        "tryAgain": "Réessayer",
+        "unableToLoad": "Impossible de charger {{feature}}",
+        "unableToLoadFeature": "Impossible de charger cette fonctionnalité"
+      },
+      "firstSessionSuccess": {
+        "continue": "Continuer",
+        "dailyQuests": "Reviens demain pour tes quêtes quotidiennes",
+        "lettersLearned": "Lettres apprises",
+        "message": "Tu as terminé ta première session. Continue comme ça !",
+        "starsEarned": "Étoiles gagnées",
+        "title": "Super début !",
+        "tryVocabBuilder": "Essaie le Constructeur de vocabulaire pour pratiquer les mots",
+        "whatsNext": "Et ensuite"
+      },
+      "floatingCapsules": {
+        "completed": "Terminé !",
+        "continue": "Continuer",
+        "mismatches": "Erreurs : {{count}}",
+        "showHint": "Afficher un indice",
+        "time": "Temps : {{seconds}} s",
+        "wordsLearned": "Mots appris :"
+      },
+      "gameContext": {
+        "adjustGoal": "Ajuster l’objectif",
+        "associationModeDescription": "Les paniers affichent des images : fais glisser vers l’image dont le nom commence par le son de la lettre.",
+        "associationModeLabel": "Mode association",
+        "associationModeTitle": "Mode association",
+        "clickModeDescription": "Clique sur une lettre pour la sélectionner, puis sur un panier pour la placer, au lieu de la faire glisser. Le jeu est ainsi plus facile si tu as du mal à faire glisser.",
+        "clickModeLabel": "Mode clic",
+        "clickModeTitle": "Mode clic",
+        "close": "Fermer",
+        "darkModeDescription": "Passe à des couleurs sombres, plus reposantes pour les yeux quand la lumière est faible.",
+        "darkModeLabel": "Mode sombre",
+        "darkModeTitle": "Mode sombre",
+        "decreaseGoal": "Réduire l’objectif",
+        "fontDefault": "Par défaut",
+        "fontLexendDyslexia": "Lexend / Noto Sans (adaptée à la dyslexie)",
+        "gameFontDescription": "Choisis parmi différentes polices, dont des options adaptées à la dyslexie. Certaines sont conçues pour mieux distinguer les lettres.",
+        "gameFontLabel": "Police du jeu",
+        "gameFontTitle": "Police du jeu",
+        "gameSpeedDescription": "Règle la vitesse à laquelle les lettres traversent l’écran. Plus c’est lent, plus tu as de temps pour les reconnaître et les faire glisser.",
+        "goalInformation": "Infos sur l’objectif",
+        "goalProgress": "Progression de l’objectif",
+        "goalSettings": "Réglages de l’objectif",
+        "increaseGoal": "Augmenter l’objectif",
+        "pauseGame": "Mettre le jeu en pause",
+        "randomLettersDescription": "Les lettres apparaissent dans un ordre aléatoire plutôt que dans l’ordre alphabétique, pour varier la pratique.",
+        "reducedMotionDescription": "Simplifie les animations en supprimant la rotation et les mouvements complexes : les lettres se déplacent en ligne droite, plus faciles à suivre.",
+        "showIntroductionsDescription": "Affiche une présentation de chaque nouvelle lettre avant qu’elle apparaisse dans le jeu, pour l’apprendre avant de jouer.",
+        "shuffle": "Mélanger",
+        "slowRiverDescription": "Les lettres se placent au centre de l’écran et y restent au lieu de sortir par le bord. Tu as tout ton temps pour identifier et placer chaque lettre.",
+        "slowRiverLabel": "Mode rivière lente",
+        "slowRiverTitle": "Mode rivière lente"
+      },
+      "guardianSigilEncounter": {
+        "answerPool": "Réponses possibles du gardien",
+        "meaning": "Sens",
+        "title": "Sceau du gardien",
+        "transliteration": "Translittération"
+      },
+      "inspectPanel": {
+        "close": "Fermer",
+        "defaultText": {
+          "altar": "Un autel d’obsidienne polie. Les runes gravées sur son bord luisent doucement, attendant ton attention.",
+          "bookshelf": "Des rangées de textes anciens au dos craquelé par le temps. L’un des volumes semble pulser d’une faible lueur.",
+          "chest": "Un coffre poussiéreux repose contre le mur. Quelque chose brille à l’intérieur. Tu récupères un petit élixir de soin.",
+          "mural": "Une peinture murale représentant d’anciens motifs de racines qui se ramifient comme un grand arbre.",
+          "other": "Tu examines l’objet de près.",
+          "scrollStand": "Un parchemin déroulé sur un pupitre de bronze. L’encre scintille encore, comme fraîchement tracée.",
+          "sigil": "Un sceau flamboie devant toi — une créature-mot t’attend."
+        },
+        "take": "Prendre"
+      },
+      "journeyMap": {
+        "completedStageAria": "{{stage}} (terminée)",
+        "current": "Actuelle",
+        "currentStageAria": "{{stage}} (actuelle)",
+        "stages": {
+          "conversation": "Conversation",
+          "letters": "Lettres",
+          "reading": "Lecture",
+          "words": "Mots"
+        },
+        "title": "Parcours d’apprentissage"
+      },
+      "kitSelectScreen": {
+        "beginExpedition": "Lancer l’expédition",
+        "chooseSource": "Choisis ta source de mots",
+        "chooseType": "Choisis ton type d’expédition",
+        "noSeenPacks": "Joue d’abord un pack dans le Constructeur de vocabulaire pour le débloquer ici.",
+        "packSentencesDesc": "Utilise les mots d’un pack appris",
+        "packWordsDesc": "Pioche des mots dans un pack sélectionné",
+        "random": "Aléatoire",
+        "randomSeenPack": "Pack vu au hasard",
+        "randomSentencesDesc": "Pioche parmi tous les mots appris",
+        "randomWordsDesc": "Pioche dans tous les mots disponibles",
+        "sentenceExpedition": "Expédition de phrases",
+        "sentences": "Phrases",
+        "sentencesDesc": "Construis des phrases avec des blocs de mots",
+        "sentencesLocked": "Termine un pack de vocabulaire pour débloquer",
+        "title": "Deep Script",
+        "wordExpedition": "Expédition de mots",
+        "wordPack": "Pack de mots",
+        "words": "Mots",
+        "wordsDesc": "Épelle les mots lettre par lettre"
+      },
+      "loosePlanksGame": {
+        "back": "Retour",
+        "done": "Terminé",
+        "next": "Suivant",
+        "planksSecured": "Planches fixées !",
+        "tapMatching": "Touche maintenant la planche correspondante",
+        "tapToSelect": "Touche une planche pour la sélectionner"
+      },
+      "memoryGateMiniGame": {
+        "chooseMeaning": "Choisis le bon sens",
+        "chooseTransliteration": "Choisis la bonne translittération",
+        "correct": "Correct.",
+        "correctCheckMeaning": "Correct. Vérifie maintenant le sens.",
+        "correctCheckTransliteration": "Correct. Vérifie maintenant la translittération.",
+        "gateUnsealed": "Porte descellée",
+        "mistakes": "{{count}} erreurs",
+        "notYet": "Pas encore. Ce mot reviendra vers la fin.",
+        "proceed": "Continuer",
+        "sealRejects": "Le sceau rejette ta tentative",
+        "success": "{{percent}} % de réussite",
+        "title": "Porte de la mémoire",
+        "tryAgain": "Réessayer"
+      },
+      "moduleCard": {
+        "back": "Retour",
+        "dictionary": "Dictionnaire",
+        "grammar": "Grammaire",
+        "grammarPart": "Grammaire, partie {{number}}",
+        "locked": "Termine le module précédent pour débloquer cette leçon",
+        "matchEmojis": "Associe les mots à leurs émojis",
+        "noSentences": "Aucune phrase disponible",
+        "percentComplete": "{{percent}} % terminé",
+        "playGame": "Jouer",
+        "practice": "S’entraîner",
+        "practiceGrammar": "Pratique la grammaire avec des mots de vocabulaire",
+        "practiceVocabulary": "Pratique les mots de vocabulaire",
+        "sentenceCount": "{{count}} phrases",
+        "sentenceReading": "Lecture de phrases",
+        "startGame": "Lancer le jeu",
+        "startGrammar": "Commencer la grammaire",
+        "startReading": "Commencer la lecture",
+        "vocabPractice": "Pratique du vocabulaire",
+        "vocabularyPart": "Vocabulaire, partie {{number}}"
+      },
+      "moduleDictionary": {
+        "close": "Fermer",
+        "grammarCount": "Grammaire ({{count}} mots)",
+        "title": "Dictionnaire : {{module}}",
+        "transliteration": "Translittération",
+        "vocabularyCount": "Vocabulaire ({{count}} mots)"
+      },
+      "onboardingGoal": {
+        "goals": {
+          "beginner": {
+            "description": "Pars de zéro et apprends l’alphabet pas à pas.",
+            "title": "Je débute complètement"
+          },
+          "familiar": {
+            "description": "Je reconnais quelques lettres et je veux progresser.",
+            "title": "Je connais un peu"
+          },
+          "returning": {
+            "description": "Je connais les bases et je veux rester au niveau.",
+            "title": "Je veux pratiquer chaque jour"
+          }
+        },
+        "subtitle": "Cela nous aide à adapter tes premiers pas.",
+        "title": "Qu’est-ce qui t’amène ?"
+      },
+      "packVowelLayoutsIntro": {
+        "beatOne": "{{count}} temps",
+        "beatOther": "{{count}} temps",
+        "empty": "Aucun schéma vocalique n’est encore indiqué dans ce pack.",
+        "instructions": "Touche une icône pour apprendre son schéma vocalique.",
+        "startPractice": "Commencer la pratique",
+        "title": "Schémas vocaliques"
+      },
+      "paywallModal": {
+        "badges": {
+          "annual": "Meilleure offre",
+          "lifetime": "Paiement unique"
+        },
+        "features": {
+          "all_inclusive": "Accès illimité à tous les modes",
+          "bar_chart": "Statistiques d’apprentissage avancées",
+          "explore": "Parcours Deep Script illimités",
+          "extension": "Tous les packs de vocabulaire débloqués"
+        },
+        "monthlyEquivalent": "($3.99/mois)",
+        "notNow": "Pas maintenant",
+        "plans": {
+          "annual": "Annuel",
+          "lifetime": "À vie",
+          "monthly": "Mensuel"
+        },
+        "priceOneTime": "${{amount}} en une fois",
+        "pricePerMonth": "${{amount}}/mois",
+        "pricePerYear": "${{amount}}/an",
+        "startPremium": "Passer à Premium",
+        "trialNote": "Essai gratuit de 7 jours. Annulable à tout moment.",
+        "unlockFeature": "Débloquer {{feature}}",
+        "upgrade": "Passer à Premium"
+      },
+      "pillarMiniGame": {
+        "aligned": "Pilier aligné",
+        "proceed": "Continuer",
+        "wordLabel": "Mot {{word}}"
+      },
+      "premiumValueScreen": {
+        "benefits": {
+          "bar_chart": {
+            "desc": "Une vision détaillée de ta progression",
+            "title": "Statistiques avancées"
+          },
+          "block": {
+            "desc": "Aucune interruption, juste l’apprentissage",
+            "title": "Sans publicité"
+          },
+          "explore": {
+            "desc": "Aucune limite de parcours par jour — explore sans fin",
+            "title": "Deep Script illimité"
+          },
+          "extension": {
+            "desc": "Débloque tous les packs de mots dans Bridge Builder",
+            "title": "Tous les packs de vocabulaire"
+          },
+          "favorite": {
+            "desc": "Aide-nous à ajouter des langues et des fonctionnalités",
+            "title": "Soutenir le développement"
+          },
+          "forum": {
+            "desc": "Pratique tous les scénarios de dialogue",
+            "title": "Conversations illimitées"
+          },
+          "palette": {
+            "desc": "Personnalise ton espace d’apprentissage",
+            "title": "Thèmes personnalisés"
+          },
+          "waves": {
+            "desc": "Toujours gratuit — sans aucune limite",
+            "title": "Rivière des Lettres illimitée"
+          }
+        },
+        "bestValue": "Meilleure offre",
+        "continueLearning": "Continuer à apprendre",
+        "maybeLater": "Plus tard",
+        "monthlyEquivalent": "($3.99/mois)",
+        "plans": {
+          "annual": "Annuel",
+          "lifetime": "À vie",
+          "monthly": "Mensuel"
+        },
+        "priceOneTime": "${{amount}} en une fois",
+        "pricePerMonth": "${{amount}}/mois",
+        "pricePerYear": "${{amount}}/an",
+        "startPremium": "Passer à Premium",
+        "subtitle": "Débloque toute l’expérience d’apprentissage",
+        "thankYou": "Merci de soutenir Rivière des Lettres. Toutes les fonctionnalités sont débloquées.",
+        "title": "Rivière des Lettres Premium",
+        "trialNote": "Essai gratuit de 7 jours. Annulable à tout moment. Prix en USD.",
+        "youArePremium": "Tu es Premium !"
+      },
+      "premiumWelcomeModal": {
+        "continue": "Continuer",
+        "features": {
+          "bar_chart": "Statistiques d’apprentissage avancées prêtes",
+          "explore": "Donjons Deep Script illimités",
+          "extension": "Tous les packs de vocabulaire sont maintenant débloqués",
+          "forum": "Tous les scénarios de conversation disponibles"
+        },
+        "suggestion": "Explore un nouveau pack de vocabulaire dans Bridge Builder — tous les packs sont débloqués !",
+        "thankYou": "Merci de soutenir Rivière des Lettres. Voici ce qui vient d’être débloqué :",
+        "title": "Bienvenue dans Premium !",
+        "tryThisFirst": "Essaie d’abord ceci"
+      },
+      "profileEditorModal": {
+        "avatarOption": "Option d’avatar",
+        "cancel": "Annuler",
+        "chooseAvatar": "Choisir un avatar",
+        "close": "Fermer",
+        "displayName": "Nom affiché",
+        "save": "Enregistrer",
+        "title": "Modifier le profil"
+      },
+      "progressContext": {
+        "allTiersComplete": "Tous les paliers terminés ! +{{stars}} ⭐ Un nouveau succès est disponible.",
+        "claimErrorDescription": "Les étoiles n’ont pas pu être ajoutées à ton profil. Réessaie.",
+        "claimErrorTitle": "Erreur lors de la réclamation",
+        "claimFromQuest": "Réclame +{{count}} ⭐ de cette quête !",
+        "claimedStars": "+{{stars}} ⭐ réclamées",
+        "dailyRewardClaimed": "Récompense quotidienne réclamée",
+        "dailyRewardsClaimed": "Récompenses quotidiennes réclamées",
+        "freezePurchased": "Protection achetée pour {{count}} étoiles. Ta série est protégée pour 1 jour manqué.",
+        "freezeTitle": "Protection activée !",
+        "freezeUsedFree": "Protection gratuite utilisée. Ta série est protégée pour 1 jour manqué.",
+        "levelUpDescription": "Tu as atteint le niveau {{level}} !",
+        "levelUpTitle": "Niveau supérieur !",
+        "mastered": "Maîtrisé ! +{{stars}} ⭐ Nouveau succès débloqué !",
+        "milestone100": "Brasier des 100 jours",
+        "milestone14": "Feu de deux semaines",
+        "milestone3": "Étincelle de 3 jours",
+        "milestone30": "Flambée du mois",
+        "milestone7": "Flamme de la semaine",
+        "milestoneDescription": "+{{stars}} étoiles pour ta série de {{days}} jours !",
+        "questCompleteClaim": "Quête terminée ! Réclame ta récompense.",
+        "questCompleteTitle": "{{title}} : terminé",
+        "starsAdded": "+{{stars}} ⭐ ajoutées à ton profil",
+        "streakRestoredDescription": "Ta série a été réparée pour {{count}} étoiles.",
+        "streakRestoredTitle": "Série restaurée !",
+        "tierNumber": "Palier {{tier}}",
+        "tierReady": "Palier {{tier}} à réclamer ! +{{stars}} ⭐"
+      },
+      "pwaInstallPrompt": {
+        "description": "Ajoute-la à ton écran d’accueil pour un accès rapide et jouer hors ligne !",
+        "install": "Installer",
+        "notNow": "Pas maintenant",
+        "title": "Installer Rivière des Lettres"
+      },
+      "readingArea": {
+        "closeCorrectAnswer": "Presque ! La bonne réponse est :",
+        "perfect": "Parfait !",
+        "pressEnterNext": "Appuie sur Entrée pour passer à la phrase suivante",
+        "reviewingPrevious": "Révision du mot précédent",
+        "typeFullSentence": "Écris la phrase complète...",
+        "vowelLayoutHint": "Indice de schéma vocalique"
+      },
+      "reminderPrompt": {
+        "enable": "Activer",
+        "gentleNudge": "Nous t’enverrons un petit rappel chaque jour.",
+        "notNow": "Pas maintenant",
+        "personalReminder": "Programme un rappel personnel pour pratiquer chaque jour.",
+        "question": "Tu veux un rappel quotidien pour garder ta série ?"
+      },
+      "roomChoiceScreen": {
+        "choosePath": "Choisis ton chemin",
+        "guardianAwaits": "Le gardien t’attend",
+        "retreat": "Se replier",
+        "roomProgress": "Salle {{current}} / {{total}}",
+        "won": "{{count}} gagnés"
+      },
+      "runEndScreen": {
+        "backToMenu": "Retour au menu",
+        "defeat": "Les archives ont emporté un autre chercheur...",
+        "encountersCleared": "Rencontres remportées",
+        "expeditionComplete": "Expédition terminée !",
+        "floorCleared": "Étage {{floor}} terminé !",
+        "guardianFallenDescend": "Le gardien est tombé. Descends à l’étage suivant ou retourne au pont.",
+        "guardianFallenDone": "Le gardien est tombé. Cette expédition de pack est terminée.",
+        "newExpedition": "Nouvelle expédition",
+        "nextFloor": "Étage suivant",
+        "roomsExplored": "Salles explorées",
+        "runEnded": "Partie terminée",
+        "sentencesBuilt": "Phrases construites",
+        "sentencesLost": "Les phrases étaient trop difficiles...",
+        "sentencesWon": "Toutes les phrases conquises. Bravo !",
+        "wordsDefeated": "Mots vaincus",
+        "wordsLearned": "Mots appris"
+      },
+      "runStatusBar": {
+        "won": "{{count}} gagnés"
+      },
+      "sentenceCombatScreen": {
+        "connectorSlot": "Emplacement de connecteur : touche pour voir le sens",
+        "connectors": "Connecteurs",
+        "expeditionComplete": "Expédition terminée !",
+        "finish": "Terminer",
+        "loading": "Chargement...",
+        "openGameMenu": "Ouvrir le menu du jeu",
+        "overwhelmed": "Submergé...",
+        "packWord": "mot du pack",
+        "packWords": "Mots du pack",
+        "proceed": "Continuer",
+        "sentenceComplete": "Phrase terminée !",
+        "wordBlocks": "Blocs de mots",
+        "wordBreakdown": "Détail mot à mot"
+      },
+      "sentenceIntroPopup": {
+        "skip": "Passer",
+        "skipAria": "Passer l’introduction",
+        "title": "Apprends ces mots"
+      },
+      "sessionNextStep": {
+        "needsPracticeOne": "{{letters}} a besoin de plus de pratique",
+        "needsPracticeOther": "{{letters}} ont besoin de plus de pratique",
+        "practicedImprovedOne": "{{count}} lettre pratiquée, {{improved}} en progrès",
+        "practicedImprovedOther": "{{count}} lettres pratiquées, {{improved}} en progrès",
+        "practicedOne": "{{count}} lettre pratiquée",
+        "practicedOther": "{{count}} lettres pratiquées",
+        "whatsNext": "Et ensuite"
+      },
+      "settingsView": {
+        "active": "ACTIF",
+        "appFontDescription": "Change la police de l’interface de l’application uniquement. Le texte des jeux utilise le réglage distinct « Police du jeu ».",
+        "appFontHeading": "Police de l’appli",
+        "appFontLabel": "Police de l’appli",
+        "appFontTitle": "Police de l’appli",
+        "appLanguage": "Langue de l’appli",
+        "associationModeDescription": "Affiche des images pour associer lettres et sons grâce à des repères visuels.",
+        "associationModeLabel": "Mode association",
+        "associationModeTitle": "Mode association",
+        "backToHome": "Retour à l’accueil",
+        "clickModeDescription": "Permet de sélectionner et placer les lettres en cliquant au lieu de les faire glisser.",
+        "clickModeLabel": "Mode clic",
+        "clickModeTitle": "Mode clic",
+        "darkModeDescription": "Passe à des couleurs sombres, plus reposantes pour les yeux quand la lumière est faible.",
+        "darkModeLabel": "Mode sombre",
+        "darkModeTitle": "Mode sombre",
+        "fontDefault": "Par défaut",
+        "fontShuffleDescription": "Varie au hasard le style des lettres pendant le jeu pour apprendre à les reconnaître sous différentes formes.",
+        "fontShuffleLabel": "Mélange des polices",
+        "fontShuffleTitle": "Mélange des polices",
+        "gameFontDescription": "Choisis parmi différentes polices, dont des options adaptées à la dyslexie, pour plus de lisibilité et de confort.",
+        "gameFontHeading": "Police du jeu",
+        "gameFontLabel": "Police du jeu",
+        "gameFontTitle": "Police du jeu",
+        "gameSettings": "Paramètres du jeu",
+        "gameSounds": "Sons du jeu",
+        "imLearning": "J’apprends",
+        "languagePreferences": "Préférences de langue",
+        "letterRiverSettings": "Réglages de Rivière des Lettres",
+        "levelBadge": "NIV. {{level}}",
+        "logOut": "Se déconnecter",
+        "profileAvatar": "Avatar du profil",
+        "progress": "Progression",
+        "pronunciationAudio": "Audio de prononciation",
+        "randomLettersDescription": "Présente les lettres dans un ordre aléatoire plutôt que fixe, pour varier la pratique.",
+        "reducedMotionDescription": "Simplifie les animations pour un affichage plus calme et plus facile à suivre.",
+        "showInfoFor": "{{name}} : afficher les infos",
+        "showIntroductionsDescription": "Présente chaque nouvelle lettre avant le jeu pour découvrir d’abord son son et sa forme.",
+        "showVowelPointsDescription": "Affiche les mots hébreux avec les points-voyelles (niqqoud), comme dans les livres pour débutants. Désactive-les pour t’entraîner à lire l’hébreu non vocalisé, tel qu’on le voit au quotidien.",
+        "showVowelPointsTitle": "Points-voyelles hébreux",
+        "slowRiverDescription": "Garde les lettres plus longtemps à l’écran pour te laisser le temps d’identifier et placer chacune.",
+        "slowRiverLabel": "Mode rivière lente",
+        "slowRiverTitle": "Mode rivière lente",
+        "soundAudio": "Son et audio",
+        "startingLettersDescription": "Définit combien de lettres sont introduites au début de la pratique. Un nombre plus bas facilite les premiers pas.",
+        "startingLettersLabel": "Lettres de départ",
+        "startingLettersTitle": "Lettres de départ",
+        "title": "Paramètres",
+        "version": "River Mint Language App — Version {{version}}",
+        "volume": "Volume",
+        "vowelPointsLabel": "Points-voyelles hébreux",
+        "xpProgress": "{{current}} / {{total}} XP"
+      },
+      "shareButton": {
+        "copiedDescription": "Ton résultat est prêt à être collé et partagé.",
+        "copiedTitle": "Copié dans le presse-papiers !",
+        "copyResult": "Copier le résultat",
+        "couldNotShareDescription": "Essaie plutôt de faire une capture d’écran de la carte !",
+        "couldNotShareTitle": "Partage impossible",
+        "failedDescription": "Un problème est survenu. Réessaie !",
+        "failedTitle": "Échec du partage",
+        "share": "Partager",
+        "shared": "Partagé !"
+      },
+      "shareCard": {
+        "accuracy": "Précision",
+        "brand": "Rivière des Lettres",
+        "floors": "Étages",
+        "languages": {
+          "amharic": "Amharique",
+          "arabic": "Arabe",
+          "bengali": "Bengali",
+          "english": "Anglais",
+          "french": "Français",
+          "hebrew": "Hébreu",
+          "hindi": "Hindi",
+          "japanese": "Japonais",
+          "mandarin": "Mandarin",
+          "portuguese": "Portugais",
+          "russian": "Russe",
+          "spanish": "Espagnol"
+        },
+        "letters": "Lettres",
+        "modes": {
+          "bridgeBuilder": "Bridge Builder",
+          "deepScript": "Deep Script",
+          "letterRiver": "Rivière des Lettres"
+        },
+        "pack": "Pack",
+        "player": "Joueur",
+        "result": "Résultat",
+        "score": "Score",
+        "streak": "Série",
+        "words": "Mots"
+      },
+      "shrineScreen": {
+        "accept": "Accepter la bénédiction",
+        "blessed": "Béni",
+        "subtitle": "Choisis une bénédiction à emporter",
+        "title": "Sanctuaire ancien"
+      },
+      "skillCheck": {
+        "progress": "{{current}} sur {{total}}",
+        "prompts": {
+          "letter": "Quelle est cette lettre ?",
+          "sentence": "Que signifie cette phrase ?",
+          "vocab": "Que signifie ce mot ?"
+        },
+        "skip": "Passer",
+        "title": "Test de niveau rapide",
+        "types": {
+          "letter": "Lettre",
+          "sentence": "Phrase",
+          "vocab": "Vocabulaire"
+        }
+      },
+      "speakButton": {
+        "speak": "Écouter",
+        "speakText": "Lire le texte à voix haute",
+        "speakWord": "Prononcer le mot",
+        "speaking": "Lecture..."
+      },
+      "streakMilestoneModal": {
+        "bonusStars": "+{{stars}} étoiles",
+        "claimLater": "Réclamer plus tard",
+        "claimReward": "Réclamer la récompense",
+        "claimed": "Réclamé !",
+        "streakAchieved": "Série de {{days}} jours atteinte !"
+      },
+      "toastContext": {
+        "dismissNotification": "Fermer la notification"
+      },
+      "vowelLayoutIcon": {
+        "ariaLabel": "Schéma vocalique : {{vowels}}",
+        "newLayout": "Nouveau schéma"
+      },
+      "vowelLayoutSystem": {
+        "beatOne": "{{count}} temps",
+        "beatOther": "{{count}} temps",
+        "colorsBody": "Chaque couleur représente un son de voyelle différent. Les segments colorés montrent l’ordre des voyelles :",
+        "colorsHeading": "Couleurs = sons des voyelles",
+        "gotIt": "Compris !",
+        "howToAppear": "Les icônes apparaissent dans la zone de lecture, à côté de chaque mot",
+        "howToClick": "Clique sur une icône pour voir le schéma vocalique détaillé de ce mot",
+        "howToGuide": "Utilise les icônes comme repère visuel pendant la lecture",
+        "howToHeading": "Comment utiliser les icônes",
+        "howToNewDot": "Un point « NEW » signifie que tu n’as pas encore appris ce schéma",
+        "shapes": {
+          "circle": "Cercle",
+          "diamond": "Losange",
+          "square": "Carré",
+          "triangle": "Triangle"
+        },
+        "shapesBody": "La forme indique le nombre de sons de voyelles (temps) du mot :",
+        "shapesHeading": "Formes = nombre de sons de voyelles",
+        "sounds": {
+          "A": "« a » (a)",
+          "E": "« e » (è)",
+          "I": "« i » (i)",
+          "O": "« o » (o)",
+          "U": "« u » (ou)",
+          "Y": "« y » (aï)"
+        },
+        "subtitle": "Comprendre le système visuel",
+        "title": "Schémas vocaliques",
+        "whatAreIconsBody": "Les mots suivent des schémas vocaliques. Ces icônes colorées t’aident à visualiser et à apprendre l’ordre des voyelles de chaque mot. Elles se lisent dans le sens des aiguilles d’une montre, à partir du haut de chaque forme, à 12 heures. Chaque icône apparaît à côté du texte étudié pendant ta lecture.",
+        "whatAreIconsHeading": "Que sont ces icônes ?"
+      },
+      "vowelLayoutTeaching": {
+        "close": "Fermer",
+        "gotIt": "Compris ! ✓",
+        "sequenceLabel": "Ordre des voyelles :",
+        "sounds": {
+          "A": "« a » (a)",
+          "E": "« e » (è)",
+          "I": "« i » (i)",
+          "O": "« o » (o)",
+          "U": "« u » (ou)",
+          "Y": "« y » (aï)"
+        },
+        "soundsHeading": "Sons des voyelles :",
+        "title": "Schéma {{sequence}}",
+        "tokenVowel": "Voyelle {{token}}"
+      },
+      "weeklyRecapCard": {
+        "brand": "Rivière des Lettres",
+        "buildOne": "Construis-en une !",
+        "dismiss": "Ignorer",
+        "lettersPracticed": "Lettres pratiquées",
+        "levelShort": "Niv. {{level}}",
+        "modes": {
+          "bridgeBuilder": "Bridge Builder",
+          "deepScript": "Deep Script",
+          "letterRiver": "Rivière des Lettres",
+          "loosePlanks": "Planches libres",
+          "unknown": "Inconnu",
+          "vocabulary": "Vocabulaire"
+        },
+        "mostPlayed": "Mode le plus joué",
+        "sessionsPlayed": "Sessions jouées",
+        "starsEarned": "Étoiles gagnées",
+        "streak": "Série",
+        "streakDays": "{{count}} jours",
+        "subtitle": "Ta progression cette semaine",
+        "title": "Récap de la semaine"
+      },
+      "whyLetterRiver": {
+        "blocks": {
+          "letters": {
+            "description": "Attrape les lettres qui descendent la rivière et apprends à les reconnaître naturellement.",
+            "title": "Apprends les lettres en jouant"
+          },
+          "reading": {
+            "description": "Passe des lettres aux phrases, puis à une vraie aisance de lecture, à ton rythme.",
+            "title": "Avance vers la lecture et la conversation"
+          },
+          "words": {
+            "description": "Assemble les lettres en mots avec des jeux de vocabulaire et des défis de construction de ponts.",
+            "title": "Construis des mots avec une pratique guidée"
+          }
+        },
+        "dontShowAgain": "Ne plus afficher",
+        "start": "C’est parti !",
+        "subtitle": "Trois étapes vers l’aisance",
+        "title": "Comment fonctionne Rivière des Lettres"
       }
     }
   },
@@ -2021,10 +5637,42 @@ export const interfaceTranslations = {
         "unlockedBanner": "שלב חדש נפתח!",
         "whatTitle": "מה לומדים"
       },
+      "modes": {
+        "bridgeBuilder": "Bridge Builder",
+        "conversation": "שיחת קפה",
+        "dailyReview": "חזרה יומית",
+        "deepScript": "Deep Script",
+        "letterRiver": "Letter River",
+        "loosePlanks": "קורות משוחררות",
+        "reading": "סצנות קריאה",
+        "sentences": "תרגול משפטים"
+      },
       "nextStep": {
         "nextUp": "השלב הבא: {{label}}",
         "startCta": "התחל {{label}}",
         "unlockedTitle": "אתה מוכן להתקדם: {{label}} נפתח!"
+      },
+      "reinforcement": {
+        "dailyReview": "חזרה מרווחת על כל מה שלמדת",
+        "deepScript": "ריצות מבוך שמחזקות אותיות, מילים ומשפטים"
+      },
+      "stages": {
+        "conversation": {
+          "label": "שיחה",
+          "tagline": "להשתמש בזה בדיאלוג"
+        },
+        "letters": {
+          "label": "אותיות",
+          "tagline": "זיהוי האלף-בית"
+        },
+        "reading": {
+          "label": "משפטים וקריאה",
+          "tagline": "קריאה ובניית משפטים"
+        },
+        "words": {
+          "label": "מילים",
+          "tagline": "הגייה ובניית אוצר מילים"
+        }
       },
       "testOut": {
         "failedBody": "המשך לתרגל — בקרוב תגיע לשם.",
@@ -2196,6 +5844,878 @@ export const interfaceTranslations = {
         "learning": "בלמידה",
         "mature": "בשל",
         "young": "צעיר"
+      }
+    },
+    "ui": {
+      "achievementShareCard": {
+        "brand": "Letter River",
+        "continue": "המשך",
+        "dismiss": "סגירה",
+        "languages": {
+          "amharic": "אמהרית",
+          "arabic": "ערבית",
+          "bengali": "בנגלית",
+          "english": "אנגלית",
+          "french": "צרפתית",
+          "hebrew": "עברית",
+          "hindi": "הינדי",
+          "japanese": "יפנית",
+          "mandarin": "מנדרינית",
+          "portuguese": "פורטוגזית",
+          "russian": "רוסית",
+          "spanish": "ספרדית"
+        },
+        "levelShort": "רמה {{level}}",
+        "player": "שחקן"
+      },
+      "achievementsView": {
+        "allAchievements": "כל ההישגים ({{count}})",
+        "claimStars": "קבלו +{{stars}}",
+        "claimableAwards": "פרסים לאיסוף",
+        "claimingReward": "אוספים את הפרס...",
+        "completeMilestones": "השלימו {{count}} אבני דרך.",
+        "completeOneMilestone": "השלימו {{count}} אבן דרך.",
+        "currentMilestone": "אבן הדרך הנוכחית • {{name}}",
+        "groups": {
+          "bridgeBuilder": "Bridge Builder",
+          "deepScript": "כתב עמוק",
+          "letterRiver": "נהר האותיות",
+          "moreAchievements": "הישגים נוספים"
+        },
+        "level": "שלב {{level}}",
+        "mostRecent": "האחרונים",
+        "noAchievements": "אין עדיין הישגים זמינים.",
+        "noClaimable": "אין כרגע הישגים לאיסוף.",
+        "noInProgress": "אין עדיין אבני דרך בתהליך.",
+        "noInProgressSection": "אין אבני דרך בתהליך בקטע הזה.",
+        "percentCompleted": "{{percent}}% הושלמו",
+        "polyglotPioneer": "חלוץ רב־לשוני",
+        "polyglotPioneerSummary": "הושלמו 5 מסלולי שפה שונים.",
+        "upcomingMilestones": "אבני הדרך הבאות",
+        "xpToLevel": "{{current}} / {{total}} XP לשלב {{level}}"
+      },
+      "app": {
+        "skipToContent": "דילוג לתוכן"
+      },
+      "archiveScreen": {
+        "addedToCombat": "נוסף לקרב הבא שלכם",
+        "collect": "איסוף",
+        "collected": "נאסף",
+        "insight": "אתם לומדים את הכתבים העתיקים ומבינים טוב יותר את דפוסי האותיות.",
+        "title": "אולם הארכיון"
+      },
+      "battleTransition": {
+        "bossEncounter": "קרב בוס",
+        "encounter": "היתקלות"
+      },
+      "bridgeBuilderGame": {
+        "back": "חזרה",
+        "bridgeCollapsed": "הגשר קרס!",
+        "bridgeComplete": "הגשר הושלם!",
+        "bridgeGaveOut": "הגשר לא החזיק. התארגנו מחדש לפני שתעברו לשיחה.",
+        "buildAgain": "בנו שוב",
+        "continueToChat": "המשך לשיחה",
+        "heartsLabel": "{{hearts}} מתוך {{maxHearts}} לבבות",
+        "next": "הבא",
+        "points": "{{count}} נקודות",
+        "pts": "נק׳"
+      },
+      "bridgeBuilderSetup": {
+        "alreadyKnow": "כבר יודעים קצת {{language}}?",
+        "backToGuided": "חזרה למסלול המודרך",
+        "bridgeBuilder": "Bridge Builder",
+        "bridgeBuilderComplete": "Bridge Builder הושלם",
+        "bridgeBuilderNotComplete": "Bridge Builder לא הושלם",
+        "complete": "הושלם",
+        "continue": "המשך",
+        "continueDeepScript": "המשך כתב עמוק",
+        "continueVocabBuilder": "המשך בונה אוצר מילים",
+        "deepScript": "כתב עמוק",
+        "deepScriptComplete": "כתב עמוק הושלם",
+        "deepScriptDone": "כתב עמוק הושלם",
+        "deepScriptFloor": "קומה בכתב עמוק",
+        "deepScriptFloorDesc": "קומת מבוך שנבנתה מהחבילה הזו",
+        "deepScriptNotComplete": "כתב עמוק לא הושלם",
+        "difficultyBand": {
+          "Advanced": "מתקדמים",
+          "Core": "ליבה",
+          "Starter": "התחלה"
+        },
+        "expertTitle": "חיפוש וסינון בספרייה שלכם",
+        "floatingPlanksComplete": "קרשים צפים הושלם",
+        "floatingPlanksNotComplete": "קרשים צפים לא הושלם",
+        "fullyCompleted": "הושלם במלואו",
+        "goalTitle": "מה תרצו לעשות היום?",
+        "goals": {
+          "all": "כל המטרות",
+          "ask-questions": "לשאול שאלות",
+          "connect-ideas": "לחבר רעיונות",
+          "reading-patterns": "דפוסי קריאה",
+          "sound-natural": "להישמע טבעי",
+          "time-and-sequence": "זמן ורצף"
+        },
+        "lastUsedDeepScript": "בשימוש אחרון: כתב עמוק",
+        "lastUsedVocabBuilder": "בשימוש אחרון: בונה אוצר מילים",
+        "loosePlanks": "קורות משוחררות",
+        "minutes": "{{count}} דק׳",
+        "newCount": "{{count}} חדשות",
+        "notCompleted": "לא הושלם",
+        "packCheckComplete": "בדיקת המילים של {{pack}} הושלמה — המשיכו לתרגל!",
+        "packCount": "{{count}} חבילות",
+        "partiallyCompleted": "הושלם חלקית",
+        "planksDone": "הקורות הושלמו",
+        "play": "שחקו",
+        "primaryType": {
+          "connector": "מילת קישור",
+          "mixed": "מעורב",
+          "noun": "שם עצם",
+          "phrase": "צירוף",
+          "reading-pattern": "דפוס קריאה",
+          "verb": "פועל"
+        },
+        "progressDots": "נקודות התקדמות",
+        "quickWordCheck": "בדיקת מילים מהירה",
+        "quickWordCheckDesc": "כבר מכירים אותן? דלגו על ההקדמה",
+        "quizCovered": "נכלל בחידון בדיקת המיומנות",
+        "quizPassed": "עברתם את החידון!",
+        "readyForSentences": "מוכנים לתרגול משפטים: {{packs}}",
+        "reviewCount": "{{count}} לחזרה",
+        "reviewDueNow": "הגיע זמן לחזרה",
+        "reviewLocked": "השלימו חבילה כדי לפתוח חזרה.",
+        "reviewSummary": "{{due}} לחזרה · {{weak}} פריטים חלשים",
+        "searchPlaceholder": "חיפוש חבילות או מטרות",
+        "sentenceReady": "מוכנים למשפטים!",
+        "skillCheckComplete": "בדיקת המיומנות הושלמה — המשיכו לתרגל כדי לאשר עוד מילים!",
+        "skillCheckDesc": "עברו בדיקת מיומנות קצרה כדי לפתוח חבילות שאתם כבר שולטים בהן",
+        "sortDifficulty": "קושי",
+        "sortRecommended": "מומלץ",
+        "sortTime": "הזמן הקצר ביותר",
+        "start": "התחלה",
+        "startDueReview": "התחילו חזרה",
+        "statusDone": "הושלם",
+        "statusLocked": "נעול",
+        "statusNew": "חדש",
+        "statusStarted": "התחלתם",
+        "tabAdvancedTools": "כלים מתקדמים",
+        "tabAllPacks": "כל החבילות",
+        "tabBrowseByGoal": "עיון לפי מטרה",
+        "tabJourney": "המסע",
+        "vocabBuilder": "בונה אוצר מילים",
+        "vocabBuilderDesc": "תרגול מובנה לפי חבילות",
+        "vocabularyViews": "תצוגות אוצר מילים",
+        "wordConfirmed": "{{count}} מילה אושרה בבדיקת המיומנות",
+        "wordConfirmedInPack": "{{correct}}/{{total}} מילה אושרה ב{{pack}}",
+        "wordCount": "{{count}} מילים",
+        "wordsConfirmed": "{{count}} מילים אושרו בבדיקת המיומנות",
+        "wordsConfirmedInPack": "{{correct}}/{{total}} מילים אושרו ב{{pack}}"
+      },
+      "combatScreen": {
+        "battle": "קרב",
+        "chooseRune": "בחרו רונה",
+        "consonants": "עיצורים",
+        "generateLetter": "יצירת אות",
+        "letterTray": "מגש אותיות",
+        "loading": "טוען...",
+        "openGameMenu": "פתיחת תפריט המשחק",
+        "overwhelmed": "הוכרעתם...",
+        "proceed": "המשך",
+        "vowels": "תנועות",
+        "wordVanquished": "המילה הובסה!"
+      },
+      "conversationRecap": {
+        "againShort": "שוב"
+      },
+      "dailyView": {
+        "claimAll": "קבלו הכול +{{stars}}",
+        "claimReward": "קבלו +{{reward}}",
+        "claimedOn": "נאסף ב־{{date}}",
+        "claimedToday": "נאסף היום",
+        "claiming": "אוסף…",
+        "complete": "הושלם",
+        "inProgress": "בתהליך",
+        "inProgressEllipsis": "בתהליך…",
+        "keepGoing": "המשיכו כך!",
+        "loading": "טוען משימות יומיות…",
+        "modes": {
+          "bridgeBuilder": "בונה אוצר מילים",
+          "deepScript": "כתב עמוק",
+          "letterRiver": "נהר האותיות"
+        },
+        "questComplete": "המשימה הושלמה",
+        "questReward": "פרס המשימה",
+        "rewardCollected": "הפרס נאסף",
+        "tipFocus": "משימת המיקוד סופרת תפיסות מושלמות של {{letter}} — הניחו בדיוק.",
+        "tipSpice": "משימת התבלין בודקת את האילוץ שלכם — הפעילו את ההגדרה לפני ההתחלה וסיימו מפגש כדי להשלים אותה.",
+        "tipWarmup": "משימת החימום מושלמת כשמסיימים שני מפגשי משחק מלאים.",
+        "tipsTitle": "טיפים להיום"
+      },
+      "deepScriptMode": {
+        "gameMenu": "תפריט המשחק",
+        "menu": "תפריט",
+        "resume": "המשך",
+        "settings": "הגדרות"
+      },
+      "dualRoleModeSelector": {
+        "back": "חזרה",
+        "dualRoleDescription": "למדו בעזרת משחק בתפקידים של דובר א׳ ודובר ב׳ בשיחות קצרות. כל תור מתחלף בין האזנה ודיבור לבין הקלדה ובחירה.",
+        "dualRoleSubtitle": "שחקו את שני הצדדים בדיאלוג",
+        "dualRoleTitle": "שיחה בשני תפקידים",
+        "featureAlternating": "זוגות תרגילים מתחלפים (האזנה←חזרה, הקלדה←בחירה)",
+        "featureProgression": "התקדמות כמו בשיחה אמיתית",
+        "featureReinforcement": "חיזוק לביטויים חדשים",
+        "featureShortSessions": "מפגשים קצרים וממוקדים (4 תורות)",
+        "recommended": "★ מומלץ"
+      },
+      "dualRoleSession": {
+        "loading": "טוען שיחה..."
+      },
+      "emptyState": {
+        "noAchievementsDescription": "התחילו לשחק כדי לזכות בהישג הראשון!",
+        "noAchievementsTitle": "אין עדיין הישגים",
+        "nothingToReviewDescription": "עבודה נהדרת! אתם מעודכנים בהכול.",
+        "nothingToReviewTitle": "אין מה לחזור עליו",
+        "questsCompleteDescription": "חזרו מחר לאתגרים יומיים חדשים.",
+        "questsCompleteTitle": "כל המשימות הושלמו!",
+        "startPlaying": "התחילו לשחק"
+      },
+      "errorBoundary": {
+        "crashed": "משהו קרס."
+      },
+      "explorationScreen": {
+        "bubbleMinigame": "מיני־משחק התאמת בועות",
+        "clearMoreWords": "השלימו עוד {{count}} מילים מהחבילה כדי ששער הזיכרון ייפתח.",
+        "clearOneMoreWord": "השלימו עוד מילה אחת מהחבילה כדי ששער הזיכרון ייפתח.",
+        "cleared": "נוקה",
+        "compassNorth": "צ",
+        "memorySeal": "חותם זיכרון חוסם את הדלת. השיגו 80%+ בשער הזיכרון כדי להיכנס.",
+        "openGameMenu": "פתיחת תפריט המשחק",
+        "pillarObject": "אובייקט משחק: עמוד",
+        "unexploredBehind": "מעבר שטרם נחקר מאחוריכם",
+        "unexploredPassage": "מעבר שטרם נחקר"
+      },
+      "featureErrorBoundary": {
+        "tryAgain": "נסו שוב",
+        "unableToLoad": "לא ניתן לטעון את {{feature}}",
+        "unableToLoadFeature": "לא ניתן לטעון את התכונה הזו"
+      },
+      "firstSessionSuccess": {
+        "continue": "המשך",
+        "dailyQuests": "חזרו מחר למשימות היומיות",
+        "lettersLearned": "אותיות שנלמדו",
+        "message": "השלמתם את המפגש הראשון. המשיכו כך!",
+        "starsEarned": "כוכבים שהרווחתם",
+        "title": "התחלה מצוינת!",
+        "tryVocabBuilder": "נסו את בונה אוצר המילים לתרגול מילים",
+        "whatsNext": "מה הלאה"
+      },
+      "floatingCapsules": {
+        "completed": "הושלם!",
+        "continue": "המשך",
+        "mismatches": "אי־התאמות: {{count}}",
+        "showHint": "הצג רמז",
+        "time": "זמן: {{seconds}} שנ׳",
+        "wordsLearned": "מילים שנלמדו:"
+      },
+      "gameContext": {
+        "adjustGoal": "שינוי היעד",
+        "associationModeDescription": "הסלים מציגים תמונות; גררו אל התמונה שמתחילה בצליל של האות.",
+        "associationModeLabel": "מצב אסוציאציה",
+        "associationModeTitle": "מצב אסוציאציה",
+        "clickModeDescription": "לחצו על אות כדי לבחור אותה, ואז על סל כדי להניח אותה, במקום לגרור. כך קל יותר לשחק אם הגרירה קשה לכם.",
+        "clickModeLabel": "מצב לחיצה",
+        "clickModeTitle": "מצב לחיצה",
+        "close": "סגירה",
+        "darkModeDescription": "מעבר לערכת צבעים כהה שנוחה יותר לעיניים בתאורה חלשה.",
+        "darkModeLabel": "מצב כהה",
+        "darkModeTitle": "מצב כהה",
+        "decreaseGoal": "הקטנת היעד",
+        "fontDefault": "ברירת מחדל",
+        "fontLexendDyslexia": "Lexend / Noto Sans (ידידותי לדיסלקציה)",
+        "gameFontDescription": "בחרו מבין גופנים שונים, כולל אפשרויות ידידותיות לדיסלקציה. חלק מהגופנים תוכננו במיוחד כדי להקל על ההבחנה בין אותיות.",
+        "gameFontLabel": "גופן המשחק",
+        "gameFontTitle": "גופן המשחק",
+        "gameSpeedDescription": "קובע כמה מהר האותיות נעות על המסך. מהירות נמוכה נותנת יותר זמן לזהות ולגרור אותיות.",
+        "goalInformation": "מידע על היעד",
+        "goalProgress": "התקדמות ביעד",
+        "goalSettings": "הגדרות היעד",
+        "increaseGoal": "הגדלת היעד",
+        "pauseGame": "השהיית המשחק",
+        "randomLettersDescription": "האותיות מופיעות בסדר אקראי במקום בסדר האלף־בית הרגיל, לתרגול מגוון.",
+        "reducedMotionDescription": "מפשט את האנימציות: ללא סיבובים ותנועה מורכבת, כך שהאותיות נעות בקווים ישרים וקל לעקוב אחריהן.",
+        "showIntroductionsDescription": "מציג מסך היכרות לכל אות חדשה לפני שהיא מופיעה במשחק, כדי ללמוד אותה לפני שמשחקים.",
+        "shuffle": "ערבוב",
+        "slowRiverDescription": "האותיות נעות למרכז המסך ונשארות שם במקום לזרום אל מחוץ לקצה. כך יש לכם זמן בלתי מוגבל לזהות ולהניח כל אות.",
+        "slowRiverLabel": "מצב נהר איטי",
+        "slowRiverTitle": "מצב נהר איטי"
+      },
+      "guardianSigilEncounter": {
+        "answerPool": "מאגר התשובות של השומר",
+        "meaning": "משמעות",
+        "title": "חותם השומר",
+        "transliteration": "תעתיק"
+      },
+      "inspectPanel": {
+        "close": "סגירה",
+        "defaultText": {
+          "altar": "מזבח מאובסידיאן מלוטש. רונות שחרוטות בשוליו זוהרות ברכות ומחכות לקצת תשומת לב.",
+          "bookshelf": "שורות של כתבים עתיקים, שדרותיהם סדוקות מרוב שנים. נראה שאחד הכרכים פועם באור חלש.",
+          "chest": "תיבה מאובקת עומדת ליד הקיר. משהו נוצץ בתוכה. מצאתם שיקוי ריפוי קטן.",
+          "mural": "ציור קיר של תבניות שורשים עתיקות שמתפצלות כמו עץ גדול.",
+          "other": "אתם בוחנים את החפץ מקרוב.",
+          "scrollStand": "מגילה פרושה על מעמד ארד. הדיו עדיין מנצנצת כאילו נכתבה זה עתה.",
+          "sigil": "חותם בוער באוויר לפניכם — יצור־מילה מחכה."
+        },
+        "take": "לקיחה"
+      },
+      "journeyMap": {
+        "completedStageAria": "{{stage}} (הושלם)",
+        "current": "נוכחי",
+        "currentStageAria": "{{stage}} (נוכחי)",
+        "stages": {
+          "conversation": "שיחה",
+          "letters": "אותיות",
+          "reading": "קריאה",
+          "words": "מילים"
+        },
+        "title": "מסע הלמידה"
+      },
+      "kitSelectScreen": {
+        "beginExpedition": "יציאה למשלחת",
+        "chooseSource": "בחרו את מקור המילים",
+        "chooseType": "בחרו את סוג המשלחת",
+        "noSeenPacks": "שחקו קודם בחבילה בבונה אוצר המילים כדי לפתוח אותה כאן.",
+        "packSentencesDesc": "מילים מחבילה שלמדתם",
+        "packWordsDesc": "מילים מחבילה נבחרת",
+        "random": "אקראי",
+        "randomSeenPack": "חבילה אקראית שראיתם",
+        "randomSentencesDesc": "מתוך כל המילים שלמדתם",
+        "randomWordsDesc": "מתוך מאגר המילים המלא",
+        "sentenceExpedition": "משלחת משפטים",
+        "sentences": "משפטים",
+        "sentencesDesc": "בנו משפטים מאריחי מילים",
+        "sentencesLocked": "השלימו חבילת מילים כדי לפתוח",
+        "title": "כתב עמוק",
+        "wordExpedition": "משלחת מילים",
+        "wordPack": "חבילת מילים",
+        "words": "מילים",
+        "wordsDesc": "איית מילים אות אחר אות"
+      },
+      "loosePlanksGame": {
+        "back": "חזרה",
+        "done": "סיום",
+        "next": "הבא",
+        "planksSecured": "הקורות אובטחו!",
+        "tapMatching": "עכשיו הקישו על הקורה המתאימה",
+        "tapToSelect": "הקישו על קורה כדי לבחור אותה"
+      },
+      "memoryGateMiniGame": {
+        "chooseMeaning": "בחרו את המשמעות הנכונה",
+        "chooseTransliteration": "בחרו את התעתיק הנכון",
+        "correct": "נכון.",
+        "correctCheckMeaning": "נכון. עכשיו בדקו את המשמעות.",
+        "correctCheckTransliteration": "נכון. עכשיו בדקו את התעתיק.",
+        "gateUnsealed": "השער נפתח",
+        "mistakes": "{{count}} טעויות",
+        "notYet": "עדיין לא. המילה תחזור לקראת הסוף.",
+        "proceed": "המשך",
+        "sealRejects": "החותם דוחה את הניסיון",
+        "success": "{{percent}}% הצלחה",
+        "title": "שער הזיכרון",
+        "tryAgain": "נסו שוב"
+      },
+      "moduleCard": {
+        "back": "חזרה",
+        "dictionary": "מילון",
+        "grammar": "דקדוק",
+        "grammarPart": "דקדוק, חלק {{number}}",
+        "locked": "השלימו את היחידה הקודמת כדי לפתוח את השיעור",
+        "matchEmojis": "התאימו מילים לאימוג׳י שלהן",
+        "noSentences": "אין משפטים זמינים",
+        "percentComplete": "{{percent}}% הושלמו",
+        "playGame": "שחקו",
+        "practice": "תרגול",
+        "practiceGrammar": "תרגלו דקדוק עם מילות אוצר המילים",
+        "practiceVocabulary": "תרגלו מילות אוצר מילים",
+        "sentenceCount": "{{count}} משפטים",
+        "sentenceReading": "קריאת משפטים",
+        "startGame": "התחילו משחק",
+        "startGrammar": "התחילו דקדוק",
+        "startReading": "התחילו לקרוא",
+        "vocabPractice": "תרגול אוצר מילים",
+        "vocabularyPart": "אוצר מילים, חלק {{number}}"
+      },
+      "moduleDictionary": {
+        "close": "סגירה",
+        "grammarCount": "דקדוק ({{count}} מילים)",
+        "title": "מילון {{module}}",
+        "transliteration": "תעתיק",
+        "vocabularyCount": "אוצר מילים ({{count}} מילים)"
+      },
+      "onboardingGoal": {
+        "goals": {
+          "beginner": {
+            "description": "התחילו מאפס ולמדו את האלף־בית צעד אחר צעד.",
+            "title": "חדשים לגמרי"
+          },
+          "familiar": {
+            "description": "אני מזהה חלק מהאותיות ורוצה להתקדם.",
+            "title": "אני יודע/ת קצת"
+          },
+          "returning": {
+            "description": "אני מכיר/ה את הבסיס ורוצה להישאר בכושר.",
+            "title": "אני רוצה תרגול יומי"
+          }
+        },
+        "subtitle": "זה עוזר לנו להתאים לכם את החוויה הראשונה.",
+        "title": "מה מביא אתכם לכאן?"
+      },
+      "packVowelLayoutsIntro": {
+        "beatOne": "{{count}} פעימה",
+        "beatOther": "{{count}} פעימות",
+        "empty": "אין עדיין תבניות תנועה מתויגות בחבילה הזו.",
+        "instructions": "הקישו על סמל כדי ללמוד את תבנית התנועות שלו.",
+        "startPractice": "התחילו תרגול",
+        "title": "תבניות תנועה"
+      },
+      "paywallModal": {
+        "badges": {
+          "annual": "המשתלם ביותר",
+          "lifetime": "תשלום חד־פעמי"
+        },
+        "features": {
+          "all_inclusive": "גישה בלתי מוגבלת לכל המצבים",
+          "bar_chart": "סטטיסטיקות למידה מתקדמות",
+          "explore": "ריצות כתב עמוק ללא הגבלה",
+          "extension": "כל חבילות אוצר המילים פתוחות"
+        },
+        "monthlyEquivalent": "($3.99 לחודש)",
+        "notNow": "לא עכשיו",
+        "plans": {
+          "annual": "שנתי",
+          "lifetime": "לכל החיים",
+          "monthly": "חודשי"
+        },
+        "priceOneTime": "${{amount}} חד־פעמי",
+        "pricePerMonth": "${{amount}} לחודש",
+        "pricePerYear": "${{amount}} לשנה",
+        "startPremium": "התחילו פרימיום",
+        "trialNote": "7 ימי ניסיון חינם. אפשר לבטל בכל עת.",
+        "unlockFeature": "פתחו את {{feature}}",
+        "upgrade": "שדרגו לפרימיום"
+      },
+      "pillarMiniGame": {
+        "aligned": "העמוד יושר",
+        "proceed": "המשך",
+        "wordLabel": "מילה {{word}}"
+      },
+      "premiumValueScreen": {
+        "benefits": {
+          "bar_chart": {
+            "desc": "תובנות מעמיקות על התקדמות הלמידה שלכם",
+            "title": "סטטיסטיקות מתקדמות"
+          },
+          "block": {
+            "desc": "בלי הפרעות, רק למידה",
+            "title": "ללא פרסומות"
+          },
+          "explore": {
+            "desc": "בלי הגבלת ריצות יומית — חקרו ללא סוף",
+            "title": "כתב עמוק ללא הגבלה"
+          },
+          "extension": {
+            "desc": "פתחו את כל חבילות המילים ב-Bridge Builder",
+            "title": "כל חבילות אוצר המילים"
+          },
+          "favorite": {
+            "desc": "עזרו לנו להוסיף שפות ותכונות חדשות",
+            "title": "תמכו בפיתוח"
+          },
+          "forum": {
+            "desc": "תרגלו כל תרחיש של דיאלוג",
+            "title": "שיחות ללא הגבלה"
+          },
+          "palette": {
+            "desc": "התאימו אישית את סביבת הלמידה",
+            "title": "ערכות נושא מותאמות אישית"
+          },
+          "waves": {
+            "desc": "תמיד בחינם — בלי שום הגבלה",
+            "title": "נהר האותיות ללא הגבלה"
+          }
+        },
+        "bestValue": "המשתלם ביותר",
+        "continueLearning": "המשיכו ללמוד",
+        "maybeLater": "אולי אחר כך",
+        "monthlyEquivalent": "($3.99 לחודש)",
+        "plans": {
+          "annual": "שנתי",
+          "lifetime": "לכל החיים",
+          "monthly": "חודשי"
+        },
+        "priceOneTime": "${{amount}} חד־פעמי",
+        "pricePerMonth": "${{amount}} לחודש",
+        "pricePerYear": "${{amount}} לשנה",
+        "startPremium": "התחילו פרימיום",
+        "subtitle": "פתחו את חוויית הלמידה המלאה",
+        "thankYou": "תודה שאתם תומכים בנהר האותיות. כל התכונות פתוחות.",
+        "title": "נהר האותיות פרימיום",
+        "trialNote": "7 ימי ניסיון חינם. אפשר לבטל בכל עת. המחירים בדולרים אמריקאיים.",
+        "youArePremium": "יש לכם פרימיום!"
+      },
+      "premiumWelcomeModal": {
+        "continue": "המשך",
+        "features": {
+          "bar_chart": "סטטיסטיקות למידה מתקדמות מוכנות",
+          "explore": "ריצות מבוך ללא הגבלה בכתב עמוק",
+          "extension": "כל חבילות אוצר המילים פתוחות עכשיו",
+          "forum": "כל תרחישי השיחה זמינים"
+        },
+        "suggestion": "גלו חבילת אוצר מילים חדשה ב-Bridge Builder — כל החבילות פתוחות עכשיו!",
+        "thankYou": "תודה שאתם תומכים בנהר האותיות. הנה מה שנפתח עכשיו:",
+        "title": "ברוכים הבאים לפרימיום!",
+        "tryThisFirst": "נסו את זה קודם"
+      },
+      "profileEditorModal": {
+        "avatarOption": "אפשרות אווטאר",
+        "cancel": "ביטול",
+        "chooseAvatar": "בחירת אווטאר",
+        "close": "סגירה",
+        "displayName": "שם תצוגה",
+        "save": "שמירה",
+        "title": "עריכת פרופיל"
+      },
+      "progressContext": {
+        "allTiersComplete": "כל הדרגות הושלמו! +{{stars}} ⭐ הישג חדש זמין כעת.",
+        "claimErrorDescription": "לא הצלחנו להוסיף את הכוכבים לפרופיל. נסו שוב.",
+        "claimErrorTitle": "שגיאה באיסוף הפרס",
+        "claimFromQuest": "קבלו +{{count}} ⭐ מהמשימה הזו!",
+        "claimedStars": "נאספו +{{stars}} ⭐",
+        "dailyRewardClaimed": "הפרס היומי נאסף",
+        "dailyRewardsClaimed": "הפרסים היומיים נאספו",
+        "freezePurchased": "רכשתם הקפאה תמורת {{count}} כוכבים. הרצף שלכם מוגן ליום אחד שהוחמץ.",
+        "freezeTitle": "ההקפאה הופעלה!",
+        "freezeUsedFree": "השתמשתם בהקפאה חינמית. הרצף שלכם מוגן ליום אחד שהוחמץ.",
+        "levelUpDescription": "הגעתם לשלב {{level}}!",
+        "levelUpTitle": "עליתם שלב!",
+        "mastered": "שליטה מלאה! +{{stars}} ⭐ הישג חדש נפתח!",
+        "milestone100": "תבערת המאה",
+        "milestone14": "אש של שבועיים",
+        "milestone3": "ניצוץ של 3 ימים",
+        "milestone30": "להבה חודשית",
+        "milestone7": "להבה שבועית",
+        "milestoneDescription": "+{{stars}} כוכבים על רצף של {{days}} ימים!",
+        "questCompleteClaim": "המשימה הושלמה! אספו את הפרס.",
+        "questCompleteTitle": "{{title}} הושלמה",
+        "starsAdded": "+{{stars}} ⭐ נוספו לפרופיל",
+        "streakRestoredDescription": "הרצף שלכם שוקם תמורת {{count}} כוכבים.",
+        "streakRestoredTitle": "הרצף שוחזר!",
+        "tierNumber": "דרגה {{tier}}",
+        "tierReady": "דרגה {{tier}} מוכנה לאיסוף! +{{stars}} ⭐"
+      },
+      "pwaInstallPrompt": {
+        "description": "הוסיפו למסך הבית לגישה מהירה ולמשחק לא מקוון!",
+        "install": "התקנה",
+        "notNow": "לא עכשיו",
+        "title": "התקינו את נהר האותיות"
+      },
+      "readingArea": {
+        "closeCorrectAnswer": "קרוב! התשובה הנכונה היא:",
+        "perfect": "מושלם!",
+        "pressEnterNext": "לחצו Enter כדי להמשיך למשפט הבא",
+        "reviewingPrevious": "חזרה על המילה הקודמת",
+        "typeFullSentence": "הקלידו את המשפט המלא...",
+        "vowelLayoutHint": "רמז לתבנית התנועות"
+      },
+      "reminderPrompt": {
+        "enable": "הפעלה",
+        "gentleNudge": "נשלח תזכורת עדינה בכל יום.",
+        "notNow": "לא עכשיו",
+        "personalReminder": "הגדירו תזכורת אישית לתרגול בכל יום.",
+        "question": "רוצים תזכורת יומית כדי לשמור על הרצף?"
+      },
+      "roomChoiceScreen": {
+        "choosePath": "בחרו את הדרך",
+        "guardianAwaits": "השומר מחכה",
+        "retreat": "נסיגה",
+        "roomProgress": "חדר {{current}} / {{total}}",
+        "won": "{{count}} ניצחונות"
+      },
+      "runEndScreen": {
+        "backToMenu": "חזרה לתפריט",
+        "defeat": "הארכיון תפס עוד מחפש...",
+        "encountersCleared": "היתקלויות שנוקו",
+        "expeditionComplete": "המשלחת הושלמה!",
+        "floorCleared": "קומה {{floor}} נוקתה!",
+        "guardianFallenDescend": "השומר נפל. רדו לקומה הבאה או חזרו לגשר.",
+        "guardianFallenDone": "השומר נפל. משלחת החבילה הזו הושלמה.",
+        "newExpedition": "משלחת חדשה",
+        "nextFloor": "לקומה הבאה",
+        "roomsExplored": "חדרים שנחקרו",
+        "runEnded": "הריצה הסתיימה",
+        "sentencesBuilt": "משפטים שנבנו",
+        "sentencesLost": "המשפטים היו מאתגרים מדי...",
+        "sentencesWon": "כל המשפטים נכבשו. כל הכבוד!",
+        "wordsDefeated": "מילים שהובסו",
+        "wordsLearned": "מילים שנלמדו"
+      },
+      "runStatusBar": {
+        "won": "{{count}} ניצחונות"
+      },
+      "sentenceCombatScreen": {
+        "connectorSlot": "משבצת מילת קישור: הקישו לגילוי המשמעות",
+        "connectors": "מילות קישור",
+        "expeditionComplete": "המשלחת הושלמה!",
+        "finish": "סיום",
+        "loading": "טוען...",
+        "openGameMenu": "פתיחת תפריט המשחק",
+        "overwhelmed": "הוכרעתם...",
+        "packWord": "מילה מהחבילה",
+        "packWords": "מילות החבילה",
+        "proceed": "המשך",
+        "sentenceComplete": "המשפט הושלם!",
+        "wordBlocks": "אריחי מילים",
+        "wordBreakdown": "פירוט מילה אחר מילה"
+      },
+      "sentenceIntroPopup": {
+        "skip": "דילוג",
+        "skipAria": "דילוג על ההקדמה",
+        "title": "למדו את המילים האלה"
+      },
+      "sessionNextStep": {
+        "needsPracticeOne": "{{letters}}: צריך עוד תרגול",
+        "needsPracticeOther": "{{letters}}: צריך עוד תרגול",
+        "practicedImprovedOne": "תורגלה {{count}} אות, {{improved}} השתפרו",
+        "practicedImprovedOther": "תורגלו {{count}} אותיות, {{improved}} השתפרו",
+        "practicedOne": "תורגלה {{count}} אות",
+        "practicedOther": "תורגלו {{count}} אותיות",
+        "whatsNext": "מה הלאה"
+      },
+      "settingsView": {
+        "active": "פעיל",
+        "appFontDescription": "משנה רק את גופן הממשק של האפליקציה. לטקסט במצבי המשחק יש הגדרה נפרדת של גופן המשחק.",
+        "appFontHeading": "גופן האפליקציה",
+        "appFontLabel": "גופן האפליקציה",
+        "appFontTitle": "גופן האפליקציה",
+        "appLanguage": "שפת האפליקציה",
+        "associationModeDescription": "מציג רמזים בתמונות שעוזרים להתאים בין אות לצליל בעזרת אסוציאציות חזותיות.",
+        "associationModeLabel": "מצב אסוציאציה",
+        "associationModeTitle": "מצב אסוציאציה",
+        "backToHome": "חזרה לדף הבית",
+        "clickModeDescription": "מאפשר לבחור ולהניח אותיות בלחיצה במקום בגרירה.",
+        "clickModeLabel": "מצב לחיצה",
+        "clickModeTitle": "מצב לחיצה",
+        "darkModeDescription": "מעבר לערכת צבעים כהה שנוחה יותר לעיניים בתאורה חלשה.",
+        "darkModeLabel": "מצב כהה",
+        "darkModeTitle": "מצב כהה",
+        "fontDefault": "ברירת מחדל",
+        "fontShuffleDescription": "משנה באקראי את סגנון גופן האותיות בזמן המשחק, כדי לזהות אותן בצורות טיפוגרפיות שונות.",
+        "fontShuffleLabel": "ערבוב גופנים",
+        "fontShuffleTitle": "ערבוב גופנים",
+        "gameFontDescription": "בחרו מבין גופנים שונים, כולל אפשרויות ידידותיות לדיסלקציה, לשיפור הקריאות והנוחות.",
+        "gameFontHeading": "גופן המשחק",
+        "gameFontLabel": "גופן המשחק",
+        "gameFontTitle": "גופן המשחק",
+        "gameSettings": "הגדרות משחק",
+        "gameSounds": "צלילי משחק",
+        "imLearning": "אני לומד/ת",
+        "languagePreferences": "העדפות שפה",
+        "letterRiverSettings": "הגדרות נהר האותיות",
+        "levelBadge": "רמה {{level}}",
+        "logOut": "התנתקות",
+        "profileAvatar": "אווטאר הפרופיל",
+        "progress": "התקדמות",
+        "pronunciationAudio": "שמע הגייה",
+        "randomLettersDescription": "מציג אותיות בסדר אקראי במקום בסדר קבוע, לתרגול מגוון יותר.",
+        "reducedMotionDescription": "מפחית את מורכבות האנימציה, לחוויה רגועה יותר ולמעקב קל יותר.",
+        "showInfoFor": "{{name}}: הצגת מידע",
+        "showIntroductionsDescription": "מציג מסך היכרות לכל אות חדשה לפני המשחק, כדי להכיר מראש את הצלילים והצורות.",
+        "showVowelPointsDescription": "מציג מילים בעברית עם ניקוד, כמו בספרים למתחילים. כבו כדי לתרגל קריאה בעברית לא מנוקדת, כמו בטקסטים יומיומיים.",
+        "showVowelPointsTitle": "ניקוד בעברית",
+        "slowRiverDescription": "משאיר את האותיות על המסך זמן רב יותר, כך שיש יותר זמן לזהות ולהניח כל אחת.",
+        "slowRiverLabel": "מצב נהר איטי",
+        "slowRiverTitle": "מצב נהר איטי",
+        "soundAudio": "צליל ושמע",
+        "startingLettersDescription": "קובע כמה אותיות מוצגות בתחילת התרגול. ערך נמוך יכול להקל על ההתחלה.",
+        "startingLettersLabel": "אותיות התחלה",
+        "startingLettersTitle": "אותיות התחלה",
+        "title": "הגדרות",
+        "version": "אפליקציית השפות River Mint — גרסה {{version}}",
+        "volume": "עוצמת שמע",
+        "vowelPointsLabel": "ניקוד בעברית",
+        "xpProgress": "{{current}} / {{total}} XP"
+      },
+      "shareButton": {
+        "copiedDescription": "התוצאה מוכנה להדבקה ולשיתוף.",
+        "copiedTitle": "הועתק ללוח!",
+        "copyResult": "העתקת התוצאה",
+        "couldNotShareDescription": "נסו לצלם את הכרטיס במקום זאת!",
+        "couldNotShareTitle": "לא ניתן לשתף",
+        "failedDescription": "משהו השתבש. נסו שוב!",
+        "failedTitle": "השיתוף נכשל",
+        "share": "שיתוף",
+        "shared": "שותף!"
+      },
+      "shareCard": {
+        "accuracy": "דיוק",
+        "brand": "Letter River",
+        "floors": "קומות",
+        "languages": {
+          "amharic": "אמהרית",
+          "arabic": "ערבית",
+          "bengali": "בנגלית",
+          "english": "אנגלית",
+          "french": "צרפתית",
+          "hebrew": "עברית",
+          "hindi": "הינדי",
+          "japanese": "יפנית",
+          "mandarin": "מנדרינית",
+          "portuguese": "פורטוגזית",
+          "russian": "רוסית",
+          "spanish": "ספרדית"
+        },
+        "letters": "אותיות",
+        "modes": {
+          "bridgeBuilder": "Bridge Builder",
+          "deepScript": "כתב עמוק",
+          "letterRiver": "נהר האותיות"
+        },
+        "pack": "חבילה",
+        "player": "שחקן",
+        "result": "תוצאה",
+        "score": "ניקוד",
+        "streak": "רצף",
+        "words": "מילים"
+      },
+      "shrineScreen": {
+        "accept": "קבלו את הברכה",
+        "blessed": "התברכתם",
+        "subtitle": "בחרו ברכה להמשך הדרך",
+        "title": "מקדש עתיק"
+      },
+      "skillCheck": {
+        "progress": "{{current}} מתוך {{total}}",
+        "prompts": {
+          "letter": "איזו אות זו?",
+          "sentence": "מה פירוש המשפט הזה?",
+          "vocab": "מה פירוש המילה הזו?"
+        },
+        "skip": "דילוג",
+        "title": "בדיקת מיומנות מהירה",
+        "types": {
+          "letter": "אות",
+          "sentence": "משפט",
+          "vocab": "אוצר מילים"
+        }
+      },
+      "speakButton": {
+        "speak": "הקראה",
+        "speakText": "הקראת הטקסט",
+        "speakWord": "הקראת המילה",
+        "speaking": "מקריא..."
+      },
+      "streakMilestoneModal": {
+        "bonusStars": "+{{stars}} כוכבים",
+        "claimLater": "אחר כך",
+        "claimReward": "קבלו את הפרס",
+        "claimed": "נאסף!",
+        "streakAchieved": "השגתם רצף של {{days}} ימים!"
+      },
+      "toastContext": {
+        "dismissNotification": "סגירת ההתראה"
+      },
+      "vowelLayoutIcon": {
+        "ariaLabel": "תבנית תנועות: {{vowels}}",
+        "newLayout": "תבנית חדשה"
+      },
+      "vowelLayoutSystem": {
+        "beatOne": "{{count}} פעימה",
+        "beatOther": "{{count}} פעימות",
+        "colorsBody": "כל צבע מייצג צליל תנועה אחר. המקטעים הצבעוניים מראים את רצף התנועות לפי הסדר:",
+        "colorsHeading": "צבעים = צלילי תנועות",
+        "gotIt": "הבנתי!",
+        "howToAppear": "הסמלים מופיעים באזור הקריאה, ליד כל מילה",
+        "howToClick": "לחצו על סמל כדי לראות את תבנית התנועות המפורטת של המילה",
+        "howToGuide": "השתמשו בסמלים כמדריך חזותי בזמן הקריאה",
+        "howToHeading": "איך משתמשים בסמלים",
+        "howToNewDot": "נקודה עם \"NEW\" פירושה שעוד לא למדתם את התבנית",
+        "shapes": {
+          "circle": "עיגול",
+          "diamond": "מעוין",
+          "square": "ריבוע",
+          "triangle": "משולש"
+        },
+        "shapesBody": "הצורה מראה כמה צלילי תנועה (פעימות) יש במילה:",
+        "shapesHeading": "צורות = מספר צלילי התנועה",
+        "sounds": {
+          "A": "\"a\" (אָה)",
+          "E": "\"e\" (אֶה)",
+          "I": "\"i\" (אִי)",
+          "O": "\"o\" (אוֹ)",
+          "U": "\"u\" (אוּ)",
+          "Y": "\"y\" (אַיְ)"
+        },
+        "subtitle": "להבין את השיטה החזותית",
+        "title": "תבניות תנועה",
+        "whatAreIconsBody": "למילים יש תבניות תנועה. הסמלים הצבעוניים עוזרים לראות וללמוד את רצף התנועות בכל מילה. קוראים אותם עם כיוון השעון, מראש הצורה, בשעה 12. כל סמל מופיע ליד הטקסט בזמן תרגול הקריאה.",
+        "whatAreIconsHeading": "מהם הסמלים האלה?"
+      },
+      "vowelLayoutTeaching": {
+        "close": "סגירה",
+        "gotIt": "הבנתי! ✓",
+        "sequenceLabel": "רצף התנועות:",
+        "sounds": {
+          "A": "\"a\" (אָה)",
+          "E": "\"e\" (אֶה)",
+          "I": "\"i\" (אִי)",
+          "O": "\"o\" (אוֹ)",
+          "U": "\"u\" (אוּ)",
+          "Y": "\"y\" (אַיְ)"
+        },
+        "soundsHeading": "צלילי התנועות:",
+        "title": "תבנית {{sequence}}",
+        "tokenVowel": "תנועת {{token}}"
+      },
+      "weeklyRecapCard": {
+        "brand": "Letter River",
+        "buildOne": "בנו רצף!",
+        "dismiss": "סגירה",
+        "lettersPracticed": "אותיות שתורגלו",
+        "levelShort": "רמה {{level}}",
+        "modes": {
+          "bridgeBuilder": "Bridge Builder",
+          "deepScript": "כתב עמוק",
+          "letterRiver": "נהר האותיות",
+          "loosePlanks": "קורות משוחררות",
+          "unknown": "לא ידוע",
+          "vocabulary": "אוצר מילים"
+        },
+        "mostPlayed": "המשוחק ביותר",
+        "sessionsPlayed": "מפגשים ששוחקו",
+        "starsEarned": "כוכבים שהרווחתם",
+        "streak": "רצף",
+        "streakDays": "{{count}} ימים",
+        "subtitle": "ההתקדמות שלכם השבוע",
+        "title": "סיכום שבועי"
+      },
+      "whyLetterRiver": {
+        "blocks": {
+          "letters": {
+            "description": "תפסו אותיות כשהן זורמות במורד הנהר ולמדו לזהות אותן בטבעיות.",
+            "title": "לומדים אותיות תוך כדי משחק"
+          },
+          "reading": {
+            "description": "מאותיות למשפטים ולקריאה שוטפת ממש, בקצב שלכם.",
+            "title": "מתקדמים לקריאה ולשיחה"
+          },
+          "words": {
+            "description": "צרפו אותיות למילים בעזרת משחקי אוצר מילים ואתגרי בניית גשרים.",
+            "title": "בונים מילים בתרגול מודרך"
+          }
+        },
+        "dontShowAgain": "אל תציגו שוב",
+        "start": "בואו נתחיל!",
+        "subtitle": "שלושה צעדים לשליטה בשפה",
+        "title": "איך עובד נהר האותיות"
       }
     }
   },
@@ -2484,10 +7004,42 @@ export const interfaceTranslations = {
         "unlockedBanner": "नया चरण अनलॉक हुआ!",
         "whatTitle": "आप क्या सीखेंगे"
       },
+      "modes": {
+        "bridgeBuilder": "ब्रिज बिल्डर",
+        "conversation": "Cafe Talk",
+        "dailyReview": "दैनिक समीक्षा",
+        "deepScript": "Deep Script",
+        "letterRiver": "लेटर रिवर",
+        "loosePlanks": "ढीले तख्ते",
+        "reading": "पठन सीन",
+        "sentences": "वाक्य अभ्यास"
+      },
       "nextStep": {
         "nextUp": "अगला चरण: {{label}}",
         "startCta": "{{label}} शुरू करें",
         "unlockedTitle": "आप आगे बढ़ने के लिए तैयार हैं: {{label}} अनलॉक हो गया!"
+      },
+      "reinforcement": {
+        "dailyReview": "सीखी हुई हर चीज़ का अंतराल पर दोहराव",
+        "deepScript": "डंजन रन जो अक्षर, शब्द और वाक्य पक्के करते हैं"
+      },
+      "stages": {
+        "conversation": {
+          "label": "बातचीत",
+          "tagline": "संवाद में इस्तेमाल करें"
+        },
+        "letters": {
+          "label": "अक्षर",
+          "tagline": "वर्णमाला पहचानें"
+        },
+        "reading": {
+          "label": "वाक्य और पढ़ना",
+          "tagline": "वाक्य पढ़ें और बनाएँ"
+        },
+        "words": {
+          "label": "शब्द",
+          "tagline": "उच्चारण करें और शब्द-भंडार बढ़ाएँ"
+        }
       },
       "testOut": {
         "failedBody": "अभ्यास करते रहें — आप जल्द ही वहाँ पहुँच जाएँगे।",
@@ -2689,6 +7241,878 @@ export const interfaceTranslations = {
       "startJourney": "अपनी यात्रा शुरू करें!",
       "todayComplete": "आज: पूरा",
       "todayNotYet": "आज: अभी नहीं"
+    },
+    "ui": {
+      "achievementShareCard": {
+        "brand": "लेटर रिवर",
+        "continue": "जारी रखें",
+        "dismiss": "हटाएँ",
+        "languages": {
+          "amharic": "अम्हारिक",
+          "arabic": "अरबी",
+          "bengali": "बंगाली",
+          "english": "अंग्रेज़ी",
+          "french": "फ़्रेंच",
+          "hebrew": "हिब्रू",
+          "hindi": "हिंदी",
+          "japanese": "जापानी",
+          "mandarin": "मैंडरिन",
+          "portuguese": "पुर्तगाली",
+          "russian": "रूसी",
+          "spanish": "स्पेनिश"
+        },
+        "levelShort": "स्तर {{level}}",
+        "player": "खिलाड़ी"
+      },
+      "achievementsView": {
+        "allAchievements": "सभी उपलब्धियाँ ({{count}})",
+        "claimStars": "+{{stars}} पाएँ",
+        "claimableAwards": "पाने के लिए तैयार इनाम",
+        "claimingReward": "इनाम मिल रहा है...",
+        "completeMilestones": "{{count}} माइलस्टोन पूरे करें।",
+        "completeOneMilestone": "{{count}} माइलस्टोन पूरा करें।",
+        "currentMilestone": "मौजूदा माइलस्टोन • {{name}}",
+        "groups": {
+          "bridgeBuilder": "ब्रिज बिल्डर",
+          "deepScript": "Deep Script",
+          "letterRiver": "लेटर रिवर",
+          "moreAchievements": "और उपलब्धियाँ"
+        },
+        "level": "स्तर {{level}}",
+        "mostRecent": "सबसे हाल के",
+        "noAchievements": "अभी कोई उपलब्धि मौजूद नहीं है।",
+        "noClaimable": "अभी पाने के लिए कोई उपलब्धि नहीं है।",
+        "noInProgress": "अभी कोई माइलस्टोन प्रगति में नहीं है।",
+        "noInProgressSection": "इस सेक्शन में कोई माइलस्टोन प्रगति में नहीं है।",
+        "percentCompleted": "{{percent}}% पूरा",
+        "polyglotPioneer": "बहुभाषी अग्रणी",
+        "polyglotPioneerSummary": "5 अलग-अलग भाषा पथ पूरे किए।",
+        "upcomingMilestones": "आने वाले माइलस्टोन",
+        "xpToLevel": "स्तर {{level}} के लिए {{current}} / {{total}} XP"
+      },
+      "app": {
+        "skipToContent": "सीधे कंटेंट पर जाएँ"
+      },
+      "archiveScreen": {
+        "addedToCombat": "आपकी अगली लड़ाई में जोड़ा गया",
+        "collect": "उठाएँ",
+        "collected": "उठा लिया",
+        "insight": "आप प्राचीन ग्रंथ पढ़ते हैं और अक्षरों के पैटर्न समझने लगते हैं।",
+        "title": "अभिलेख कक्ष"
+      },
+      "battleTransition": {
+        "bossEncounter": "बॉस से मुकाबला",
+        "encounter": "मुकाबला"
+      },
+      "bridgeBuilderGame": {
+        "back": "वापस",
+        "bridgeCollapsed": "पुल टूट गया!",
+        "bridgeComplete": "पुल पूरा हुआ!",
+        "bridgeGaveOut": "पुल टिक नहीं पाया। चैट में जाने से पहले दोबारा तैयारी करें।",
+        "buildAgain": "फिर से बनाएँ",
+        "continueToChat": "चैट पर आगे बढ़ें",
+        "heartsLabel": "{{maxHearts}} में से {{hearts}} दिल",
+        "next": "आगे",
+        "points": "{{count}} अंक",
+        "pts": "अंक"
+      },
+      "bridgeBuilderSetup": {
+        "alreadyKnow": "थोड़ी {{language}} पहले से आती है?",
+        "backToGuided": "गाइडेड पर वापस",
+        "bridgeBuilder": "ब्रिज बिल्डर",
+        "bridgeBuilderComplete": "ब्रिज बिल्डर पूरा",
+        "bridgeBuilderNotComplete": "ब्रिज बिल्डर पूरा नहीं",
+        "complete": "पूरा",
+        "continue": "जारी रखें",
+        "continueDeepScript": "Deep Script जारी रखें",
+        "continueVocabBuilder": "वोकैब बिल्डर जारी रखें",
+        "deepScript": "Deep Script",
+        "deepScriptComplete": "Deep Script पूरा",
+        "deepScriptDone": "Deep Script हो गया",
+        "deepScriptFloor": "Deep Script फ़्लोर",
+        "deepScriptFloorDesc": "इस पैक से बना डंजन फ़्लोर",
+        "deepScriptNotComplete": "Deep Script पूरा नहीं",
+        "difficultyBand": {
+          "Advanced": "एडवांस",
+          "Core": "मुख्य",
+          "Starter": "शुरुआती"
+        },
+        "expertTitle": "अपनी लाइब्रेरी में खोजें और फ़िल्टर करें",
+        "floatingPlanksComplete": "तैरते तख्ते पूरा",
+        "floatingPlanksNotComplete": "तैरते तख्ते पूरा नहीं",
+        "fullyCompleted": "पूरी तरह पूरा",
+        "goalTitle": "आज आप क्या करना चाहते हैं?",
+        "goals": {
+          "all": "सभी लक्ष्य",
+          "ask-questions": "सवाल पूछना",
+          "connect-ideas": "विचार जोड़ना",
+          "reading-patterns": "पढ़ने के पैटर्न",
+          "sound-natural": "स्वाभाविक बोलना",
+          "time-and-sequence": "समय और क्रम"
+        },
+        "lastUsedDeepScript": "पिछली बार: Deep Script",
+        "lastUsedVocabBuilder": "पिछली बार: वोकैब बिल्डर",
+        "loosePlanks": "ढीले तख्ते",
+        "minutes": "{{count}} मिनट",
+        "newCount": "{{count}} नए",
+        "notCompleted": "पूरा नहीं हुआ",
+        "packCheckComplete": "{{pack}} की शब्द जाँच पूरी — अभ्यास करते रहें!",
+        "packCount": "{{count}} पैक",
+        "partiallyCompleted": "कुछ हिस्सा पूरा",
+        "planksDone": "तख्ते पूरे",
+        "play": "खेलें",
+        "primaryType": {
+          "connector": "संयोजक",
+          "mixed": "मिला-जुला",
+          "noun": "संज्ञा",
+          "phrase": "वाक्यांश",
+          "reading-pattern": "पठन पैटर्न",
+          "verb": "क्रिया"
+        },
+        "progressDots": "प्रगति के बिंदु",
+        "quickWordCheck": "झटपट शब्द जाँच",
+        "quickWordCheckDesc": "ये पहले से आते हैं? परिचय छोड़ें",
+        "quizCovered": "स्किल चेक क्विज़ में शामिल था",
+        "quizPassed": "क्विज़ पास!",
+        "readyForSentences": "वाक्य अभ्यास के लिए तैयार: {{packs}}",
+        "reviewCount": "{{count}} दोहराने हैं",
+        "reviewDueNow": "अभी दोहराएँ",
+        "reviewLocked": "दोहराना अनलॉक करने के लिए पहले एक पैक पूरा करें।",
+        "reviewSummary": "{{due}} बाकी · {{weak}} कमज़ोर आइटम",
+        "searchPlaceholder": "पैक या लक्ष्य खोजें",
+        "sentenceReady": "अब वाक्यों के लिए तैयार!",
+        "skillCheckComplete": "स्किल चेक पूरा — और शब्द पक्के करने के लिए अभ्यास करते रहें!",
+        "skillCheckDesc": "जिन पैक में आप माहिर हैं, उन्हें अनलॉक करने के लिए झटपट स्किल चेक दें",
+        "sortDifficulty": "कठिनाई",
+        "sortRecommended": "सुझाए गए",
+        "sortTime": "सबसे कम समय",
+        "start": "शुरू करें",
+        "startDueReview": "बाकी दोहराना शुरू करें",
+        "statusDone": "पूरा",
+        "statusLocked": "लॉक",
+        "statusNew": "नया",
+        "statusStarted": "जारी",
+        "tabAdvancedTools": "एडवांस टूल",
+        "tabAllPacks": "सभी पैक",
+        "tabBrowseByGoal": "लक्ष्य से चुनें",
+        "tabJourney": "सफ़र",
+        "vocabBuilder": "वोकैब बिल्डर",
+        "vocabBuilderDesc": "पैक का क्रमबद्ध अभ्यास",
+        "vocabularyViews": "शब्दावली के व्यू",
+        "wordConfirmed": "आपके स्किल चेक से {{count}} शब्द पक्का हुआ",
+        "wordConfirmedInPack": "{{pack}} में {{correct}}/{{total}} शब्द पक्का",
+        "wordCount": "{{count}} शब्द",
+        "wordsConfirmed": "आपके स्किल चेक से {{count}} शब्द पक्के हुए",
+        "wordsConfirmedInPack": "{{pack}} में {{correct}}/{{total}} शब्द पक्के"
+      },
+      "combatScreen": {
+        "battle": "लड़ाई",
+        "chooseRune": "एक रून चुनें",
+        "consonants": "व्यंजन",
+        "generateLetter": "अक्षर बनाएँ",
+        "letterTray": "अक्षर ट्रे",
+        "loading": "लोड हो रहा है...",
+        "openGameMenu": "गेम मेनू खोलें",
+        "overwhelmed": "हिम्मत जवाब दे गई...",
+        "proceed": "आगे बढ़ें",
+        "vowels": "स्वर",
+        "wordVanquished": "शब्द पर जीत!"
+      },
+      "conversationRecap": {
+        "againShort": "फिर से"
+      },
+      "dailyView": {
+        "claimAll": "सभी पाएँ +{{stars}}",
+        "claimReward": "+{{reward}} पाएँ",
+        "claimedOn": "{{date}} को मिला",
+        "claimedToday": "आज मिल गया",
+        "claiming": "मिल रहा है…",
+        "complete": "पूरा",
+        "inProgress": "प्रगति में",
+        "inProgressEllipsis": "प्रगति में…",
+        "keepGoing": "लगे रहें!",
+        "loading": "दैनिक क्वेस्ट लोड हो रहे हैं…",
+        "modes": {
+          "bridgeBuilder": "वोकैब बिल्डर",
+          "deepScript": "Deep Script",
+          "letterRiver": "लेटर रिवर"
+        },
+        "questComplete": "क्वेस्ट पूरा",
+        "questReward": "क्वेस्ट का इनाम",
+        "rewardCollected": "इनाम मिल गया",
+        "tipFocus": "फोकस में {{letter}} वाले सटीक कैच गिने जाते हैं — ध्यान से सही जगह डालें।",
+        "tipSpice": "मसाला आपकी शर्त जाँचता है — शुरू दबाने से पहले वह सेटिंग चालू करें और क्वेस्ट पूरा करने के लिए एक सेशन खत्म करें।",
+        "tipWarmup": "दो पूरे गेम सेशन खत्म करने पर वार्म-अप पूरा होता है।",
+        "tipsTitle": "आज के रन के लिए टिप्स"
+      },
+      "deepScriptMode": {
+        "gameMenu": "गेम मेनू",
+        "menu": "मेनू",
+        "resume": "फिर शुरू करें",
+        "settings": "सेटिंग्स"
+      },
+      "dualRoleModeSelector": {
+        "back": "वापस",
+        "dualRoleDescription": "छोटी बातचीत में वक्ता A और वक्ता B दोनों बनकर सीखें। हर बारी सुनने/बोलने और टाइप करने/चुनने के बीच बदलती है।",
+        "dualRoleSubtitle": "बातचीत के दोनों पक्ष निभाएँ",
+        "dualRoleTitle": "दोनों भूमिकाओं वाली बातचीत",
+        "featureAlternating": "बारी-बारी से मॉड्यूल जोड़े (सुनें→दोहराएँ, टाइप करें→चुनें)",
+        "featureProgression": "असली बातचीत जैसी प्रगति",
+        "featureReinforcement": "नए वाक्यांशों का पक्का अभ्यास",
+        "featureShortSessions": "छोटे, फ़ोकस वाले सेशन (4 बारी)",
+        "recommended": "★ सुझाया गया"
+      },
+      "dualRoleSession": {
+        "loading": "बातचीत लोड हो रही है..."
+      },
+      "emptyState": {
+        "noAchievementsDescription": "अपनी पहली उपलब्धि पाने के लिए खेलना शुरू करें!",
+        "noAchievementsTitle": "अभी कोई उपलब्धि नहीं",
+        "nothingToReviewDescription": "बहुत बढ़िया! आपका सब पूरा है।",
+        "nothingToReviewTitle": "दोहराने के लिए कुछ नहीं",
+        "questsCompleteDescription": "नई दैनिक चुनौतियों के लिए कल फिर आएँ।",
+        "questsCompleteTitle": "सभी क्वेस्ट पूरे!",
+        "startPlaying": "खेलना शुरू करें"
+      },
+      "errorBoundary": {
+        "crashed": "कुछ क्रैश हो गया।"
+      },
+      "explorationScreen": {
+        "bubbleMinigame": "बुलबुले मिलाने वाला मिनीगेम",
+        "clearMoreWords": "मेमोरी गेट खुलने से पहले पैक के {{count}} और शब्द पूरे करें।",
+        "clearOneMoreWord": "मेमोरी गेट खुलने से पहले पैक का 1 और शब्द पूरा करें।",
+        "cleared": "पार हुआ",
+        "compassNorth": "उ",
+        "memorySeal": "इस दरवाज़े पर स्मृति की मुहर लगी है। अंदर जाने के लिए मेमोरी गेट में 80%+ स्कोर करें।",
+        "openGameMenu": "गेम मेनू खोलें",
+        "pillarObject": "खंभे वाला गेम ऑब्जेक्ट",
+        "unexploredBehind": "आपके पीछे अनदेखा रास्ता",
+        "unexploredPassage": "अनदेखा रास्ता"
+      },
+      "featureErrorBoundary": {
+        "tryAgain": "फिर कोशिश करें",
+        "unableToLoad": "{{feature}} लोड नहीं हो सका",
+        "unableToLoadFeature": "यह फ़ीचर लोड नहीं हो सका"
+      },
+      "firstSessionSuccess": {
+        "continue": "जारी रखें",
+        "dailyQuests": "अपने दैनिक क्वेस्ट के लिए कल फिर आएँ",
+        "lettersLearned": "सीखे गए अक्षर",
+        "message": "आपने अपना पहला सेशन पूरा किया। ऐसे ही आगे बढ़ें!",
+        "starsEarned": "कमाए सितारे",
+        "title": "शानदार शुरुआत!",
+        "tryVocabBuilder": "शब्द अभ्यास के लिए वोकैब बिल्डर आज़माएँ",
+        "whatsNext": "आगे क्या"
+      },
+      "floatingCapsules": {
+        "completed": "पूरा हुआ!",
+        "continue": "जारी रखें",
+        "mismatches": "गलत जोड़े: {{count}}",
+        "showHint": "संकेत दिखाएँ",
+        "time": "समय: {{seconds}} से.",
+        "wordsLearned": "सीखे गए शब्द:"
+      },
+      "gameContext": {
+        "adjustGoal": "लक्ष्य बदलें",
+        "associationModeDescription": "टोकरियों में तस्वीरें दिखती हैं; अक्षर को उस तस्वीर पर खींचें जिसका नाम उस अक्षर की ध्वनि से शुरू होता है।",
+        "associationModeLabel": "एसोसिएशन मोड",
+        "associationModeTitle": "एसोसिएशन मोड",
+        "clickModeDescription": "खींचने के बजाय, अक्षर पर क्लिक करके उसे चुनें, फिर टोकरी पर क्लिक करके रखें। जिन्हें खींचने में दिक्कत हो, उनके लिए खेलना आसान हो जाता है।",
+        "clickModeLabel": "क्लिक मोड",
+        "clickModeTitle": "क्लिक मोड",
+        "close": "बंद करें",
+        "darkModeDescription": "गहरे रंगों वाली थीम पर जाएँ, जो कम रोशनी में आँखों के लिए आरामदायक है।",
+        "darkModeLabel": "डार्क मोड",
+        "darkModeTitle": "डार्क मोड",
+        "decreaseGoal": "लक्ष्य घटाएँ",
+        "fontDefault": "डिफ़ॉल्ट",
+        "fontLexendDyslexia": "Lexend / Noto Sans (डिस्लेक्सिया के अनुकूल)",
+        "gameFontDescription": "अलग-अलग फ़ॉन्ट में से चुनें, जिनमें डिस्लेक्सिया के अनुकूल विकल्प भी हैं। कुछ फ़ॉन्ट खास तौर पर इसलिए बने हैं कि अक्षर पहचानना आसान हो।",
+        "gameFontLabel": "गेम फ़ॉन्ट",
+        "gameFontTitle": "गेम फ़ॉन्ट",
+        "gameSpeedDescription": "तय करता है कि अक्षर स्क्रीन पर कितनी तेज़ी से चलें। धीमी गति से अक्षर पहचानने और खींचने का ज़्यादा समय मिलता है।",
+        "goalInformation": "लक्ष्य की जानकारी",
+        "goalProgress": "लक्ष्य की प्रगति",
+        "goalSettings": "लक्ष्य सेटिंग्स",
+        "increaseGoal": "लक्ष्य बढ़ाएँ",
+        "pauseGame": "गेम रोकें",
+        "randomLettersDescription": "अक्षर वर्णमाला के क्रम के बजाय बेतरतीब आते हैं, जिससे अभ्यास में विविधता आती है।",
+        "reducedMotionDescription": "घुमाव और पेचीदा चाल हटाकर एनिमेशन सरल करता है; अक्षर सीधी रेखा में चलते हैं, ताकि उन पर नज़र रखना आसान हो।",
+        "showIntroductionsDescription": "खेल में हर नया अक्षर आने से पहले उसका परिचय स्क्रीन दिखाता है, ताकि आप खेलने से पहले उसे सीख लें।",
+        "shuffle": "क्रम मिलाएँ",
+        "slowRiverDescription": "अक्षर किनारे से बाहर बहने के बजाय स्क्रीन के बीच तक आकर रुक जाते हैं। इससे हर अक्षर पहचानकर रखने के लिए असीमित समय मिलता है।",
+        "slowRiverLabel": "धीमी नदी मोड",
+        "slowRiverTitle": "धीमी नदी मोड"
+      },
+      "guardianSigilEncounter": {
+        "answerPool": "संरक्षक के जवाबों के विकल्प",
+        "meaning": "अर्थ",
+        "title": "संरक्षक चिह्न",
+        "transliteration": "उच्चारण"
+      },
+      "inspectPanel": {
+        "close": "बंद करें",
+        "defaultText": {
+          "altar": "चमकदार काले पत्थर की वेदी। किनारे पर खुदे रून हल्के-हल्के चमक रहे हैं, जैसे आपके ध्यान का इंतज़ार हो।",
+          "bookshelf": "प्राचीन ग्रंथों की कतारें, जिनकी जिल्दें उम्र से चटक चुकी हैं। एक किताब से मानो हल्की रोशनी धड़क रही है।",
+          "chest": "दीवार के पास धूल भरा संदूक रखा है। अंदर कुछ चमक रहा है। आपको सेहत लौटाने वाली दवा की एक छोटी शीशी मिलती है।",
+          "mural": "एक भित्तिचित्र, जिसमें प्राचीन धातुओं के पैटर्न विशाल पेड़ की तरह शाखाओं में फैले हैं।",
+          "other": "आप उस चीज़ को ध्यान से देखते हैं।",
+          "scrollStand": "काँसे के स्टैंड पर खुला हुआ एक पट्ट-लेख। स्याही अब भी ऐसे चमकती है, मानो अभी लिखा गया हो।",
+          "sigil": "आपके सामने हवा में एक चिह्न धधक रहा है — एक शब्द-जीव इंतज़ार में है।"
+        },
+        "take": "लें"
+      },
+      "journeyMap": {
+        "completedStageAria": "{{stage}} (पूरा)",
+        "current": "मौजूदा",
+        "currentStageAria": "{{stage}} (मौजूदा)",
+        "stages": {
+          "conversation": "बातचीत",
+          "letters": "अक्षर",
+          "reading": "पढ़ना",
+          "words": "शब्द"
+        },
+        "title": "सीखने का सफ़र"
+      },
+      "kitSelectScreen": {
+        "beginExpedition": "अभियान शुरू करें",
+        "chooseSource": "शब्दों का स्रोत चुनें",
+        "chooseType": "अभियान का प्रकार चुनें",
+        "noSeenPacks": "यहाँ अनलॉक करने के लिए पहले वोकैब बिल्डर में कोई पैक खेलें।",
+        "packSentencesDesc": "किसी सीखे हुए पैक के शब्द इस्तेमाल करें",
+        "packWordsDesc": "चुने हुए पैक से शब्द लें",
+        "random": "रैंडम",
+        "randomSeenPack": "कोई भी देखा हुआ पैक",
+        "randomSentencesDesc": "सभी सीखे हुए शब्दों में से",
+        "randomWordsDesc": "पूरे शब्द भंडार में से",
+        "sentenceExpedition": "वाक्य अभियान",
+        "sentences": "वाक्य",
+        "sentencesDesc": "शब्द ब्लॉक से वाक्य बनाएँ",
+        "sentencesLocked": "अनलॉक करने के लिए एक शब्दावली पैक पूरा करें",
+        "title": "Deep Script",
+        "wordExpedition": "शब्द अभियान",
+        "wordPack": "शब्द पैक",
+        "words": "शब्द",
+        "wordsDesc": "अक्षर-अक्षर जोड़कर शब्द लिखें"
+      },
+      "loosePlanksGame": {
+        "back": "वापस",
+        "done": "हो गया",
+        "next": "आगे",
+        "planksSecured": "तख्ते पक्के हो गए!",
+        "tapMatching": "अब मिलते-जुलते तख्ते पर टैप करें",
+        "tapToSelect": "चुनने के लिए किसी तख्ते पर टैप करें"
+      },
+      "memoryGateMiniGame": {
+        "chooseMeaning": "सही अर्थ चुनें",
+        "chooseTransliteration": "सही उच्चारण चुनें",
+        "correct": "सही।",
+        "correctCheckMeaning": "सही। अब अर्थ देखें।",
+        "correctCheckTransliteration": "सही। अब उच्चारण देखें।",
+        "gateUnsealed": "गेट खुल गया",
+        "mistakes": "{{count}} गलतियाँ",
+        "notYet": "अभी नहीं। यह शब्द आखिर के आसपास फिर आएगा।",
+        "proceed": "आगे बढ़ें",
+        "sealRejects": "मुहर ने आपकी कोशिश ठुकरा दी",
+        "success": "{{percent}}% सफलता",
+        "title": "मेमोरी गेट",
+        "tryAgain": "फिर कोशिश करें"
+      },
+      "moduleCard": {
+        "back": "वापस",
+        "dictionary": "शब्दकोश",
+        "grammar": "व्याकरण",
+        "grammarPart": "व्याकरण भाग {{number}}",
+        "locked": "यह पाठ अनलॉक करने के लिए पिछला मॉड्यूल पूरा करें",
+        "matchEmojis": "शब्दों को उनके इमोजी से मिलाएँ",
+        "noSentences": "कोई वाक्य उपलब्ध नहीं",
+        "percentComplete": "{{percent}}% पूरा",
+        "playGame": "गेम खेलें",
+        "practice": "अभ्यास",
+        "practiceGrammar": "शब्दावली के शब्दों से व्याकरण का अभ्यास करें",
+        "practiceVocabulary": "शब्दावली के शब्दों का अभ्यास करें",
+        "sentenceCount": "{{count}} वाक्य",
+        "sentenceReading": "वाक्य पढ़ना",
+        "startGame": "गेम शुरू करें",
+        "startGrammar": "व्याकरण शुरू करें",
+        "startReading": "पढ़ना शुरू करें",
+        "vocabPractice": "शब्दावली अभ्यास",
+        "vocabularyPart": "शब्दावली भाग {{number}}"
+      },
+      "moduleDictionary": {
+        "close": "बंद करें",
+        "grammarCount": "व्याकरण ({{count}} शब्द)",
+        "title": "{{module}} शब्दकोश",
+        "transliteration": "उच्चारण",
+        "vocabularyCount": "शब्दावली ({{count}} शब्द)"
+      },
+      "onboardingGoal": {
+        "goals": {
+          "beginner": {
+            "description": "बिल्कुल शुरू से, कदम-दर-कदम वर्णमाला सीखें।",
+            "title": "मैं बिल्कुल नया हूँ"
+          },
+          "familiar": {
+            "description": "मैं कुछ अक्षर पहचानता हूँ और आगे बढ़ना चाहता हूँ।",
+            "title": "मुझे थोड़ा आता है"
+          },
+          "returning": {
+            "description": "मुझे बुनियादी बातें आती हैं और मैं अभ्यास बनाए रखना चाहता हूँ।",
+            "title": "मुझे रोज़ अभ्यास चाहिए"
+          }
+        },
+        "subtitle": "इससे हम आपका पहला अनुभव आपके हिसाब से बना पाते हैं।",
+        "title": "आप यहाँ किसलिए आए हैं?"
+      },
+      "packVowelLayoutsIntro": {
+        "beatOne": "{{count}} बीट",
+        "beatOther": "{{count}} बीट",
+        "empty": "इस पैक में अभी कोई स्वर लेआउट टैग नहीं है।",
+        "instructions": "किसी आइकन का स्वर पैटर्न सीखने के लिए उस पर टैप करें।",
+        "startPractice": "अभ्यास शुरू करें",
+        "title": "स्वर पैटर्न"
+      },
+      "paywallModal": {
+        "badges": {
+          "annual": "सबसे किफ़ायती",
+          "lifetime": "एक बार भुगतान"
+        },
+        "features": {
+          "all_inclusive": "सभी मोड का असीमित एक्सेस",
+          "bar_chart": "सीखने के विस्तृत आँकड़े",
+          "explore": "असीमित Deep Script रन",
+          "extension": "सभी शब्दावली पैक अनलॉक"
+        },
+        "monthlyEquivalent": "($3.99/माह)",
+        "notNow": "अभी नहीं",
+        "plans": {
+          "annual": "सालाना",
+          "lifetime": "लाइफ़टाइम",
+          "monthly": "मासिक"
+        },
+        "priceOneTime": "${{amount}} एक बार",
+        "pricePerMonth": "${{amount}}/माह",
+        "pricePerYear": "${{amount}}/साल",
+        "startPremium": "प्रीमियम शुरू करें",
+        "trialNote": "7 दिन का मुफ़्त ट्रायल। कभी भी रद्द करें।",
+        "unlockFeature": "{{feature}} अनलॉक करें",
+        "upgrade": "प्रीमियम में अपग्रेड करें"
+      },
+      "pillarMiniGame": {
+        "aligned": "खंभा सीध में आ गया",
+        "proceed": "आगे बढ़ें",
+        "wordLabel": "शब्द {{word}}"
+      },
+      "premiumValueScreen": {
+        "benefits": {
+          "bar_chart": {
+            "desc": "आपकी सीखने की प्रगति की गहरी जानकारी",
+            "title": "विस्तृत आँकड़े"
+          },
+          "block": {
+            "desc": "कोई रुकावट नहीं, बस सीखना",
+            "title": "बिना विज्ञापन का अनुभव"
+          },
+          "explore": {
+            "desc": "रोज़ के रन की कोई सीमा नहीं — जितना चाहें खोजें",
+            "title": "असीमित Deep Script"
+          },
+          "extension": {
+            "desc": "ब्रिज बिल्डर का हर शब्द पैक अनलॉक करें",
+            "title": "सभी शब्दावली पैक"
+          },
+          "favorite": {
+            "desc": "नई भाषाएँ और फ़ीचर जोड़ने में हमारी मदद करें",
+            "title": "डेवलपमेंट में सहयोग करें"
+          },
+          "forum": {
+            "desc": "हर संवाद वाली सिचुएशन का अभ्यास करें",
+            "title": "असीमित बातचीत"
+          },
+          "palette": {
+            "desc": "सीखने का माहौल अपने हिसाब से बनाएँ",
+            "title": "कस्टम थीम"
+          },
+          "waves": {
+            "desc": "हमेशा मुफ़्त — कभी कोई सीमा नहीं",
+            "title": "असीमित लेटर रिवर"
+          }
+        },
+        "bestValue": "सबसे किफ़ायती",
+        "continueLearning": "सीखना जारी रखें",
+        "maybeLater": "शायद बाद में",
+        "monthlyEquivalent": "($3.99/माह)",
+        "plans": {
+          "annual": "सालाना",
+          "lifetime": "लाइफ़टाइम",
+          "monthly": "मासिक"
+        },
+        "priceOneTime": "${{amount}} एक बार",
+        "pricePerMonth": "${{amount}}/माह",
+        "pricePerYear": "${{amount}}/साल",
+        "startPremium": "प्रीमियम शुरू करें",
+        "subtitle": "सीखने का पूरा अनुभव अनलॉक करें",
+        "thankYou": "लेटर रिवर को सपोर्ट करने के लिए धन्यवाद। सभी फ़ीचर अनलॉक हैं।",
+        "title": "लेटर रिवर प्रीमियम",
+        "trialNote": "7 दिन का मुफ़्त ट्रायल। कभी भी रद्द करें। कीमतें USD में।",
+        "youArePremium": "आप प्रीमियम सदस्य हैं!"
+      },
+      "premiumWelcomeModal": {
+        "continue": "जारी रखें",
+        "features": {
+          "bar_chart": "सीखने के विस्तृत आँकड़े तैयार हैं",
+          "explore": "असीमित Deep Script डंजन रन",
+          "extension": "सभी शब्दावली पैक अब अनलॉक हैं",
+          "forum": "बातचीत की हर सिचुएशन उपलब्ध है"
+        },
+        "suggestion": "ब्रिज बिल्डर में कोई नया शब्दावली पैक आज़माएँ — सभी पैक अब अनलॉक हैं!",
+        "thankYou": "लेटर रिवर को सपोर्ट करने के लिए धन्यवाद। अभी-अभी यह सब अनलॉक हुआ है:",
+        "title": "प्रीमियम में आपका स्वागत है!",
+        "tryThisFirst": "पहले इसे आज़माएँ"
+      },
+      "profileEditorModal": {
+        "avatarOption": "अवतार विकल्प",
+        "cancel": "रद्द करें",
+        "chooseAvatar": "अवतार चुनें",
+        "close": "बंद करें",
+        "displayName": "दिखने वाला नाम",
+        "save": "सेव करें",
+        "title": "प्रोफ़ाइल बदलें"
+      },
+      "progressContext": {
+        "allTiersComplete": "सभी टियर पूरे! +{{stars}} ⭐ अब एक नई उपलब्धि उपलब्ध है।",
+        "claimErrorDescription": "सितारे आपकी प्रोफ़ाइल में नहीं जुड़ सके। कृपया फिर कोशिश करें।",
+        "claimErrorTitle": "इनाम पाने में गड़बड़ी",
+        "claimFromQuest": "इस क्वेस्ट से +{{count}} ⭐ पाएँ!",
+        "claimedStars": "+{{stars}} ⭐ मिले",
+        "dailyRewardClaimed": "दैनिक इनाम मिल गया",
+        "dailyRewardsClaimed": "दैनिक इनाम मिल गए",
+        "freezePurchased": "{{count}} सितारों में फ़्रीज़ खरीदा। 1 दिन छूटने पर भी आपकी स्ट्रीक सुरक्षित है।",
+        "freezeTitle": "फ़्रीज़ चालू!",
+        "freezeUsedFree": "एक मुफ़्त फ़्रीज़ इस्तेमाल हुआ। 1 दिन छूटने पर भी आपकी स्ट्रीक सुरक्षित है।",
+        "levelUpDescription": "आप स्तर {{level}} पर पहुँच गए!",
+        "levelUpTitle": "स्तर बढ़ गया!",
+        "mastered": "महारत हासिल! +{{stars}} ⭐ नई उपलब्धि अनलॉक!",
+        "milestone100": "सौ दिन की ज्वाला",
+        "milestone14": "दो हफ़्ते की आग",
+        "milestone3": "3 दिन की चिंगारी",
+        "milestone30": "महीने भर की लपट",
+        "milestone7": "हफ़्ते भर की लौ",
+        "milestoneDescription": "आपकी {{days}} दिन की स्ट्रीक के लिए +{{stars}} सितारे!",
+        "questCompleteClaim": "क्वेस्ट पूरा! अपना इनाम पाएँ।",
+        "questCompleteTitle": "{{title}} पूरा",
+        "starsAdded": "आपकी प्रोफ़ाइल में +{{stars}} ⭐ जुड़े",
+        "streakRestoredDescription": "{{count}} सितारों में आपकी स्ट्रीक ठीक कर दी गई है।",
+        "streakRestoredTitle": "स्ट्रीक वापस आ गई!",
+        "tierNumber": "टियर {{tier}}",
+        "tierReady": "टियर {{tier}} का इनाम तैयार! +{{stars}} ⭐"
+      },
+      "pwaInstallPrompt": {
+        "description": "झटपट खोलने और ऑफ़लाइन खेलने के लिए होम स्क्रीन पर जोड़ें!",
+        "install": "इंस्टॉल करें",
+        "notNow": "अभी नहीं",
+        "title": "लेटर रिवर इंस्टॉल करें"
+      },
+      "readingArea": {
+        "closeCorrectAnswer": "लगभग सही! सही जवाब है:",
+        "perfect": "एकदम सही!",
+        "pressEnterNext": "अगले वाक्य पर जाने के लिए Enter दबाएँ",
+        "reviewingPrevious": "पिछला शब्द दोहरा रहे हैं",
+        "typeFullSentence": "पूरा वाक्य टाइप करें...",
+        "vowelLayoutHint": "स्वर लेआउट का संकेत"
+      },
+      "reminderPrompt": {
+        "enable": "चालू करें",
+        "gentleNudge": "हम हर दिन एक हल्की-सी याद दिलाएँगे।",
+        "notNow": "अभी नहीं",
+        "personalReminder": "रोज़ अभ्यास के लिए अपना रिमाइंडर सेट करें।",
+        "question": "स्ट्रीक बनाए रखने के लिए रोज़ का रिमाइंडर चाहिए?"
+      },
+      "roomChoiceScreen": {
+        "choosePath": "अपना रास्ता चुनें",
+        "guardianAwaits": "संरक्षक इंतज़ार में है",
+        "retreat": "पीछे हटें",
+        "roomProgress": "कमरा {{current}} / {{total}}",
+        "won": "{{count}} जीते"
+      },
+      "runEndScreen": {
+        "backToMenu": "मेनू पर वापस",
+        "defeat": "अभिलेख ने एक और खोजी को निगल लिया...",
+        "encountersCleared": "पार किए मुकाबले",
+        "expeditionComplete": "अभियान पूरा!",
+        "floorCleared": "फ़्लोर {{floor}} पार!",
+        "guardianFallenDescend": "संरक्षक हार गया। अगले फ़्लोर पर उतरें या पुल पर लौटें।",
+        "guardianFallenDone": "संरक्षक हार गया। इस पैक का अभियान पूरा हुआ।",
+        "newExpedition": "नया अभियान",
+        "nextFloor": "अगला फ़्लोर",
+        "roomsExplored": "खोजे गए कमरे",
+        "runEnded": "रन खत्म",
+        "sentencesBuilt": "बनाए वाक्य",
+        "sentencesLost": "वाक्य कुछ ज़्यादा मुश्किल निकले...",
+        "sentencesWon": "सभी वाक्य जीत लिए। शाबाश!",
+        "wordsDefeated": "हराए शब्द",
+        "wordsLearned": "सीखे गए शब्द"
+      },
+      "runStatusBar": {
+        "won": "{{count}} जीते"
+      },
+      "sentenceCombatScreen": {
+        "connectorSlot": "संयोजक की जगह: अर्थ देखने के लिए टैप करें",
+        "connectors": "संयोजक",
+        "expeditionComplete": "अभियान पूरा!",
+        "finish": "खत्म करें",
+        "loading": "लोड हो रहा है...",
+        "openGameMenu": "गेम मेनू खोलें",
+        "overwhelmed": "हिम्मत जवाब दे गई...",
+        "packWord": "पैक का शब्द",
+        "packWords": "पैक के शब्द",
+        "proceed": "आगे बढ़ें",
+        "sentenceComplete": "वाक्य पूरा!",
+        "wordBlocks": "शब्द ब्लॉक",
+        "wordBreakdown": "शब्द-दर-शब्द अर्थ"
+      },
+      "sentenceIntroPopup": {
+        "skip": "छोड़ें",
+        "skipAria": "परिचय छोड़ें",
+        "title": "ये शब्द सीखें"
+      },
+      "sessionNextStep": {
+        "needsPracticeOne": "{{letters}} का और अभ्यास ज़रूरी है",
+        "needsPracticeOther": "{{letters}} का और अभ्यास ज़रूरी है",
+        "practicedImprovedOne": "{{count}} अक्षर का अभ्यास, {{improved}} में सुधार",
+        "practicedImprovedOther": "{{count}} अक्षरों का अभ्यास, {{improved}} में सुधार",
+        "practicedOne": "{{count}} अक्षर का अभ्यास किया",
+        "practicedOther": "{{count}} अक्षरों का अभ्यास किया",
+        "whatsNext": "आगे क्या"
+      },
+      "settingsView": {
+        "active": "चालू",
+        "appFontDescription": "सिर्फ़ ऐप इंटरफ़ेस का फ़ॉन्ट बदलता है। गेम मोड के टेक्स्ट पर अलग गेम फ़ॉन्ट सेटिंग लागू होती है।",
+        "appFontHeading": "ऐप फ़ॉन्ट",
+        "appFontLabel": "ऐप फ़ॉन्ट",
+        "appFontTitle": "ऐप फ़ॉन्ट",
+        "appLanguage": "ऐप भाषा",
+        "associationModeDescription": "तस्वीरों वाले संकेत दिखाता है, जिससे अक्षर और ध्वनि को जोड़कर याद रखना आसान हो।",
+        "associationModeLabel": "एसोसिएशन मोड",
+        "associationModeTitle": "एसोसिएशन मोड",
+        "backToHome": "होम पर वापस",
+        "clickModeDescription": "खींचने के बजाय क्लिक करके अक्षर चुनें और रखें।",
+        "clickModeLabel": "क्लिक मोड",
+        "clickModeTitle": "क्लिक मोड",
+        "darkModeDescription": "गहरे रंगों वाली थीम पर जाएँ, जो कम रोशनी में आँखों के लिए आरामदायक है।",
+        "darkModeLabel": "डार्क मोड",
+        "darkModeTitle": "डार्क मोड",
+        "fontDefault": "डिफ़ॉल्ट",
+        "fontShuffleDescription": "खेलते समय अक्षरों के फ़ॉन्ट बदलते रहते हैं, ताकि आप उन्हें अलग-अलग रूपों में पहचान सकें।",
+        "fontShuffleLabel": "फ़ॉन्ट शफ़ल",
+        "fontShuffleTitle": "फ़ॉन्ट शफ़ल",
+        "gameFontDescription": "पढ़ने में आसानी और आराम के लिए अलग-अलग फ़ॉन्ट में से चुनें, जिनमें डिस्लेक्सिया के अनुकूल विकल्प भी हैं।",
+        "gameFontHeading": "गेम फ़ॉन्ट",
+        "gameFontLabel": "गेम फ़ॉन्ट",
+        "gameFontTitle": "गेम फ़ॉन्ट",
+        "gameSettings": "गेम सेटिंग्स",
+        "gameSounds": "गेम की आवाज़ें",
+        "imLearning": "मैं सीख रहा हूँ",
+        "languagePreferences": "भाषा प्राथमिकताएँ",
+        "letterRiverSettings": "लेटर रिवर सेटिंग्स",
+        "levelBadge": "स्तर {{level}}",
+        "logOut": "लॉग आउट",
+        "profileAvatar": "प्रोफ़ाइल अवतार",
+        "progress": "प्रगति",
+        "pronunciationAudio": "उच्चारण ऑडियो",
+        "randomLettersDescription": "अक्षर तय क्रम के बजाय बेतरतीब आते हैं, जिससे अभ्यास में विविधता आती है।",
+        "reducedMotionDescription": "एनिमेशन सरल करता है, जिससे देखने में सुकून रहे और नज़र रखना आसान हो।",
+        "showInfoFor": "{{name}}: जानकारी दिखाएँ",
+        "showIntroductionsDescription": "गेम से पहले हर नए अक्षर का परिचय स्क्रीन दिखाता है, ताकि आप पहले उसकी ध्वनि और आकार देख सकें।",
+        "showVowelPointsDescription": "हिब्रू शब्द स्वर चिह्नों (निक्कुद) के साथ दिखाता है, जैसे शुरुआती किताबों में होता है। बिना स्वर चिह्नों वाली हिब्रू पढ़ने का अभ्यास करने के लिए इसे बंद करें, जैसी रोज़मर्रा के लेखन में होती है।",
+        "showVowelPointsTitle": "हिब्रू स्वर चिह्न",
+        "slowRiverDescription": "अक्षर स्क्रीन पर ज़्यादा देर रहते हैं, ताकि हर अक्षर पहचानकर रखने का ज़्यादा समय मिले।",
+        "slowRiverLabel": "धीमी नदी मोड",
+        "slowRiverTitle": "धीमी नदी मोड",
+        "soundAudio": "साउंड और ऑडियो",
+        "startingLettersDescription": "तय करता है कि अभ्यास की शुरुआत में कितने अक्षर आएँ। कम संख्या से शुरुआत आसान हो सकती है।",
+        "startingLettersLabel": "शुरुआती अक्षर",
+        "startingLettersTitle": "शुरुआती अक्षर",
+        "title": "सेटिंग्स",
+        "version": "River Mint Language App — वर्शन {{version}}",
+        "volume": "वॉल्यूम",
+        "vowelPointsLabel": "हिब्रू स्वर चिह्न",
+        "xpProgress": "{{current}} / {{total}} XP"
+      },
+      "shareButton": {
+        "copiedDescription": "आपका नतीजा पेस्ट करके शेयर करने के लिए तैयार है।",
+        "copiedTitle": "क्लिपबोर्ड पर कॉपी हो गया!",
+        "copyResult": "नतीजा कॉपी करें",
+        "couldNotShareDescription": "इसके बजाय कार्ड का स्क्रीनशॉट लेकर देखें!",
+        "couldNotShareTitle": "शेयर नहीं हो सका",
+        "failedDescription": "कुछ गड़बड़ हो गई। फिर कोशिश करें!",
+        "failedTitle": "शेयर नहीं हो पाया",
+        "share": "शेयर करें",
+        "shared": "शेयर हो गया!"
+      },
+      "shareCard": {
+        "accuracy": "सटीकता",
+        "brand": "लेटर रिवर",
+        "floors": "फ़्लोर",
+        "languages": {
+          "amharic": "अम्हारिक",
+          "arabic": "अरबी",
+          "bengali": "बंगाली",
+          "english": "अंग्रेज़ी",
+          "french": "फ़्रेंच",
+          "hebrew": "हिब्रू",
+          "hindi": "हिंदी",
+          "japanese": "जापानी",
+          "mandarin": "मैंडरिन",
+          "portuguese": "पुर्तगाली",
+          "russian": "रूसी",
+          "spanish": "स्पेनिश"
+        },
+        "letters": "अक्षर",
+        "modes": {
+          "bridgeBuilder": "ब्रिज बिल्डर",
+          "deepScript": "Deep Script",
+          "letterRiver": "लेटर रिवर"
+        },
+        "pack": "पैक",
+        "player": "खिलाड़ी",
+        "result": "नतीजा",
+        "score": "स्कोर",
+        "streak": "स्ट्रीक",
+        "words": "शब्द"
+      },
+      "shrineScreen": {
+        "accept": "आशीर्वाद स्वीकारें",
+        "blessed": "आशीर्वाद मिला",
+        "subtitle": "आगे साथ ले जाने के लिए एक आशीर्वाद चुनें",
+        "title": "प्राचीन मंदिर"
+      },
+      "skillCheck": {
+        "progress": "{{total}} में से {{current}}",
+        "prompts": {
+          "letter": "यह कौन-सा अक्षर है?",
+          "sentence": "इस वाक्य का क्या अर्थ है?",
+          "vocab": "इस शब्द का क्या अर्थ है?"
+        },
+        "skip": "छोड़ें",
+        "title": "झटपट स्किल चेक",
+        "types": {
+          "letter": "अक्षर",
+          "sentence": "वाक्य",
+          "vocab": "शब्दावली"
+        }
+      },
+      "speakButton": {
+        "speak": "सुनें",
+        "speakText": "टेक्स्ट सुनें",
+        "speakWord": "शब्द सुनें",
+        "speaking": "बोल रहा है..."
+      },
+      "streakMilestoneModal": {
+        "bonusStars": "+{{stars}} सितारे",
+        "claimLater": "बाद में लें",
+        "claimReward": "इनाम पाएँ",
+        "claimed": "मिल गया!",
+        "streakAchieved": "{{days}} दिन की स्ट्रीक पूरी!"
+      },
+      "toastContext": {
+        "dismissNotification": "सूचना हटाएँ"
+      },
+      "vowelLayoutIcon": {
+        "ariaLabel": "स्वर लेआउट: {{vowels}}",
+        "newLayout": "नया लेआउट"
+      },
+      "vowelLayoutSystem": {
+        "beatOne": "{{count}} बीट",
+        "beatOther": "{{count}} बीट",
+        "colorsBody": "हर रंग एक अलग स्वर ध्वनि दिखाता है। रंगीन हिस्से स्वरों का क्रम बताते हैं:",
+        "colorsHeading": "रंग = स्वर ध्वनियाँ",
+        "gotIt": "समझ गया!",
+        "howToAppear": "आइकन पढ़ने वाले हिस्से में, हर शब्द के पास दिखते हैं",
+        "howToClick": "किसी शब्द का पूरा स्वर पैटर्न देखने के लिए आइकन पर क्लिक करें",
+        "howToGuide": "पढ़ते समय आइकन को देखकर मदद लें",
+        "howToHeading": "आइकन कैसे इस्तेमाल करें",
+        "howToNewDot": "\"NEW\" बिंदु का मतलब है कि आपने वह पैटर्न अभी नहीं सीखा है",
+        "shapes": {
+          "circle": "गोला",
+          "diamond": "हीरा",
+          "square": "वर्ग",
+          "triangle": "त्रिकोण"
+        },
+        "shapesBody": "आकार बताता है कि शब्द में कितनी स्वर ध्वनियाँ (बीट) हैं:",
+        "shapesHeading": "आकार = स्वर ध्वनियों की संख्या",
+        "sounds": {
+          "A": "\"a\" (आ)",
+          "E": "\"e\" (ए)",
+          "I": "\"i\" (ई)",
+          "O": "\"o\" (ओ)",
+          "U": "\"u\" (ऊ)",
+          "Y": "\"y\" (आइ)"
+        },
+        "subtitle": "इस विज़ुअल सिस्टम को समझें",
+        "title": "स्वर पैटर्न",
+        "whatAreIconsBody": "शब्द स्वर पैटर्न पर चलते हैं। ये रंगीन आइकन हर शब्द के स्वरों का क्रम देखने और सीखने में मदद करते हैं। इन्हें हर आकार के ऊपर, 12 बजे वाली जगह से शुरू करके घड़ी की दिशा में पढ़ा जाता है। पढ़ने का अभ्यास करते समय हर आइकन टेक्स्ट के पास दिखता है।",
+        "whatAreIconsHeading": "ये आइकन क्या हैं?"
+      },
+      "vowelLayoutTeaching": {
+        "close": "बंद करें",
+        "gotIt": "समझ आ गया! ✓",
+        "sequenceLabel": "स्वर क्रम:",
+        "sounds": {
+          "A": "\"a\" (आ)",
+          "E": "\"e\" (ए)",
+          "I": "\"i\" (ई)",
+          "O": "\"o\" (ओ)",
+          "U": "\"u\" (ऊ)",
+          "Y": "\"y\" (आइ)"
+        },
+        "soundsHeading": "स्वर ध्वनियाँ:",
+        "title": "{{sequence}} पैटर्न",
+        "tokenVowel": "{{token}} स्वर"
+      },
+      "weeklyRecapCard": {
+        "brand": "लेटर रिवर",
+        "buildOne": "एक बनाएँ!",
+        "dismiss": "हटाएँ",
+        "lettersPracticed": "अभ्यास किए अक्षर",
+        "levelShort": "स्तर {{level}}",
+        "modes": {
+          "bridgeBuilder": "ब्रिज बिल्डर",
+          "deepScript": "Deep Script",
+          "letterRiver": "लेटर रिवर",
+          "loosePlanks": "ढीले तख्ते",
+          "unknown": "अज्ञात",
+          "vocabulary": "शब्दावली"
+        },
+        "mostPlayed": "सबसे ज़्यादा खेला",
+        "sessionsPlayed": "खेले गए सेशन",
+        "starsEarned": "कमाए सितारे",
+        "streak": "स्ट्रीक",
+        "streakDays": "{{count}} दिन",
+        "subtitle": "इस हफ़्ते की आपकी प्रगति",
+        "title": "हफ़्ते का सार"
+      },
+      "whyLetterRiver": {
+        "blocks": {
+          "letters": {
+            "description": "नदी में बहते अक्षरों को पकड़ें और सहज ही उन्हें पहचानना सीखें।",
+            "title": "खेल-खेल में अक्षर सीखें"
+          },
+          "reading": {
+            "description": "अपनी रफ़्तार से अक्षरों से वाक्यों और फिर फ़र्राटेदार पढ़ने तक पहुँचें।",
+            "title": "पढ़ने और बातचीत की ओर बढ़ें"
+          },
+          "words": {
+            "description": "शब्दावली के गेम और पुल बनाने की चुनौतियों से अक्षरों को जोड़कर शब्द बनाएँ।",
+            "title": "गाइडेड अभ्यास से शब्द बनाएँ"
+          }
+        },
+        "dontShowAgain": "यह दोबारा न दिखाएँ",
+        "start": "चलिए शुरू करें!",
+        "subtitle": "फ़र्राटे तक तीन कदम",
+        "title": "लेटर रिवर कैसे काम करता है"
+      }
     }
   },
   "japanese": {
@@ -2923,10 +8347,42 @@ export const interfaceTranslations = {
         "unlockedBanner": "新しいステージが解放されました！",
         "whatTitle": "学ぶ内容"
       },
+      "modes": {
+        "bridgeBuilder": "ブリッジビルダー",
+        "conversation": "Cafe Talk",
+        "dailyReview": "毎日の復習",
+        "deepScript": "Deep Script",
+        "letterRiver": "文字の川",
+        "loosePlanks": "ルーズプランク",
+        "reading": "読解シーン",
+        "sentences": "文の練習"
+      },
       "nextStep": {
         "nextUp": "次のステージ: {{label}}",
         "startCta": "{{label}}を始める",
         "unlockedTitle": "次に進めます：{{label}}が解放されました！"
+      },
+      "reinforcement": {
+        "dailyReview": "学んだすべてを間隔反復で復習",
+        "deepScript": "ダンジョン探索で文字・単語・文を強化"
+      },
+      "stages": {
+        "conversation": {
+          "label": "会話",
+          "tagline": "対話で使ってみる"
+        },
+        "letters": {
+          "label": "文字",
+          "tagline": "アルファベットを覚える"
+        },
+        "reading": {
+          "label": "文と読解",
+          "tagline": "文を読んで組み立てる"
+        },
+        "words": {
+          "label": "単語",
+          "tagline": "発音して語彙を増やす"
+        }
       },
       "testOut": {
         "failedBody": "練習を続ければ、すぐにできるようになります。",
@@ -3116,6 +8572,878 @@ export const interfaceTranslations = {
         "learning": "学習中",
         "mature": "定着",
         "young": "定着途中"
+      }
+    },
+    "ui": {
+      "achievementShareCard": {
+        "brand": "文字の川",
+        "continue": "続ける",
+        "dismiss": "閉じる",
+        "languages": {
+          "amharic": "アムハラ語",
+          "arabic": "アラビア語",
+          "bengali": "ベンガル語",
+          "english": "英語",
+          "french": "フランス語",
+          "hebrew": "ヘブライ語",
+          "hindi": "ヒンディー語",
+          "japanese": "日本語",
+          "mandarin": "中国語（普通話）",
+          "portuguese": "ポルトガル語",
+          "russian": "ロシア語",
+          "spanish": "スペイン語"
+        },
+        "levelShort": "Lv. {{level}}",
+        "player": "プレイヤー"
+      },
+      "achievementsView": {
+        "allAchievements": "すべての実績（{{count}}）",
+        "claimStars": "受け取る +{{stars}}",
+        "claimableAwards": "受け取れる報酬",
+        "claimingReward": "報酬を受け取り中...",
+        "completeMilestones": "マイルストーンを{{count}}個達成しました。",
+        "completeOneMilestone": "マイルストーンを{{count}}個達成しました。",
+        "currentMilestone": "現在のマイルストーン • {{name}}",
+        "groups": {
+          "bridgeBuilder": "ブリッジビルダー",
+          "deepScript": "ディープスクリプト",
+          "letterRiver": "文字の川",
+          "moreAchievements": "その他の実績"
+        },
+        "level": "レベル{{level}}",
+        "mostRecent": "最新",
+        "noAchievements": "まだ実績はありません。",
+        "noClaimable": "現在受け取れる実績はありません。",
+        "noInProgress": "進行中のマイルストーンはまだありません。",
+        "noInProgressSection": "このセクションに進行中のマイルストーンはありません。",
+        "percentCompleted": "{{percent}}% 達成",
+        "polyglotPioneer": "多言語の開拓者",
+        "polyglotPioneerSummary": "5つの言語コースを完了しました。",
+        "upcomingMilestones": "次のマイルストーン",
+        "xpToLevel": "レベル{{level}}まで {{current}} / {{total}} XP"
+      },
+      "app": {
+        "skipToContent": "本文へスキップ"
+      },
+      "archiveScreen": {
+        "addedToCombat": "次の戦闘に追加されました",
+        "collect": "集める",
+        "collected": "収集済み",
+        "insight": "古代の書物を読み解き、文字のパターンへの理解を深めました。",
+        "title": "書庫の間"
+      },
+      "battleTransition": {
+        "bossEncounter": "ボス戦",
+        "encounter": "遭遇"
+      },
+      "bridgeBuilderGame": {
+        "back": "戻る",
+        "bridgeCollapsed": "橋が崩れました！",
+        "bridgeComplete": "橋が完成しました！",
+        "bridgeGaveOut": "橋が持ちこたえられませんでした。チャットに進む前に立て直しましょう。",
+        "buildAgain": "もう一度作る",
+        "continueToChat": "チャットへ進む",
+        "heartsLabel": "ハート {{maxHearts}}個中{{hearts}}個",
+        "next": "次へ",
+        "points": "{{count}}ポイント",
+        "pts": "pt"
+      },
+      "bridgeBuilderSetup": {
+        "alreadyKnow": "{{language}}を少し知っていますか？",
+        "backToGuided": "ガイド付きに戻る",
+        "bridgeBuilder": "ブリッジビルダー",
+        "bridgeBuilderComplete": "ブリッジビルダー完了",
+        "bridgeBuilderNotComplete": "ブリッジビルダー未完了",
+        "complete": "完了",
+        "continue": "続ける",
+        "continueDeepScript": "ディープスクリプトを続ける",
+        "continueVocabBuilder": "語彙ビルダーを続ける",
+        "deepScript": "ディープスクリプト",
+        "deepScriptComplete": "ディープスクリプト完了",
+        "deepScriptDone": "ディープスクリプト済み",
+        "deepScriptFloor": "ディープスクリプトのフロア",
+        "deepScriptFloorDesc": "このパックから作られたダンジョンのフロア",
+        "deepScriptNotComplete": "ディープスクリプト未完了",
+        "difficultyBand": {
+          "Advanced": "上級",
+          "Core": "基本",
+          "Starter": "入門"
+        },
+        "expertTitle": "ライブラリを検索・絞り込み",
+        "floatingPlanksComplete": "フローティングプランク完了",
+        "floatingPlanksNotComplete": "フローティングプランク未完了",
+        "fullyCompleted": "すべて完了",
+        "goalTitle": "今日は何をしたいですか？",
+        "goals": {
+          "all": "すべての目標",
+          "ask-questions": "質問する",
+          "connect-ideas": "考えをつなぐ",
+          "reading-patterns": "読み方のパターン",
+          "sound-natural": "自然に話す",
+          "time-and-sequence": "時間と順序"
+        },
+        "lastUsedDeepScript": "前回: ディープスクリプト",
+        "lastUsedVocabBuilder": "前回: 語彙ビルダー",
+        "loosePlanks": "ルーズプランク",
+        "minutes": "{{count}}分",
+        "newCount": "新規 {{count}}",
+        "notCompleted": "未完了",
+        "packCheckComplete": "{{pack}}の単語チェックが完了しました。練習を続けましょう！",
+        "packCount": "{{count}}パック",
+        "partiallyCompleted": "一部完了",
+        "planksDone": "プランク完了",
+        "play": "プレイ",
+        "primaryType": {
+          "connector": "接続語",
+          "mixed": "混合",
+          "noun": "名詞",
+          "phrase": "フレーズ",
+          "reading-pattern": "読み方パターン",
+          "verb": "動詞"
+        },
+        "progressDots": "進捗ドット",
+        "quickWordCheck": "クイック単語チェック",
+        "quickWordCheckDesc": "もう知っていますか？導入をスキップできます",
+        "quizCovered": "スキルチェックで確認済み",
+        "quizPassed": "クイズ合格！",
+        "readyForSentences": "文の練習ができます: {{packs}}",
+        "reviewCount": "復習 {{count}}",
+        "reviewDueNow": "復習の時期です",
+        "reviewLocked": "復習を開くには、まずパックを1つ完了してください。",
+        "reviewSummary": "復習 {{due}}件 · 苦手 {{weak}}件",
+        "searchPlaceholder": "パックや目標を検索",
+        "sentenceReady": "文の練習ができるようになりました！",
+        "skillCheckComplete": "スキルチェック完了。練習を続けて、確認できる単語を増やしましょう！",
+        "skillCheckDesc": "簡単なスキルチェックで、習得済みのパックを開放しましょう",
+        "sortDifficulty": "難易度",
+        "sortRecommended": "おすすめ",
+        "sortTime": "所要時間が短い順",
+        "start": "開始",
+        "startDueReview": "復習を始める",
+        "statusDone": "完了",
+        "statusLocked": "ロック中",
+        "statusNew": "新規",
+        "statusStarted": "開始済み",
+        "tabAdvancedTools": "上級ツール",
+        "tabAllPacks": "すべてのパック",
+        "tabBrowseByGoal": "目標から探す",
+        "tabJourney": "学習の旅",
+        "vocabBuilder": "語彙ビルダー",
+        "vocabBuilderDesc": "パックごとの体系的な練習",
+        "vocabularyViews": "語彙の表示方法",
+        "wordConfirmed": "スキルチェックで{{count}}語を確認しました",
+        "wordConfirmedInPack": "{{pack}}で{{correct}}/{{total}}語を確認しました",
+        "wordCount": "{{count}}語",
+        "wordsConfirmed": "スキルチェックで{{count}}語を確認しました",
+        "wordsConfirmedInPack": "{{pack}}で{{correct}}/{{total}}語を確認しました"
+      },
+      "combatScreen": {
+        "battle": "バトル",
+        "chooseRune": "ルーンを選ぶ",
+        "consonants": "子音",
+        "generateLetter": "文字を生成",
+        "letterTray": "文字トレイ",
+        "loading": "読み込み中...",
+        "openGameMenu": "ゲームメニューを開く",
+        "overwhelmed": "圧倒されました...",
+        "proceed": "進む",
+        "vowels": "母音",
+        "wordVanquished": "単語を撃破！"
+      },
+      "conversationRecap": {
+        "againShort": "もう一度"
+      },
+      "dailyView": {
+        "claimAll": "すべて受け取る +{{stars}}",
+        "claimReward": "受け取る +{{reward}}",
+        "claimedOn": "{{date}}に受け取り済み",
+        "claimedToday": "今日は受け取り済み",
+        "claiming": "受け取り中…",
+        "complete": "完了",
+        "inProgress": "進行中",
+        "inProgressEllipsis": "進行中…",
+        "keepGoing": "その調子！",
+        "loading": "デイリークエストを読み込み中…",
+        "modes": {
+          "bridgeBuilder": "語彙ビルダー",
+          "deepScript": "ディープスクリプト",
+          "letterRiver": "文字の川"
+        },
+        "questComplete": "クエスト完了",
+        "questReward": "クエスト報酬",
+        "rewardCollected": "報酬を受け取りました",
+        "tipFocus": "「フォーカス」は{{letter}}の完璧なキャッチを数えます。正確にドロップしましょう。",
+        "tipSpice": "「スパイス」は条件をチェックします。開始を押す前に設定を切り替え、セッションを最後までプレイするとクリアです。",
+        "tipWarmup": "「ウォームアップ」はゲームセッションを2回最後までプレイすると完了です。",
+        "tipsTitle": "今日のプレイのヒント"
+      },
+      "deepScriptMode": {
+        "gameMenu": "ゲームメニュー",
+        "menu": "メニュー",
+        "resume": "再開",
+        "settings": "設定"
+      },
+      "dualRoleModeSelector": {
+        "back": "戻る",
+        "dualRoleDescription": "短い会話で話者Aと話者Bの両方を演じて学びます。ターンごとに「聞く・話す」と「入力する・選ぶ」が交互に出ます。",
+        "dualRoleSubtitle": "会話の両方の役をプレイ",
+        "dualRoleTitle": "ふたつの役で会話",
+        "featureAlternating": "交互のモジュールペア（聞く→シャドーイング、入力→選ぶ）",
+        "featureProgression": "会話のような流れ",
+        "featureReinforcement": "新しいフレーズの定着",
+        "featureShortSessions": "短く集中できるセッション（4ターン）",
+        "recommended": "★ おすすめ"
+      },
+      "dualRoleSession": {
+        "loading": "会話を読み込み中..."
+      },
+      "emptyState": {
+        "noAchievementsDescription": "プレイして最初の実績を獲得しましょう！",
+        "noAchievementsTitle": "まだ実績はありません",
+        "nothingToReviewDescription": "よくできました！復習はすべて終わっています。",
+        "nothingToReviewTitle": "復習するものはありません",
+        "questsCompleteDescription": "新しいデイリーチャレンジは明日また挑戦できます。",
+        "questsCompleteTitle": "すべてのクエストを完了しました！",
+        "startPlaying": "プレイを始める"
+      },
+      "errorBoundary": {
+        "crashed": "問題が発生しました。"
+      },
+      "explorationScreen": {
+        "bubbleMinigame": "バブルマッチングのミニゲーム",
+        "clearMoreWords": "記憶の門を開くには、パックの単語をあと{{count}}個クリアしましょう。",
+        "clearOneMoreWord": "記憶の門を開くには、パックの単語をあと1個クリアしましょう。",
+        "cleared": "クリア済み",
+        "compassNorth": "北",
+        "memorySeal": "記憶の封印がこの扉を塞いでいます。記憶の門で80%以上を取ると入れます。",
+        "openGameMenu": "ゲームメニューを開く",
+        "pillarObject": "柱のゲームオブジェクト",
+        "unexploredBehind": "背後に未探索の通路",
+        "unexploredPassage": "未探索の通路"
+      },
+      "featureErrorBoundary": {
+        "tryAgain": "もう一度試す",
+        "unableToLoad": "{{feature}}を読み込めません",
+        "unableToLoadFeature": "この機能を読み込めません"
+      },
+      "firstSessionSuccess": {
+        "continue": "続ける",
+        "dailyQuests": "明日またデイリークエストに挑戦しましょう",
+        "lettersLearned": "学んだ文字",
+        "message": "最初のセッションを完了しました。この調子で続けましょう！",
+        "starsEarned": "獲得したスター",
+        "title": "いいスタート！",
+        "tryVocabBuilder": "語彙ビルダーで単語を練習してみましょう",
+        "whatsNext": "次にすること"
+      },
+      "floatingCapsules": {
+        "completed": "完了！",
+        "continue": "続ける",
+        "mismatches": "ミス: {{count}}",
+        "showHint": "ヒントを表示",
+        "time": "タイム: {{seconds}}秒",
+        "wordsLearned": "学んだ単語:"
+      },
+      "gameContext": {
+        "adjustGoal": "目標を調整",
+        "associationModeDescription": "バケツに画像が表示されます。その文字の音で始まる画像へドラッグしましょう。",
+        "associationModeLabel": "連想モード",
+        "associationModeTitle": "連想モード",
+        "clickModeDescription": "ドラッグする代わりに、文字をクリックして選び、バケツをクリックして配置します。ドラッグが難しい場合に遊びやすくなります。",
+        "clickModeLabel": "クリックモード",
+        "clickModeTitle": "クリックモード",
+        "close": "閉じる",
+        "darkModeDescription": "暗い場所でも目に優しいダークカラーに切り替えます。",
+        "darkModeLabel": "ダークモード",
+        "darkModeTitle": "ダークモード",
+        "decreaseGoal": "目標を下げる",
+        "fontDefault": "デフォルト",
+        "fontLexendDyslexia": "Lexend / Noto Sans（ディスレクシア向け）",
+        "gameFontDescription": "ディスレクシア向けを含むさまざまなフォントから選べます。文字を見分けやすく設計されたフォントもあります。",
+        "gameFontLabel": "ゲームのフォント",
+        "gameFontTitle": "ゲームのフォント",
+        "gameSpeedDescription": "画面上で文字が動く速さを調整します。遅くすると、文字を見分けてドラッグする時間が増えます。",
+        "goalInformation": "目標についての情報",
+        "goalProgress": "目標の進捗",
+        "goalSettings": "目標の設定",
+        "increaseGoal": "目標を上げる",
+        "pauseGame": "ゲームを一時停止",
+        "randomLettersDescription": "文字が通常の順番ではなくランダムに登場し、変化のある練習ができます。",
+        "reducedMotionDescription": "回転や複雑な動きをなくしてアニメーションを簡略化します。文字がまっすぐ動くので追いやすくなります。",
+        "showIntroductionsDescription": "新しい文字がゲームに登場する前に紹介画面を表示し、プレイ前に文字を覚えられます。",
+        "shuffle": "シャッフル",
+        "slowRiverDescription": "文字は画面の外へ流れず、中央まで来て止まります。時間を気にせず文字を見分けて配置できます。",
+        "slowRiverLabel": "ゆったり川モード",
+        "slowRiverTitle": "ゆったり川モード"
+      },
+      "guardianSigilEncounter": {
+        "answerPool": "守護者の回答候補",
+        "meaning": "意味",
+        "title": "守護者の印章",
+        "transliteration": "翻字"
+      },
+      "inspectPanel": {
+        "close": "閉じる",
+        "defaultText": {
+          "altar": "磨き上げられた黒曜石の祭壇。縁に刻まれたルーンが淡く光り、注意を捧げられるのを待っています。",
+          "bookshelf": "古代の書物が何列も並び、背表紙は年月でひび割れています。一冊だけがかすかな光を放っているようです。",
+          "chest": "ほこりをかぶった宝箱が壁際にあります。中で何かが光っています。小さな回復薬を手に入れました。",
+          "mural": "古代の語根の模様が大樹のように枝分かれする様子を描いた壁画です。",
+          "other": "対象をじっくり調べます。",
+          "scrollStand": "青銅の台に広げられた巻物。インクは書かれたばかりのように今もきらめいています。",
+          "sigil": "目の前の空中に印章が燃え上がり、言葉の魔物が待ち受けています。"
+        },
+        "take": "取る"
+      },
+      "journeyMap": {
+        "completedStageAria": "{{stage}}（完了）",
+        "current": "現在",
+        "currentStageAria": "{{stage}}（現在）",
+        "stages": {
+          "conversation": "会話",
+          "letters": "文字",
+          "reading": "読解",
+          "words": "単語"
+        },
+        "title": "学習の旅"
+      },
+      "kitSelectScreen": {
+        "beginExpedition": "探検を始める",
+        "chooseSource": "単語の出どころを選ぶ",
+        "chooseType": "探検の種類を選ぶ",
+        "noSeenPacks": "ここで開放するには、先に語彙ビルダーでパックをプレイしてください。",
+        "packSentencesDesc": "学んだパックの単語を使う",
+        "packWordsDesc": "厳選されたパックから単語を出題",
+        "random": "ランダム",
+        "randomSeenPack": "学習済みパックからランダム",
+        "randomSentencesDesc": "学んだすべての単語から出題",
+        "randomWordsDesc": "全単語から出題",
+        "sentenceExpedition": "文の探検",
+        "sentences": "文",
+        "sentencesDesc": "単語ブロックで文を組み立てる",
+        "sentencesLocked": "語彙パックを1つ完了すると開放されます",
+        "title": "ディープスクリプト",
+        "wordExpedition": "単語の探検",
+        "wordPack": "単語パック",
+        "words": "単語",
+        "wordsDesc": "1文字ずつ単語をつづる"
+      },
+      "loosePlanksGame": {
+        "back": "戻る",
+        "done": "完了",
+        "next": "次へ",
+        "planksSecured": "板を固定しました！",
+        "tapMatching": "次に、対応する板をタップ",
+        "tapToSelect": "板をタップして選択"
+      },
+      "memoryGateMiniGame": {
+        "chooseMeaning": "正しい意味を選んでください",
+        "chooseTransliteration": "正しい翻字を選んでください",
+        "correct": "正解です。",
+        "correctCheckMeaning": "正解です。次は意味を確認しましょう。",
+        "correctCheckTransliteration": "正解です。次は翻字を確認しましょう。",
+        "gateUnsealed": "門の封印が解けました",
+        "mistakes": "ミス {{count}}回",
+        "notYet": "まだです。この単語は終盤にもう一度出ます。",
+        "proceed": "進む",
+        "sealRejects": "封印に阻まれました",
+        "success": "成功率 {{percent}}%",
+        "title": "記憶の門",
+        "tryAgain": "もう一度"
+      },
+      "moduleCard": {
+        "back": "戻る",
+        "dictionary": "辞書",
+        "grammar": "文法",
+        "grammarPart": "文法パート{{number}}",
+        "locked": "このレッスンを開放するには、前のモジュールを完了してください",
+        "matchEmojis": "単語と絵文字をマッチさせる",
+        "noSentences": "利用できる文はありません",
+        "percentComplete": "{{percent}}% 完了",
+        "playGame": "ゲームをプレイ",
+        "practice": "練習",
+        "practiceGrammar": "語彙の単語で文法を練習",
+        "practiceVocabulary": "語彙の単語を練習",
+        "sentenceCount": "{{count}}文",
+        "sentenceReading": "文の読解",
+        "startGame": "ゲームを始める",
+        "startGrammar": "文法を始める",
+        "startReading": "読解を始める",
+        "vocabPractice": "語彙の練習",
+        "vocabularyPart": "語彙パート{{number}}"
+      },
+      "moduleDictionary": {
+        "close": "閉じる",
+        "grammarCount": "文法（{{count}}語）",
+        "title": "{{module}}の辞書",
+        "transliteration": "翻字",
+        "vocabularyCount": "語彙（{{count}}語）"
+      },
+      "onboardingGoal": {
+        "goals": {
+          "beginner": {
+            "description": "ゼロから始めて、アルファベットを一歩ずつ学びます。",
+            "title": "まったくの初心者です"
+          },
+          "familiar": {
+            "description": "いくつかの文字はわかるので、レベルアップしたいです。",
+            "title": "少し知っています"
+          },
+          "returning": {
+            "description": "基本はわかるので、感覚を保ちたいです。",
+            "title": "毎日練習したいです"
+          }
+        },
+        "subtitle": "最初の体験をあなたに合わせるために使います。",
+        "title": "何をきっかけに始めますか？"
+      },
+      "packVowelLayoutsIntro": {
+        "beatOne": "{{count}}拍",
+        "beatOther": "{{count}}拍",
+        "empty": "このパックには、まだ母音レイアウトが設定されていません。",
+        "instructions": "アイコンをタップして母音パターンを学びましょう。",
+        "startPractice": "練習を始める",
+        "title": "母音パターン"
+      },
+      "paywallModal": {
+        "badges": {
+          "annual": "一番お得",
+          "lifetime": "買い切り"
+        },
+        "features": {
+          "all_inclusive": "すべてのモードが無制限",
+          "bar_chart": "詳しい学習統計",
+          "explore": "ディープスクリプトを無制限にプレイ",
+          "extension": "すべての語彙パックを開放"
+        },
+        "monthlyEquivalent": "（$3.99/月）",
+        "notNow": "今はしない",
+        "plans": {
+          "annual": "年額",
+          "lifetime": "永久版",
+          "monthly": "月額"
+        },
+        "priceOneTime": "${{amount}}（買い切り）",
+        "pricePerMonth": "${{amount}}/月",
+        "pricePerYear": "${{amount}}/年",
+        "startPremium": "プレミアムを始める",
+        "trialNote": "7日間の無料体験。いつでも解約できます。",
+        "unlockFeature": "{{feature}}を開放",
+        "upgrade": "プレミアムにアップグレード"
+      },
+      "pillarMiniGame": {
+        "aligned": "柱がそろいました",
+        "proceed": "進む",
+        "wordLabel": "単語 {{word}}"
+      },
+      "premiumValueScreen": {
+        "benefits": {
+          "bar_chart": {
+            "desc": "学習の進み具合を詳しく分析",
+            "title": "詳しい統計"
+          },
+          "block": {
+            "desc": "中断なし、学習に集中",
+            "title": "広告なし"
+          },
+          "explore": {
+            "desc": "1日の回数制限なし。好きなだけ探検できます",
+            "title": "ディープスクリプト無制限"
+          },
+          "extension": {
+            "desc": "ブリッジビルダーの全単語パックを開放",
+            "title": "すべての語彙パック"
+          },
+          "favorite": {
+            "desc": "新しい言語や機能の追加を応援してください",
+            "title": "開発を支援"
+          },
+          "forum": {
+            "desc": "すべての会話シナリオを練習",
+            "title": "会話が無制限"
+          },
+          "palette": {
+            "desc": "学習環境を自分好みに",
+            "title": "カスタムテーマ"
+          },
+          "waves": {
+            "desc": "ずっと無料。制限はありません",
+            "title": "文字の川は無制限"
+          }
+        },
+        "bestValue": "一番お得",
+        "continueLearning": "学習を続ける",
+        "maybeLater": "また後で",
+        "monthlyEquivalent": "（$3.99/月）",
+        "plans": {
+          "annual": "年額",
+          "lifetime": "永久版",
+          "monthly": "月額"
+        },
+        "priceOneTime": "${{amount}}（買い切り）",
+        "pricePerMonth": "${{amount}}/月",
+        "pricePerYear": "${{amount}}/年",
+        "startPremium": "プレミアムを始める",
+        "subtitle": "すべての学習体験を開放",
+        "thankYou": "文字の川を応援していただきありがとうございます。すべての機能が開放されています。",
+        "title": "文字の川プレミアム",
+        "trialNote": "7日間の無料体験。いつでも解約できます。価格は米ドルです。",
+        "youArePremium": "プレミアム会員です！"
+      },
+      "premiumWelcomeModal": {
+        "continue": "続ける",
+        "features": {
+          "bar_chart": "詳しい学習統計が使えます",
+          "explore": "ディープスクリプトのダンジョンを無制限に探検",
+          "extension": "すべての語彙パックが開放されました",
+          "forum": "すべての会話シナリオが利用可能"
+        },
+        "suggestion": "ブリッジビルダーで新しい語彙パックを探してみましょう。全パックが開放されました！",
+        "thankYou": "文字の川を応援していただきありがとうございます。開放された内容はこちらです:",
+        "title": "プレミアムへようこそ！",
+        "tryThisFirst": "まずはこれを試そう"
+      },
+      "profileEditorModal": {
+        "avatarOption": "アバターの選択肢",
+        "cancel": "キャンセル",
+        "chooseAvatar": "アバターを選ぶ",
+        "close": "閉じる",
+        "displayName": "表示名",
+        "save": "保存",
+        "title": "プロフィールを編集"
+      },
+      "progressContext": {
+        "allTiersComplete": "全ティア達成！+{{stars}} ⭐ 新しい実績に挑戦できます。",
+        "claimErrorDescription": "スターをプロフィールに追加できませんでした。もう一度お試しください。",
+        "claimErrorTitle": "報酬の受け取りエラー",
+        "claimFromQuest": "このクエストで +{{count}} ⭐ を受け取ろう！",
+        "claimedStars": "+{{stars}} ⭐ を受け取りました",
+        "dailyRewardClaimed": "デイリー報酬を受け取りました",
+        "dailyRewardsClaimed": "デイリー報酬を受け取りました",
+        "freezePurchased": "{{count}}スターでフリーズを購入しました。1日休んでもストリークは守られます。",
+        "freezeTitle": "フリーズを有効にしました！",
+        "freezeUsedFree": "無料フリーズを使いました。1日休んでもストリークは守られます。",
+        "levelUpDescription": "レベル{{level}}に到達しました！",
+        "levelUpTitle": "レベルアップ！",
+        "mastered": "マスター！+{{stars}} ⭐ 新しい実績を獲得！",
+        "milestone100": "百日の業火",
+        "milestone14": "2週間の炎",
+        "milestone3": "3日間の火花",
+        "milestone30": "1か月の猛火",
+        "milestone7": "1週間の灯火",
+        "milestoneDescription": "{{days}}日連続ストリークで +{{stars}}スター！",
+        "questCompleteClaim": "クエスト完了！報酬を受け取りましょう。",
+        "questCompleteTitle": "{{title}} 完了",
+        "starsAdded": "+{{stars}} ⭐ をプロフィールに追加しました",
+        "streakRestoredDescription": "{{count}}スターでストリークを修復しました。",
+        "streakRestoredTitle": "ストリーク復活！",
+        "tierNumber": "ティア {{tier}}",
+        "tierReady": "ティア {{tier}} の報酬を受け取れます！+{{stars}} ⭐"
+      },
+      "pwaInstallPrompt": {
+        "description": "ホーム画面に追加すると、すぐにアクセスでき、オフラインでも遊べます！",
+        "install": "インストール",
+        "notNow": "今はしない",
+        "title": "文字の川をインストール"
+      },
+      "readingArea": {
+        "closeCorrectAnswer": "惜しい！正解は:",
+        "perfect": "完璧！",
+        "pressEnterNext": "Enterキーを押すと次の文へ進みます",
+        "reviewingPrevious": "前の単語を復習中",
+        "typeFullSentence": "文全体を入力...",
+        "vowelLayoutHint": "母音レイアウトのヒント"
+      },
+      "reminderPrompt": {
+        "enable": "有効にする",
+        "gentleNudge": "毎日やさしくお知らせします。",
+        "notNow": "今はしない",
+        "personalReminder": "毎日の練習用に自分だけのリマインダーを設定しましょう。",
+        "question": "ストリークを続けるために、毎日のリマインダーを受け取りますか？"
+      },
+      "roomChoiceScreen": {
+        "choosePath": "道を選ぶ",
+        "guardianAwaits": "守護者が待っている",
+        "retreat": "撤退",
+        "roomProgress": "部屋 {{current}} / {{total}}",
+        "won": "{{count}}勝"
+      },
+      "runEndScreen": {
+        "backToMenu": "メニューに戻る",
+        "defeat": "書庫がまた一人の探求者を飲み込みました...",
+        "encountersCleared": "突破した戦闘",
+        "expeditionComplete": "探検完了！",
+        "floorCleared": "フロア{{floor}}クリア！",
+        "guardianFallenDescend": "守護者は倒れました。次のフロアへ降りるか、橋へ戻りましょう。",
+        "guardianFallenDone": "守護者は倒れました。このパックの探検は完了です。",
+        "newExpedition": "新しい探検",
+        "nextFloor": "次のフロア",
+        "roomsExplored": "探索した部屋",
+        "runEnded": "ラン終了",
+        "sentencesBuilt": "作った文",
+        "sentencesLost": "文は手ごわすぎました...",
+        "sentencesWon": "すべての文を攻略しました。お見事！",
+        "wordsDefeated": "倒した単語",
+        "wordsLearned": "学んだ単語"
+      },
+      "runStatusBar": {
+        "won": "{{count}}勝"
+      },
+      "sentenceCombatScreen": {
+        "connectorSlot": "接続語スロット: タップして意味を表示",
+        "connectors": "接続語",
+        "expeditionComplete": "探検完了！",
+        "finish": "終了",
+        "loading": "読み込み中...",
+        "openGameMenu": "ゲームメニューを開く",
+        "overwhelmed": "圧倒されました...",
+        "packWord": "パックの単語",
+        "packWords": "パックの単語",
+        "proceed": "進む",
+        "sentenceComplete": "文が完成！",
+        "wordBlocks": "単語ブロック",
+        "wordBreakdown": "単語ごとの解説"
+      },
+      "sentenceIntroPopup": {
+        "skip": "スキップ",
+        "skipAria": "紹介をスキップ",
+        "title": "この単語を覚えよう"
+      },
+      "sessionNextStep": {
+        "needsPracticeOne": "{{letters}}はもう少し練習が必要です",
+        "needsPracticeOther": "{{letters}}はもう少し練習が必要です",
+        "practicedImprovedOne": "{{count}}文字を練習、{{improved}}文字が上達",
+        "practicedImprovedOther": "{{count}}文字を練習、{{improved}}文字が上達",
+        "practicedOne": "{{count}}文字を練習しました",
+        "practicedOther": "{{count}}文字を練習しました",
+        "whatsNext": "次にすること"
+      },
+      "settingsView": {
+        "active": "使用中",
+        "appFontDescription": "アプリ画面のフォントのみを変更します。ゲーム内の文字は別の「ゲームのフォント」設定を使います。",
+        "appFontHeading": "アプリのフォント",
+        "appFontLabel": "アプリのフォント",
+        "appFontTitle": "アプリのフォント",
+        "appLanguage": "アプリの言語",
+        "associationModeDescription": "画像のヒントを表示し、視覚的な連想で文字と音を結びつけやすくします。",
+        "associationModeLabel": "連想モード",
+        "associationModeTitle": "連想モード",
+        "backToHome": "ホームに戻る",
+        "clickModeDescription": "ドラッグの代わりに、クリックで文字を選んで配置できます。",
+        "clickModeLabel": "クリックモード",
+        "clickModeTitle": "クリックモード",
+        "darkModeDescription": "暗い場所でも目に優しいダークカラーに切り替えます。",
+        "darkModeLabel": "ダークモード",
+        "darkModeTitle": "ダークモード",
+        "fontDefault": "デフォルト",
+        "fontShuffleDescription": "プレイ中に文字の書体をランダムに変え、さまざまな字形を見分ける力を養います。",
+        "fontShuffleLabel": "フォントシャッフル",
+        "fontShuffleTitle": "フォントシャッフル",
+        "gameFontDescription": "ディスレクシア向けを含むさまざまなフォントから選んで、読みやすさと快適さを高められます。",
+        "gameFontHeading": "ゲームのフォント",
+        "gameFontLabel": "ゲームのフォント",
+        "gameFontTitle": "ゲームのフォント",
+        "gameSettings": "ゲーム設定",
+        "gameSounds": "ゲームの効果音",
+        "imLearning": "学習中の言語",
+        "languagePreferences": "言語の設定",
+        "letterRiverSettings": "文字の川の設定",
+        "levelBadge": "LVL {{level}}",
+        "logOut": "ログアウト",
+        "profileAvatar": "プロフィールのアバター",
+        "progress": "進捗",
+        "pronunciationAudio": "発音の音声",
+        "randomLettersDescription": "固定の順番ではなくランダムに文字を出題し、変化のある練習ができます。",
+        "reducedMotionDescription": "アニメーションを抑えて、落ち着いた画面で文字を追いやすくします。",
+        "showInfoFor": "{{name}}: 説明を表示",
+        "showIntroductionsDescription": "新しい文字ごとにプレイ前の紹介画面を表示し、先に音と形を確認できます。",
+        "showVowelPointsDescription": "初心者向けの本と同じように、ヘブライ語の単語を母音記号（ニクダー）付きで表示します。オフにすると、日常の文章と同じ母音記号なしのヘブライ語を読む練習ができます。",
+        "showVowelPointsTitle": "ヘブライ語の母音記号",
+        "slowRiverDescription": "文字が画面に長く残るので、見分けて配置する時間が増えます。",
+        "slowRiverLabel": "ゆったり川モード",
+        "slowRiverTitle": "ゆったり川モード",
+        "soundAudio": "サウンドと音声",
+        "startingLettersDescription": "練習の開始時に紹介する文字の数を設定します。少なくすると始めやすくなります。",
+        "startingLettersLabel": "最初の文字数",
+        "startingLettersTitle": "最初の文字数",
+        "title": "設定",
+        "version": "River Mint Language App — バージョン {{version}}",
+        "volume": "音量",
+        "vowelPointsLabel": "ヘブライ語の母音記号",
+        "xpProgress": "{{current}} / {{total}} XP"
+      },
+      "shareButton": {
+        "copiedDescription": "結果を貼り付けてシェアできます。",
+        "copiedTitle": "クリップボードにコピーしました！",
+        "copyResult": "結果をコピー",
+        "couldNotShareDescription": "代わりにカードのスクリーンショットを撮ってみてください！",
+        "couldNotShareTitle": "シェアできませんでした",
+        "failedDescription": "問題が発生しました。もう一度お試しください！",
+        "failedTitle": "シェアに失敗しました",
+        "share": "シェア",
+        "shared": "シェアしました！"
+      },
+      "shareCard": {
+        "accuracy": "正確率",
+        "brand": "文字の川",
+        "floors": "フロア",
+        "languages": {
+          "amharic": "アムハラ語",
+          "arabic": "アラビア語",
+          "bengali": "ベンガル語",
+          "english": "英語",
+          "french": "フランス語",
+          "hebrew": "ヘブライ語",
+          "hindi": "ヒンディー語",
+          "japanese": "日本語",
+          "mandarin": "中国語（普通話）",
+          "portuguese": "ポルトガル語",
+          "russian": "ロシア語",
+          "spanish": "スペイン語"
+        },
+        "letters": "文字",
+        "modes": {
+          "bridgeBuilder": "ブリッジビルダー",
+          "deepScript": "ディープスクリプト",
+          "letterRiver": "文字の川"
+        },
+        "pack": "パック",
+        "player": "プレイヤー",
+        "result": "結果",
+        "score": "スコア",
+        "streak": "ストリーク",
+        "words": "単語"
+      },
+      "shrineScreen": {
+        "accept": "祝福を受ける",
+        "blessed": "祝福されました",
+        "subtitle": "持っていく祝福を選びましょう",
+        "title": "古代の祠"
+      },
+      "skillCheck": {
+        "progress": "{{current}} / {{total}}",
+        "prompts": {
+          "letter": "この文字は何ですか？",
+          "sentence": "この文はどういう意味ですか？",
+          "vocab": "この単語はどういう意味ですか？"
+        },
+        "skip": "スキップ",
+        "title": "クイックスキルチェック",
+        "types": {
+          "letter": "文字",
+          "sentence": "文",
+          "vocab": "語彙"
+        }
+      },
+      "speakButton": {
+        "speak": "読み上げ",
+        "speakText": "テキストを読み上げる",
+        "speakWord": "単語を読み上げる",
+        "speaking": "読み上げ中..."
+      },
+      "streakMilestoneModal": {
+        "bonusStars": "+{{stars}}スター",
+        "claimLater": "後で受け取る",
+        "claimReward": "報酬を受け取る",
+        "claimed": "受け取りました！",
+        "streakAchieved": "{{days}}日連続ストリーク達成！"
+      },
+      "toastContext": {
+        "dismissNotification": "通知を閉じる"
+      },
+      "vowelLayoutIcon": {
+        "ariaLabel": "母音レイアウト: {{vowels}}",
+        "newLayout": "新しいレイアウト"
+      },
+      "vowelLayoutSystem": {
+        "beatOne": "{{count}}拍",
+        "beatOther": "{{count}}拍",
+        "colorsBody": "色はそれぞれ異なる母音の音を表します。色の区切りは母音の順番を示しています:",
+        "colorsHeading": "色 = 母音の音",
+        "gotIt": "わかりました！",
+        "howToAppear": "アイコンは読解エリアの各単語の横に表示されます",
+        "howToClick": "アイコンをクリックすると、その単語の母音パターンが詳しく見られます",
+        "howToGuide": "読むときの目印としてアイコンを使いましょう",
+        "howToHeading": "アイコンの使い方",
+        "howToNewDot": "「NEW」の点は、そのパターンをまだ学んでいないことを示します",
+        "shapes": {
+          "circle": "円",
+          "diamond": "ひし形",
+          "square": "四角",
+          "triangle": "三角"
+        },
+        "shapesBody": "形は単語にある母音の音（拍）の数を表します:",
+        "shapesHeading": "形 = 母音の数",
+        "sounds": {
+          "A": "「a」（ア）",
+          "E": "「e」（エ）",
+          "I": "「i」（イ）",
+          "O": "「o」（オ）",
+          "U": "「u」（ウ）",
+          "Y": "「y」（アイ）"
+        },
+        "subtitle": "視覚システムの仕組み",
+        "title": "母音パターン",
+        "whatAreIconsBody": "単語には母音のパターンがあります。このカラフルなアイコンは、各単語の母音の順番を目で見て覚えるのに役立ちます。各図形の上部（12時の位置）から時計回りに読みます。読解の練習中、アイコンは対象のテキストの横に表示されます。",
+        "whatAreIconsHeading": "このアイコンは何ですか？"
+      },
+      "vowelLayoutTeaching": {
+        "close": "閉じる",
+        "gotIt": "わかりました！ ✓",
+        "sequenceLabel": "母音の順番:",
+        "sounds": {
+          "A": "「a」（ア）",
+          "E": "「e」（エ）",
+          "I": "「i」（イ）",
+          "O": "「o」（オ）",
+          "U": "「u」（ウ）",
+          "Y": "「y」（アイ）"
+        },
+        "soundsHeading": "母音の音:",
+        "title": "{{sequence}}パターン",
+        "tokenVowel": "母音 {{token}}"
+      },
+      "weeklyRecapCard": {
+        "brand": "文字の川",
+        "buildOne": "作ってみよう！",
+        "dismiss": "閉じる",
+        "lettersPracticed": "練習した文字",
+        "levelShort": "Lv. {{level}}",
+        "modes": {
+          "bridgeBuilder": "ブリッジビルダー",
+          "deepScript": "ディープスクリプト",
+          "letterRiver": "文字の川",
+          "loosePlanks": "ルーズプランク",
+          "unknown": "不明",
+          "vocabulary": "語彙"
+        },
+        "mostPlayed": "一番遊んだモード",
+        "sessionsPlayed": "プレイしたセッション",
+        "starsEarned": "獲得スター",
+        "streak": "ストリーク",
+        "streakDays": "{{count}}日",
+        "subtitle": "今週の進捗",
+        "title": "週間まとめ"
+      },
+      "whyLetterRiver": {
+        "blocks": {
+          "letters": {
+            "description": "川を流れてくる文字をキャッチして、自然に覚えましょう。",
+            "title": "遊びながら文字を学ぶ"
+          },
+          "reading": {
+            "description": "文字から文へ、そして本当の読解力まで、自分のペースで進めます。",
+            "title": "読解と会話へステップアップ"
+          },
+          "words": {
+            "description": "語彙ゲームや橋づくりのチャレンジで、文字を組み合わせて単語を作ります。",
+            "title": "ガイド付き練習で単語を作る"
+          }
+        },
+        "dontShowAgain": "今後は表示しない",
+        "start": "始めましょう！",
+        "subtitle": "流暢さへの3ステップ",
+        "title": "文字の川の仕組み"
       }
     }
   },
@@ -3351,10 +9679,42 @@ export const interfaceTranslations = {
         "unlockedBanner": "新阶段已解锁！",
         "whatTitle": "学习内容"
       },
+      "modes": {
+        "bridgeBuilder": "桥梁建造者",
+        "conversation": "Cafe Talk",
+        "dailyReview": "每日复习",
+        "deepScript": "Deep Script",
+        "letterRiver": "字母河",
+        "loosePlanks": "松散木板",
+        "reading": "阅读场景",
+        "sentences": "句子练习"
+      },
       "nextStep": {
         "nextUp": "下一阶段：{{label}}",
         "startCta": "开始{{label}}",
         "unlockedTitle": "可以进阶了：{{label}}已解锁！"
+      },
+      "reinforcement": {
+        "dailyReview": "对所学内容进行间隔重复",
+        "deepScript": "通过地下城闯关巩固字母、单词和句子"
+      },
+      "stages": {
+        "conversation": {
+          "label": "对话",
+          "tagline": "在对话中运用"
+        },
+        "letters": {
+          "label": "字母",
+          "tagline": "认识字母表"
+        },
+        "reading": {
+          "label": "句子与阅读",
+          "tagline": "阅读和组句"
+        },
+        "words": {
+          "label": "词汇",
+          "tagline": "练发音，积累词汇"
+        }
       },
       "testOut": {
         "failedBody": "继续练习，很快就能达到了。",
@@ -3544,6 +9904,878 @@ export const interfaceTranslations = {
         "learning": "学习中",
         "mature": "熟练",
         "young": "初熟"
+      }
+    },
+    "ui": {
+      "achievementShareCard": {
+        "brand": "字母河",
+        "continue": "继续",
+        "dismiss": "关闭",
+        "languages": {
+          "amharic": "阿姆哈拉语",
+          "arabic": "阿拉伯语",
+          "bengali": "孟加拉语",
+          "english": "英语",
+          "french": "法语",
+          "hebrew": "希伯来语",
+          "hindi": "印地语",
+          "japanese": "日语",
+          "mandarin": "普通话",
+          "portuguese": "葡萄牙语",
+          "russian": "俄语",
+          "spanish": "西班牙语"
+        },
+        "levelShort": "Lv. {{level}}",
+        "player": "玩家"
+      },
+      "achievementsView": {
+        "allAchievements": "全部成就（{{count}}）",
+        "claimStars": "领取 +{{stars}}",
+        "claimableAwards": "可领取的奖励",
+        "claimingReward": "正在领取奖励...",
+        "completeMilestones": "完成{{count}}个里程碑。",
+        "completeOneMilestone": "完成{{count}}个里程碑。",
+        "currentMilestone": "当前里程碑 • {{name}}",
+        "groups": {
+          "bridgeBuilder": "桥梁建造者",
+          "deepScript": "深层文字",
+          "letterRiver": "字母河",
+          "moreAchievements": "更多成就"
+        },
+        "level": "第{{level}}级",
+        "mostRecent": "最近获得",
+        "noAchievements": "暂无可用成就。",
+        "noClaimable": "当前没有可领取的成就。",
+        "noInProgress": "暂无进行中的里程碑。",
+        "noInProgressSection": "本分区没有进行中的里程碑。",
+        "percentCompleted": "已完成 {{percent}}%",
+        "polyglotPioneer": "多语先锋",
+        "polyglotPioneerSummary": "完成了5条不同的语言学习路线。",
+        "upcomingMilestones": "即将达成的里程碑",
+        "xpToLevel": "距第{{level}}级 {{current}} / {{total}} XP"
+      },
+      "app": {
+        "skipToContent": "跳到正文"
+      },
+      "archiveScreen": {
+        "addedToCombat": "已加入你的下一场战斗",
+        "collect": "收集",
+        "collected": "已收集",
+        "insight": "你研读古籍，领悟了字母的规律。",
+        "title": "典籍室"
+      },
+      "battleTransition": {
+        "bossEncounter": "首领战",
+        "encounter": "遭遇战"
+      },
+      "bridgeBuilderGame": {
+        "back": "返回",
+        "bridgeCollapsed": "桥塌了！",
+        "bridgeComplete": "桥建好了！",
+        "bridgeGaveOut": "桥撑不住了。进入聊天前先重整一下吧。",
+        "buildAgain": "再建一次",
+        "continueToChat": "继续聊天",
+        "heartsLabel": "{{maxHearts}}颗心中剩{{hearts}}颗",
+        "next": "下一步",
+        "points": "{{count}}分",
+        "pts": "分"
+      },
+      "bridgeBuilderSetup": {
+        "alreadyKnow": "已经会一些{{language}}了？",
+        "backToGuided": "返回引导模式",
+        "bridgeBuilder": "桥梁建造者",
+        "bridgeBuilderComplete": "桥梁建造者已完成",
+        "bridgeBuilderNotComplete": "桥梁建造者未完成",
+        "complete": "已完成",
+        "continue": "继续",
+        "continueDeepScript": "继续深层文字",
+        "continueVocabBuilder": "继续词汇构建器",
+        "deepScript": "深层文字",
+        "deepScriptComplete": "深层文字已完成",
+        "deepScriptDone": "深层文字已通关",
+        "deepScriptFloor": "深层文字楼层",
+        "deepScriptFloorDesc": "由此词包生成的地牢楼层",
+        "deepScriptNotComplete": "深层文字未完成",
+        "difficultyBand": {
+          "Advanced": "高级",
+          "Core": "核心",
+          "Starter": "入门"
+        },
+        "expertTitle": "搜索和筛选你的词库",
+        "floatingPlanksComplete": "漂浮木板已完成",
+        "floatingPlanksNotComplete": "漂浮木板未完成",
+        "fullyCompleted": "全部完成",
+        "goalTitle": "今天你想做什么？",
+        "goals": {
+          "all": "全部目标",
+          "ask-questions": "提问",
+          "connect-ideas": "连接想法",
+          "reading-patterns": "阅读规律",
+          "sound-natural": "说得更自然",
+          "time-and-sequence": "时间与顺序"
+        },
+        "lastUsedDeepScript": "上次使用：深层文字",
+        "lastUsedVocabBuilder": "上次使用：词汇构建器",
+        "loosePlanks": "松散木板",
+        "minutes": "{{count}} 分钟",
+        "newCount": "{{count}} 个新词",
+        "notCompleted": "未完成",
+        "packCheckComplete": "{{pack}}的单词检测完成——继续练习吧！",
+        "packCount": "{{count}} 个词包",
+        "partiallyCompleted": "部分完成",
+        "planksDone": "木板已完成",
+        "play": "开始玩",
+        "primaryType": {
+          "connector": "连接词",
+          "mixed": "混合",
+          "noun": "名词",
+          "phrase": "短语",
+          "reading-pattern": "阅读规律",
+          "verb": "动词"
+        },
+        "progressDots": "进度圆点",
+        "quickWordCheck": "单词快测",
+        "quickWordCheckDesc": "这些已经会了？跳过介绍",
+        "quizCovered": "已在水平测试中涵盖",
+        "quizPassed": "测验通过！",
+        "readyForSentences": "可以开始句子练习：{{packs}}",
+        "reviewCount": "{{count}} 个复习",
+        "reviewDueNow": "现在该复习了",
+        "reviewLocked": "先完成一个词包即可解锁复习。",
+        "reviewSummary": "{{due}} 个待复习 · {{weak}} 个薄弱项",
+        "searchPlaceholder": "搜索词包或目标",
+        "sentenceReady": "现在可以学句子了！",
+        "skillCheckComplete": "水平测试完成——继续练习以确认更多单词！",
+        "skillCheckDesc": "做个快速水平测试，解锁你已掌握的词包",
+        "sortDifficulty": "难度",
+        "sortRecommended": "推荐",
+        "sortTime": "用时最短",
+        "start": "开始",
+        "startDueReview": "开始复习",
+        "statusDone": "完成",
+        "statusLocked": "未解锁",
+        "statusNew": "新",
+        "statusStarted": "进行中",
+        "tabAdvancedTools": "高级工具",
+        "tabAllPacks": "所有词包",
+        "tabBrowseByGoal": "按目标浏览",
+        "tabJourney": "学习旅程",
+        "vocabBuilder": "词汇构建器",
+        "vocabBuilderDesc": "按词包系统练习",
+        "vocabularyViews": "词汇视图",
+        "wordConfirmed": "水平测试确认了 {{count}} 个单词",
+        "wordConfirmedInPack": "在{{pack}}中确认了 {{correct}}/{{total}} 个单词",
+        "wordCount": "{{count}} 个单词",
+        "wordsConfirmed": "水平测试确认了 {{count}} 个单词",
+        "wordsConfirmedInPack": "在{{pack}}中确认了 {{correct}}/{{total}} 个单词"
+      },
+      "combatScreen": {
+        "battle": "战斗",
+        "chooseRune": "选择一个符文",
+        "consonants": "辅音",
+        "generateLetter": "生成字母",
+        "letterTray": "字母托盘",
+        "loading": "加载中...",
+        "openGameMenu": "打开游戏菜单",
+        "overwhelmed": "招架不住了...",
+        "proceed": "前进",
+        "vowels": "元音",
+        "wordVanquished": "单词已击败！"
+      },
+      "conversationRecap": {
+        "againShort": "再来一次"
+      },
+      "dailyView": {
+        "claimAll": "全部领取 +{{stars}}",
+        "claimReward": "领取 +{{reward}}",
+        "claimedOn": "已于{{date}}领取",
+        "claimedToday": "今日已领取",
+        "claiming": "领取中…",
+        "complete": "已完成",
+        "inProgress": "进行中",
+        "inProgressEllipsis": "进行中…",
+        "keepGoing": "继续加油！",
+        "loading": "正在加载每日任务…",
+        "modes": {
+          "bridgeBuilder": "词汇构建器",
+          "deepScript": "深层文字",
+          "letterRiver": "字母河"
+        },
+        "questComplete": "任务完成",
+        "questReward": "任务奖励",
+        "rewardCollected": "奖励已领取",
+        "tipFocus": "“专注”任务统计含{{letter}}的完美接住——请精准投放。",
+        "tipSpice": "“调味”任务检查限定条件——按开始前先切换该设置，完成一次练习即可达成。",
+        "tipWarmup": "完成两局完整游戏，“热身”任务即达成。",
+        "tipsTitle": "今日挑战小贴士"
+      },
+      "deepScriptMode": {
+        "gameMenu": "游戏菜单",
+        "menu": "菜单",
+        "resume": "继续游戏",
+        "settings": "设置"
+      },
+      "dualRoleModeSelector": {
+        "back": "返回",
+        "dualRoleDescription": "在简短对话中同时扮演说话人A和B来学习。每一轮在听/说与输入/选择之间交替。",
+        "dualRoleSubtitle": "扮演对话双方",
+        "dualRoleTitle": "双角色对话",
+        "featureAlternating": "交替模块组合（听→跟读，输入→选择）",
+        "featureProgression": "类似真实对话的进程",
+        "featureReinforcement": "巩固新短语",
+        "featureShortSessions": "更短、更专注的练习（4轮）",
+        "recommended": "★ 推荐"
+      },
+      "dualRoleSession": {
+        "loading": "正在加载对话..."
+      },
+      "emptyState": {
+        "noAchievementsDescription": "开始游戏，赢得你的第一个成就！",
+        "noAchievementsTitle": "暂无成就",
+        "nothingToReviewDescription": "干得漂亮！你已全部复习完毕。",
+        "nothingToReviewTitle": "没有待复习内容",
+        "questsCompleteDescription": "明天再来挑战新的每日任务。",
+        "questsCompleteTitle": "所有任务已完成！",
+        "startPlaying": "开始游戏"
+      },
+      "errorBoundary": {
+        "crashed": "出错了。"
+      },
+      "explorationScreen": {
+        "bubbleMinigame": "气泡配对小游戏",
+        "clearMoreWords": "再攻克 {{count}} 个词包单词，记忆之门即可开启。",
+        "clearOneMoreWord": "再攻克 1 个词包单词，记忆之门即可开启。",
+        "cleared": "已攻克",
+        "compassNorth": "北",
+        "memorySeal": "记忆封印挡住了这扇门。在记忆之门中得分达到80%以上即可进入。",
+        "openGameMenu": "打开游戏菜单",
+        "pillarObject": "石柱游戏物件",
+        "unexploredBehind": "身后有未探索的通道",
+        "unexploredPassage": "未探索的通道"
+      },
+      "featureErrorBoundary": {
+        "tryAgain": "重试",
+        "unableToLoad": "无法加载{{feature}}",
+        "unableToLoadFeature": "无法加载此功能"
+      },
+      "firstSessionSuccess": {
+        "continue": "继续",
+        "dailyQuests": "明天回来做每日任务吧",
+        "lettersLearned": "学会的字母",
+        "message": "你完成了第一次练习。继续加油！",
+        "starsEarned": "获得的星星",
+        "title": "开门红！",
+        "tryVocabBuilder": "试试用词汇构建器练单词",
+        "whatsNext": "接下来"
+      },
+      "floatingCapsules": {
+        "completed": "完成！",
+        "continue": "继续",
+        "mismatches": "配对错误：{{count}}",
+        "showHint": "显示提示",
+        "time": "用时：{{seconds}}秒",
+        "wordsLearned": "学会的单词："
+      },
+      "gameContext": {
+        "adjustGoal": "调整目标",
+        "associationModeDescription": "桶上显示图片，将字母拖到以该字母发音开头的图片上。",
+        "associationModeLabel": "联想模式",
+        "associationModeTitle": "联想模式",
+        "clickModeDescription": "点击字母将其选中，再点击桶放置，无需拖动。如果你拖动不便，这样玩起来更轻松。",
+        "clickModeLabel": "点击模式",
+        "clickModeTitle": "点击模式",
+        "close": "关闭",
+        "darkModeDescription": "切换为深色配色，在弱光环境下更护眼。",
+        "darkModeLabel": "深色模式",
+        "darkModeTitle": "深色模式",
+        "decreaseGoal": "降低目标",
+        "fontDefault": "默认",
+        "fontLexendDyslexia": "Lexend / Noto Sans（阅读障碍友好）",
+        "gameFontDescription": "可选择多种字体，包括阅读障碍友好字体。部分字体经专门设计，让字母更易区分。",
+        "gameFontLabel": "游戏字体",
+        "gameFontTitle": "游戏字体",
+        "gameSpeedDescription": "控制字母在屏幕上移动的快慢。速度越慢，你辨认和拖动字母的时间越充裕。",
+        "goalInformation": "目标说明",
+        "goalProgress": "目标进度",
+        "goalSettings": "目标设置",
+        "increaseGoal": "提高目标",
+        "pauseGame": "暂停游戏",
+        "randomLettersDescription": "字母按随机顺序出现，而非常规字母表顺序，练习更多样。",
+        "reducedMotionDescription": "去除旋转和复杂运动，简化动画，让字母直线移动，更便于追踪。",
+        "showIntroductionsDescription": "每个新字母在游戏中出现前先显示介绍页面，帮助你先认识再开玩。",
+        "shuffle": "随机打乱",
+        "slowRiverDescription": "字母移到屏幕中央后停住，不会流出屏幕。你可以不限时地辨认并放置每个字母。",
+        "slowRiverLabel": "慢流模式",
+        "slowRiverTitle": "慢流模式"
+      },
+      "guardianSigilEncounter": {
+        "answerPool": "守护者备选答案",
+        "meaning": "含义",
+        "title": "守护者印记",
+        "transliteration": "转写"
+      },
+      "inspectPanel": {
+        "close": "关闭",
+        "defaultText": {
+          "altar": "一座抛光黑曜石祭坛。边缘刻着的符文泛着微光，静待你倾注专注。",
+          "bookshelf": "一排排古籍，书脊因年代久远而开裂。其中一卷似乎闪烁着微光。",
+          "chest": "一只积满灰尘的宝箱靠在墙边。里面有东西闪闪发亮。你找到了一小瓶治疗药水。",
+          "mural": "一幅壁画，描绘着古老的词根纹样如巨树般分枝蔓延。",
+          "other": "你仔细端详这件物品。",
+          "scrollStand": "青铜架上摊开着一幅卷轴。墨迹仍微微闪光，仿佛刚刚写就。",
+          "sigil": "一道印记在你眼前的空中燃起——一只词语生物正等着你。"
+        },
+        "take": "拿取"
+      },
+      "journeyMap": {
+        "completedStageAria": "{{stage}}（已完成）",
+        "current": "当前",
+        "currentStageAria": "{{stage}}（当前）",
+        "stages": {
+          "conversation": "对话",
+          "letters": "字母",
+          "reading": "阅读",
+          "words": "单词"
+        },
+        "title": "学习旅程"
+      },
+      "kitSelectScreen": {
+        "beginExpedition": "开始远征",
+        "chooseSource": "选择单词来源",
+        "chooseType": "选择远征类型",
+        "noSeenPacks": "先在词汇构建器中玩过词包，即可在此解锁。",
+        "packSentencesDesc": "使用已学词包中的单词",
+        "packWordsDesc": "从精选词包中抽取单词",
+        "random": "随机",
+        "randomSeenPack": "随机已学词包",
+        "randomSentencesDesc": "从所有学过的单词中抽取",
+        "randomWordsDesc": "从完整词库中抽取",
+        "sentenceExpedition": "句子远征",
+        "sentences": "句子",
+        "sentencesDesc": "用词块组句",
+        "sentencesLocked": "完成一个词汇包即可解锁",
+        "title": "深层文字",
+        "wordExpedition": "单词远征",
+        "wordPack": "单词包",
+        "words": "单词",
+        "wordsDesc": "逐个字母拼写单词"
+      },
+      "loosePlanksGame": {
+        "back": "返回",
+        "done": "完成",
+        "next": "下一步",
+        "planksSecured": "木板固定好了！",
+        "tapMatching": "现在点按匹配的木板",
+        "tapToSelect": "点按木板即可选中"
+      },
+      "memoryGateMiniGame": {
+        "chooseMeaning": "选择正确的含义",
+        "chooseTransliteration": "选择正确的转写",
+        "correct": "正确。",
+        "correctCheckMeaning": "正确。现在来检查含义。",
+        "correctCheckTransliteration": "正确。现在来检查转写。",
+        "gateUnsealed": "大门已解封",
+        "mistakes": "{{count}} 次错误",
+        "notYet": "还差一点。这个单词会在快结束时再次出现。",
+        "proceed": "前进",
+        "sealRejects": "封印拒绝了你",
+        "success": "成功率 {{percent}}%",
+        "title": "记忆之门",
+        "tryAgain": "再试一次"
+      },
+      "moduleCard": {
+        "back": "返回",
+        "dictionary": "词典",
+        "grammar": "语法",
+        "grammarPart": "语法第{{number}}部分",
+        "locked": "完成上一个模块即可解锁本课",
+        "matchEmojis": "将单词与表情符号配对",
+        "noSentences": "暂无可用句子",
+        "percentComplete": "已完成 {{percent}}%",
+        "playGame": "玩游戏",
+        "practice": "练习",
+        "practiceGrammar": "结合词汇练习语法",
+        "practiceVocabulary": "练习词汇单词",
+        "sentenceCount": "{{count}} 个句子",
+        "sentenceReading": "句子阅读",
+        "startGame": "开始游戏",
+        "startGrammar": "开始学语法",
+        "startReading": "开始阅读",
+        "vocabPractice": "词汇练习",
+        "vocabularyPart": "词汇第{{number}}部分"
+      },
+      "moduleDictionary": {
+        "close": "关闭",
+        "grammarCount": "语法（{{count}} 个单词）",
+        "title": "{{module}}词典",
+        "transliteration": "转写",
+        "vocabularyCount": "词汇（{{count}} 个单词）"
+      },
+      "onboardingGoal": {
+        "goals": {
+          "beginner": {
+            "description": "从零开始，一步步学习字母表。",
+            "title": "我是纯新手"
+          },
+          "familiar": {
+            "description": "我认识一些字母，想再提高。",
+            "title": "我懂一点"
+          },
+          "returning": {
+            "description": "我掌握了基础，想保持熟练。",
+            "title": "我想每天练习"
+          }
+        },
+        "subtitle": "这能帮我们为你定制初次体验。",
+        "title": "你为什么来到这里？"
+      },
+      "packVowelLayoutsIntro": {
+        "beatOne": "{{count}} 拍",
+        "beatOther": "{{count}} 拍",
+        "empty": "此词包尚未标注元音布局。",
+        "instructions": "点按图标，学习它的元音模式。",
+        "startPractice": "开始练习",
+        "title": "元音模式"
+      },
+      "paywallModal": {
+        "badges": {
+          "annual": "超值之选",
+          "lifetime": "一次买断"
+        },
+        "features": {
+          "all_inclusive": "无限畅玩所有模式",
+          "bar_chart": "高级学习统计",
+          "explore": "深层文字无限次挑战",
+          "extension": "解锁全部词汇包"
+        },
+        "monthlyEquivalent": "（$3.99/月）",
+        "notNow": "暂不",
+        "plans": {
+          "annual": "按年",
+          "lifetime": "终身",
+          "monthly": "按月"
+        },
+        "priceOneTime": "${{amount}} 一次性",
+        "pricePerMonth": "${{amount}}/月",
+        "pricePerYear": "${{amount}}/年",
+        "startPremium": "开通高级版",
+        "trialNote": "7天免费试用。可随时取消。",
+        "unlockFeature": "解锁{{feature}}",
+        "upgrade": "升级到高级版"
+      },
+      "pillarMiniGame": {
+        "aligned": "石柱已对齐",
+        "proceed": "前进",
+        "wordLabel": "单词 {{word}}"
+      },
+      "premiumValueScreen": {
+        "benefits": {
+          "bar_chart": {
+            "desc": "深入了解你的学习进度",
+            "title": "高级统计"
+          },
+          "block": {
+            "desc": "不受打扰，专心学习",
+            "title": "无广告体验"
+          },
+          "explore": {
+            "desc": "没有每日次数限制——尽情探索",
+            "title": "深层文字无限玩"
+          },
+          "extension": {
+            "desc": "解锁桥梁建造者中的所有词包",
+            "title": "全部词汇包"
+          },
+          "favorite": {
+            "desc": "帮助我们添加新语言和新功能",
+            "title": "支持开发"
+          },
+          "forum": {
+            "desc": "练习每一个对话场景",
+            "title": "对话无限练"
+          },
+          "palette": {
+            "desc": "打造个性化学习环境",
+            "title": "自定义主题"
+          },
+          "waves": {
+            "desc": "永久免费——绝无限制",
+            "title": "字母河无限玩"
+          }
+        },
+        "bestValue": "超值之选",
+        "continueLearning": "继续学习",
+        "maybeLater": "以后再说",
+        "monthlyEquivalent": "（$3.99/月）",
+        "plans": {
+          "annual": "按年",
+          "lifetime": "终身",
+          "monthly": "按月"
+        },
+        "priceOneTime": "${{amount}} 一次性",
+        "pricePerMonth": "${{amount}}/月",
+        "pricePerYear": "${{amount}}/年",
+        "startPremium": "开通高级版",
+        "subtitle": "解锁完整学习体验",
+        "thankYou": "感谢你支持字母河。所有功能均已解锁。",
+        "title": "字母河高级版",
+        "trialNote": "7天免费试用。可随时取消。价格以美元计。",
+        "youArePremium": "你已是高级版用户！"
+      },
+      "premiumWelcomeModal": {
+        "continue": "继续",
+        "features": {
+          "bar_chart": "高级学习统计已就绪",
+          "explore": "深层文字地牢无限次挑战",
+          "extension": "全部词汇包现已解锁",
+          "forum": "所有对话场景均可使用"
+        },
+        "suggestion": "去桥梁建造者探索新的词汇包吧——现在全部解锁了！",
+        "thankYou": "感谢你支持字母河。刚刚解锁的内容如下：",
+        "title": "欢迎加入高级版！",
+        "tryThisFirst": "先试试这个"
+      },
+      "profileEditorModal": {
+        "avatarOption": "头像选项",
+        "cancel": "取消",
+        "chooseAvatar": "选择头像",
+        "close": "关闭",
+        "displayName": "显示名称",
+        "save": "保存",
+        "title": "编辑个人资料"
+      },
+      "progressContext": {
+        "allTiersComplete": "全部等级已完成！+{{stars}} ⭐ 新成就现已开放。",
+        "claimErrorDescription": "星星未能添加到你的个人资料。请重试。",
+        "claimErrorTitle": "领取奖励出错",
+        "claimFromQuest": "从此任务领取 +{{count}} ⭐！",
+        "claimedStars": "已领取 +{{stars}} ⭐",
+        "dailyRewardClaimed": "每日奖励已领取",
+        "dailyRewardsClaimed": "每日奖励已领取",
+        "freezePurchased": "已用 {{count}} 颗星星购买冻结卡。漏掉1天，连胜也能保住。",
+        "freezeTitle": "冻结已启用！",
+        "freezeUsedFree": "已使用一张免费冻结卡。漏掉1天，连胜也能保住。",
+        "levelUpDescription": "你升到了第{{level}}级！",
+        "levelUpTitle": "升级！",
+        "mastered": "已精通！+{{stars}} ⭐ 解锁新成就！",
+        "milestone100": "百日烈焰",
+        "milestone14": "两周之火",
+        "milestone3": "3天星火",
+        "milestone30": "满月烈火",
+        "milestone7": "一周火焰",
+        "milestoneDescription": "{{days}}天连胜奖励 +{{stars}} 颗星星！",
+        "questCompleteClaim": "任务完成！领取你的奖励吧。",
+        "questCompleteTitle": "{{title}}已完成",
+        "starsAdded": "+{{stars}} ⭐ 已添加到你的个人资料",
+        "streakRestoredDescription": "已用 {{count}} 颗星星修复你的连胜。",
+        "streakRestoredTitle": "连胜已恢复！",
+        "tierNumber": "等级 {{tier}}",
+        "tierReady": "等级 {{tier}} 可领取！+{{stars}} ⭐"
+      },
+      "pwaInstallPrompt": {
+        "description": "添加到主屏幕，快速打开，离线也能玩！",
+        "install": "安装",
+        "notNow": "暂不",
+        "title": "安装字母河"
+      },
+      "readingArea": {
+        "closeCorrectAnswer": "差一点！正确答案是：",
+        "perfect": "完美！",
+        "pressEnterNext": "按 Enter 继续下一句",
+        "reviewingPrevious": "正在复习上一个单词",
+        "typeFullSentence": "输入完整句子...",
+        "vowelLayoutHint": "元音布局提示"
+      },
+      "reminderPrompt": {
+        "enable": "开启",
+        "gentleNudge": "我们每天会温和地提醒你一下。",
+        "notNow": "暂不",
+        "personalReminder": "设置一个专属提醒，每天练一练。",
+        "question": "要开启每日提醒来保持连胜吗？"
+      },
+      "roomChoiceScreen": {
+        "choosePath": "选择你的道路",
+        "guardianAwaits": "守护者在等你",
+        "retreat": "撤退",
+        "roomProgress": "房间 {{current}} / {{total}}",
+        "won": "胜 {{count}} 场"
+      },
+      "runEndScreen": {
+        "backToMenu": "返回菜单",
+        "defeat": "典籍库又吞噬了一位探寻者...",
+        "encountersCleared": "攻克遭遇战",
+        "expeditionComplete": "远征完成！",
+        "floorCleared": "第{{floor}}层已攻克！",
+        "guardianFallenDescend": "守护者已倒下。下到下一层，或返回桥上。",
+        "guardianFallenDone": "守护者已倒下。本词包远征完成。",
+        "newExpedition": "新的远征",
+        "nextFloor": "下一层",
+        "roomsExplored": "探索房间",
+        "runEnded": "本次挑战结束",
+        "sentencesBuilt": "组成句子",
+        "sentencesLost": "这些句子太难了...",
+        "sentencesWon": "所有句子都攻克了。干得好！",
+        "wordsDefeated": "击败单词",
+        "wordsLearned": "学会单词"
+      },
+      "runStatusBar": {
+        "won": "胜 {{count}} 场"
+      },
+      "sentenceCombatScreen": {
+        "connectorSlot": "连接词槽位：点按显示含义",
+        "connectors": "连接词",
+        "expeditionComplete": "远征完成！",
+        "finish": "结束",
+        "loading": "加载中...",
+        "openGameMenu": "打开游戏菜单",
+        "overwhelmed": "招架不住了...",
+        "packWord": "词包单词",
+        "packWords": "词包单词",
+        "proceed": "前进",
+        "sentenceComplete": "句子完成！",
+        "wordBlocks": "词块",
+        "wordBreakdown": "逐词解析"
+      },
+      "sentenceIntroPopup": {
+        "skip": "跳过",
+        "skipAria": "跳过介绍",
+        "title": "学习这些单词"
+      },
+      "sessionNextStep": {
+        "needsPracticeOne": "{{letters}}还需要多练习",
+        "needsPracticeOther": "{{letters}}还需要多练习",
+        "practicedImprovedOne": "练习了 {{count}} 个字母，{{improved}} 个进步",
+        "practicedImprovedOther": "练习了 {{count}} 个字母，{{improved}} 个进步",
+        "practicedOne": "练习了 {{count}} 个字母",
+        "practicedOther": "练习了 {{count}} 个字母",
+        "whatsNext": "接下来"
+      },
+      "settingsView": {
+        "active": "使用中",
+        "appFontDescription": "仅更改应用界面的字体。游戏模式中的文字使用单独的“游戏字体”设置。",
+        "appFontHeading": "应用字体",
+        "appFontLabel": "应用字体",
+        "appFontTitle": "应用字体",
+        "appLanguage": "应用语言",
+        "associationModeDescription": "显示图片提示，通过视觉联想帮助匹配字母与发音。",
+        "associationModeLabel": "联想模式",
+        "associationModeTitle": "联想模式",
+        "backToHome": "返回首页",
+        "clickModeDescription": "点击即可选择和放置字母，无需拖动。",
+        "clickModeLabel": "点击模式",
+        "clickModeTitle": "点击模式",
+        "darkModeDescription": "切换为深色配色，在弱光环境下更护眼。",
+        "darkModeLabel": "深色模式",
+        "darkModeTitle": "深色模式",
+        "fontDefault": "默认",
+        "fontShuffleDescription": "游戏中随机变换字母字体，帮助你认识不同的字形。",
+        "fontShuffleLabel": "字体随机",
+        "fontShuffleTitle": "字体随机",
+        "gameFontDescription": "可选择多种字体（包括阅读障碍友好字体），提升可读性和舒适度。",
+        "gameFontHeading": "游戏字体",
+        "gameFontLabel": "游戏字体",
+        "gameFontTitle": "游戏字体",
+        "gameSettings": "游戏设置",
+        "gameSounds": "游戏音效",
+        "imLearning": "我在学",
+        "languagePreferences": "语言偏好",
+        "letterRiverSettings": "字母河设置",
+        "levelBadge": "LVL {{level}}",
+        "logOut": "退出登录",
+        "profileAvatar": "个人头像",
+        "progress": "进度",
+        "pronunciationAudio": "发音音频",
+        "randomLettersDescription": "以随机顺序而非固定顺序呈现字母，练习更多样。",
+        "reducedMotionDescription": "减少动画复杂度，画面更平和，也更容易跟上。",
+        "showInfoFor": "{{name}}：显示说明",
+        "showIntroductionsDescription": "每个新字母开玩前先显示介绍页面，让你先预览发音和字形。",
+        "showVowelPointsDescription": "像初学者读物一样，显示带元音点（niqqud）的希伯来语单词。关闭后可练习阅读日常文本中不带元音点的希伯来语。",
+        "showVowelPointsTitle": "希伯来语元音点",
+        "slowRiverDescription": "字母在屏幕上停留更久，让你有更多时间辨认和放置。",
+        "slowRiverLabel": "慢流模式",
+        "slowRiverTitle": "慢流模式",
+        "soundAudio": "声音与音频",
+        "startingLettersDescription": "设置练习开始时引入的字母数量。数量少一些，上手更轻松。",
+        "startingLettersLabel": "起始字母数",
+        "startingLettersTitle": "起始字母数",
+        "title": "设置",
+        "version": "River Mint Language App — 版本 {{version}}",
+        "volume": "音量",
+        "vowelPointsLabel": "希伯来语元音点",
+        "xpProgress": "{{current}} / {{total}} XP"
+      },
+      "shareButton": {
+        "copiedDescription": "你的成绩已可粘贴分享。",
+        "copiedTitle": "已复制到剪贴板！",
+        "copyResult": "复制成绩",
+        "couldNotShareDescription": "试试给卡片截个图吧！",
+        "couldNotShareTitle": "无法分享",
+        "failedDescription": "出了点问题。请再试一次！",
+        "failedTitle": "分享失败",
+        "share": "分享",
+        "shared": "已分享！"
+      },
+      "shareCard": {
+        "accuracy": "正确率",
+        "brand": "字母河",
+        "floors": "层数",
+        "languages": {
+          "amharic": "阿姆哈拉语",
+          "arabic": "阿拉伯语",
+          "bengali": "孟加拉语",
+          "english": "英语",
+          "french": "法语",
+          "hebrew": "希伯来语",
+          "hindi": "印地语",
+          "japanese": "日语",
+          "mandarin": "普通话",
+          "portuguese": "葡萄牙语",
+          "russian": "俄语",
+          "spanish": "西班牙语"
+        },
+        "letters": "字母",
+        "modes": {
+          "bridgeBuilder": "桥梁建造者",
+          "deepScript": "深层文字",
+          "letterRiver": "字母河"
+        },
+        "pack": "词包",
+        "player": "玩家",
+        "result": "成绩",
+        "score": "得分",
+        "streak": "连胜",
+        "words": "单词"
+      },
+      "shrineScreen": {
+        "accept": "接受祝福",
+        "blessed": "已受祝福",
+        "subtitle": "选择一项祝福继续前行",
+        "title": "古老神龛"
+      },
+      "skillCheck": {
+        "progress": "第 {{current}} / {{total}} 题",
+        "prompts": {
+          "letter": "这是什么字母？",
+          "sentence": "这个句子是什么意思？",
+          "vocab": "这个单词是什么意思？"
+        },
+        "skip": "跳过",
+        "title": "快速水平测试",
+        "types": {
+          "letter": "字母",
+          "sentence": "句子",
+          "vocab": "词汇"
+        }
+      },
+      "speakButton": {
+        "speak": "朗读",
+        "speakText": "朗读文本",
+        "speakWord": "朗读单词",
+        "speaking": "朗读中..."
+      },
+      "streakMilestoneModal": {
+        "bonusStars": "+{{stars}} 颗星星",
+        "claimLater": "稍后领取",
+        "claimReward": "领取奖励",
+        "claimed": "已领取！",
+        "streakAchieved": "达成 {{days}} 天连胜！"
+      },
+      "toastContext": {
+        "dismissNotification": "关闭通知"
+      },
+      "vowelLayoutIcon": {
+        "ariaLabel": "元音布局：{{vowels}}",
+        "newLayout": "新布局"
+      },
+      "vowelLayoutSystem": {
+        "beatOne": "{{count}} 拍",
+        "beatOther": "{{count}} 拍",
+        "colorsBody": "每种颜色代表一个不同的元音。彩色分段按顺序显示元音排列：",
+        "colorsHeading": "颜色 = 元音",
+        "gotIt": "知道了！",
+        "howToAppear": "图标显示在阅读区域中每个单词旁边",
+        "howToClick": "点击任意图标，查看该单词的详细元音模式",
+        "howToGuide": "阅读时把图标当作视觉指引",
+        "howToHeading": "图标使用方法",
+        "howToNewDot": "“NEW”圆点表示你还没学过该模式",
+        "shapes": {
+          "circle": "圆形",
+          "diamond": "菱形",
+          "square": "正方形",
+          "triangle": "三角形"
+        },
+        "shapesBody": "形状表示单词有几个元音（拍）：",
+        "shapesHeading": "形状 = 元音数量",
+        "sounds": {
+          "A": "“a”（啊）",
+          "E": "“e”（诶）",
+          "I": "“i”（衣）",
+          "O": "“o”（哦）",
+          "U": "“u”（乌）",
+          "Y": "“y”（爱）"
+        },
+        "subtitle": "认识这套视觉系统",
+        "title": "元音模式",
+        "whatAreIconsBody": "单词遵循一定的元音模式。这些彩色图标帮助你直观地学习每个单词的元音顺序。从每个图形顶部的12点钟位置开始，按顺时针方向读。练习阅读时，图标会显示在目标文本旁边。",
+        "whatAreIconsHeading": "这些图标是什么？"
+      },
+      "vowelLayoutTeaching": {
+        "close": "关闭",
+        "gotIt": "知道了！ ✓",
+        "sequenceLabel": "元音顺序：",
+        "sounds": {
+          "A": "“a”（啊）",
+          "E": "“e”（诶）",
+          "I": "“i”（衣）",
+          "O": "“o”（哦）",
+          "U": "“u”（乌）",
+          "Y": "“y”（爱）"
+        },
+        "soundsHeading": "元音发音：",
+        "title": "{{sequence}} 模式",
+        "tokenVowel": "元音 {{token}}"
+      },
+      "weeklyRecapCard": {
+        "brand": "字母河",
+        "buildOne": "来建立一个！",
+        "dismiss": "关闭",
+        "lettersPracticed": "练习字母",
+        "levelShort": "Lv. {{level}}",
+        "modes": {
+          "bridgeBuilder": "桥梁建造者",
+          "deepScript": "深层文字",
+          "letterRiver": "字母河",
+          "loosePlanks": "松散木板",
+          "unknown": "未知",
+          "vocabulary": "词汇"
+        },
+        "mostPlayed": "玩得最多",
+        "sessionsPlayed": "练习次数",
+        "starsEarned": "获得星星",
+        "streak": "连胜",
+        "streakDays": "{{count}} 天",
+        "subtitle": "你本周的进度",
+        "title": "每周回顾"
+      },
+      "whyLetterRiver": {
+        "blocks": {
+          "letters": {
+            "description": "接住顺河漂来的字母，自然而然地认识它们。",
+            "title": "边玩边学字母"
+          },
+          "reading": {
+            "description": "按自己的节奏，从字母到句子，再到真正流利地阅读。",
+            "title": "进阶到阅读和对话"
+          },
+          "words": {
+            "description": "通过词汇游戏和搭桥挑战，把字母组合成单词。",
+            "title": "在引导练习中组词"
+          }
+        },
+        "dontShowAgain": "不再显示",
+        "start": "开始吧！",
+        "subtitle": "三步走向流利",
+        "title": "字母河怎么玩"
       }
     }
   },
@@ -3788,10 +11020,42 @@ export const interfaceTranslations = {
         "unlockedBanner": "Nova etapa desbloqueada!",
         "whatTitle": "O que você aprende"
       },
+      "modes": {
+        "bridgeBuilder": "Bridge Builder",
+        "conversation": "Conversa de café",
+        "dailyReview": "Revisão diária",
+        "deepScript": "Deep Script",
+        "letterRiver": "Rio de Letras",
+        "loosePlanks": "Tábuas Soltas",
+        "reading": "Cenas de leitura",
+        "sentences": "Prática de frases"
+      },
       "nextStep": {
         "nextUp": "Próxima etapa: {{label}}",
         "startCta": "Começar {{label}}",
         "unlockedTitle": "Você já pode avançar: {{label}} foi desbloqueado!"
+      },
+      "reinforcement": {
+        "dailyReview": "Repetição espaçada de tudo o que você aprendeu",
+        "deepScript": "Masmorras que reforçam letras, palavras e frases"
+      },
+      "stages": {
+        "conversation": {
+          "label": "Conversação",
+          "tagline": "Use em um diálogo"
+        },
+        "letters": {
+          "label": "Letras",
+          "tagline": "Reconheça o alfabeto"
+        },
+        "reading": {
+          "label": "Frases e leitura",
+          "tagline": "Leia e monte frases"
+        },
+        "words": {
+          "label": "Palavras",
+          "tagline": "Pronuncie e amplie o vocabulário"
+        }
       },
       "testOut": {
         "failedBody": "Continue praticando, você vai chegar lá em breve.",
@@ -3981,6 +11245,878 @@ export const interfaceTranslations = {
         "learning": "Aprendendo",
         "mature": "Madura",
         "young": "Jovem"
+      }
+    },
+    "ui": {
+      "achievementShareCard": {
+        "brand": "Rio de Letras",
+        "continue": "Continuar",
+        "dismiss": "Dispensar",
+        "languages": {
+          "amharic": "Amárico",
+          "arabic": "Árabe",
+          "bengali": "Bengali",
+          "english": "Inglês",
+          "french": "Francês",
+          "hebrew": "Hebraico",
+          "hindi": "Hindi",
+          "japanese": "Japonês",
+          "mandarin": "Mandarim",
+          "portuguese": "Português",
+          "russian": "Russo",
+          "spanish": "Espanhol"
+        },
+        "levelShort": "Nv. {{level}}",
+        "player": "Jogador"
+      },
+      "achievementsView": {
+        "allAchievements": "Todas as conquistas ({{count}})",
+        "claimStars": "RESGATAR +{{stars}}",
+        "claimableAwards": "Prêmios para resgatar",
+        "claimingReward": "Resgatando recompensa...",
+        "completeMilestones": "Conclua {{count}} marcos.",
+        "completeOneMilestone": "Conclua {{count}} marco.",
+        "currentMilestone": "MARCO ATUAL • {{name}}",
+        "groups": {
+          "bridgeBuilder": "Bridge Builder",
+          "deepScript": "Deep Script",
+          "letterRiver": "Rio de Letras",
+          "moreAchievements": "Mais conquistas"
+        },
+        "level": "Nível {{level}}",
+        "mostRecent": "Mais recentes",
+        "noAchievements": "Ainda não há conquistas disponíveis.",
+        "noClaimable": "Não há conquistas para resgatar no momento.",
+        "noInProgress": "Ainda não há marcos em andamento.",
+        "noInProgressSection": "Não há marcos em andamento nesta seção.",
+        "percentCompleted": "{{percent}}% CONCLUÍDO",
+        "polyglotPioneer": "Pioneiro Poliglota",
+        "polyglotPioneerSummary": "Concluiu 5 jornadas de idiomas diferentes.",
+        "upcomingMilestones": "Próximos marcos",
+        "xpToLevel": "{{current}} / {{total}} XP PARA O NÍVEL {{level}}"
+      },
+      "app": {
+        "skipToContent": "Pular para o conteúdo"
+      },
+      "archiveScreen": {
+        "addedToCombat": "Adicionado ao seu próximo combate",
+        "collect": "Coletar",
+        "collected": "Coletado",
+        "insight": "Você estuda os textos antigos e passa a entender os padrões das letras.",
+        "title": "Câmara do Arquivo"
+      },
+      "battleTransition": {
+        "bossEncounter": "BATALHA DE CHEFE",
+        "encounter": "ENCONTRO"
+      },
+      "bridgeBuilderGame": {
+        "back": "Voltar",
+        "bridgeCollapsed": "A ponte desabou!",
+        "bridgeComplete": "Ponte concluída!",
+        "bridgeGaveOut": "A ponte cedeu. Reagrupe antes de ir para o chat.",
+        "buildAgain": "Construir de novo",
+        "continueToChat": "Ir para o chat",
+        "heartsLabel": "{{hearts}} de {{maxHearts}} corações",
+        "next": "Próximo",
+        "points": "{{count}} pontos",
+        "pts": "pts"
+      },
+      "bridgeBuilderSetup": {
+        "alreadyKnow": "Já sabe um pouco de {{language}}?",
+        "backToGuided": "Voltar ao modo guiado",
+        "bridgeBuilder": "Bridge Builder",
+        "bridgeBuilderComplete": "Bridge Builder concluído",
+        "bridgeBuilderNotComplete": "Bridge Builder não concluído",
+        "complete": "Concluído",
+        "continue": "Continuar",
+        "continueDeepScript": "Continuar Deep Script",
+        "continueVocabBuilder": "Continuar o Construtor de Vocabulário",
+        "deepScript": "Deep Script",
+        "deepScriptComplete": "Deep Script concluído",
+        "deepScriptDone": "Deep Script feito",
+        "deepScriptFloor": "Andar do Deep Script",
+        "deepScriptFloorDesc": "Um andar de masmorra criado a partir deste pacote",
+        "deepScriptNotComplete": "Deep Script não concluído",
+        "difficultyBand": {
+          "Advanced": "Avançado",
+          "Core": "Essencial",
+          "Starter": "Iniciante"
+        },
+        "expertTitle": "Pesquise e filtre sua biblioteca",
+        "floatingPlanksComplete": "Tábuas flutuantes concluído",
+        "floatingPlanksNotComplete": "Tábuas flutuantes não concluído",
+        "fullyCompleted": "Totalmente concluído",
+        "goalTitle": "O que você quer fazer hoje?",
+        "goals": {
+          "all": "Todos os objetivos",
+          "ask-questions": "Fazer perguntas",
+          "connect-ideas": "Conectar ideias",
+          "reading-patterns": "Padrões de leitura",
+          "sound-natural": "Soar natural",
+          "time-and-sequence": "Tempo e sequência"
+        },
+        "lastUsedDeepScript": "Último usado: Deep Script",
+        "lastUsedVocabBuilder": "Último uso: Construtor de Vocabulário",
+        "loosePlanks": "Tábuas Soltas",
+        "minutes": "{{count}} min",
+        "newCount": "{{count}} novas",
+        "notCompleted": "Não concluído",
+        "packCheckComplete": "Teste de palavras concluído para {{pack}} — continue praticando!",
+        "packCount": "{{count}} pacotes",
+        "partiallyCompleted": "Parcialmente concluído",
+        "planksDone": "Tábuas feitas",
+        "play": "Jogar",
+        "primaryType": {
+          "connector": "conectivo",
+          "mixed": "misto",
+          "noun": "substantivo",
+          "phrase": "expressão",
+          "reading-pattern": "padrão de leitura",
+          "verb": "verbo"
+        },
+        "progressDots": "Pontos de progresso",
+        "quickWordCheck": "Teste rápido de palavras",
+        "quickWordCheckDesc": "Já conhece estas? Pule a introdução",
+        "quizCovered": "Coberto pelo teste de nivelamento",
+        "quizPassed": "Passou no teste!",
+        "readyForSentences": "Pronto para praticar frases: {{packs}}",
+        "reviewCount": "{{count}} para revisar",
+        "reviewDueNow": "Revisão pendente",
+        "reviewLocked": "Conclua um pacote primeiro para desbloquear a revisão.",
+        "reviewSummary": "{{due}} pendentes · {{weak}} itens fracos",
+        "searchPlaceholder": "Buscar pacotes ou objetivos",
+        "sentenceReady": "Pronto para frases!",
+        "skillCheckComplete": "Teste de nivelamento concluído — continue praticando para confirmar mais palavras!",
+        "skillCheckDesc": "Faça um teste rápido para desbloquear os pacotes que você já domina",
+        "sortDifficulty": "Dificuldade",
+        "sortRecommended": "Recomendados",
+        "sortTime": "Menor tempo",
+        "start": "Começar",
+        "startDueReview": "Começar revisão pendente",
+        "statusDone": "Feito",
+        "statusLocked": "Bloqueado",
+        "statusNew": "Novo",
+        "statusStarted": "Iniciado",
+        "tabAdvancedTools": "Ferramentas avançadas",
+        "tabAllPacks": "Todos os pacotes",
+        "tabBrowseByGoal": "Por objetivo",
+        "tabJourney": "Jornada",
+        "vocabBuilder": "Construtor de Vocabulário",
+        "vocabBuilderDesc": "Prática estruturada por pacotes",
+        "vocabularyViews": "Visualizações do vocabulário",
+        "wordConfirmed": "{{count}} palavra confirmada pelo seu teste",
+        "wordConfirmedInPack": "{{correct}}/{{total}} palavra confirmada em {{pack}}",
+        "wordCount": "{{count}} palavras",
+        "wordsConfirmed": "{{count}} palavras confirmadas pelo seu teste",
+        "wordsConfirmedInPack": "{{correct}}/{{total}} palavras confirmadas em {{pack}}"
+      },
+      "combatScreen": {
+        "battle": "Batalha",
+        "chooseRune": "Escolha uma runa",
+        "consonants": "Consoantes",
+        "generateLetter": "Gerar letra",
+        "letterTray": "Bandeja de letras",
+        "loading": "Carregando...",
+        "openGameMenu": "Abrir menu do jogo",
+        "overwhelmed": "Sobrecarregado...",
+        "proceed": "Prosseguir",
+        "vowels": "Vogais",
+        "wordVanquished": "Palavra derrotada!"
+      },
+      "conversationRecap": {
+        "againShort": "De novo"
+      },
+      "dailyView": {
+        "claimAll": "Resgatar tudo +{{stars}}",
+        "claimReward": "Resgatar +{{reward}}",
+        "claimedOn": "Resgatado em {{date}}",
+        "claimedToday": "Resgatado hoje",
+        "claiming": "Resgatando…",
+        "complete": "Concluída",
+        "inProgress": "Em andamento",
+        "inProgressEllipsis": "Em andamento…",
+        "keepGoing": "Continue assim!",
+        "loading": "Carregando missões diárias…",
+        "modes": {
+          "bridgeBuilder": "Construtor de Vocabulário",
+          "deepScript": "Deep Script",
+          "letterRiver": "Rio de Letras"
+        },
+        "questComplete": "Missão concluída",
+        "questReward": "Recompensa da missão",
+        "rewardCollected": "Recompensa coletada",
+        "tipFocus": "Foco conta capturas perfeitas com {{letter}} — solte com precisão.",
+        "tipSpice": "Tempero verifica sua restrição — ative a opção antes de começar e termine uma sessão para cumprir.",
+        "tipWarmup": "Aquecimento é concluído quando você termina duas sessões de jogo completas.",
+        "tipsTitle": "Dicas para a partida de hoje"
+      },
+      "deepScriptMode": {
+        "gameMenu": "Menu do jogo",
+        "menu": "Menu",
+        "resume": "Retomar",
+        "settings": "Configurações"
+      },
+      "dualRoleModeSelector": {
+        "back": "Voltar",
+        "dualRoleDescription": "Aprenda jogando como Falante A e Falante B em conversas curtas. A cada turno, alterne entre ouvir/falar e digitar/escolher.",
+        "dualRoleSubtitle": "Faça os dois lados de um diálogo",
+        "dualRoleTitle": "Conversa com dois papéis",
+        "featureAlternating": "Pares de módulos alternados (Ouvir→Repetir, Digitar→Escolher)",
+        "featureProgression": "Progressão como numa conversa de verdade",
+        "featureReinforcement": "Reforço de frases novas",
+        "featureShortSessions": "Sessões curtas e focadas (4 turnos)",
+        "recommended": "★ RECOMENDADO"
+      },
+      "dualRoleSession": {
+        "loading": "Carregando conversa..."
+      },
+      "emptyState": {
+        "noAchievementsDescription": "Comece a jogar para ganhar sua primeira conquista!",
+        "noAchievementsTitle": "Nenhuma conquista ainda",
+        "nothingToReviewDescription": "Ótimo trabalho! Você está em dia.",
+        "nothingToReviewTitle": "Nada para revisar",
+        "questsCompleteDescription": "Volte amanhã para novos desafios diários.",
+        "questsCompleteTitle": "Todas as missões concluídas!",
+        "startPlaying": "Começar a jogar"
+      },
+      "errorBoundary": {
+        "crashed": "Algo quebrou."
+      },
+      "explorationScreen": {
+        "bubbleMinigame": "Minijogo de combinar bolhas",
+        "clearMoreWords": "Conclua mais {{count}} palavras do pacote antes que o Portão da Memória se abra.",
+        "clearOneMoreWord": "Conclua mais 1 palavra do pacote antes que o Portão da Memória se abra.",
+        "cleared": "EXPLORADO",
+        "compassNorth": "N",
+        "memorySeal": "Um selo de memória bloqueia esta porta. Faça 80% ou mais no Portão da Memória para entrar.",
+        "openGameMenu": "Abrir menu do jogo",
+        "pillarObject": "Objeto do jogo: pilar",
+        "unexploredBehind": "Passagem inexplorada atrás de você",
+        "unexploredPassage": "Passagem inexplorada"
+      },
+      "featureErrorBoundary": {
+        "tryAgain": "Tentar de novo",
+        "unableToLoad": "Não foi possível carregar {{feature}}",
+        "unableToLoadFeature": "Não foi possível carregar este recurso"
+      },
+      "firstSessionSuccess": {
+        "continue": "Continuar",
+        "dailyQuests": "Volte amanhã para suas missões diárias",
+        "lettersLearned": "Letras aprendidas",
+        "message": "Você concluiu sua primeira sessão. Continue assim!",
+        "starsEarned": "Estrelas ganhas",
+        "title": "Ótimo começo!",
+        "tryVocabBuilder": "Experimente o Construtor de Vocabulário para praticar palavras",
+        "whatsNext": "O que vem agora"
+      },
+      "floatingCapsules": {
+        "completed": "Concluído!",
+        "continue": "Continuar",
+        "mismatches": "Erros: {{count}}",
+        "showHint": "Mostrar dica",
+        "time": "Tempo: {{seconds}} s",
+        "wordsLearned": "Palavras aprendidas:"
+      },
+      "gameContext": {
+        "adjustGoal": "Ajustar meta",
+        "associationModeDescription": "Os cestos mostram imagens: arraste até a imagem que começa com o som da letra.",
+        "associationModeLabel": "Modo de associação",
+        "associationModeTitle": "Modo de associação",
+        "clickModeDescription": "Clique em uma letra para selecioná-la e depois em um cesto para colocá-la, em vez de arrastar. Isso facilita o jogo se você tem dificuldade para arrastar.",
+        "clickModeLabel": "Modo de clique",
+        "clickModeTitle": "Modo de clique",
+        "close": "Fechar",
+        "darkModeDescription": "Mude para um esquema de cores escuro, mais confortável para os olhos em ambientes com pouca luz.",
+        "darkModeLabel": "Modo escuro",
+        "darkModeTitle": "Modo escuro",
+        "decreaseGoal": "Diminuir meta",
+        "fontDefault": "Padrão",
+        "fontLexendDyslexia": "Lexend / Noto Sans (amigável para dislexia)",
+        "gameFontDescription": "Escolha entre diferentes fontes, incluindo opções amigáveis para dislexia. Algumas são feitas para facilitar a distinção das letras.",
+        "gameFontLabel": "Fonte do jogo",
+        "gameFontTitle": "Fonte do jogo",
+        "gameSpeedDescription": "Controla a velocidade com que as letras cruzam a tela. Velocidades menores dão mais tempo para reconhecer e arrastar as letras.",
+        "goalInformation": "Informações da meta",
+        "goalProgress": "Progresso da meta",
+        "goalSettings": "Configurações da meta",
+        "increaseGoal": "Aumentar meta",
+        "pauseGame": "Pausar jogo",
+        "randomLettersDescription": "As letras aparecem em ordem aleatória em vez da sequência alfabética, para variar a prática.",
+        "reducedMotionDescription": "Simplifica as animações, removendo rotações e movimentos complexos: as letras se movem em linha reta, mais fáceis de acompanhar.",
+        "showIntroductionsDescription": "Mostra uma apresentação de cada letra nova antes de ela aparecer no jogo, para você aprender antes de jogar.",
+        "shuffle": "Embaralhar",
+        "slowRiverDescription": "As letras vão para o centro da tela e ficam lá em vez de sair pela borda. Você tem tempo ilimitado para identificar e posicionar cada letra.",
+        "slowRiverLabel": "Modo rio lento",
+        "slowRiverTitle": "Modo rio lento"
+      },
+      "guardianSigilEncounter": {
+        "answerPool": "Opções de resposta do guardião",
+        "meaning": "Significado",
+        "title": "Selo do Guardião",
+        "transliteration": "Transliteração"
+      },
+      "inspectPanel": {
+        "close": "Fechar",
+        "defaultText": {
+          "altar": "Um altar de obsidiana polida. Runas talhadas na borda brilham suavemente, aguardando sua atenção.",
+          "bookshelf": "Fileiras de textos antigos, com lombadas rachadas pelo tempo. Um dos volumes parece pulsar com uma luz fraca.",
+          "chest": "Um baú empoeirado está encostado na parede. Algo brilha lá dentro. Você recupera um pequeno elixir de cura.",
+          "mural": "Uma pintura na parede retratando antigos padrões de raízes que se ramificam como uma grande árvore.",
+          "other": "Você examina o objeto de perto.",
+          "scrollStand": "Um pergaminho aberto sobre um suporte de bronze. A tinta ainda cintila como se acabasse de ser escrita.",
+          "sigil": "Um selo arde no ar diante de você — uma criatura-palavra aguarda."
+        },
+        "take": "Pegar"
+      },
+      "journeyMap": {
+        "completedStageAria": "{{stage}} (concluída)",
+        "current": "Atual",
+        "currentStageAria": "{{stage}} (atual)",
+        "stages": {
+          "conversation": "Conversação",
+          "letters": "Letras",
+          "reading": "Leitura",
+          "words": "Palavras"
+        },
+        "title": "Jornada de aprendizado"
+      },
+      "kitSelectScreen": {
+        "beginExpedition": "Começar expedição",
+        "chooseSource": "Escolha sua fonte de palavras",
+        "chooseType": "Escolha o tipo de expedição",
+        "noSeenPacks": "Jogue um pacote no Construtor de Vocabulário primeiro para desbloqueá-lo aqui.",
+        "packSentencesDesc": "Use palavras de um pacote aprendido",
+        "packWordsDesc": "Sorteie palavras de um pacote selecionado",
+        "random": "Aleatório",
+        "randomSeenPack": "Pacote visto aleatório",
+        "randomSentencesDesc": "Sorteie entre todas as palavras aprendidas",
+        "randomWordsDesc": "Sorteie de todo o banco de palavras",
+        "sentenceExpedition": "Expedição de frases",
+        "sentences": "Frases",
+        "sentencesDesc": "Monte frases com blocos de palavras",
+        "sentencesLocked": "Conclua um pacote de vocabulário para desbloquear",
+        "title": "Deep Script",
+        "wordExpedition": "Expedição de palavras",
+        "wordPack": "Pacote de palavras",
+        "words": "Palavras",
+        "wordsDesc": "Soletre palavras letra por letra"
+      },
+      "loosePlanksGame": {
+        "back": "Voltar",
+        "done": "Feito",
+        "next": "Próximo",
+        "planksSecured": "Tábuas fixadas!",
+        "tapMatching": "Agora toque na tábua correspondente",
+        "tapToSelect": "Toque em uma tábua para selecioná-la"
+      },
+      "memoryGateMiniGame": {
+        "chooseMeaning": "Escolha o significado correto",
+        "chooseTransliteration": "Escolha a transliteração correta",
+        "correct": "Correto.",
+        "correctCheckMeaning": "Correto. Agora confira o significado.",
+        "correctCheckTransliteration": "Correto. Agora confira a transliteração.",
+        "gateUnsealed": "Portão desselado",
+        "mistakes": "{{count}} erros",
+        "notYet": "Ainda não. Esta palavra volta perto do fim.",
+        "proceed": "Prosseguir",
+        "sealRejects": "O selo rejeitou sua tentativa",
+        "success": "{{percent}}% de acerto",
+        "title": "Portão da Memória",
+        "tryAgain": "Tentar de novo"
+      },
+      "moduleCard": {
+        "back": "Voltar",
+        "dictionary": "Dicionário",
+        "grammar": "Gramática",
+        "grammarPart": "Gramática – Parte {{number}}",
+        "locked": "Conclua o módulo anterior para desbloquear esta lição",
+        "matchEmojis": "Associe palavras aos emojis",
+        "noSentences": "Nenhuma frase disponível",
+        "percentComplete": "{{percent}}% concluído",
+        "playGame": "Jogar",
+        "practice": "Praticar",
+        "practiceGrammar": "Pratique gramática com palavras do vocabulário",
+        "practiceVocabulary": "Pratique palavras do vocabulário",
+        "sentenceCount": "{{count}} frases",
+        "sentenceReading": "Leitura de frases",
+        "startGame": "Iniciar jogo",
+        "startGrammar": "Começar gramática",
+        "startReading": "Começar leitura",
+        "vocabPractice": "Prática de vocabulário",
+        "vocabularyPart": "Vocabulário – Parte {{number}}"
+      },
+      "moduleDictionary": {
+        "close": "Fechar",
+        "grammarCount": "Gramática ({{count}} palavras)",
+        "title": "Dicionário: {{module}}",
+        "transliteration": "Transliteração",
+        "vocabularyCount": "Vocabulário ({{count}} palavras)"
+      },
+      "onboardingGoal": {
+        "goals": {
+          "beginner": {
+            "description": "Comece do zero e aprenda o alfabeto passo a passo.",
+            "title": "Sou totalmente iniciante"
+          },
+          "familiar": {
+            "description": "Reconheço algumas letras e quero evoluir.",
+            "title": "Sei um pouco"
+          },
+          "returning": {
+            "description": "Sei o básico e quero me manter afiado.",
+            "title": "Quero praticar todo dia"
+          }
+        },
+        "subtitle": "Isso nos ajuda a personalizar sua primeira experiência.",
+        "title": "O que traz você aqui?"
+      },
+      "packVowelLayoutsIntro": {
+        "beatOne": "{{count}} tempo",
+        "beatOther": "{{count}} tempos",
+        "empty": "Ainda não há padrões vocálicos marcados neste pacote.",
+        "instructions": "Toque em um ícone para aprender o padrão vocálico.",
+        "startPractice": "Começar prática",
+        "title": "Padrões vocálicos"
+      },
+      "paywallModal": {
+        "badges": {
+          "annual": "Melhor custo-benefício",
+          "lifetime": "Pagamento único"
+        },
+        "features": {
+          "all_inclusive": "Acesso ilimitado a todos os modos",
+          "bar_chart": "Estatísticas de aprendizado avançadas",
+          "explore": "Corridas ilimitadas no Deep Script",
+          "extension": "Todos os pacotes de vocabulário liberados"
+        },
+        "monthlyEquivalent": "($3.99/mês)",
+        "notNow": "Agora não",
+        "plans": {
+          "annual": "Anual",
+          "lifetime": "Vitalício",
+          "monthly": "Mensal"
+        },
+        "priceOneTime": "${{amount}} pagamento único",
+        "pricePerMonth": "${{amount}}/mês",
+        "pricePerYear": "${{amount}}/ano",
+        "startPremium": "Assinar Premium",
+        "trialNote": "7 dias grátis. Cancele quando quiser.",
+        "unlockFeature": "Desbloquear {{feature}}",
+        "upgrade": "Assinar o Premium"
+      },
+      "pillarMiniGame": {
+        "aligned": "Pilar alinhado",
+        "proceed": "Prosseguir",
+        "wordLabel": "Palavra {{word}}"
+      },
+      "premiumValueScreen": {
+        "benefits": {
+          "bar_chart": {
+            "desc": "Análises detalhadas do seu progresso",
+            "title": "Estatísticas avançadas"
+          },
+          "block": {
+            "desc": "Sem interrupções, só aprendizado",
+            "title": "Sem anúncios"
+          },
+          "explore": {
+            "desc": "Sem limite diário de corridas — explore à vontade",
+            "title": "Deep Script ilimitado"
+          },
+          "extension": {
+            "desc": "Desbloqueie todos os pacotes de palavras no Bridge Builder",
+            "title": "Todos os pacotes de vocabulário"
+          },
+          "favorite": {
+            "desc": "Ajude-nos a adicionar novos idiomas e recursos",
+            "title": "Apoie o desenvolvimento"
+          },
+          "forum": {
+            "desc": "Pratique todos os cenários de diálogo",
+            "title": "Conversas ilimitadas"
+          },
+          "palette": {
+            "desc": "Personalize seu ambiente de aprendizado",
+            "title": "Temas personalizados"
+          },
+          "waves": {
+            "desc": "Sempre grátis — sem limites",
+            "title": "Rio de Letras ilimitado"
+          }
+        },
+        "bestValue": "Melhor custo-benefício",
+        "continueLearning": "Continuar aprendendo",
+        "maybeLater": "Talvez depois",
+        "monthlyEquivalent": "($3.99/mês)",
+        "plans": {
+          "annual": "Anual",
+          "lifetime": "Vitalício",
+          "monthly": "Mensal"
+        },
+        "priceOneTime": "${{amount}} pagamento único",
+        "pricePerMonth": "${{amount}}/mês",
+        "pricePerYear": "${{amount}}/ano",
+        "startPremium": "Assinar Premium",
+        "subtitle": "Desbloqueie a experiência completa de aprendizado",
+        "thankYou": "Obrigado por apoiar o Rio de Letras. Todos os recursos estão liberados.",
+        "title": "Rio de Letras Premium",
+        "trialNote": "7 dias grátis. Cancele quando quiser. Preços em USD.",
+        "youArePremium": "Você é Premium!"
+      },
+      "premiumWelcomeModal": {
+        "continue": "Continuar",
+        "features": {
+          "bar_chart": "Estatísticas de aprendizado avançadas prontas",
+          "explore": "Corridas ilimitadas nas masmorras do Deep Script",
+          "extension": "Todos os pacotes de vocabulário agora estão liberados",
+          "forum": "Todos os cenários de conversa disponíveis"
+        },
+        "suggestion": "Explore um novo pacote de vocabulário no Bridge Builder — todos os pacotes estão liberados!",
+        "thankYou": "Obrigado por apoiar o Rio de Letras. Veja o que acabou de ser liberado:",
+        "title": "Boas-vindas ao Premium!",
+        "tryThisFirst": "Experimente primeiro"
+      },
+      "profileEditorModal": {
+        "avatarOption": "Opção de avatar",
+        "cancel": "Cancelar",
+        "chooseAvatar": "Escolher avatar",
+        "close": "Fechar",
+        "displayName": "Nome de exibição",
+        "save": "Salvar",
+        "title": "Editar perfil"
+      },
+      "progressContext": {
+        "allTiersComplete": "Todos os níveis concluídos! +{{stars}} ⭐ Uma nova conquista está disponível.",
+        "claimErrorDescription": "Não foi possível adicionar as estrelas ao seu perfil. Tente novamente.",
+        "claimErrorTitle": "Erro ao resgatar recompensa",
+        "claimFromQuest": "Resgate +{{count}} ⭐ desta missão!",
+        "claimedStars": "+{{stars}} ⭐ resgatadas",
+        "dailyRewardClaimed": "Recompensa diária resgatada",
+        "dailyRewardsClaimed": "Recompensas diárias resgatadas",
+        "freezePurchased": "Você comprou uma proteção por {{count}} estrelas. Sua sequência está protegida por 1 dia perdido.",
+        "freezeTitle": "Proteção ativada!",
+        "freezeUsedFree": "Proteção grátis usada. Sua sequência está protegida por 1 dia perdido.",
+        "levelUpDescription": "Você chegou ao nível {{level}}!",
+        "levelUpTitle": "Subiu de nível!",
+        "mastered": "Dominado! +{{stars}} ⭐ Nova conquista desbloqueada!",
+        "milestone100": "Inferno dos 100 dias",
+        "milestone14": "Fogo de duas semanas",
+        "milestone3": "Faísca de 3 dias",
+        "milestone30": "Labareda do mês",
+        "milestone7": "Chama da semana",
+        "milestoneDescription": "+{{stars}} estrelas pela sua sequência de {{days}} dias!",
+        "questCompleteClaim": "Missão concluída! Resgate sua recompensa.",
+        "questCompleteTitle": "{{title}}: concluída",
+        "starsAdded": "+{{stars}} ⭐ adicionadas ao seu perfil",
+        "streakRestoredDescription": "Sua sequência foi recuperada por {{count}} estrelas.",
+        "streakRestoredTitle": "Sequência restaurada!",
+        "tierNumber": "Nível {{tier}}",
+        "tierReady": "Nível {{tier}} pronto para resgate! +{{stars}} ⭐"
+      },
+      "pwaInstallPrompt": {
+        "description": "Adicione à tela inicial para acesso rápido e para jogar offline!",
+        "install": "Instalar",
+        "notNow": "Agora não",
+        "title": "Instalar o Rio de Letras"
+      },
+      "readingArea": {
+        "closeCorrectAnswer": "Quase! A resposta correta é:",
+        "perfect": "Perfeito!",
+        "pressEnterNext": "Pressione Enter para ir à próxima frase",
+        "reviewingPrevious": "Revisando a palavra anterior",
+        "typeFullSentence": "Digite a frase completa...",
+        "vowelLayoutHint": "Dica de padrão vocálico"
+      },
+      "reminderPrompt": {
+        "enable": "Ativar",
+        "gentleNudge": "Vamos enviar um lembrete gentil todos os dias.",
+        "notNow": "Agora não",
+        "personalReminder": "Defina um lembrete pessoal para praticar todos os dias.",
+        "question": "Quer um lembrete diário para manter sua sequência?"
+      },
+      "roomChoiceScreen": {
+        "choosePath": "Escolha seu caminho",
+        "guardianAwaits": "O Guardião aguarda",
+        "retreat": "Recuar",
+        "roomProgress": "Sala {{current}} / {{total}}",
+        "won": "{{count}} vencidos"
+      },
+      "runEndScreen": {
+        "backToMenu": "Voltar ao menu",
+        "defeat": "O arquivo levou mais um explorador...",
+        "encountersCleared": "Encontros vencidos",
+        "expeditionComplete": "Expedição concluída!",
+        "floorCleared": "Andar {{floor}} concluído!",
+        "guardianFallenDescend": "O guardião caiu. Desça ao próximo andar ou volte à ponte.",
+        "guardianFallenDone": "O guardião caiu. Esta expedição do pacote está concluída.",
+        "newExpedition": "Nova expedição",
+        "nextFloor": "Próximo andar",
+        "roomsExplored": "Salas exploradas",
+        "runEnded": "Corrida encerrada",
+        "sentencesBuilt": "Frases montadas",
+        "sentencesLost": "As frases foram desafiadoras demais...",
+        "sentencesWon": "Todas as frases conquistadas. Muito bem!",
+        "wordsDefeated": "Palavras derrotadas",
+        "wordsLearned": "Palavras aprendidas"
+      },
+      "runStatusBar": {
+        "won": "{{count}} vencidos"
+      },
+      "sentenceCombatScreen": {
+        "connectorSlot": "Espaço de conectivo: toque para ver o significado",
+        "connectors": "Conectivos",
+        "expeditionComplete": "Expedição concluída!",
+        "finish": "Finalizar",
+        "loading": "Carregando...",
+        "openGameMenu": "Abrir menu do jogo",
+        "overwhelmed": "Sobrecarregado...",
+        "packWord": "palavra do pacote",
+        "packWords": "Palavras do pacote",
+        "proceed": "Prosseguir",
+        "sentenceComplete": "Frase concluída!",
+        "wordBlocks": "Blocos de palavras",
+        "wordBreakdown": "Análise palavra por palavra"
+      },
+      "sentenceIntroPopup": {
+        "skip": "Pular",
+        "skipAria": "Pular introdução",
+        "title": "Aprenda estas palavras"
+      },
+      "sessionNextStep": {
+        "needsPracticeOne": "{{letters}} precisa de mais prática",
+        "needsPracticeOther": "{{letters}} precisam de mais prática",
+        "practicedImprovedOne": "{{count}} letra praticada, {{improved}} com melhora",
+        "practicedImprovedOther": "{{count}} letras praticadas, {{improved}} com melhora",
+        "practicedOne": "{{count}} letra praticada",
+        "practicedOther": "{{count}} letras praticadas",
+        "whatsNext": "O que vem agora"
+      },
+      "settingsView": {
+        "active": "ATIVO",
+        "appFontDescription": "Altera a fonte apenas da interface do app. O texto dos modos de jogo usa a configuração separada “Fonte do jogo”.",
+        "appFontHeading": "Fonte do app",
+        "appFontLabel": "Fonte do app",
+        "appFontTitle": "Fonte do app",
+        "appLanguage": "Idioma do app",
+        "associationModeDescription": "Mostra pistas visuais com imagens para ajudar a associar letras e sons.",
+        "associationModeLabel": "Modo de associação",
+        "associationModeTitle": "Modo de associação",
+        "backToHome": "Voltar ao início",
+        "clickModeDescription": "Permite clicar para selecionar e posicionar as letras em vez de arrastar.",
+        "clickModeLabel": "Modo de clique",
+        "clickModeTitle": "Modo de clique",
+        "darkModeDescription": "Mude para um esquema de cores escuro, mais confortável para os olhos em ambientes com pouca luz.",
+        "darkModeLabel": "Modo escuro",
+        "darkModeTitle": "Modo escuro",
+        "fontDefault": "Padrão",
+        "fontShuffleDescription": "Alterna aleatoriamente o estilo das letras durante o jogo para você reconhecê-las em diferentes formas tipográficas.",
+        "fontShuffleLabel": "Fontes variadas",
+        "fontShuffleTitle": "Fontes variadas",
+        "gameFontDescription": "Escolha entre diferentes fontes, incluindo opções amigáveis para dislexia, para melhorar a leitura e o conforto.",
+        "gameFontHeading": "Fonte do jogo",
+        "gameFontLabel": "Fonte do jogo",
+        "gameFontTitle": "Fonte do jogo",
+        "gameSettings": "Configurações do jogo",
+        "gameSounds": "Sons do jogo",
+        "imLearning": "Estou aprendendo",
+        "languagePreferences": "Preferências de idioma",
+        "letterRiverSettings": "Configurações do Rio de Letras",
+        "levelBadge": "NV {{level}}",
+        "logOut": "Sair",
+        "profileAvatar": "Avatar do perfil",
+        "progress": "Progresso",
+        "pronunciationAudio": "Áudio de pronúncia",
+        "randomLettersDescription": "Apresenta as letras em ordem aleatória em vez de fixa, para uma prática mais variada.",
+        "reducedMotionDescription": "Reduz a complexidade das animações para um visual mais calmo e fácil de acompanhar.",
+        "showInfoFor": "{{name}}: mostrar informações",
+        "showIntroductionsDescription": "Mostra uma apresentação de cada letra nova antes do jogo, para você conhecer primeiro o som e o formato.",
+        "showVowelPointsDescription": "Mostra palavras em hebraico com os pontos vocálicos (niqqud), como nos livros para iniciantes. Desative para praticar a leitura do hebraico sem pontos, como aparece no dia a dia.",
+        "showVowelPointsTitle": "Pontos vocálicos do hebraico",
+        "slowRiverDescription": "Mantém as letras na tela por mais tempo, para você identificar e posicionar cada uma.",
+        "slowRiverLabel": "Modo rio lento",
+        "slowRiverTitle": "Modo rio lento",
+        "soundAudio": "Som e áudio",
+        "startingLettersDescription": "Define quantas letras são apresentadas no início da prática. Valores menores facilitam o começo.",
+        "startingLettersLabel": "Letras iniciais",
+        "startingLettersTitle": "Letras iniciais",
+        "title": "Configurações",
+        "version": "River Mint Language App — Versão {{version}}",
+        "volume": "Volume",
+        "vowelPointsLabel": "Pontos vocálicos do hebraico",
+        "xpProgress": "{{current}} / {{total}} XP"
+      },
+      "shareButton": {
+        "copiedDescription": "Seu resultado está pronto para colar e compartilhar.",
+        "copiedTitle": "Copiado para a área de transferência!",
+        "copyResult": "Copiar resultado",
+        "couldNotShareDescription": "Tente fazer uma captura de tela do cartão!",
+        "couldNotShareTitle": "Não foi possível compartilhar",
+        "failedDescription": "Algo deu errado. Tente novamente!",
+        "failedTitle": "Falha ao compartilhar",
+        "share": "Compartilhar",
+        "shared": "Compartilhado!"
+      },
+      "shareCard": {
+        "accuracy": "Precisão",
+        "brand": "Rio de Letras",
+        "floors": "Andares",
+        "languages": {
+          "amharic": "Amárico",
+          "arabic": "Árabe",
+          "bengali": "Bengali",
+          "english": "Inglês",
+          "french": "Francês",
+          "hebrew": "Hebraico",
+          "hindi": "Hindi",
+          "japanese": "Japonês",
+          "mandarin": "Mandarim",
+          "portuguese": "Português",
+          "russian": "Russo",
+          "spanish": "Espanhol"
+        },
+        "letters": "Letras",
+        "modes": {
+          "bridgeBuilder": "Bridge Builder",
+          "deepScript": "Deep Script",
+          "letterRiver": "Rio de Letras"
+        },
+        "pack": "Pacote",
+        "player": "Jogador",
+        "result": "Resultado",
+        "score": "Pontuação",
+        "streak": "Sequência",
+        "words": "Palavras"
+      },
+      "shrineScreen": {
+        "accept": "Aceitar bênção",
+        "blessed": "Abençoado",
+        "subtitle": "Escolha uma bênção para levar adiante",
+        "title": "Santuário antigo"
+      },
+      "skillCheck": {
+        "progress": "{{current}} de {{total}}",
+        "prompts": {
+          "letter": "Que letra é esta?",
+          "sentence": "O que significa esta frase?",
+          "vocab": "O que significa esta palavra?"
+        },
+        "skip": "Pular",
+        "title": "Teste rápido de nivelamento",
+        "types": {
+          "letter": "Letra",
+          "sentence": "Frase",
+          "vocab": "Vocabulário"
+        }
+      },
+      "speakButton": {
+        "speak": "Ouvir",
+        "speakText": "Ouvir o texto",
+        "speakWord": "Ouvir a palavra",
+        "speaking": "Reproduzindo..."
+      },
+      "streakMilestoneModal": {
+        "bonusStars": "+{{stars}} estrelas",
+        "claimLater": "Resgatar depois",
+        "claimReward": "Resgatar recompensa",
+        "claimed": "Resgatado!",
+        "streakAchieved": "Sequência de {{days}} dias alcançada!"
+      },
+      "toastContext": {
+        "dismissNotification": "Dispensar notificação"
+      },
+      "vowelLayoutIcon": {
+        "ariaLabel": "Padrão vocálico: {{vowels}}",
+        "newLayout": "Novo padrão"
+      },
+      "vowelLayoutSystem": {
+        "beatOne": "{{count}} tempo",
+        "beatOther": "{{count}} tempos",
+        "colorsBody": "Cada cor representa um som de vogal diferente. Os segmentos coloridos mostram a sequência de vogais em ordem:",
+        "colorsHeading": "Cores = sons das vogais",
+        "gotIt": "Entendi!",
+        "howToAppear": "Os ícones aparecem na área de leitura, ao lado de cada palavra",
+        "howToClick": "Clique em um ícone para ver o padrão vocálico detalhado daquela palavra",
+        "howToGuide": "Use os ícones como guia visual durante a leitura",
+        "howToHeading": "Como usar os ícones",
+        "howToNewDot": "Um ponto “NEW” significa que você ainda não aprendeu esse padrão",
+        "shapes": {
+          "circle": "Círculo",
+          "diamond": "Losango",
+          "square": "Quadrado",
+          "triangle": "Triângulo"
+        },
+        "shapesBody": "A forma indica quantos sons de vogal (tempos) a palavra tem:",
+        "shapesHeading": "Formas = número de sons de vogal",
+        "sounds": {
+          "A": "“a” (á)",
+          "E": "“e” (é)",
+          "I": "“i” (i)",
+          "O": "“o” (ó)",
+          "U": "“u” (u)",
+          "Y": "“y” (ai)"
+        },
+        "subtitle": "Entendendo o sistema visual",
+        "title": "Padrões vocálicos",
+        "whatAreIconsBody": "As palavras seguem padrões vocálicos. Estes ícones coloridos ajudam você a visualizar e aprender a sequência de vogais de cada palavra. Eles são lidos no sentido horário, começando no topo de cada forma, na posição de 12 horas. Cada ícone aparece ao lado do texto estudado enquanto você pratica a leitura.",
+        "whatAreIconsHeading": "O que são esses ícones?"
+      },
+      "vowelLayoutTeaching": {
+        "close": "Fechar",
+        "gotIt": "Entendi! ✓",
+        "sequenceLabel": "Sequência de vogais:",
+        "sounds": {
+          "A": "“a” (á)",
+          "E": "“e” (é)",
+          "I": "“i” (i)",
+          "O": "“o” (ó)",
+          "U": "“u” (u)",
+          "Y": "“y” (ai)"
+        },
+        "soundsHeading": "Sons das vogais:",
+        "title": "Padrão {{sequence}}",
+        "tokenVowel": "Vogal {{token}}"
+      },
+      "weeklyRecapCard": {
+        "brand": "Rio de Letras",
+        "buildOne": "Crie uma!",
+        "dismiss": "Dispensar",
+        "lettersPracticed": "Letras praticadas",
+        "levelShort": "Nv. {{level}}",
+        "modes": {
+          "bridgeBuilder": "Bridge Builder",
+          "deepScript": "Deep Script",
+          "letterRiver": "Rio de Letras",
+          "loosePlanks": "Tábuas Soltas",
+          "unknown": "Desconhecido",
+          "vocabulary": "Vocabulário"
+        },
+        "mostPlayed": "Mais jogado",
+        "sessionsPlayed": "Sessões jogadas",
+        "starsEarned": "Estrelas ganhas",
+        "streak": "Sequência",
+        "streakDays": "{{count}} dias",
+        "subtitle": "Seu progresso nesta semana",
+        "title": "Resumo da semana"
+      },
+      "whyLetterRiver": {
+        "blocks": {
+          "letters": {
+            "description": "Pegue as letras que descem o rio e aprenda a reconhecê-las naturalmente.",
+            "title": "Aprenda letras jogando"
+          },
+          "reading": {
+            "description": "Vá das letras às frases e à fluência real de leitura, no seu ritmo.",
+            "title": "Avance para leitura e conversação"
+          },
+          "words": {
+            "description": "Combine letras em palavras com jogos de vocabulário e desafios de construção de pontes.",
+            "title": "Forme palavras com prática guiada"
+          }
+        },
+        "dontShowAgain": "Não mostrar novamente",
+        "start": "Vamos começar!",
+        "subtitle": "Três passos até a fluência",
+        "title": "Como o Rio de Letras funciona"
       }
     }
   },
@@ -4216,10 +12352,42 @@ export const interfaceTranslations = {
         "unlockedBanner": "Открыт новый этап!",
         "whatTitle": "Что ты изучишь"
       },
+      "modes": {
+        "bridgeBuilder": "Строитель мостов",
+        "conversation": "Cafe Talk",
+        "dailyReview": "Ежедневное повторение",
+        "deepScript": "Deep Script",
+        "letterRiver": "Река букв",
+        "loosePlanks": "Свободные доски",
+        "reading": "Сцены для чтения",
+        "sentences": "Практика предложений"
+      },
       "nextStep": {
         "nextUp": "Следующий этап: {{label}}",
         "startCta": "Начать: {{label}}",
         "unlockedTitle": "Можно двигаться дальше: этап «{{label}}» открыт!"
+      },
+      "reinforcement": {
+        "dailyReview": "Интервальное повторение всего изученного",
+        "deepScript": "Забеги по подземелью для закрепления букв, слов и предложений"
+      },
+      "stages": {
+        "conversation": {
+          "label": "Разговор",
+          "tagline": "Применяй в диалоге"
+        },
+        "letters": {
+          "label": "Буквы",
+          "tagline": "Узнавай алфавит"
+        },
+        "reading": {
+          "label": "Предложения и чтение",
+          "tagline": "Читай и строй предложения"
+        },
+        "words": {
+          "label": "Слова",
+          "tagline": "Произноси и пополняй словарь"
+        }
       },
       "testOut": {
         "failedBody": "Продолжай практиковаться — скоро всё получится.",
@@ -4409,6 +12577,878 @@ export const interfaceTranslations = {
         "learning": "Изучается",
         "mature": "Зрелая",
         "young": "Молодая"
+      }
+    },
+    "ui": {
+      "achievementShareCard": {
+        "brand": "Река букв",
+        "continue": "Продолжить",
+        "dismiss": "Закрыть",
+        "languages": {
+          "amharic": "Амхарский",
+          "arabic": "Арабский",
+          "bengali": "Бенгальский",
+          "english": "Английский",
+          "french": "Французский",
+          "hebrew": "Иврит",
+          "hindi": "Хинди",
+          "japanese": "Японский",
+          "mandarin": "Мандаринский",
+          "portuguese": "Португальский",
+          "russian": "Русский",
+          "spanish": "Испанский"
+        },
+        "levelShort": "Ур. {{level}}",
+        "player": "Игрок"
+      },
+      "achievementsView": {
+        "allAchievements": "Все достижения ({{count}})",
+        "claimStars": "ЗАБРАТЬ +{{stars}}",
+        "claimableAwards": "Доступные награды",
+        "claimingReward": "Получаем награду...",
+        "completeMilestones": "Пройди этапов: {{count}}.",
+        "completeOneMilestone": "Пройди этапов: {{count}}.",
+        "currentMilestone": "ТЕКУЩИЙ ЭТАП • {{name}}",
+        "groups": {
+          "bridgeBuilder": "Строитель мостов",
+          "deepScript": "Глубокое письмо",
+          "letterRiver": "Река букв",
+          "moreAchievements": "Другие достижения"
+        },
+        "level": "Уровень {{level}}",
+        "mostRecent": "Последнее",
+        "noAchievements": "Достижений пока нет.",
+        "noClaimable": "Сейчас нет наград для получения.",
+        "noInProgress": "Пока нет этапов в процессе.",
+        "noInProgressSection": "В этом разделе нет этапов в процессе.",
+        "percentCompleted": "ВЫПОЛНЕНО {{percent}}%",
+        "polyglotPioneer": "Полиглот-пионер",
+        "polyglotPioneerSummary": "Пройдено 5 разных языковых путей.",
+        "upcomingMilestones": "Следующие этапы",
+        "xpToLevel": "{{current}} / {{total}} XP ДО УРОВНЯ {{level}}"
+      },
+      "app": {
+        "skipToContent": "Перейти к содержимому"
+      },
+      "archiveScreen": {
+        "addedToCombat": "Добавлено в следующий бой",
+        "collect": "Забрать",
+        "collected": "Собрано",
+        "insight": "Ты изучаешь древние тексты и начинаешь понимать закономерности букв.",
+        "title": "Зал архивов"
+      },
+      "battleTransition": {
+        "bossEncounter": "БИТВА С БОССОМ",
+        "encounter": "СХВАТКА"
+      },
+      "bridgeBuilderGame": {
+        "back": "Назад",
+        "bridgeCollapsed": "Мост рухнул!",
+        "bridgeComplete": "Мост построен!",
+        "bridgeGaveOut": "Мост не выдержал. Соберись с силами перед тем, как перейти в чат.",
+        "buildAgain": "Построить снова",
+        "continueToChat": "Перейти в чат",
+        "heartsLabel": "Жизни: {{hearts}} из {{maxHearts}}",
+        "next": "Далее",
+        "points": "Очки: {{count}}",
+        "pts": "очк."
+      },
+      "bridgeBuilderSetup": {
+        "alreadyKnow": "Уже немного знаешь {{language}}?",
+        "backToGuided": "К пошаговому режиму",
+        "bridgeBuilder": "Строитель мостов",
+        "bridgeBuilderComplete": "«Строитель мостов» пройден",
+        "bridgeBuilderNotComplete": "«Строитель мостов» не пройден",
+        "complete": "Пройдено",
+        "continue": "Продолжить",
+        "continueDeepScript": "Продолжить: Глубокое письмо",
+        "continueVocabBuilder": "Продолжить: Конструктор словаря",
+        "deepScript": "Глубокое письмо",
+        "deepScriptComplete": "«Глубокое письмо» пройдено",
+        "deepScriptDone": "«Глубокое письмо» готово",
+        "deepScriptFloor": "Этаж «Глубокого письма»",
+        "deepScriptFloorDesc": "Этаж подземелья из слов этого набора",
+        "deepScriptNotComplete": "«Глубокое письмо» не пройдено",
+        "difficultyBand": {
+          "Advanced": "Продвинутый",
+          "Core": "Базовый",
+          "Starter": "Начальный"
+        },
+        "expertTitle": "Поиск и фильтры в библиотеке",
+        "floatingPlanksComplete": "«Плавучие доски» пройдены",
+        "floatingPlanksNotComplete": "«Плавучие доски» не пройдены",
+        "fullyCompleted": "Пройдено полностью",
+        "goalTitle": "Чем хочешь заняться сегодня?",
+        "goals": {
+          "all": "Все цели",
+          "ask-questions": "Задавать вопросы",
+          "connect-ideas": "Связывать мысли",
+          "reading-patterns": "Модели чтения",
+          "sound-natural": "Звучать естественно",
+          "time-and-sequence": "Время и порядок"
+        },
+        "lastUsedDeepScript": "В прошлый раз: Глубокое письмо",
+        "lastUsedVocabBuilder": "В прошлый раз: Конструктор словаря",
+        "loosePlanks": "Свободные доски",
+        "minutes": "{{count}} мин",
+        "newCount": "Новых: {{count}}",
+        "notCompleted": "Не пройдено",
+        "packCheckComplete": "Проверка слов для «{{pack}}» завершена — продолжай тренироваться!",
+        "packCount": "Наборов: {{count}}",
+        "partiallyCompleted": "Пройдено частично",
+        "planksDone": "Доски готовы",
+        "play": "Играть",
+        "primaryType": {
+          "connector": "связка",
+          "mixed": "смешанный",
+          "noun": "существительное",
+          "phrase": "фраза",
+          "reading-pattern": "модель чтения",
+          "verb": "глагол"
+        },
+        "progressDots": "Точки прогресса",
+        "quickWordCheck": "Быстрая проверка слов",
+        "quickWordCheckDesc": "Уже знаешь эти слова? Пропусти вступление",
+        "quizCovered": "Охвачено тестом навыков",
+        "quizPassed": "Тест пройден!",
+        "readyForSentences": "Можно практиковать предложения: {{packs}}",
+        "reviewCount": "Повторить: {{count}}",
+        "reviewDueNow": "Пора повторить",
+        "reviewLocked": "Сначала пройди набор, чтобы открыть повторение.",
+        "reviewSummary": "К повторению: {{due}} · слабых: {{weak}}",
+        "searchPlaceholder": "Поиск по наборам и целям",
+        "sentenceReady": "Готово для предложений!",
+        "skillCheckComplete": "Проверка навыков завершена — тренируйся дальше, чтобы подтвердить больше слов!",
+        "skillCheckDesc": "Пройди быструю проверку и открой наборы, которые уже освоены",
+        "sortDifficulty": "Сложность",
+        "sortRecommended": "Рекомендуемые",
+        "sortTime": "Самые короткие",
+        "start": "Начать",
+        "startDueReview": "Начать повторение",
+        "statusDone": "Готово",
+        "statusLocked": "Закрыт",
+        "statusNew": "Новый",
+        "statusStarted": "Начат",
+        "tabAdvancedTools": "Инструменты",
+        "tabAllPacks": "Все наборы",
+        "tabBrowseByGoal": "По целям",
+        "tabJourney": "Путь",
+        "vocabBuilder": "Конструктор словаря",
+        "vocabBuilderDesc": "Пошаговая практика по наборам",
+        "vocabularyViews": "Виды словаря",
+        "wordConfirmed": "Подтверждено проверкой навыков, слов: {{count}}",
+        "wordConfirmedInPack": "Подтверждено слов в «{{pack}}»: {{correct}}/{{total}}",
+        "wordCount": "Слов: {{count}}",
+        "wordsConfirmed": "Подтверждено проверкой навыков, слов: {{count}}",
+        "wordsConfirmedInPack": "Подтверждено слов в «{{pack}}»: {{correct}}/{{total}}"
+      },
+      "combatScreen": {
+        "battle": "Битва",
+        "chooseRune": "Выбери руну",
+        "consonants": "Согласные",
+        "generateLetter": "Создать букву",
+        "letterTray": "Лоток букв",
+        "loading": "Загрузка...",
+        "openGameMenu": "Открыть меню игры",
+        "overwhelmed": "Силы не равны...",
+        "proceed": "Дальше",
+        "vowels": "Гласные",
+        "wordVanquished": "Слово побеждено!"
+      },
+      "conversationRecap": {
+        "againShort": "Ещё раз"
+      },
+      "dailyView": {
+        "claimAll": "Забрать всё +{{stars}}",
+        "claimReward": "Забрать +{{reward}}",
+        "claimedOn": "Получено {{date}}",
+        "claimedToday": "Получено сегодня",
+        "claiming": "Получение…",
+        "complete": "Выполнено",
+        "inProgress": "В процессе",
+        "inProgressEllipsis": "В процессе…",
+        "keepGoing": "Продолжай!",
+        "loading": "Загрузка ежедневных заданий…",
+        "modes": {
+          "bridgeBuilder": "Конструктор словаря",
+          "deepScript": "Глубокое письмо",
+          "letterRiver": "Река букв"
+        },
+        "questComplete": "Задание выполнено",
+        "questReward": "Награда за задание",
+        "rewardCollected": "Награда получена",
+        "tipFocus": "«Фокус» считает идеальные поимки с буквой {{letter}} — бросай точно.",
+        "tipSpice": "«Специи» проверяют твоё условие: включи настройку до нажатия «Старт» и заверши сессию, чтобы выполнить задание.",
+        "tipWarmup": "«Разминка» выполняется, когда ты завершаешь две полные игровые сессии.",
+        "tipsTitle": "Советы на сегодня"
+      },
+      "deepScriptMode": {
+        "gameMenu": "Меню игры",
+        "menu": "Меню",
+        "resume": "Продолжить",
+        "settings": "Настройки"
+      },
+      "dualRoleModeSelector": {
+        "back": "Назад",
+        "dualRoleDescription": "Учись, играя за обоих собеседников — A и B — в коротких диалогах. Ходы чередуются: то слушаешь и говоришь, то печатаешь и выбираешь.",
+        "dualRoleSubtitle": "Играй за обе стороны диалога",
+        "dualRoleTitle": "Разговор за обе роли",
+        "featureAlternating": "Чередование пар заданий (Слушай→Повторяй, Печатай→Выбирай)",
+        "featureProgression": "Развитие, как в настоящем разговоре",
+        "featureReinforcement": "Закрепление новых фраз",
+        "featureShortSessions": "Короткие сфокусированные занятия (4 хода)",
+        "recommended": "★ РЕКОМЕНДУЕМ"
+      },
+      "dualRoleSession": {
+        "loading": "Загрузка разговора..."
+      },
+      "emptyState": {
+        "noAchievementsDescription": "Начни играть, чтобы получить первое достижение!",
+        "noAchievementsTitle": "Достижений пока нет",
+        "nothingToReviewDescription": "Отличная работа! Всё уже повторено.",
+        "nothingToReviewTitle": "Нечего повторять",
+        "questsCompleteDescription": "Возвращайся завтра за новыми заданиями.",
+        "questsCompleteTitle": "Все задания выполнены!",
+        "startPlaying": "Начать играть"
+      },
+      "errorBoundary": {
+        "crashed": "Произошёл сбой."
+      },
+      "explorationScreen": {
+        "bubbleMinigame": "Мини-игра: подбор пар в пузырях",
+        "clearMoreWords": "Пройди ещё слов из набора: {{count}}, чтобы открылись Врата памяти.",
+        "clearOneMoreWord": "Пройди ещё 1 слово из набора, чтобы открылись Врата памяти.",
+        "cleared": "ПРОЙДЕНО",
+        "compassNorth": "С",
+        "memorySeal": "Печать памяти запирает эту дверь. Набери 80%+ во Вратах памяти, чтобы войти.",
+        "openGameMenu": "Открыть меню игры",
+        "pillarObject": "Игровой объект: колонна",
+        "unexploredBehind": "Позади неисследованный проход",
+        "unexploredPassage": "Неисследованный проход"
+      },
+      "featureErrorBoundary": {
+        "tryAgain": "Повторить попытку",
+        "unableToLoad": "Не удалось загрузить: {{feature}}",
+        "unableToLoadFeature": "Не удалось загрузить эту функцию"
+      },
+      "firstSessionSuccess": {
+        "continue": "Продолжить",
+        "dailyQuests": "Возвращайся завтра за ежедневными заданиями",
+        "lettersLearned": "Изучено букв",
+        "message": "Первая сессия пройдена. Так держать!",
+        "starsEarned": "Заработано звёзд",
+        "title": "Отличное начало!",
+        "tryVocabBuilder": "Попробуй «Конструктор словаря» для практики слов",
+        "whatsNext": "Что дальше"
+      },
+      "floatingCapsules": {
+        "completed": "Готово!",
+        "continue": "Продолжить",
+        "mismatches": "Неверные пары: {{count}}",
+        "showHint": "Подсказка",
+        "time": "Время: {{seconds}} с",
+        "wordsLearned": "Выученные слова:"
+      },
+      "gameContext": {
+        "adjustGoal": "Изменить цель",
+        "associationModeDescription": "В корзинах показаны картинки: перетащи букву к картинке, название которой начинается с её звука.",
+        "associationModeLabel": "Режим ассоциаций",
+        "associationModeTitle": "Режим ассоциаций",
+        "clickModeDescription": "Нажми на букву, чтобы выбрать её, затем на корзину, чтобы положить её туда, — вместо перетаскивания. Так играть проще, если перетаскивать трудно.",
+        "clickModeLabel": "Режим кликов",
+        "clickModeTitle": "Режим кликов",
+        "close": "Закрыть",
+        "darkModeDescription": "Тёмная цветовая схема, от которой меньше устают глаза при слабом освещении.",
+        "darkModeLabel": "Тёмная тема",
+        "darkModeTitle": "Тёмная тема",
+        "decreaseGoal": "Уменьшить цель",
+        "fontDefault": "По умолчанию",
+        "fontLexendDyslexia": "Lexend / Noto Sans (удобен при дислексии)",
+        "gameFontDescription": "Выбирай из разных шрифтов, в том числе удобных при дислексии. Некоторые шрифты специально сделаны так, чтобы буквы было легче различать.",
+        "gameFontLabel": "Шрифт игры",
+        "gameFontTitle": "Шрифт игры",
+        "gameSpeedDescription": "Определяет, как быстро буквы движутся по экрану. На низкой скорости больше времени, чтобы узнать и перетащить букву.",
+        "goalInformation": "Информация о цели",
+        "goalProgress": "Прогресс к цели",
+        "goalSettings": "Настройки цели",
+        "increaseGoal": "Увеличить цель",
+        "pauseGame": "Приостановить игру",
+        "randomLettersDescription": "Буквы появляются в случайном порядке, а не по алфавиту, — практика получается разнообразнее.",
+        "reducedMotionDescription": "Упрощает анимацию: без вращения и сложных траекторий, буквы движутся по прямой, и за ними легче следить.",
+        "showIntroductionsDescription": "Перед появлением каждой новой буквы показывает экран знакомства, чтобы выучить её до игры.",
+        "shuffle": "Перемешать",
+        "slowRiverDescription": "Буквы доплывают до центра экрана и остаются там, а не уплывают за край. Времени, чтобы узнать и разместить каждую, сколько угодно.",
+        "slowRiverLabel": "Режим медленной реки",
+        "slowRiverTitle": "Режим медленной реки"
+      },
+      "guardianSigilEncounter": {
+        "answerPool": "Варианты ответов стража",
+        "meaning": "Значение",
+        "title": "Печать стража",
+        "transliteration": "Транслитерация"
+      },
+      "inspectPanel": {
+        "close": "Закрыть",
+        "defaultText": {
+          "altar": "Алтарь из полированного обсидиана. Руны по краю мягко светятся, ожидая, когда им уделят внимание.",
+          "bookshelf": "Ряды древних текстов с потрескавшимися от времени корешками. Один том будто пульсирует слабым светом.",
+          "chest": "У стены стоит пыльный сундук. Внутри что-то блестит. Ты находишь маленький целебный эликсир.",
+          "mural": "Настенная роспись: древние узоры корней ветвятся, словно огромное дерево.",
+          "other": "Ты внимательно осматриваешь предмет.",
+          "scrollStand": "Свиток развёрнут на бронзовой подставке. Чернила всё ещё мерцают, будто только что нанесены.",
+          "sigil": "Перед тобой в воздухе горит печать — тебя ждёт словесное существо."
+        },
+        "take": "Взять"
+      },
+      "journeyMap": {
+        "completedStageAria": "{{stage}} (пройдено)",
+        "current": "Текущий",
+        "currentStageAria": "{{stage}} (текущий этап)",
+        "stages": {
+          "conversation": "Разговор",
+          "letters": "Буквы",
+          "reading": "Чтение",
+          "words": "Слова"
+        },
+        "title": "Путь обучения"
+      },
+      "kitSelectScreen": {
+        "beginExpedition": "Начать экспедицию",
+        "chooseSource": "Выбери источник слов",
+        "chooseType": "Выбери тип экспедиции",
+        "noSeenPacks": "Сначала сыграй с набором в «Конструкторе словаря», чтобы открыть его здесь.",
+        "packSentencesDesc": "Слова из изученного набора",
+        "packWordsDesc": "Слова из подобранного набора",
+        "random": "Случайно",
+        "randomSeenPack": "Случайный знакомый набор",
+        "randomSentencesDesc": "Из всех изученных слов",
+        "randomWordsDesc": "Из всего запаса слов",
+        "sentenceExpedition": "Экспедиция предложений",
+        "sentences": "Предложения",
+        "sentencesDesc": "Составляй предложения из блоков слов",
+        "sentencesLocked": "Пройди словарный набор, чтобы открыть",
+        "title": "Глубокое письмо",
+        "wordExpedition": "Экспедиция слов",
+        "wordPack": "Набор слов",
+        "words": "Слова",
+        "wordsDesc": "Составляй слова по буквам"
+      },
+      "loosePlanksGame": {
+        "back": "Назад",
+        "done": "Готово",
+        "next": "Далее",
+        "planksSecured": "Доски закреплены!",
+        "tapMatching": "Теперь нажми на подходящую доску",
+        "tapToSelect": "Нажми на доску, чтобы выбрать её"
+      },
+      "memoryGateMiniGame": {
+        "chooseMeaning": "Выбери правильное значение",
+        "chooseTransliteration": "Выбери правильную транслитерацию",
+        "correct": "Верно.",
+        "correctCheckMeaning": "Верно. Теперь проверь значение.",
+        "correctCheckTransliteration": "Верно. Теперь проверь транслитерацию.",
+        "gateUnsealed": "Врата открыты",
+        "mistakes": "Ошибки: {{count}}",
+        "notYet": "Пока нет. Это слово вернётся ближе к концу.",
+        "proceed": "Дальше",
+        "sealRejects": "Печать отвергает твою попытку",
+        "success": "Успех: {{percent}}%",
+        "title": "Врата памяти",
+        "tryAgain": "Ещё раз"
+      },
+      "moduleCard": {
+        "back": "Назад",
+        "dictionary": "Словарь",
+        "grammar": "Грамматика",
+        "grammarPart": "Грамматика, часть {{number}}",
+        "locked": "Пройди предыдущий модуль, чтобы открыть этот урок",
+        "matchEmojis": "Соедини слова с эмодзи",
+        "noSentences": "Нет доступных предложений",
+        "percentComplete": "Пройдено {{percent}}%",
+        "playGame": "Играть",
+        "practice": "Практика",
+        "practiceGrammar": "Отрабатывай грамматику на словах из словаря",
+        "practiceVocabulary": "Отрабатывай слова",
+        "sentenceCount": "Предложений: {{count}}",
+        "sentenceReading": "Чтение предложений",
+        "startGame": "Начать игру",
+        "startGrammar": "Начать грамматику",
+        "startReading": "Начать чтение",
+        "vocabPractice": "Практика слов",
+        "vocabularyPart": "Словарь, часть {{number}}"
+      },
+      "moduleDictionary": {
+        "close": "Закрыть",
+        "grammarCount": "Грамматика (слов: {{count}})",
+        "title": "Словарь: {{module}}",
+        "transliteration": "Транслитерация",
+        "vocabularyCount": "Лексика (слов: {{count}})"
+      },
+      "onboardingGoal": {
+        "goals": {
+          "beginner": {
+            "description": "Начни с нуля и выучи алфавит шаг за шагом.",
+            "title": "Я только начинаю"
+          },
+          "familiar": {
+            "description": "Я узнаю некоторые буквы и хочу продвинуться дальше.",
+            "title": "Я немного знаю"
+          },
+          "returning": {
+            "description": "Я знаю основы и хочу не терять форму.",
+            "title": "Хочу заниматься каждый день"
+          }
+        },
+        "subtitle": "Это поможет нам настроить твоё первое знакомство с приложением.",
+        "title": "Что привело тебя сюда?"
+      },
+      "packVowelLayoutsIntro": {
+        "beatOne": "{{count}} слог",
+        "beatOther": "Слогов: {{count}}",
+        "empty": "В этом наборе пока нет отмеченных схем гласных.",
+        "instructions": "Нажми на значок, чтобы изучить его схему гласных.",
+        "startPractice": "Начать практику",
+        "title": "Схемы гласных"
+      },
+      "paywallModal": {
+        "badges": {
+          "annual": "Выгоднее всего",
+          "lifetime": "Разово"
+        },
+        "features": {
+          "all_inclusive": "Безлимитный доступ ко всем режимам",
+          "bar_chart": "Расширенная статистика обучения",
+          "explore": "Безлимитные забеги в «Глубоком письме»",
+          "extension": "Открыты все словарные наборы"
+        },
+        "monthlyEquivalent": "($3.99/мес.)",
+        "notNow": "Не сейчас",
+        "plans": {
+          "annual": "Годовой",
+          "lifetime": "Навсегда",
+          "monthly": "Месячный"
+        },
+        "priceOneTime": "${{amount}} разово",
+        "pricePerMonth": "${{amount}}/мес.",
+        "pricePerYear": "${{amount}}/год",
+        "startPremium": "Оформить Premium",
+        "trialNote": "7 дней бесплатно. Отмена в любой момент.",
+        "unlockFeature": "Открыть: {{feature}}",
+        "upgrade": "Перейти на Premium"
+      },
+      "pillarMiniGame": {
+        "aligned": "Колонна выровнена",
+        "proceed": "Дальше",
+        "wordLabel": "Слово {{word}}"
+      },
+      "premiumValueScreen": {
+        "benefits": {
+          "bar_chart": {
+            "desc": "Подробный анализ твоих успехов",
+            "title": "Расширенная статистика"
+          },
+          "block": {
+            "desc": "Ничто не отвлекает от учёбы",
+            "title": "Без рекламы"
+          },
+          "explore": {
+            "desc": "Без дневного лимита забегов — исследуй сколько хочешь",
+            "title": "Безлимитное «Глубокое письмо»"
+          },
+          "extension": {
+            "desc": "Все наборы слов в «Строителе мостов»",
+            "title": "Все словарные наборы"
+          },
+          "favorite": {
+            "desc": "Помоги нам добавлять новые языки и функции",
+            "title": "Поддержка разработки"
+          },
+          "forum": {
+            "desc": "Отрабатывай все сценарии диалогов",
+            "title": "Безлимитные разговоры"
+          },
+          "palette": {
+            "desc": "Настрой учебное пространство под себя",
+            "title": "Свои темы оформления"
+          },
+          "waves": {
+            "desc": "Всегда бесплатно — без каких-либо ограничений",
+            "title": "Безлимитная «Река букв»"
+          }
+        },
+        "bestValue": "Выгоднее всего",
+        "continueLearning": "Продолжить обучение",
+        "maybeLater": "Может быть, позже",
+        "monthlyEquivalent": "($3.99/мес.)",
+        "plans": {
+          "annual": "Годовой",
+          "lifetime": "Навсегда",
+          "monthly": "Месячный"
+        },
+        "priceOneTime": "${{amount}} разово",
+        "pricePerMonth": "${{amount}}/мес.",
+        "pricePerYear": "${{amount}}/год",
+        "startPremium": "Оформить Premium",
+        "subtitle": "Открой все возможности обучения",
+        "thankYou": "Спасибо, что поддерживаешь «Реку букв». Все функции открыты.",
+        "title": "Река букв Premium",
+        "trialNote": "7 дней бесплатно. Отмена в любой момент. Цены в долларах США.",
+        "youArePremium": "У тебя Premium!"
+      },
+      "premiumWelcomeModal": {
+        "continue": "Продолжить",
+        "features": {
+          "bar_chart": "Расширенная статистика обучения готова",
+          "explore": "Безлимитные походы в подземелья «Глубокого письма»",
+          "extension": "Все словарные наборы теперь открыты",
+          "forum": "Доступны все сценарии разговоров"
+        },
+        "suggestion": "Загляни в новый словарный набор в «Строителе мостов» — все наборы уже открыты!",
+        "thankYou": "Спасибо, что поддерживаешь «Реку букв». Вот что теперь открыто:",
+        "title": "Добро пожаловать в Premium!",
+        "tryThisFirst": "Начни с этого"
+      },
+      "profileEditorModal": {
+        "avatarOption": "Вариант аватара",
+        "cancel": "Отмена",
+        "chooseAvatar": "Выбери аватар",
+        "close": "Закрыть",
+        "displayName": "Отображаемое имя",
+        "save": "Сохранить",
+        "title": "Изменить профиль"
+      },
+      "progressContext": {
+        "allTiersComplete": "Все уровни пройдены! +{{stars}} ⭐ Доступно новое достижение.",
+        "claimErrorDescription": "Не удалось добавить звёзды в профиль. Попробуй ещё раз.",
+        "claimErrorTitle": "Ошибка получения награды",
+        "claimFromQuest": "Забери +{{count}} ⭐ за это задание!",
+        "claimedStars": "Получено +{{stars}} ⭐",
+        "dailyRewardClaimed": "Ежедневная награда получена",
+        "dailyRewardsClaimed": "Ежедневные награды получены",
+        "freezePurchased": "Куплена заморозка за звёзды: {{count}}. Серия защищена на 1 пропущенный день.",
+        "freezeTitle": "Заморозка включена!",
+        "freezeUsedFree": "Использована бесплатная заморозка. Серия защищена на 1 пропущенный день.",
+        "levelUpDescription": "Достигнут уровень {{level}}!",
+        "levelUpTitle": "Новый уровень!",
+        "mastered": "Освоено! +{{stars}} ⭐ Открыто новое достижение!",
+        "milestone100": "Вековое инферно",
+        "milestone14": "Двухнедельный огонь",
+        "milestone3": "Искра 3 дней",
+        "milestone30": "Месячное пламя",
+        "milestone7": "Недельное пламя",
+        "milestoneDescription": "Звёзды за серию дней ({{days}}): +{{stars}}!",
+        "questCompleteClaim": "Задание выполнено! Забери награду.",
+        "questCompleteTitle": "{{title}}: выполнено",
+        "starsAdded": "+{{stars}} ⭐ добавлено в профиль",
+        "streakRestoredDescription": "Серия восстановлена за звёзды: {{count}}.",
+        "streakRestoredTitle": "Серия восстановлена!",
+        "tierNumber": "Уровень {{tier}}",
+        "tierReady": "Уровень {{tier}}: награда ждёт! +{{stars}} ⭐"
+      },
+      "pwaInstallPrompt": {
+        "description": "Добавь на главный экран для быстрого доступа и игры без интернета!",
+        "install": "Установить",
+        "notNow": "Не сейчас",
+        "title": "Установить «Реку букв»"
+      },
+      "readingArea": {
+        "closeCorrectAnswer": "Почти! Правильный ответ:",
+        "perfect": "Идеально!",
+        "pressEnterNext": "Нажми Enter, чтобы перейти к следующему предложению",
+        "reviewingPrevious": "Повторение предыдущего слова",
+        "typeFullSentence": "Напиши всё предложение...",
+        "vowelLayoutHint": "Подсказка по схеме гласных"
+      },
+      "reminderPrompt": {
+        "enable": "Включить",
+        "gentleNudge": "Мы будем мягко напоминать тебе каждый день.",
+        "notNow": "Не сейчас",
+        "personalReminder": "Настрой личное напоминание, чтобы заниматься каждый день.",
+        "question": "Напоминать каждый день, чтобы не прерывать серию?"
+      },
+      "roomChoiceScreen": {
+        "choosePath": "Выбери свой путь",
+        "guardianAwaits": "Страж ждёт",
+        "retreat": "Отступить",
+        "roomProgress": "Комната {{current}} / {{total}}",
+        "won": "Побед: {{count}}"
+      },
+      "runEndScreen": {
+        "backToMenu": "Вернуться в меню",
+        "defeat": "Архив поглотил ещё одного искателя...",
+        "encountersCleared": "Пройдено схваток",
+        "expeditionComplete": "Экспедиция завершена!",
+        "floorCleared": "Этаж {{floor}} пройден!",
+        "guardianFallenDescend": "Страж повержен. Спустись на следующий этаж или вернись к мосту.",
+        "guardianFallenDone": "Страж повержен. Экспедиция по этому набору завершена.",
+        "newExpedition": "Новая экспедиция",
+        "nextFloor": "Следующий этаж",
+        "roomsExplored": "Исследовано комнат",
+        "runEnded": "Забег окончен",
+        "sentencesBuilt": "Составлено предложений",
+        "sentencesLost": "Предложения оказались слишком трудными...",
+        "sentencesWon": "Все предложения покорены. Отличная работа!",
+        "wordsDefeated": "Побеждено слов",
+        "wordsLearned": "Выучено слов"
+      },
+      "runStatusBar": {
+        "won": "Побед: {{count}}"
+      },
+      "sentenceCombatScreen": {
+        "connectorSlot": "Ячейка связки: нажми, чтобы узнать значение",
+        "connectors": "Связки",
+        "expeditionComplete": "Экспедиция завершена!",
+        "finish": "Завершить",
+        "loading": "Загрузка...",
+        "openGameMenu": "Открыть меню игры",
+        "overwhelmed": "Силы не равны...",
+        "packWord": "слово из набора",
+        "packWords": "Слова набора",
+        "proceed": "Дальше",
+        "sentenceComplete": "Предложение готово!",
+        "wordBlocks": "Блоки слов",
+        "wordBreakdown": "Разбор по словам"
+      },
+      "sentenceIntroPopup": {
+        "skip": "Пропустить",
+        "skipAria": "Пропустить знакомство",
+        "title": "Выучи эти слова"
+      },
+      "sessionNextStep": {
+        "needsPracticeOne": "{{letters}}: нужно ещё потренироваться",
+        "needsPracticeOther": "{{letters}}: нужно ещё потренироваться",
+        "practicedImprovedOne": "Отработано букв: {{count}}, улучшено: {{improved}}",
+        "practicedImprovedOther": "Отработано букв: {{count}}, улучшено: {{improved}}",
+        "practicedOne": "Отработана {{count}} буква",
+        "practicedOther": "Отработано букв: {{count}}",
+        "whatsNext": "Что дальше"
+      },
+      "settingsView": {
+        "active": "АКТИВНО",
+        "appFontDescription": "Меняет только шрифт интерфейса приложения. Для текста в игровых режимах есть отдельная настройка «Шрифт игры».",
+        "appFontHeading": "Шрифт приложения",
+        "appFontLabel": "Шрифт приложения",
+        "appFontTitle": "Шрифт приложения",
+        "appLanguage": "Язык приложения",
+        "associationModeDescription": "Показывает картинки-подсказки, помогающие связывать буквы со звуками через зрительные ассоциации.",
+        "associationModeLabel": "Режим ассоциаций",
+        "associationModeTitle": "Режим ассоциаций",
+        "backToHome": "На главную",
+        "clickModeDescription": "Позволяет выбирать и размещать буквы нажатием вместо перетаскивания.",
+        "clickModeLabel": "Режим кликов",
+        "clickModeTitle": "Режим кликов",
+        "darkModeDescription": "Тёмная цветовая схема, от которой меньше устают глаза при слабом освещении.",
+        "darkModeLabel": "Тёмная тема",
+        "darkModeTitle": "Тёмная тема",
+        "fontDefault": "По умолчанию",
+        "fontShuffleDescription": "Во время игры меняет начертания букв случайным образом, чтобы ты узнавал их в разных шрифтах.",
+        "fontShuffleLabel": "Смена шрифтов",
+        "fontShuffleTitle": "Смена шрифтов",
+        "gameFontDescription": "Выбирай из разных шрифтов, в том числе удобных при дислексии, чтобы читать было легче и комфортнее.",
+        "gameFontHeading": "Шрифт игры",
+        "gameFontLabel": "Шрифт игры",
+        "gameFontTitle": "Шрифт игры",
+        "gameSettings": "Настройки игры",
+        "gameSounds": "Звуки игры",
+        "imLearning": "Я учу",
+        "languagePreferences": "Языковые настройки",
+        "letterRiverSettings": "Настройки «Реки букв»",
+        "levelBadge": "УР. {{level}}",
+        "logOut": "Выйти",
+        "profileAvatar": "Аватар профиля",
+        "progress": "Прогресс",
+        "pronunciationAudio": "Озвучка произношения",
+        "randomLettersDescription": "Показывает буквы в случайном, а не фиксированном порядке — практика разнообразнее.",
+        "reducedMotionDescription": "Упрощает анимацию: картинка спокойнее, а следить за буквами легче.",
+        "showInfoFor": "{{name}}: показать информацию",
+        "showIntroductionsDescription": "Перед игрой показывает экран знакомства с каждой новой буквой, чтобы заранее узнать её звук и форму.",
+        "showVowelPointsDescription": "Показывает ивритские слова с огласовками (никуд), как в книгах для начинающих. Отключи, чтобы учиться читать иврит без огласовок, как в обычных текстах.",
+        "showVowelPointsTitle": "Огласовки иврита",
+        "slowRiverDescription": "Буквы дольше остаются на экране, так что есть время узнать и разместить каждую.",
+        "slowRiverLabel": "Режим медленной реки",
+        "slowRiverTitle": "Режим медленной реки",
+        "soundAudio": "Звук",
+        "startingLettersDescription": "Задаёт, сколько букв вводится в начале практики. Чем меньше, тем проще начать.",
+        "startingLettersLabel": "Букв на старте",
+        "startingLettersTitle": "Букв на старте",
+        "title": "Настройки",
+        "version": "River Mint Language App — версия {{version}}",
+        "volume": "Громкость",
+        "vowelPointsLabel": "Огласовки иврита",
+        "xpProgress": "{{current}} / {{total}} XP"
+      },
+      "shareButton": {
+        "copiedDescription": "Результат можно вставить и отправить.",
+        "copiedTitle": "Скопировано!",
+        "copyResult": "Копировать результат",
+        "couldNotShareDescription": "Лучше сделай снимок экрана с карточкой!",
+        "couldNotShareTitle": "Не удалось поделиться",
+        "failedDescription": "Что-то пошло не так. Попробуй ещё раз!",
+        "failedTitle": "Не удалось поделиться",
+        "share": "Поделиться",
+        "shared": "Отправлено!"
+      },
+      "shareCard": {
+        "accuracy": "Точность",
+        "brand": "Река букв",
+        "floors": "Этажи",
+        "languages": {
+          "amharic": "Амхарский",
+          "arabic": "Арабский",
+          "bengali": "Бенгальский",
+          "english": "Английский",
+          "french": "Французский",
+          "hebrew": "Иврит",
+          "hindi": "Хинди",
+          "japanese": "Японский",
+          "mandarin": "Мандаринский",
+          "portuguese": "Португальский",
+          "russian": "Русский",
+          "spanish": "Испанский"
+        },
+        "letters": "Буквы",
+        "modes": {
+          "bridgeBuilder": "Строитель мостов",
+          "deepScript": "Глубокое письмо",
+          "letterRiver": "Река букв"
+        },
+        "pack": "Набор",
+        "player": "Игрок",
+        "result": "Результат",
+        "score": "Счёт",
+        "streak": "Серия",
+        "words": "Слова"
+      },
+      "shrineScreen": {
+        "accept": "Принять благословение",
+        "blessed": "Благословение получено",
+        "subtitle": "Выбери благословение, которое возьмёшь с собой",
+        "title": "Древнее святилище"
+      },
+      "skillCheck": {
+        "progress": "{{current}} из {{total}}",
+        "prompts": {
+          "letter": "Что это за буква?",
+          "sentence": "Что значит это предложение?",
+          "vocab": "Что значит это слово?"
+        },
+        "skip": "Пропустить",
+        "title": "Быстрая проверка навыков",
+        "types": {
+          "letter": "Буква",
+          "sentence": "Предложение",
+          "vocab": "Лексика"
+        }
+      },
+      "speakButton": {
+        "speak": "Озвучить",
+        "speakText": "Озвучить текст",
+        "speakWord": "Озвучить слово",
+        "speaking": "Воспроизведение..."
+      },
+      "streakMilestoneModal": {
+        "bonusStars": "Звёзды: +{{stars}}",
+        "claimLater": "Забрать позже",
+        "claimReward": "Забрать награду",
+        "claimed": "Получено!",
+        "streakAchieved": "Серия дней достигнута: {{days}}!"
+      },
+      "toastContext": {
+        "dismissNotification": "Закрыть уведомление"
+      },
+      "vowelLayoutIcon": {
+        "ariaLabel": "Схема гласных: {{vowels}}",
+        "newLayout": "Новая схема"
+      },
+      "vowelLayoutSystem": {
+        "beatOne": "{{count}} слог",
+        "beatOther": "Слогов: {{count}}",
+        "colorsBody": "Каждый цвет обозначает свой гласный звук. Цветные сегменты показывают порядок гласных:",
+        "colorsHeading": "Цвета = гласные звуки",
+        "gotIt": "Понятно!",
+        "howToAppear": "Значки появляются в области чтения рядом с каждым словом",
+        "howToClick": "Нажми на любой значок, чтобы увидеть подробную схему гласных этого слова",
+        "howToGuide": "Используй значки как наглядную подсказку при чтении",
+        "howToHeading": "Как пользоваться значками",
+        "howToNewDot": "Точка «NEW» значит, что эта схема ещё не изучена",
+        "shapes": {
+          "circle": "Круг",
+          "diamond": "Ромб",
+          "square": "Квадрат",
+          "triangle": "Треугольник"
+        },
+        "shapesBody": "Форма показывает, сколько гласных звуков (слогов) в слове:",
+        "shapesHeading": "Формы = число гласных звуков",
+        "sounds": {
+          "A": "«a» (а)",
+          "E": "«e» (э)",
+          "I": "«i» (и)",
+          "O": "«o» (о)",
+          "U": "«u» (у)",
+          "Y": "«y» (ай)"
+        },
+        "subtitle": "Как устроена визуальная система",
+        "title": "Схемы гласных",
+        "whatAreIconsBody": "В словах есть схемы гласных. Эти цветные значки помогают увидеть и запомнить порядок гласных в каждом слове. Они читаются по часовой стрелке, начиная с верхней точки фигуры (12 часов). Пока ты тренируешься в чтении, значки стоят рядом с изучаемым текстом.",
+        "whatAreIconsHeading": "Что это за значки?"
+      },
+      "vowelLayoutTeaching": {
+        "close": "Закрыть",
+        "gotIt": "Понятно! ✓",
+        "sequenceLabel": "Порядок гласных:",
+        "sounds": {
+          "A": "«a» (а)",
+          "E": "«e» (э)",
+          "I": "«i» (и)",
+          "O": "«o» (о)",
+          "U": "«u» (у)",
+          "Y": "«y» (ай)"
+        },
+        "soundsHeading": "Гласные звуки:",
+        "title": "Схема {{sequence}}",
+        "tokenVowel": "Гласная {{token}}"
+      },
+      "weeklyRecapCard": {
+        "brand": "Река букв",
+        "buildOne": "Начни серию!",
+        "dismiss": "Закрыть",
+        "lettersPracticed": "Отработано букв",
+        "levelShort": "Ур. {{level}}",
+        "modes": {
+          "bridgeBuilder": "Строитель мостов",
+          "deepScript": "Глубокое письмо",
+          "letterRiver": "Река букв",
+          "loosePlanks": "Свободные доски",
+          "unknown": "Неизвестно",
+          "vocabulary": "Лексика"
+        },
+        "mostPlayed": "Чаще всего",
+        "sessionsPlayed": "Сыграно сессий",
+        "starsEarned": "Заработано звёзд",
+        "streak": "Серия",
+        "streakDays": "Дней: {{count}}",
+        "subtitle": "Твой прогресс за эту неделю",
+        "title": "Итоги недели"
+      },
+      "whyLetterRiver": {
+        "blocks": {
+          "letters": {
+            "description": "Лови буквы, пока они плывут по реке, и запоминай их естественно.",
+            "title": "Учи буквы играя"
+          },
+          "reading": {
+            "description": "Иди от букв к предложениям и беглому чтению в своём темпе.",
+            "title": "Переходи к чтению и разговору"
+          },
+          "words": {
+            "description": "Складывай буквы в слова в словарных играх и при строительстве мостов.",
+            "title": "Составляй слова с пошаговой практикой"
+          }
+        },
+        "dontShowAgain": "Больше не показывать",
+        "start": "Начнём!",
+        "subtitle": "Три шага к беглому чтению",
+        "title": "Как работает «Река букв»"
       }
     }
   },
@@ -4650,10 +13690,42 @@ export const interfaceTranslations = {
         "unlockedBanner": "¡Nueva etapa desbloqueada!",
         "whatTitle": "Qué aprendes"
       },
+      "modes": {
+        "bridgeBuilder": "Bridge Builder",
+        "conversation": "Charla de café",
+        "dailyReview": "Revisión diaria",
+        "deepScript": "Deep Script",
+        "letterRiver": "Río de Letras",
+        "loosePlanks": "Loose Planks",
+        "reading": "Escenas de lectura",
+        "sentences": "Práctica de oraciones"
+      },
       "nextStep": {
         "nextUp": "Siguiente etapa: {{label}}",
         "startCta": "Empezar {{label}}",
         "unlockedTitle": "Ya puedes avanzar: ¡se desbloqueó {{label}}!"
+      },
+      "reinforcement": {
+        "dailyReview": "Repetición espaciada de todo lo aprendido",
+        "deepScript": "Mazmorras para reforzar letras, palabras y oraciones"
+      },
+      "stages": {
+        "conversation": {
+          "label": "Conversación",
+          "tagline": "Úsalo en un diálogo"
+        },
+        "letters": {
+          "label": "Letras",
+          "tagline": "Reconoce el alfabeto"
+        },
+        "reading": {
+          "label": "Oraciones y lectura",
+          "tagline": "Lee y construye oraciones"
+        },
+        "words": {
+          "label": "Palabras",
+          "tagline": "Pronuncia y amplía tu vocabulario"
+        }
       },
       "testOut": {
         "failedBody": "Sigue practicando: pronto lo lograrás.",
@@ -4833,6 +13905,878 @@ export const interfaceTranslations = {
         "learning": "En aprendizaje",
         "mature": "Madura",
         "young": "Joven"
+      }
+    },
+    "ui": {
+      "achievementShareCard": {
+        "brand": "Río de letras",
+        "continue": "Continuar",
+        "dismiss": "Descartar",
+        "languages": {
+          "amharic": "Amhárico",
+          "arabic": "Árabe",
+          "bengali": "Bengalí",
+          "english": "Inglés",
+          "french": "Francés",
+          "hebrew": "Hebreo",
+          "hindi": "Hindi",
+          "japanese": "Japonés",
+          "mandarin": "Mandarín",
+          "portuguese": "Portugués",
+          "russian": "Ruso",
+          "spanish": "Español"
+        },
+        "levelShort": "Nv. {{level}}",
+        "player": "Jugador"
+      },
+      "achievementsView": {
+        "allAchievements": "Todos los logros ({{count}})",
+        "claimStars": "RECLAMAR +{{stars}}",
+        "claimableAwards": "Premios por reclamar",
+        "claimingReward": "Reclamando recompensa...",
+        "completeMilestones": "Completa {{count}} hitos.",
+        "completeOneMilestone": "Completa {{count}} hito.",
+        "currentMilestone": "HITO ACTUAL • {{name}}",
+        "groups": {
+          "bridgeBuilder": "Bridge Builder",
+          "deepScript": "Deep Script",
+          "letterRiver": "Río de letras",
+          "moreAchievements": "Más logros"
+        },
+        "level": "Nivel {{level}}",
+        "mostRecent": "Más reciente",
+        "noAchievements": "Todavía no hay logros disponibles.",
+        "noClaimable": "No hay logros por reclamar ahora.",
+        "noInProgress": "Todavía no hay hitos en progreso.",
+        "noInProgressSection": "No hay hitos en progreso en esta sección.",
+        "percentCompleted": "{{percent}}% COMPLETADO",
+        "polyglotPioneer": "Pionero políglota",
+        "polyglotPioneerSummary": "Completaste 5 rutas de idiomas diferentes.",
+        "upcomingMilestones": "Próximos hitos",
+        "xpToLevel": "{{current}} / {{total}} XP PARA EL NIVEL {{level}}"
+      },
+      "app": {
+        "skipToContent": "Saltar al contenido"
+      },
+      "archiveScreen": {
+        "addedToCombat": "Añadido a tu próximo combate",
+        "collect": "Recoger",
+        "collected": "Recogido",
+        "insight": "Estudias los textos antiguos y comprendes mejor los patrones de las letras.",
+        "title": "Cámara del archivo"
+      },
+      "battleTransition": {
+        "bossEncounter": "ENCUENTRO CON EL JEFE",
+        "encounter": "ENCUENTRO"
+      },
+      "bridgeBuilderGame": {
+        "back": "Atrás",
+        "bridgeCollapsed": "¡El puente se derrumbó!",
+        "bridgeComplete": "¡Puente completado!",
+        "bridgeGaveOut": "El puente cedió. Reorganízate antes de entrar al chat.",
+        "buildAgain": "Construir otra vez",
+        "continueToChat": "Continuar al chat",
+        "heartsLabel": "{{hearts}} de {{maxHearts}} corazones",
+        "next": "Siguiente",
+        "points": "{{count}} puntos",
+        "pts": "pts"
+      },
+      "bridgeBuilderSetup": {
+        "alreadyKnow": "¿Ya sabes algo de {{language}}?",
+        "backToGuided": "Volver al modo guiado",
+        "bridgeBuilder": "Bridge Builder",
+        "bridgeBuilderComplete": "Bridge Builder completado",
+        "bridgeBuilderNotComplete": "Bridge Builder sin completar",
+        "complete": "Completo",
+        "continue": "Continuar",
+        "continueDeepScript": "Continuar Deep Script",
+        "continueVocabBuilder": "Continuar Vocab Builder",
+        "deepScript": "Deep Script",
+        "deepScriptComplete": "Deep Script completado",
+        "deepScriptDone": "Deep Script hecho",
+        "deepScriptFloor": "Piso de Deep Script",
+        "deepScriptFloorDesc": "Un piso de mazmorra creado con este paquete",
+        "deepScriptNotComplete": "Deep Script sin completar",
+        "difficultyBand": {
+          "Advanced": "Avanzado",
+          "Core": "Básico",
+          "Starter": "Inicial"
+        },
+        "expertTitle": "Busca y filtra tu biblioteca",
+        "floatingPlanksComplete": "Floating Planks completado",
+        "floatingPlanksNotComplete": "Floating Planks sin completar",
+        "fullyCompleted": "Completado por completo",
+        "goalTitle": "¿Qué quieres hacer hoy?",
+        "goals": {
+          "all": "Todos los objetivos",
+          "ask-questions": "Hacer preguntas",
+          "connect-ideas": "Conectar ideas",
+          "reading-patterns": "Patrones de lectura",
+          "sound-natural": "Sonar natural",
+          "time-and-sequence": "Tiempo y secuencia"
+        },
+        "lastUsedDeepScript": "Último usado: Deep Script",
+        "lastUsedVocabBuilder": "Último usado: Vocab Builder",
+        "loosePlanks": "Loose Planks",
+        "minutes": "{{count}} min",
+        "newCount": "{{count}} nuevas",
+        "notCompleted": "Sin completar",
+        "packCheckComplete": "Comprobación de palabras de {{pack}} completada: ¡sigue practicando!",
+        "packCount": "{{count}} paquetes",
+        "partiallyCompleted": "Completado en parte",
+        "planksDone": "Tablas listas",
+        "play": "Jugar",
+        "primaryType": {
+          "connector": "conector",
+          "mixed": "mixto",
+          "noun": "sustantivo",
+          "phrase": "frase",
+          "reading-pattern": "patrón de lectura",
+          "verb": "verbo"
+        },
+        "progressDots": "Puntos de progreso",
+        "quickWordCheck": "Comprobación rápida",
+        "quickWordCheckDesc": "¿Ya las sabes? Salta la introducción",
+        "quizCovered": "Incluido en la prueba de nivel",
+        "quizPassed": "¡Prueba superada!",
+        "readyForSentences": "Listo para practicar oraciones: {{packs}}",
+        "reviewCount": "{{count}} para repasar",
+        "reviewDueNow": "Repaso pendiente",
+        "reviewLocked": "Completa primero un paquete para desbloquear el repaso.",
+        "reviewSummary": "{{due}} pendientes · {{weak}} flojos",
+        "searchPlaceholder": "Buscar paquetes u objetivos",
+        "sentenceReady": "¡Ya puedes formar oraciones!",
+        "skillCheckComplete": "Prueba de nivel completada: ¡sigue practicando para confirmar más palabras!",
+        "skillCheckDesc": "Haz una prueba rápida para desbloquear los paquetes que ya dominas",
+        "sortDifficulty": "Dificultad",
+        "sortRecommended": "Recomendados",
+        "sortTime": "Más cortos",
+        "start": "Empezar",
+        "startDueReview": "Empezar repaso",
+        "statusDone": "Hecho",
+        "statusLocked": "Bloqueado",
+        "statusNew": "Nuevo",
+        "statusStarted": "Empezado",
+        "tabAdvancedTools": "Herramientas avanzadas",
+        "tabAllPacks": "Todos los paquetes",
+        "tabBrowseByGoal": "Por objetivo",
+        "tabJourney": "Viaje",
+        "vocabBuilder": "Vocab Builder",
+        "vocabBuilderDesc": "Práctica estructurada por paquetes",
+        "vocabularyViews": "Vistas de vocabulario",
+        "wordConfirmed": "{{count}} palabra confirmada en tu prueba de nivel",
+        "wordConfirmedInPack": "{{correct}}/{{total}} palabra confirmada en {{pack}}",
+        "wordCount": "{{count}} palabras",
+        "wordsConfirmed": "{{count}} palabras confirmadas en tu prueba de nivel",
+        "wordsConfirmedInPack": "{{correct}}/{{total}} palabras confirmadas en {{pack}}"
+      },
+      "combatScreen": {
+        "battle": "Batalla",
+        "chooseRune": "Elige una runa",
+        "consonants": "Consonantes",
+        "generateLetter": "Generar letra",
+        "letterTray": "Bandeja de letras",
+        "loading": "Cargando...",
+        "openGameMenu": "Abrir menú del juego",
+        "overwhelmed": "Te han superado...",
+        "proceed": "Continuar",
+        "vowels": "Vocales",
+        "wordVanquished": "¡Palabra vencida!"
+      },
+      "conversationRecap": {
+        "againShort": "Repetir"
+      },
+      "dailyView": {
+        "claimAll": "Reclamar todo +{{stars}}",
+        "claimReward": "Reclamar +{{reward}}",
+        "claimedOn": "Reclamado el {{date}}",
+        "claimedToday": "Reclamado hoy",
+        "claiming": "Reclamando…",
+        "complete": "Completada",
+        "inProgress": "En progreso",
+        "inProgressEllipsis": "En progreso…",
+        "keepGoing": "¡Sigue así!",
+        "loading": "Cargando misiones diarias…",
+        "modes": {
+          "bridgeBuilder": "Vocab Builder",
+          "deepScript": "Deep Script",
+          "letterRiver": "Río de letras"
+        },
+        "questComplete": "Misión completada",
+        "questReward": "Recompensa de misión",
+        "rewardCollected": "Recompensa recolectada",
+        "tipFocus": "Enfoque cuenta las capturas perfectas con {{letter}}: suéltalas con precisión.",
+        "tipSpice": "Desafío comprueba tu condición: activa el ajuste antes de pulsar empezar y termina una sesión para superarlo.",
+        "tipWarmup": "Calentamiento se completa al terminar dos sesiones de juego enteras.",
+        "tipsTitle": "Consejos para hoy"
+      },
+      "deepScriptMode": {
+        "gameMenu": "Menú del juego",
+        "menu": "Menú",
+        "resume": "Continuar",
+        "settings": "Ajustes"
+      },
+      "dualRoleModeSelector": {
+        "back": "Atrás",
+        "dualRoleDescription": "Aprende haciendo de hablante A y hablante B en conversaciones cortas. Cada turno alterna entre escuchar/hablar y escribir/elegir.",
+        "dualRoleSubtitle": "Interpreta los dos lados de un diálogo",
+        "dualRoleTitle": "Conversación de dos roles",
+        "featureAlternating": "Pares de módulos alternos (Escuchar→Repetir, Escribir→Elegir)",
+        "featureProgression": "Progresión como en una conversación",
+        "featureReinforcement": "Refuerzo de frases nuevas",
+        "featureShortSessions": "Sesiones más cortas y centradas (4 turnos)",
+        "recommended": "★ RECOMENDADO"
+      },
+      "dualRoleSession": {
+        "loading": "Cargando conversación..."
+      },
+      "emptyState": {
+        "noAchievementsDescription": "¡Empieza a jugar para conseguir tu primer logro!",
+        "noAchievementsTitle": "Todavía no hay logros",
+        "nothingToReviewDescription": "¡Buen trabajo! Estás al día.",
+        "nothingToReviewTitle": "Nada que repasar",
+        "questsCompleteDescription": "Vuelve mañana para nuevos retos diarios.",
+        "questsCompleteTitle": "¡Todas las misiones completadas!",
+        "startPlaying": "Empezar a jugar"
+      },
+      "errorBoundary": {
+        "crashed": "Algo se ha roto."
+      },
+      "explorationScreen": {
+        "bubbleMinigame": "Minijuego de emparejar burbujas",
+        "clearMoreWords": "Supera {{count}} palabras más del paquete para que se abra la Puerta de la memoria.",
+        "clearOneMoreWord": "Supera 1 palabra más del paquete para que se abra la Puerta de la memoria.",
+        "cleared": "SUPERADO",
+        "compassNorth": "N",
+        "memorySeal": "Un sello de memoria bloquea esta puerta. Consigue 80 %+ en la Puerta de la memoria para entrar.",
+        "openGameMenu": "Abrir menú del juego",
+        "pillarObject": "Objeto del juego: pilar",
+        "unexploredBehind": "Pasaje sin explorar detrás de ti",
+        "unexploredPassage": "Pasaje sin explorar"
+      },
+      "featureErrorBoundary": {
+        "tryAgain": "Reintentar",
+        "unableToLoad": "No se pudo cargar {{feature}}",
+        "unableToLoadFeature": "No se pudo cargar esta función"
+      },
+      "firstSessionSuccess": {
+        "continue": "Continuar",
+        "dailyQuests": "Vuelve mañana por tus misiones diarias",
+        "lettersLearned": "Letras aprendidas",
+        "message": "Completaste tu primera sesión. ¡Sigue así!",
+        "starsEarned": "Estrellas ganadas",
+        "title": "¡Gran comienzo!",
+        "tryVocabBuilder": "Prueba Vocab Builder para practicar palabras",
+        "whatsNext": "Qué sigue"
+      },
+      "floatingCapsules": {
+        "completed": "¡Completado!",
+        "continue": "Continuar",
+        "mismatches": "Fallos: {{count}}",
+        "showHint": "Ver pista",
+        "time": "Tiempo: {{seconds}} s",
+        "wordsLearned": "Palabras aprendidas:"
+      },
+      "gameContext": {
+        "adjustGoal": "Ajustar objetivo",
+        "associationModeDescription": "Las canastas muestran imágenes; arrastra la letra a la imagen que empieza con su sonido.",
+        "associationModeLabel": "Modo asociación",
+        "associationModeTitle": "Modo asociación",
+        "clickModeDescription": "Haz clic en una letra para seleccionarla y luego en una canasta para colocarla, en lugar de arrastrar. Así es más fácil jugar si te cuesta arrastrar.",
+        "clickModeLabel": "Modo clic",
+        "clickModeTitle": "Modo clic",
+        "close": "Cerrar",
+        "darkModeDescription": "Cambia a colores oscuros, más cómodos para la vista con poca luz.",
+        "darkModeLabel": "Modo oscuro",
+        "darkModeTitle": "Modo oscuro",
+        "decreaseGoal": "Reducir objetivo",
+        "fontDefault": "Predeterminada",
+        "fontLexendDyslexia": "Lexend / Noto Sans (apta para dislexia)",
+        "gameFontDescription": "Elige entre distintas fuentes, incluidas opciones aptas para dislexia. Algunas están diseñadas para distinguir mejor las letras.",
+        "gameFontLabel": "Fuente del juego",
+        "gameFontTitle": "Fuente del juego",
+        "gameSpeedDescription": "Controla la rapidez con que las letras cruzan la pantalla. A menor velocidad, más tiempo para reconocerlas y arrastrarlas.",
+        "goalInformation": "Información del objetivo",
+        "goalProgress": "Progreso del objetivo",
+        "goalSettings": "Ajustes del objetivo",
+        "increaseGoal": "Aumentar objetivo",
+        "pauseGame": "Pausar juego",
+        "randomLettersDescription": "Las letras aparecen en orden aleatorio en vez del alfabético, para una práctica más variada.",
+        "reducedMotionDescription": "Simplifica las animaciones: sin giros ni trayectorias complejas, las letras se mueven en línea recta y es más fácil seguirlas.",
+        "showIntroductionsDescription": "Muestra una presentación de cada letra nueva antes de que aparezca, para que la aprendas antes de jugar.",
+        "shuffle": "Mezclar",
+        "slowRiverDescription": "Las letras llegan al centro de la pantalla y se quedan ahí en vez de salirse. Tienes tiempo ilimitado para identificarlas y colocarlas.",
+        "slowRiverLabel": "Modo río lento",
+        "slowRiverTitle": "Modo río lento"
+      },
+      "guardianSigilEncounter": {
+        "answerPool": "Respuestas del guardián",
+        "meaning": "Significado",
+        "title": "Sello del guardián",
+        "transliteration": "Transliteración"
+      },
+      "inspectPanel": {
+        "close": "Cerrar",
+        "defaultText": {
+          "altar": "Un altar de obsidiana pulida. Las runas talladas en su borde brillan suavemente, esperando tu atención.",
+          "bookshelf": "Hileras de textos antiguos con los lomos agrietados por el tiempo. Un tomo parece palpitar con una luz tenue.",
+          "chest": "Un cofre polvoriento descansa contra la pared. Algo brilla dentro. Recuperas un pequeño brebaje curativo.",
+          "mural": "Una pintura mural con antiguos patrones de raíces que se ramifican como un gran árbol.",
+          "other": "Examinas el objeto de cerca.",
+          "scrollStand": "Un pergamino desplegado sobre un atril de bronce. La tinta aún reluce como recién escrita.",
+          "sigil": "Un sello arde en el aire ante ti: una criatura-palabra te espera."
+        },
+        "take": "Tomar"
+      },
+      "journeyMap": {
+        "completedStageAria": "{{stage}} (completada)",
+        "current": "Actual",
+        "currentStageAria": "{{stage}} (actual)",
+        "stages": {
+          "conversation": "Conversación",
+          "letters": "Letras",
+          "reading": "Lectura",
+          "words": "Palabras"
+        },
+        "title": "Viaje de aprendizaje"
+      },
+      "kitSelectScreen": {
+        "beginExpedition": "Comenzar expedición",
+        "chooseSource": "Elige la fuente de palabras",
+        "chooseType": "Elige el tipo de expedición",
+        "noSeenPacks": "Juega primero un paquete en Vocab Builder para desbloquearlo aquí.",
+        "packSentencesDesc": "Usa palabras de un paquete aprendido",
+        "packWordsDesc": "Palabras de un paquete seleccionado",
+        "random": "Aleatorio",
+        "randomSeenPack": "Paquete visto al azar",
+        "randomSentencesDesc": "De todas las palabras aprendidas",
+        "randomWordsDesc": "De todo el banco de palabras",
+        "sentenceExpedition": "Expedición de oraciones",
+        "sentences": "Oraciones",
+        "sentencesDesc": "Forma oraciones con bloques de palabras",
+        "sentencesLocked": "Completa un paquete de vocabulario para desbloquear",
+        "title": "Deep Script",
+        "wordExpedition": "Expedición de palabras",
+        "wordPack": "Paquete de palabras",
+        "words": "Palabras",
+        "wordsDesc": "Deletrea palabras letra por letra"
+      },
+      "loosePlanksGame": {
+        "back": "Atrás",
+        "done": "Listo",
+        "next": "Siguiente",
+        "planksSecured": "¡Tablas aseguradas!",
+        "tapMatching": "Ahora toca la tabla que corresponde",
+        "tapToSelect": "Toca una tabla para seleccionarla"
+      },
+      "memoryGateMiniGame": {
+        "chooseMeaning": "Elige el significado correcto",
+        "chooseTransliteration": "Elige la transliteración correcta",
+        "correct": "Correcto.",
+        "correctCheckMeaning": "Correcto. Ahora comprueba el significado.",
+        "correctCheckTransliteration": "Correcto. Ahora comprueba la transliteración.",
+        "gateUnsealed": "Puerta desbloqueada",
+        "mistakes": "{{count}} errores",
+        "notYet": "Todavía no. Esta palabra volverá cerca del final.",
+        "proceed": "Continuar",
+        "sealRejects": "El sello rechaza tu intento",
+        "success": "{{percent}} % de aciertos",
+        "title": "Puerta de la memoria",
+        "tryAgain": "Reintentar"
+      },
+      "moduleCard": {
+        "back": "Atrás",
+        "dictionary": "Diccionario",
+        "grammar": "Gramática",
+        "grammarPart": "Gramática, parte {{number}}",
+        "locked": "Completa el módulo anterior para desbloquear esta lección",
+        "matchEmojis": "Relaciona las palabras con sus emojis",
+        "noSentences": "No hay oraciones disponibles",
+        "percentComplete": "{{percent}}% completado",
+        "playGame": "Jugar",
+        "practice": "Practicar",
+        "practiceGrammar": "Practica gramática con palabras del vocabulario",
+        "practiceVocabulary": "Practica las palabras del vocabulario",
+        "sentenceCount": "{{count}} oraciones",
+        "sentenceReading": "Lectura de oraciones",
+        "startGame": "Iniciar juego",
+        "startGrammar": "Empezar gramática",
+        "startReading": "Empezar lectura",
+        "vocabPractice": "Práctica de vocabulario",
+        "vocabularyPart": "Vocabulario, parte {{number}}"
+      },
+      "moduleDictionary": {
+        "close": "Cerrar",
+        "grammarCount": "Gramática ({{count}} palabras)",
+        "title": "Diccionario de {{module}}",
+        "transliteration": "Transliteración",
+        "vocabularyCount": "Vocabulario ({{count}} palabras)"
+      },
+      "onboardingGoal": {
+        "goals": {
+          "beginner": {
+            "description": "Empieza desde cero y aprende el alfabeto paso a paso.",
+            "title": "Empiezo de cero"
+          },
+          "familiar": {
+            "description": "Reconozco algunas letras y quiero subir de nivel.",
+            "title": "Sé un poco"
+          },
+          "returning": {
+            "description": "Sé lo básico y quiero mantenerme en forma.",
+            "title": "Quiero practicar a diario"
+          }
+        },
+        "subtitle": "Esto nos ayuda a adaptar tu primera experiencia.",
+        "title": "¿Qué te trae por aquí?"
+      },
+      "packVowelLayoutsIntro": {
+        "beatOne": "{{count}} sílaba",
+        "beatOther": "{{count}} sílabas",
+        "empty": "Este paquete aún no tiene patrones vocálicos etiquetados.",
+        "instructions": "Toca un icono para aprender su patrón vocálico.",
+        "startPractice": "Empezar práctica",
+        "title": "Patrones vocálicos"
+      },
+      "paywallModal": {
+        "badges": {
+          "annual": "Mejor precio",
+          "lifetime": "Pago único"
+        },
+        "features": {
+          "all_inclusive": "Acceso ilimitado a todos los modos",
+          "bar_chart": "Estadísticas de aprendizaje avanzadas",
+          "explore": "Partidas ilimitadas de Deep Script",
+          "extension": "Todos los paquetes de vocabulario desbloqueados"
+        },
+        "monthlyEquivalent": "($3.99/mes)",
+        "notNow": "Ahora no",
+        "plans": {
+          "annual": "Anual",
+          "lifetime": "De por vida",
+          "monthly": "Mensual"
+        },
+        "priceOneTime": "${{amount}} pago único",
+        "pricePerMonth": "${{amount}}/mes",
+        "pricePerYear": "${{amount}}/año",
+        "startPremium": "Activar Premium",
+        "trialNote": "7 días de prueba gratis. Cancela cuando quieras.",
+        "unlockFeature": "Desbloquear {{feature}}",
+        "upgrade": "Pásate a Premium"
+      },
+      "pillarMiniGame": {
+        "aligned": "Pilar alineado",
+        "proceed": "Continuar",
+        "wordLabel": "Palabra {{word}}"
+      },
+      "premiumValueScreen": {
+        "benefits": {
+          "bar_chart": {
+            "desc": "Análisis detallado de tu progreso",
+            "title": "Estadísticas avanzadas"
+          },
+          "block": {
+            "desc": "Sin interrupciones, solo aprendizaje",
+            "title": "Sin anuncios"
+          },
+          "explore": {
+            "desc": "Sin límite diario de partidas: explora sin fin",
+            "title": "Deep Script ilimitado"
+          },
+          "extension": {
+            "desc": "Desbloquea todos los paquetes en Bridge Builder",
+            "title": "Todos los paquetes de vocabulario"
+          },
+          "favorite": {
+            "desc": "Ayúdanos a añadir idiomas y funciones",
+            "title": "Apoya el desarrollo"
+          },
+          "forum": {
+            "desc": "Practica todos los escenarios de diálogo",
+            "title": "Conversaciones ilimitadas"
+          },
+          "palette": {
+            "desc": "Personaliza tu entorno de aprendizaje",
+            "title": "Temas personalizados"
+          },
+          "waves": {
+            "desc": "Siempre gratis, sin límites",
+            "title": "Río de letras ilimitado"
+          }
+        },
+        "bestValue": "Mejor precio",
+        "continueLearning": "Seguir aprendiendo",
+        "maybeLater": "Quizás más tarde",
+        "monthlyEquivalent": "($3.99/mes)",
+        "plans": {
+          "annual": "Anual",
+          "lifetime": "De por vida",
+          "monthly": "Mensual"
+        },
+        "priceOneTime": "${{amount}} pago único",
+        "pricePerMonth": "${{amount}}/mes",
+        "pricePerYear": "${{amount}}/año",
+        "startPremium": "Activar Premium",
+        "subtitle": "Desbloquea la experiencia de aprendizaje completa",
+        "thankYou": "Gracias por apoyar Río de letras. Todas las funciones están desbloqueadas.",
+        "title": "Río de letras Premium",
+        "trialNote": "7 días de prueba gratis. Cancela cuando quieras. Precios en USD.",
+        "youArePremium": "¡Ya eres Premium!"
+      },
+      "premiumWelcomeModal": {
+        "continue": "Continuar",
+        "features": {
+          "bar_chart": "Estadísticas de aprendizaje avanzadas listas",
+          "explore": "Mazmorras ilimitadas en Deep Script",
+          "extension": "Todos los paquetes de vocabulario ya están desbloqueados",
+          "forum": "Todos los escenarios de conversación disponibles"
+        },
+        "suggestion": "Explora un nuevo paquete en Bridge Builder: ¡ya están todos desbloqueados!",
+        "thankYou": "Gracias por apoyar Río de letras. Esto es lo que acabas de desbloquear:",
+        "title": "¡Te damos la bienvenida a Premium!",
+        "tryThisFirst": "Prueba esto primero"
+      },
+      "profileEditorModal": {
+        "avatarOption": "Opción de avatar",
+        "cancel": "Cancelar",
+        "chooseAvatar": "Elegir avatar",
+        "close": "Cerrar",
+        "displayName": "Nombre visible",
+        "save": "Guardar",
+        "title": "Editar perfil"
+      },
+      "progressContext": {
+        "allTiersComplete": "¡Todos los niveles completados! +{{stars}} ⭐ Hay un nuevo logro disponible.",
+        "claimErrorDescription": "No se pudieron añadir las estrellas a tu perfil. Inténtalo de nuevo.",
+        "claimErrorTitle": "Error al reclamar la recompensa",
+        "claimFromQuest": "¡Reclama +{{count}} ⭐ de esta misión!",
+        "claimedStars": "Reclamaste +{{stars}} ⭐",
+        "dailyRewardClaimed": "Recompensa diaria reclamada",
+        "dailyRewardsClaimed": "Recompensas diarias reclamadas",
+        "freezePurchased": "Compraste un congelador por {{count}} estrellas. Tu racha está protegida por 1 día perdido.",
+        "freezeTitle": "¡Congelador activado!",
+        "freezeUsedFree": "Usaste un congelador gratis. Tu racha está protegida por 1 día perdido.",
+        "levelUpDescription": "¡Alcanzaste el nivel {{level}}!",
+        "levelUpTitle": "¡Subiste de nivel!",
+        "mastered": "¡Dominado! +{{stars}} ⭐ ¡Nuevo logro desbloqueado!",
+        "milestone100": "Infierno centenario",
+        "milestone14": "Fuego de dos semanas",
+        "milestone3": "Chispa de 3 días",
+        "milestone30": "Llamarada mensual",
+        "milestone7": "Llama semanal",
+        "milestoneDescription": "¡+{{stars}} estrellas por tu racha de {{days}} días!",
+        "questCompleteClaim": "¡Misión completada! Reclama tu recompensa.",
+        "questCompleteTitle": "{{title}} completada",
+        "starsAdded": "+{{stars}} ⭐ añadidas a tu perfil",
+        "streakRestoredDescription": "Reparaste tu racha por {{count}} estrellas.",
+        "streakRestoredTitle": "¡Racha restaurada!",
+        "tierNumber": "Nivel {{tier}}",
+        "tierReady": "¡Nivel {{tier}} listo para reclamar! +{{stars}} ⭐"
+      },
+      "pwaInstallPrompt": {
+        "description": "¡Añádela a tu pantalla de inicio para entrar rápido y jugar sin conexión!",
+        "install": "Instalar",
+        "notNow": "Ahora no",
+        "title": "Instalar Río de letras"
+      },
+      "readingArea": {
+        "closeCorrectAnswer": "¡Casi! La respuesta correcta es:",
+        "perfect": "¡Perfecto!",
+        "pressEnterNext": "Pulsa Enter para pasar a la siguiente oración",
+        "reviewingPrevious": "Repasando la palabra anterior",
+        "typeFullSentence": "Escribe la oración completa...",
+        "vowelLayoutHint": "Pista del patrón vocálico"
+      },
+      "reminderPrompt": {
+        "enable": "Activar",
+        "gentleNudge": "Te enviaremos un pequeño recordatorio cada día.",
+        "notNow": "Ahora no",
+        "personalReminder": "Configura un recordatorio personal para practicar cada día.",
+        "question": "¿Quieres un recordatorio diario para mantener tu racha?"
+      },
+      "roomChoiceScreen": {
+        "choosePath": "Elige tu camino",
+        "guardianAwaits": "El guardián espera",
+        "retreat": "Retirarse",
+        "roomProgress": "Sala {{current}} / {{total}}",
+        "won": "{{count}} ganadas"
+      },
+      "runEndScreen": {
+        "backToMenu": "Volver al menú",
+        "defeat": "El archivo se cobró otro buscador...",
+        "encountersCleared": "Encuentros superados",
+        "expeditionComplete": "¡Expedición completada!",
+        "floorCleared": "¡Piso {{floor}} superado!",
+        "guardianFallenDescend": "El guardián ha caído. Baja al siguiente piso o vuelve al puente.",
+        "guardianFallenDone": "El guardián ha caído. La expedición de este paquete está completa.",
+        "newExpedition": "Nueva expedición",
+        "nextFloor": "Siguiente piso",
+        "roomsExplored": "Salas exploradas",
+        "runEnded": "Partida terminada",
+        "sentencesBuilt": "Oraciones formadas",
+        "sentencesLost": "Las oraciones resultaron demasiado difíciles...",
+        "sentencesWon": "Todas las oraciones conquistadas. ¡Bien hecho!",
+        "wordsDefeated": "Palabras derrotadas",
+        "wordsLearned": "Palabras aprendidas"
+      },
+      "runStatusBar": {
+        "won": "{{count}} ganadas"
+      },
+      "sentenceCombatScreen": {
+        "connectorSlot": "Espacio de conector: toca para ver el significado",
+        "connectors": "Conectores",
+        "expeditionComplete": "¡Expedición completada!",
+        "finish": "Finalizar",
+        "loading": "Cargando...",
+        "openGameMenu": "Abrir menú del juego",
+        "overwhelmed": "Te han superado...",
+        "packWord": "palabra del paquete",
+        "packWords": "Palabras del paquete",
+        "proceed": "Continuar",
+        "sentenceComplete": "¡Oración completada!",
+        "wordBlocks": "Bloques de palabras",
+        "wordBreakdown": "Desglose palabra por palabra"
+      },
+      "sentenceIntroPopup": {
+        "skip": "Omitir",
+        "skipAria": "Omitir introducción",
+        "title": "Aprende estas palabras"
+      },
+      "sessionNextStep": {
+        "needsPracticeOne": "{{letters}} necesita más práctica",
+        "needsPracticeOther": "{{letters}} necesitan más práctica",
+        "practicedImprovedOne": "{{count}} letra practicada, {{improved}} mejoradas",
+        "practicedImprovedOther": "{{count}} letras practicadas, {{improved}} mejoradas",
+        "practicedOne": "{{count}} letra practicada",
+        "practicedOther": "{{count}} letras practicadas",
+        "whatsNext": "Qué sigue"
+      },
+      "settingsView": {
+        "active": "ACTIVO",
+        "appFontDescription": "Cambia solo la fuente de la interfaz. El texto de los modos de juego usa el ajuste Fuente del juego.",
+        "appFontHeading": "Fuente de la app",
+        "appFontLabel": "Fuente de la app",
+        "appFontTitle": "Fuente de la app",
+        "appLanguage": "Idioma de la app",
+        "associationModeDescription": "Muestra pistas con imágenes para relacionar letras y sonidos mediante asociaciones visuales.",
+        "associationModeLabel": "Modo asociación",
+        "associationModeTitle": "Modo asociación",
+        "backToHome": "Volver al inicio",
+        "clickModeDescription": "Permite seleccionar y colocar letras con clics en vez de arrastrarlas.",
+        "clickModeLabel": "Modo clic",
+        "clickModeTitle": "Modo clic",
+        "darkModeDescription": "Cambia a colores oscuros, más cómodos para la vista con poca luz.",
+        "darkModeLabel": "Modo oscuro",
+        "darkModeTitle": "Modo oscuro",
+        "fontDefault": "Predeterminada",
+        "fontShuffleDescription": "Cambia al azar el estilo de las letras durante el juego para reconocerlas en distintas tipografías.",
+        "fontShuffleLabel": "Mezcla de fuentes",
+        "fontShuffleTitle": "Mezcla de fuentes",
+        "gameFontDescription": "Elige entre distintas fuentes, incluidas opciones aptas para dislexia, para leer con más comodidad.",
+        "gameFontHeading": "Fuente del juego",
+        "gameFontLabel": "Fuente del juego",
+        "gameFontTitle": "Fuente del juego",
+        "gameSettings": "Ajustes del juego",
+        "gameSounds": "Sonidos del juego",
+        "imLearning": "Estoy aprendiendo",
+        "languagePreferences": "Preferencias de idioma",
+        "letterRiverSettings": "Ajustes de Río de letras",
+        "levelBadge": "NV. {{level}}",
+        "logOut": "Cerrar sesión",
+        "profileAvatar": "Avatar del perfil",
+        "progress": "Progreso",
+        "pronunciationAudio": "Audio de pronunciación",
+        "randomLettersDescription": "Presenta las letras en orden aleatorio en vez de fijo, para una práctica más variada.",
+        "reducedMotionDescription": "Reduce la complejidad de las animaciones para una vista más tranquila y fácil de seguir.",
+        "showInfoFor": "{{name}}: mostrar información",
+        "showIntroductionsDescription": "Muestra una presentación de cada letra nueva antes de jugar, para ver primero su sonido y forma.",
+        "showVowelPointsDescription": "Muestra las palabras hebreas con puntos vocálicos (niqud), como en los libros para principiantes. Desactívalo para practicar la lectura sin puntos, como en los textos cotidianos.",
+        "showVowelPointsTitle": "Puntos vocálicos del hebreo",
+        "slowRiverDescription": "Mantiene las letras más tiempo en pantalla para identificarlas y colocarlas con calma.",
+        "slowRiverLabel": "Modo río lento",
+        "slowRiverTitle": "Modo río lento",
+        "soundAudio": "Sonido y audio",
+        "startingLettersDescription": "Define cuántas letras se presentan al empezar. Un valor bajo facilita el comienzo.",
+        "startingLettersLabel": "Letras iniciales",
+        "startingLettersTitle": "Letras iniciales",
+        "title": "Ajustes",
+        "version": "River Mint Language App — Versión {{version}}",
+        "volume": "Volumen",
+        "vowelPointsLabel": "Puntos vocálicos del hebreo",
+        "xpProgress": "{{current}} / {{total}} XP"
+      },
+      "shareButton": {
+        "copiedDescription": "Tu resultado está listo para pegar y compartir.",
+        "copiedTitle": "¡Copiado al portapapeles!",
+        "copyResult": "Copiar resultado",
+        "couldNotShareDescription": "¡Prueba a hacer una captura de la tarjeta!",
+        "couldNotShareTitle": "No se pudo compartir",
+        "failedDescription": "Algo salió mal. ¡Inténtalo de nuevo!",
+        "failedTitle": "Error al compartir",
+        "share": "Compartir",
+        "shared": "¡Compartido!"
+      },
+      "shareCard": {
+        "accuracy": "Precisión",
+        "brand": "Río de letras",
+        "floors": "Pisos",
+        "languages": {
+          "amharic": "Amhárico",
+          "arabic": "Árabe",
+          "bengali": "Bengalí",
+          "english": "Inglés",
+          "french": "Francés",
+          "hebrew": "Hebreo",
+          "hindi": "Hindi",
+          "japanese": "Japonés",
+          "mandarin": "Mandarín",
+          "portuguese": "Portugués",
+          "russian": "Ruso",
+          "spanish": "Español"
+        },
+        "letters": "Letras",
+        "modes": {
+          "bridgeBuilder": "Bridge Builder",
+          "deepScript": "Deep Script",
+          "letterRiver": "Río de letras"
+        },
+        "pack": "Paquete",
+        "player": "Jugador",
+        "result": "Resultado",
+        "score": "Puntos",
+        "streak": "Racha",
+        "words": "Palabras"
+      },
+      "shrineScreen": {
+        "accept": "Aceptar bendición",
+        "blessed": "Bendecido",
+        "subtitle": "Elige una bendición para llevar contigo",
+        "title": "Santuario antiguo"
+      },
+      "skillCheck": {
+        "progress": "{{current}} de {{total}}",
+        "prompts": {
+          "letter": "¿Qué letra es esta?",
+          "sentence": "¿Qué significa esta oración?",
+          "vocab": "¿Qué significa esta palabra?"
+        },
+        "skip": "Omitir",
+        "title": "Prueba rápida de nivel",
+        "types": {
+          "letter": "Letra",
+          "sentence": "Oración",
+          "vocab": "Vocabulario"
+        }
+      },
+      "speakButton": {
+        "speak": "Escuchar",
+        "speakText": "Leer texto en voz alta",
+        "speakWord": "Pronunciar palabra",
+        "speaking": "Reproduciendo..."
+      },
+      "streakMilestoneModal": {
+        "bonusStars": "+{{stars}} estrellas",
+        "claimLater": "Reclamar más tarde",
+        "claimReward": "Reclamar recompensa",
+        "claimed": "¡Reclamado!",
+        "streakAchieved": "¡Racha de {{days}} días conseguida!"
+      },
+      "toastContext": {
+        "dismissNotification": "Descartar notificación"
+      },
+      "vowelLayoutIcon": {
+        "ariaLabel": "Patrón vocálico: {{vowels}}",
+        "newLayout": "Patrón nuevo"
+      },
+      "vowelLayoutSystem": {
+        "beatOne": "{{count}} sílaba",
+        "beatOther": "{{count}} sílabas",
+        "colorsBody": "Cada color representa un sonido vocálico distinto. Los segmentos de color muestran las vocales en orden:",
+        "colorsHeading": "Colores = sonidos vocálicos",
+        "gotIt": "¡Entendido!",
+        "howToAppear": "Los iconos aparecen en la zona de lectura, junto a cada palabra",
+        "howToClick": "Haz clic en cualquier icono para ver el patrón vocálico detallado de esa palabra",
+        "howToGuide": "Usa los iconos como guía visual mientras lees",
+        "howToHeading": "Cómo usar los iconos",
+        "howToNewDot": "Un punto «NEW» significa que aún no has aprendido ese patrón",
+        "shapes": {
+          "circle": "Círculo",
+          "diamond": "Rombo",
+          "square": "Cuadrado",
+          "triangle": "Triángulo"
+        },
+        "shapesBody": "La forma indica cuántos sonidos vocálicos (sílabas) tiene la palabra:",
+        "shapesHeading": "Formas = número de sonidos vocálicos",
+        "sounds": {
+          "A": "\"a\" (a)",
+          "E": "\"e\" (e)",
+          "I": "\"i\" (i)",
+          "O": "\"o\" (o)",
+          "U": "\"u\" (u)",
+          "Y": "\"y\" (ai)"
+        },
+        "subtitle": "Cómo funciona el sistema visual",
+        "title": "Patrones vocálicos",
+        "whatAreIconsBody": "Las palabras siguen patrones vocálicos. Estos iconos de colores te ayudan a visualizar y aprender el orden de las vocales en cada palabra. Se leen en el sentido de las agujas del reloj, empezando arriba de cada forma, a las 12. Cada icono aparece junto al texto mientras practicas la lectura.",
+        "whatAreIconsHeading": "¿Qué son estos iconos?"
+      },
+      "vowelLayoutTeaching": {
+        "close": "Cerrar",
+        "gotIt": "¡Entendido! ✓",
+        "sequenceLabel": "Secuencia vocálica:",
+        "sounds": {
+          "A": "\"a\" (a)",
+          "E": "\"e\" (e)",
+          "I": "\"i\" (i)",
+          "O": "\"o\" (o)",
+          "U": "\"u\" (u)",
+          "Y": "\"y\" (ai)"
+        },
+        "soundsHeading": "Sonidos vocálicos:",
+        "title": "Patrón {{sequence}}",
+        "tokenVowel": "Vocal {{token}}"
+      },
+      "weeklyRecapCard": {
+        "brand": "Río de letras",
+        "buildOne": "¡Crea una!",
+        "dismiss": "Descartar",
+        "lettersPracticed": "Letras practicadas",
+        "levelShort": "Nv. {{level}}",
+        "modes": {
+          "bridgeBuilder": "Bridge Builder",
+          "deepScript": "Deep Script",
+          "letterRiver": "Río de letras",
+          "loosePlanks": "Loose Planks",
+          "unknown": "Desconocido",
+          "vocabulary": "Vocabulario"
+        },
+        "mostPlayed": "Más jugado",
+        "sessionsPlayed": "Sesiones jugadas",
+        "starsEarned": "Estrellas ganadas",
+        "streak": "Racha",
+        "streakDays": "{{count}} días",
+        "subtitle": "Tu progreso de esta semana",
+        "title": "Resumen semanal"
+      },
+      "whyLetterRiver": {
+        "blocks": {
+          "letters": {
+            "description": "Atrapa letras mientras bajan por el río y aprende a reconocerlas de forma natural.",
+            "title": "Aprende letras jugando"
+          },
+          "reading": {
+            "description": "Pasa de las letras a las oraciones y a leer con soltura, a tu ritmo.",
+            "title": "Avanza hacia la lectura y la conversación"
+          },
+          "words": {
+            "description": "Combina letras en palabras con juegos de vocabulario y retos de construir puentes.",
+            "title": "Forma palabras con práctica guiada"
+          }
+        },
+        "dontShowAgain": "No volver a mostrar",
+        "start": "¡Empecemos!",
+        "subtitle": "Tres pasos hacia la fluidez",
+        "title": "Cómo funciona Río de letras"
       }
     }
   }

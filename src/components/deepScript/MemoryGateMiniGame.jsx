@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { useFontSettings } from '../../hooks/useFontSettings.js';
 import { getDisplayScript, getMeaning, getTextDirection } from '../../lib/vocabLanguageAdapter.js';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 function shuffle(items) {
   const copy = [...items];
@@ -39,6 +40,7 @@ function buildQueue(words) {
 }
 
 export default function MemoryGateMiniGame({ wordPool = [], onSolved, compact = false }) {
+  const { t } = useLocalization();
   const { getGameFontClass, getNativeScriptFontClass } = useFontSettings();
   const floorWords = useMemo(
     () => wordPool.filter((word) => !word?.isMiniboss && getMeaning(word) && word.transliteration),
@@ -225,13 +227,13 @@ export default function MemoryGateMiniGame({ wordPool = [], onSolved, compact = 
           <div className="ds-memory-gate__header">
             <div className="ds-memory-gate__glyph">⟡</div>
             <div className="ds-memory-gate__title-wrap">
-              <h3 className="ds-memory-gate__title">Memory Gate</h3>
+              <h3 className="ds-memory-gate__title">{t('ui.memoryGateMiniGame.title', 'Memory Gate')}</h3>
               <div className="ds-memory-gate__progress">
                 <span>{resolvedCount}/{totalWords}</span>
                 <span>•</span>
-                <span>{mistakes} mistakes</span>
+                <span>{t('ui.memoryGateMiniGame.mistakes', '{{count}} mistakes', { count: mistakes })}</span>
                 <span>•</span>
-                <span>{Math.round(successRate * 100)}% success</span>
+                <span>{t('ui.memoryGateMiniGame.success', '{{percent}}% success', { percent: Math.round(successRate * 100) })}</span>
               </div>
             </div>
           </div>
@@ -242,7 +244,9 @@ export default function MemoryGateMiniGame({ wordPool = [], onSolved, compact = 
                 <div className={`ds-memory-gate__word ${getNativeScriptFontClass(`${current.word.id}-mg-word`, current.word.languageId)}`} dir={getTextDirection(current.word.languageId || 'hebrew')}>
                   {getDisplayScript(current.word)}
                 </div>
-                <div className="ds-memory-gate__ask">Choose the correct {current.askFor}</div>
+                <div className="ds-memory-gate__ask">{current.askFor === 'meaning'
+                  ? t('ui.memoryGateMiniGame.chooseMeaning', 'Choose the correct meaning')
+                  : t('ui.memoryGateMiniGame.chooseTransliteration', 'Choose the correct transliteration')}</div>
               </div>
 
               <div className="ds-memory-gate__choices">
@@ -281,11 +285,15 @@ export default function MemoryGateMiniGame({ wordPool = [], onSolved, compact = 
               <div className="ds-memory-gate__feedback">
                 {feedback === 'correct' && (
                   <span className="ds-memory-gate__feedback--correct">
-                    {current.followUpAskFor ? `Correct. Now check the ${current.followUpAskFor}.` : 'Correct.'}
+                    {!current.followUpAskFor
+                      ? t('ui.memoryGateMiniGame.correct', 'Correct.')
+                      : current.followUpAskFor === 'meaning'
+                        ? t('ui.memoryGateMiniGame.correctCheckMeaning', 'Correct. Now check the meaning.')
+                        : t('ui.memoryGateMiniGame.correctCheckTransliteration', 'Correct. Now check the transliteration.')}
                   </span>
                 )}
                 {feedback === 'wrong' && (
-                  <span className="ds-memory-gate__feedback--wrong">Not yet. This word will return near the end.</span>
+                  <span className="ds-memory-gate__feedback--wrong">{t('ui.memoryGateMiniGame.notYet', 'Not yet. This word will return near the end.')}</span>
                 )}
               </div>
             </>
@@ -293,10 +301,10 @@ export default function MemoryGateMiniGame({ wordPool = [], onSolved, compact = 
             <div className="ds-memory-gate__complete">
               <div className="ds-memory-gate__complete-glyph">🜂</div>
               <div className="ds-memory-gate__complete-title">
-                {passedGate ? 'Gate Unsealed' : 'Seal Rejects Your Attempt'}
+                {passedGate ? t('ui.memoryGateMiniGame.gateUnsealed', 'Gate Unsealed') : t('ui.memoryGateMiniGame.sealRejects', 'Seal Rejects Your Attempt')}
               </div>
               <button type="button" className="ds-memory-gate__proceed" onClick={handleProceed}>
-                {passedGate ? 'Proceed' : 'Try Again'}
+                {passedGate ? t('ui.memoryGateMiniGame.proceed', 'Proceed') : t('ui.memoryGateMiniGame.tryAgain', 'Try Again')}
               </button>
             </div>
           )}

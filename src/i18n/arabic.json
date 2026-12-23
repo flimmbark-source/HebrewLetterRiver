@@ -66,8 +66,8 @@
       "play": "يلعب"
     },
     "quest": {
-      "claim": "يدعي",
-      "claimed": "مطالب",
+      "claim": "استلم",
+      "claimed": "تم الاستلام",
       "locked": "قيد التقدم",
       "label": "المهمة {{current}} من {{total}}",
       "complete": "المهمة مكتملة",
@@ -94,7 +94,7 @@
       "playAgain": "العب مرة أخرى",
       "install": "تثبيت التطبيق",
       "accessibility": "خيارات إمكانية الوصول",
-      "close": "يغلق"
+      "close": "إغلاق"
     },
     "setup": {
       "title": "نهر الحروف",
@@ -985,7 +985,7 @@
     }
   },
   "common": {
-    "close": "يغلق",
+    "close": "إغلاق",
     "viewDetails": "عرض التفاصيل",
     "player": "لاعب",
     "patientPaddler": "المجدف الصبور",

@@ -20,6 +20,7 @@ import { getReadingTextById } from '../data/readingTexts/index.js';
 import { useLanguage } from '../context/LanguageContext';
 import { getCardProgress, isCardComplete } from '../lib/cardProgressHelper';
 import { useGame } from '../context/GameContext.jsx';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 /**
  * ModuleCard - Displays a learning module with vocab, grammar, and sentences
@@ -37,6 +38,7 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
   const [selectedGrammarTextId, setSelectedGrammarTextId] = useState(module.grammarTextId);
   const [cardProgressMap, setCardProgressMap] = useState({}); // Track progress for each card
   const { openGame } = useGame();
+  const { t } = useLocalization();
   const hasPerVocabGrammar =
     grammarTextIds.length > 0 && grammarTextIds.length === vocabTextIds.length;
 
@@ -162,8 +164,8 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
     // Prepare vocab data for the game
     const vocabData = {
       textId: vocabTextId,
-      title: vocabText.title?.en || 'Vocabulary Practice',
-      subtitle: vocabText.subtitle?.en || 'Match words with their emojis',
+      title: vocabText.title?.en || t('ui.moduleCard.vocabPractice', 'Vocabulary Practice'),
+      subtitle: vocabText.subtitle?.en || t('ui.moduleCard.matchEmojis', 'Match words with their emojis'),
       words: vocabText.tokens
         .filter(token => token.type === 'word')
         .map(token => ({
@@ -195,7 +197,7 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
         </CardHeader>
         <CardContent>
           <p className="text-muted-foreground">
-            Complete the previous module to unlock this lesson
+            {t('ui.moduleCard.locked', 'Complete the previous module to unlock this lesson')}
           </p>
         </CardContent>
       </Card>
@@ -227,8 +229,8 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
     if (!firstSentence) {
       return (
         <div className="p-4">
-          <p>No sentences available</p>
-          <button onClick={handleBack}>Back</button>
+          <p>{t('ui.moduleCard.noSentences', 'No sentences available')}</p>
+          <button onClick={handleBack}>{t('ui.moduleCard.back', 'Back')}</button>
         </div>
       );
     }
@@ -263,7 +265,7 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
           </div>
           <div className="flex flex-col items-end gap-2">
             <div className="text-sm font-semibold text-primary">
-              {completionPercentage}% Complete
+              {t('ui.moduleCard.percentComplete', '{{percent}}% Complete', { percent: completionPercentage })}
             </div>
             <Button
               onClick={() => setShowDictionary(true)}
@@ -271,7 +273,7 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
               className="text-xs px-3 py-1 h-auto"
             >
               <BookOpen className="h-3 w-3 mr-1" />
-              Dictionary
+              {t('ui.moduleCard.dictionary', 'Dictionary')}
             </Button>
           </div>
         </div>
@@ -282,8 +284,8 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
             <div className="space-y-3">
               {vocabTextIds.map((vocabTextId, index) => {
                 const vocabText = getReadingTextById(vocabTextId, practiceLanguageId);
-                const vocabTitle = vocabText?.title?.[appLanguageId] || vocabText?.title?.en || `Vocabulary Part ${index + 1}`;
-                const vocabSubtitle = vocabText?.subtitle?.[appLanguageId] || vocabText?.subtitle?.en || 'Practice vocabulary words';
+                const vocabTitle = vocabText?.title?.[appLanguageId] || vocabText?.title?.en || t('ui.moduleCard.vocabularyPart', 'Vocabulary Part {{number}}', { number: index + 1 });
+                const vocabSubtitle = vocabText?.subtitle?.[appLanguageId] || vocabText?.subtitle?.en || t('ui.moduleCard.practiceVocabulary', 'Practice vocabulary words');
 
                 const cardProgress = cardProgressMap[vocabTextId] || { correct: 0, total: 0 };
                 const isComplete = isCardComplete(vocabTextId, practiceLanguageId);
@@ -313,7 +315,7 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
                       className="w-full"
                       variant={progress?.vocabSectionsPracticed?.includes(vocabTextId) ? "outline" : "default"}
                     >
-                      {progress?.vocabSectionsPracticed?.includes(vocabTextId) ? 'Play Game' : 'Start Game'}
+                      {progress?.vocabSectionsPracticed?.includes(vocabTextId) ? t('ui.moduleCard.playGame', 'Play Game') : t('ui.moduleCard.startGame', 'Start Game')}
                     </Button>
                   </div>
                 );
@@ -330,8 +332,8 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
                     }
 
                     const grammarText = getReadingTextById(grammarTextId, practiceLanguageId);
-                    const grammarTitle = grammarText?.title?.[appLanguageId] || grammarText?.title?.en || `Grammar Part ${index + 1}`;
-                    const grammarSubtitle = grammarText?.subtitle?.[appLanguageId] || grammarText?.subtitle?.en || 'Practice grammar with vocabulary words';
+                    const grammarTitle = grammarText?.title?.[appLanguageId] || grammarText?.title?.en || t('ui.moduleCard.grammarPart', 'Grammar Part {{number}}', { number: index + 1 });
+                    const grammarSubtitle = grammarText?.subtitle?.[appLanguageId] || grammarText?.subtitle?.en || t('ui.moduleCard.practiceGrammar', 'Practice grammar with vocabulary words');
 
                     const cardProgress = cardProgressMap[grammarTextId] || { correct: 0, total: 0 };
                     const isComplete = isCardComplete(grammarTextId, practiceLanguageId);
@@ -359,7 +361,7 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
                           className="w-full"
                           variant={isComplete ? "outline" : "default"}
                         >
-                          {isComplete ? 'Practice' : 'Start Grammar'}
+                          {isComplete ? t('ui.moduleCard.practice', 'Practice') : t('ui.moduleCard.startGrammar', 'Start Grammar')}
                         </Button>
                       </div>
                     );
@@ -372,7 +374,7 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
                       <div className="border rounded-lg p-4 space-y-3 relative">
                         <div className="flex items-center gap-2">
                           <Languages className="h-5 w-5 text-purple-600" />
-                          <h4 className="font-semibold">Grammar</h4>
+                          <h4 className="font-semibold">{t('ui.moduleCard.grammar', 'Grammar')}</h4>
                           {isComplete && (
                             <Check className="h-4 w-4 text-green-600" />
                           )}
@@ -384,14 +386,14 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
                           </div>
                         )}
                         <p className="text-sm text-muted-foreground">
-                          Practice grammar with vocabulary words
+                          {t('ui.moduleCard.practiceGrammar', 'Practice grammar with vocabulary words')}
                         </p>
                         <Button
                           onClick={() => handleStartGrammar(module.grammarTextId)}
                           className="w-full"
                           variant={isComplete ? "outline" : "default"}
                         >
-                          {isComplete ? 'Practice' : 'Start Grammar'}
+                          {isComplete ? t('ui.moduleCard.practice', 'Practice') : t('ui.moduleCard.startGrammar', 'Start Grammar')}
                         </Button>
                       </div>
                     );
@@ -403,13 +405,13 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
           <div className="border rounded-lg p-4 space-y-3">
             <div className="flex items-center gap-2">
               <MessageSquare className="h-5 w-5 text-green-600" />
-              <h4 className="font-semibold">Sentence Reading</h4>
+              <h4 className="font-semibold">{t('ui.moduleCard.sentenceReading', 'Sentence Reading')}</h4>
               {progress && progress.sentencesCompleted >= progress.totalSentences && (
                 <Check className="h-4 w-4 text-green-600" />
               )}
             </div>
             <p className="text-sm text-muted-foreground">
-              {progress ? `${progress.sentencesCompleted}/${progress.totalSentences}` : `${moduleSentences.length}`} sentences
+              {t('ui.moduleCard.sentenceCount', '{{count}} sentences', { count: progress ? `${progress.sentencesCompleted}/${progress.totalSentences}` : moduleSentences.length })}
             </p>
             <Button
               onClick={handleStartSentences}
@@ -421,8 +423,8 @@ export default function ModuleCard({ module, isLocked, onModuleComplete, onPract
               }
             >
               {progress && progress.sentencesCompleted >= progress.totalSentences
-                ? 'Practice'
-                : 'Start Reading'}
+                ? t('ui.moduleCard.practice', 'Practice')
+                : t('ui.moduleCard.startReading', 'Start Reading')}
             </Button>
           </div>
         </div>

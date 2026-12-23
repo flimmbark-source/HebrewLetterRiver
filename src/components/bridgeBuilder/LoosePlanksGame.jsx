@@ -4,6 +4,7 @@ import { markLoosePlanksComplete } from '../../lib/bridgeBuilderStorage.js';
 import { useFontSettings } from '../../hooks/useFontSettings.js';
 import { getNativeScript, getDisplayScript, getTextDirection } from '../../lib/vocabLanguageAdapter.js';
 import './LoosePlanks.css';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 function shuffle(arr) {
   const a = [...arr];
@@ -86,6 +87,7 @@ function generatePositions(count, containerEl, minTopClearance = 0) {
  * randomly either transliteration or translation per word per round.
  */
 export default function LoosePlanksGame({ sessionConfig, wordPool, onBack, onNext }) {
+  const { t } = useLocalization();
   const { getGameFontClass, getNativeScriptFontClass } = useFontSettings();
   const { packId, selectedWordIds } = sessionConfig;
 
@@ -249,11 +251,11 @@ export default function LoosePlanksGame({ sessionConfig, wordPool, onBack, onNex
     return (
       <div className="lp-world">
         <div className="lp-topbar">
-          <button className="lp-back" onClick={onBack} type="button">Back</button>
+          <button className="lp-back" onClick={onBack} type="button">{t('ui.loosePlanksGame.back', 'Back')}</button>
         </div>
         <div className="lp-end">
           <div className="lp-end-card">
-            <h2 className="lp-end-title">Planks Secured!</h2>
+            <h2 className="lp-end-title">{t('ui.loosePlanksGame.planksSecured', 'Planks Secured!')}</h2>
             <div className="lp-end-words">
               {allWords.map(w => (
                 <div key={w.id} className="lp-end-word">
@@ -265,11 +267,11 @@ export default function LoosePlanksGame({ sessionConfig, wordPool, onBack, onNex
             <div className="lp-end-actions">
               {onNext && (
                 <button className="lp-end-btn lp-end-btn--primary" onClick={onNext} type="button">
-                  Next
+                  {t('ui.loosePlanksGame.next', 'Next')}
                 </button>
               )}
               <button className={`lp-end-btn ${onNext ? 'lp-end-btn--secondary' : 'lp-end-btn--primary'}`} onClick={onBack} type="button">
-                Done
+                {t('ui.loosePlanksGame.done', 'Done')}
               </button>
             </div>
           </div>
@@ -282,7 +284,7 @@ export default function LoosePlanksGame({ sessionConfig, wordPool, onBack, onNex
     <div className="lp-world">
       {/* Top bar */}
       <div className="lp-topbar">
-        <button className="lp-back" onClick={onBack} type="button">Back</button>
+        <button className="lp-back" onClick={onBack} type="button">{t('ui.loosePlanksGame.back', 'Back')}</button>
         <div className="lp-hud">
           <span className="lp-hud-stat">
             {totalMatched}<span className="lp-hud-label">/{totalWords}</span>
@@ -293,8 +295,8 @@ export default function LoosePlanksGame({ sessionConfig, wordPool, onBack, onNex
       {/* Instruction */}
       <div className="lp-instruction">
         {selected
-          ? 'Now tap the matching plank'
-          : 'Tap a plank to select it'}
+          ? t('ui.loosePlanksGame.tapMatching', 'Now tap the matching plank')
+          : t('ui.loosePlanksGame.tapToSelect', 'Tap a plank to select it')}
       </div>
 
       {/* Hebrew planks — fixed row at top, wraps if needed */}

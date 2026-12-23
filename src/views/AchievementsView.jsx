@@ -29,7 +29,9 @@ function getBadgeCopy(badge, t, gameName, goal) {
     : (badge.name || formatBadgeNameFromId(badge.id));
   const summary = typeof localizedSummary === 'string' && localizedSummary.trim().length > 0
     ? localizedSummary
-    : (badge.summary || `Complete ${goal} milestone${goal === 1 ? '' : 's'}.`);
+    : (badge.summary || (goal === 1
+      ? t('ui.achievementsView.completeOneMilestone', 'Complete {{count}} milestone.', { count: goal })
+      : t('ui.achievementsView.completeMilestones', 'Complete {{count}} milestones.', { count: goal })));
   return { name, summary };
 }
 
@@ -66,7 +68,7 @@ function AwardCard({ badge, progress, onClaim, t }) {
     >
       <div className="mb-2 flex items-center justify-between">
         <h4 className="line-clamp-1-stable font-bold" style={{ color: 'var(--app-on-surface)' }}>{name}</h4>
-        {nextReward ? <span className="rounded-full px-2 py-1 text-[10px] font-black shadow-sm" style={{ background: sc.accent, color: '#fff' }}>CLAIM +{nextReward.stars}</span> : null}
+        {nextReward ? <span className="rounded-full px-2 py-1 text-[10px] font-black shadow-sm" style={{ background: sc.accent, color: '#fff' }}>{t('ui.achievementsView.claimStars', 'CLAIM +{{stars}}', { stars: nextReward.stars })}</span> : null}
       </div>
       <p className="line-clamp-2-stable text-xs" style={{ color: 'var(--app-muted)' }}>{summary}</p>
       <div className="mt-3 h-2 w-full overflow-hidden rounded-full" style={{ background: 'rgba(0,0,0,0.06)' }}>
@@ -190,12 +192,12 @@ export default function AchievementsView() {
           <div className="stable-card relative overflow-hidden rounded-xl p-8 shadow-lg" style={{ background: 'linear-gradient(135deg, var(--app-primary-light) 0%, var(--app-primary) 50%, #145e42 100%)', color: 'var(--app-on-primary)' }}>
             <div className="absolute -right-8 -top-8 h-32 w-32 rounded-full blur-3xl" style={{ background: 'var(--app-primary-container)', opacity: 0.2 }}></div>
             <div className="relative z-10">
-              <p className="mb-1 text-sm font-bold opacity-80">CURRENT MILESTONE • {playerName}</p>
-              <h2 className="mb-4 text-3xl font-extrabold tracking-tight" style={{ fontFamily: '"Baloo 2", system-ui, sans-serif' }}>Level {level}</h2>
+              <p className="mb-1 text-sm font-bold opacity-80">{t('ui.achievementsView.currentMilestone', 'CURRENT MILESTONE • {{name}}', { name: playerName })}</p>
+              <h2 className="mb-4 text-3xl font-extrabold tracking-tight" style={{ fontFamily: '"Baloo 2", system-ui, sans-serif' }}>{t('ui.achievementsView.level', 'Level {{level}}', { level })}</h2>
               <div className="mb-2 h-4 w-full overflow-hidden rounded-full" style={{ background: 'rgba(255,255,255,0.15)' }}><div className="progress-fill h-full rounded-full" style={{ width: `${levelPercent}%`, background: 'linear-gradient(90deg, #4ae898, #80f0b8)' }}></div></div>
               <div className="flex justify-between text-xs font-bold">
-                <span>{levelProgress} / {starsPerLevel} XP TO LEVEL {Math.min(level + 1, 15)}</span>
-                <span style={{ color: 'var(--app-primary-container)' }}>{levelPercent}% COMPLETED</span>
+                <span>{t('ui.achievementsView.xpToLevel', '{{current}} / {{total}} XP TO LEVEL {{level}}', { current: levelProgress, total: starsPerLevel, level: Math.min(level + 1, 15) })}</span>
+                <span style={{ color: 'var(--app-primary-container)' }}>{t('ui.achievementsView.percentCompleted', '{{percent}}% COMPLETED', { percent: levelPercent })}</span>
               </div>
             </div>
           </div>
@@ -204,12 +206,12 @@ export default function AchievementsView() {
         <section className="mb-10 grid grid-cols-2 gap-4">
           <div className="stable-card col-span-2 flex items-center justify-between overflow-hidden rounded-xl p-6" style={{ background: 'var(--app-mode-bridge-surface)', border: '1px solid var(--app-mode-bridge-bg)' }}>
             <div className="flex-1">
-              <span className="mb-3 inline-block rounded-full px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider" style={{ background: 'var(--app-mode-bridge-bg)', color: 'var(--app-mode-bridge)' }}>Most Recent</span>
+              <span className="mb-3 inline-block rounded-full px-3 py-1 text-[10px] font-extrabold uppercase tracking-wider" style={{ background: 'var(--app-mode-bridge-bg)', color: 'var(--app-mode-bridge)' }}>{t('ui.achievementsView.mostRecent', 'Most Recent')}</span>
               <h3 className="line-clamp-1-stable mb-1 text-xl font-bold" style={{ color: 'var(--app-on-surface)' }}>
-                {recentBadge ? getBadgeCopy(recentBadge, t, gameName, recentBadge?.tiers?.[0]?.goal ?? 1).name : 'Polyglot Pioneer'}
+                {recentBadge ? getBadgeCopy(recentBadge, t, gameName, recentBadge?.tiers?.[0]?.goal ?? 1).name : t('ui.achievementsView.polyglotPioneer', 'Polyglot Pioneer')}
               </h3>
               <p className="line-clamp-2-stable text-sm" style={{ color: 'var(--app-muted)' }}>
-                {recentBadge ? getBadgeCopy(recentBadge, t, gameName, recentBadge?.tiers?.[0]?.goal ?? 1).summary : 'Completed 5 different language paths.'}
+                {recentBadge ? getBadgeCopy(recentBadge, t, gameName, recentBadge?.tiers?.[0]?.goal ?? 1).summary : t('ui.achievementsView.polyglotPioneerSummary', 'Completed 5 different language paths.')}
               </p>
             </div>
             <div className="ml-4 flex h-20 w-20 items-center justify-center rounded-full shadow-sm" style={{ background: 'var(--app-mode-bridge-bg)' }}><Icon name="emoji_events" className="text-4xl" style={{ color: 'var(--app-mode-bridge)' }} filled /></div>
@@ -237,23 +239,23 @@ export default function AchievementsView() {
         </section>
 
         <section className="mb-10 space-y-3">
-          <h3 className="text-lg font-bold" style={{ color: 'var(--app-primary)', fontFamily: '"Baloo 2", system-ui, sans-serif' }}>Claimable Awards</h3>
+          <h3 className="text-lg font-bold" style={{ color: 'var(--app-primary)', fontFamily: '"Baloo 2", system-ui, sans-serif' }}>{t('ui.achievementsView.claimableAwards', 'Claimable Awards')}</h3>
           {claimableAwards.map((badge) => (
             <AwardCard key={badge.id} badge={badge} progress={badges?.[badge.id]} onClaim={handleClaim} t={t} />
           ))}
           {claimableAwards.length === 0 ? (
-            <p className="text-xs font-semibold" style={{ color: 'var(--app-outline)' }}>No currently claimable achievements.</p>
+            <p className="text-xs font-semibold" style={{ color: 'var(--app-outline)' }}>{t('ui.achievementsView.noClaimable', 'No currently claimable achievements.')}</p>
           ) : null}
-          {claiming ? <p className="text-xs font-semibold" style={{ color: 'var(--app-muted)' }}>Claiming reward...</p> : null}
+          {claiming ? <p className="text-xs font-semibold" style={{ color: 'var(--app-muted)' }}>{t('ui.achievementsView.claimingReward', 'Claiming reward...')}</p> : null}
         </section>
 
-        <h3 className="mb-6 text-xl font-extrabold" style={{ color: 'var(--app-primary)', fontFamily: '"Baloo 2", system-ui, sans-serif' }}>Upcoming Milestones</h3>
+        <h3 className="mb-6 text-xl font-extrabold" style={{ color: 'var(--app-primary)', fontFamily: '"Baloo 2", system-ui, sans-serif' }}>{t('ui.achievementsView.upcomingMilestones', 'Upcoming Milestones')}</h3>
         <div className="mb-10 space-y-4">
           {upcomingByGroup.map((group) => {
             const gc = SECTION_COLORS[group.sections?.[0]] ?? SECTION_COLORS.default;
             return (
             <div key={group.key} className="space-y-2">
-              <h4 className="text-xs font-extrabold uppercase tracking-widest" style={{ color: gc.accent }}>{group.label}</h4>
+              <h4 className="text-xs font-extrabold uppercase tracking-widest" style={{ color: gc.accent }}>{t(`ui.achievementsView.groups.${group.key}`, group.label)}</h4>
               {group.badges.length > 0 ? (
                 group.badges.map((badge) => {
                   const state = badges?.[badge.id];
@@ -279,13 +281,13 @@ export default function AchievementsView() {
                   );
                 })
               ) : (
-                <div className="rounded-xl p-3 text-xs font-semibold" style={{ background: 'var(--app-card-bg)', color: 'var(--app-outline)' }}>No in-progress milestones in this section.</div>
+                <div className="rounded-xl p-3 text-xs font-semibold" style={{ background: 'var(--app-card-bg)', color: 'var(--app-outline)' }}>{t('ui.achievementsView.noInProgressSection', 'No in-progress milestones in this section.')}</div>
               )}
             </div>
             );
           })}
           {upcoming.length === 0 ? (
-            <div className="rounded-xl p-3 text-xs font-semibold" style={{ background: 'var(--app-card-bg)', color: 'var(--app-outline)' }}>No milestones in progress yet.</div>
+            <div className="rounded-xl p-3 text-xs font-semibold" style={{ background: 'var(--app-card-bg)', color: 'var(--app-outline)' }}>{t('ui.achievementsView.noInProgress', 'No milestones in progress yet.')}</div>
           ) : null}
         </div>
 
@@ -297,7 +299,7 @@ export default function AchievementsView() {
             style={{ background: 'var(--app-card-bg)', border: '1px solid var(--app-card-border)' }}
             aria-expanded={isAllAchievementsExpanded}
           >
-            <h3 className="text-lg font-bold" style={{ color: 'var(--app-primary)' }}>All Achievements ({totalAchievementCount})</h3>
+            <h3 className="text-lg font-bold" style={{ color: 'var(--app-primary)' }}>{t('ui.achievementsView.allAchievements', 'All Achievements ({{count}})', { count: totalAchievementCount })}</h3>
             <Icon name={isAllAchievementsExpanded ? 'expand_less' : 'expand_more'} style={{ color: 'var(--app-primary)' }} />
           </button>
 
@@ -306,7 +308,7 @@ export default function AchievementsView() {
               const agc = SECTION_COLORS[group.sections?.[0]] ?? SECTION_COLORS.default;
               return (
               <div key={group.key} className="space-y-2">
-                <h4 className="text-xs font-extrabold uppercase tracking-widest" style={{ color: agc.accent }}>{group.label}</h4>
+                <h4 className="text-xs font-extrabold uppercase tracking-widest" style={{ color: agc.accent }}>{t(`ui.achievementsView.groups.${group.key}`, group.label)}</h4>
                 <div className="space-y-2">
                   {group.badges.map((badge) => (
                     <AwardCard key={badge.id} badge={badge} progress={badges?.[badge.id]} onClaim={handleClaim} t={t} />
@@ -318,7 +320,7 @@ export default function AchievementsView() {
           ) : null}
 
           {isAllAchievementsExpanded && totalAchievementCount === 0 ? (
-            <div className="rounded-xl p-3 text-xs font-semibold" style={{ background: 'var(--app-card-bg)', color: 'var(--app-outline)' }}>No achievements available yet.</div>
+            <div className="rounded-xl p-3 text-xs font-semibold" style={{ background: 'var(--app-card-bg)', color: 'var(--app-outline)' }}>{t('ui.achievementsView.noAchievements', 'No achievements available yet.')}</div>
           ) : null}
         </section>
       </main>

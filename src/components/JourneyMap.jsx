@@ -5,6 +5,7 @@ import { useSRS } from '../context/SRSContext.jsx';
 import { useGame } from '../context/GameContext.jsx';
 import { PROGRESS_TERMS, getStageForUser } from '../lib/progressTerms.js';
 import Icon from './Icon.jsx';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 /**
  * PATH-02: Journey Map
@@ -16,6 +17,7 @@ import Icon from './Icon.jsx';
 const STAGE_ORDER = ['letters', 'words', 'reading', 'conversation'];
 
 export default function JourneyMap() {
+  const { t } = useLocalization();
   const { player } = useProgress();
   const { statistics } = useSRS();
   const { openGame, setShowPlayModal } = useGame();
@@ -49,11 +51,12 @@ export default function JourneyMap() {
 
   return (
     <div className="card-elevated p-5">
-      <p className="mb-4 text-sm font-bold" style={{ color: 'var(--app-muted)' }}>Learning Journey</p>
+      <p className="mb-4 text-sm font-bold" style={{ color: 'var(--app-muted)' }}>{t('ui.journeyMap.title', 'Learning Journey')}</p>
 
       <div className="relative flex flex-col gap-0">
         {STAGE_ORDER.map((stageKey, index) => {
           const stage = PROGRESS_TERMS.stages[stageKey];
+          const stageLabel = t(`ui.journeyMap.stages.${stageKey}`, stage.label);
           const isCompleted = index < currentIndex;
           const isCurrent = index === currentIndex;
           const isFuture = index > currentIndex;
@@ -100,7 +103,13 @@ export default function JourneyMap() {
                     opacity: isFuture ? 0.5 : 1
                   }}
                   onClick={() => handleStageClick(stageKey)}
-                  aria-label={`${stage.label}${isCurrent ? ' (current)' : ''}${isCompleted ? ' (completed)' : ''}`}
+                  aria-label={
+                    isCurrent
+                      ? t('ui.journeyMap.currentStageAria', '{{stage}} (current)', { stage: stageLabel })
+                      : isCompleted
+                        ? t('ui.journeyMap.completedStageAria', '{{stage}} (completed)', { stage: stageLabel })
+                        : stageLabel
+                  }
                 >
                   {isCompleted ? (
                     <Icon name="check" className="text-base" filled style={{ color: nodeColor }} />
@@ -136,7 +145,7 @@ export default function JourneyMap() {
                     className="text-sm font-bold leading-tight"
                     style={{ color: textColor }}
                   >
-                    {stage.label}
+                    {stageLabel}
                     {isCurrent && (
                       <span
                         className="ml-2 inline-block rounded-full px-2 py-0.5 text-[10px] font-black uppercase"
@@ -145,7 +154,7 @@ export default function JourneyMap() {
                           color: 'var(--app-primary)'
                         }}
                       >
-                        Current
+                        {t('ui.journeyMap.current', 'Current')}
                       </span>
                     )}
                   </p>

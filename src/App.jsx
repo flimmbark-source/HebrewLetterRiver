@@ -265,7 +265,7 @@ function Shell() {
 
   return (
     <div className={`app-shell ${appFontClass}`}>
-      <a className="skip-link" href="#main-content">Skip to content</a>
+      <a className="skip-link" href="#main-content">{t('ui.app.skipToContent', 'Skip to content')}</a>
       <MaterialSymbolFallbacks />
       <LanguageOnboardingModal />
       <OnboardingFlow />

@@ -2,6 +2,7 @@ import React from 'react';
 import Icon from './Icon.jsx';
 import { PLAN_PRICES, startCheckout, completeCheckout } from '../lib/checkoutService.js';
 import { usePremium } from '../context/PremiumContext.jsx';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 const BENEFITS = [
   { icon: 'waves', title: 'Unlimited Letter River', desc: 'Always free — no limits ever' },
@@ -15,6 +16,7 @@ const BENEFITS = [
 ];
 
 export default function PremiumValueScreen({ onClose, onSelectPlan }) {
+  const { t } = useLocalization();
   const { isPremium, setPremiumStatus } = usePremium();
   const [selectedPlan, setSelectedPlan] = React.useState('annual');
 
@@ -40,15 +42,15 @@ export default function PremiumValueScreen({ onClose, onSelectPlan }) {
             <Icon name="workspace_premium" className="text-3xl" filled style={{ color: '#fff' }} />
           </div>
           <h2 className="text-2xl font-bold" style={{ fontFamily: '"Baloo 2", system-ui, sans-serif', color: 'var(--app-on-surface)' }}>
-            You're Premium!
+            {t('ui.premiumValueScreen.youArePremium', "You're Premium!")}
           </h2>
           <p className="mt-2 text-sm" style={{ color: 'var(--app-muted)' }}>
-            Thank you for supporting Letter River. All features are unlocked.
+            {t('ui.premiumValueScreen.thankYou', 'Thank you for supporting Letter River. All features are unlocked.')}
           </p>
         </div>
         {onClose && (
           <button type="button" onClick={onClose} className="btn-cta mx-auto block px-8 py-3">
-            Continue Learning
+            {t('ui.premiumValueScreen.continueLearning', 'Continue Learning')}
           </button>
         )}
       </div>
@@ -63,10 +65,10 @@ export default function PremiumValueScreen({ onClose, onSelectPlan }) {
           <Icon name="workspace_premium" className="text-3xl" filled style={{ color: '#fff' }} />
         </div>
         <h2 className="text-2xl font-bold" style={{ fontFamily: '"Baloo 2", system-ui, sans-serif', color: 'var(--app-on-surface)' }}>
-          Letter River Premium
+          {t('ui.premiumValueScreen.title', 'Letter River Premium')}
         </h2>
         <p className="mt-2 text-sm" style={{ color: 'var(--app-muted)' }}>
-          Unlock the full learning experience
+          {t('ui.premiumValueScreen.subtitle', 'Unlock the full learning experience')}
         </p>
       </div>
 
@@ -82,8 +84,8 @@ export default function PremiumValueScreen({ onClose, onSelectPlan }) {
               <Icon name={benefit.icon} className="text-lg" filled style={{ color: 'var(--app-primary)' }} />
             </div>
             <div className="min-w-0">
-              <p className="text-sm font-bold" style={{ color: 'var(--app-on-surface)' }}>{benefit.title}</p>
-              <p className="text-xs" style={{ color: 'var(--app-muted)' }}>{benefit.desc}</p>
+              <p className="text-sm font-bold" style={{ color: 'var(--app-on-surface)' }}>{t(`ui.premiumValueScreen.benefits.${benefit.icon}.title`, benefit.title)}</p>
+              <p className="text-xs" style={{ color: 'var(--app-muted)' }}>{t(`ui.premiumValueScreen.benefits.${benefit.icon}.desc`, benefit.desc)}</p>
             </div>
           </div>
         ))}
@@ -108,16 +110,20 @@ export default function PremiumValueScreen({ onClose, onSelectPlan }) {
             >
               <div>
                 <div className="flex items-center gap-2">
-                  <span className="font-bold" style={{ color: 'var(--app-on-surface)' }}>{plan.label}</span>
+                  <span className="font-bold" style={{ color: 'var(--app-on-surface)' }}>{t(`ui.premiumValueScreen.plans.${planId}`, plan.label)}</span>
                   {isAnnual && (
                     <span className="rounded-full px-2 py-0.5 text-[10px] font-bold" style={{ background: 'var(--app-primary)', color: '#fff' }}>
-                      Best Value
+                      {t('ui.premiumValueScreen.bestValue', 'Best Value')}
                     </span>
                   )}
                 </div>
                 <span className="text-xs" style={{ color: 'var(--app-muted)' }}>
-                  {plan.period ? `$${plan.amount}/${plan.period}` : `$${plan.amount} one-time`}
-                  {isAnnual ? ' ($3.99/mo)' : ''}
+                  {plan.period === 'month'
+                    ? t('ui.premiumValueScreen.pricePerMonth', '${{amount}}/month', { amount: plan.amount })
+                    : plan.period === 'year'
+                      ? t('ui.premiumValueScreen.pricePerYear', '${{amount}}/year', { amount: plan.amount })
+                      : t('ui.premiumValueScreen.priceOneTime', '${{amount}} one-time', { amount: plan.amount })}
+                  {isAnnual ? ` ${t('ui.premiumValueScreen.monthlyEquivalent', '($3.99/mo)')}` : ''}
                 </span>
               </div>
               <div className="flex h-5 w-5 items-center justify-center rounded-full" style={{ border: `2px solid ${isSelected ? 'var(--app-primary)' : 'var(--app-muted)'}` }}>
@@ -130,17 +136,17 @@ export default function PremiumValueScreen({ onClose, onSelectPlan }) {
 
       {/* CTA */}
       <button type="button" onClick={handlePurchase} className="btn-cta w-full py-4 text-base font-bold">
-        Start Premium
+        {t('ui.premiumValueScreen.startPremium', 'Start Premium')}
       </button>
 
       {onClose && (
         <button type="button" onClick={onClose} className="w-full py-2 text-center text-sm font-medium" style={{ color: 'var(--app-muted)' }}>
-          Maybe later
+          {t('ui.premiumValueScreen.maybeLater', 'Maybe later')}
         </button>
       )}
 
       <p className="text-center text-[10px]" style={{ color: 'var(--app-muted)' }}>
-        7-day free trial. Cancel anytime. Prices in USD.
+        {t('ui.premiumValueScreen.trialNote', '7-day free trial. Cancel anytime. Prices in USD.')}
       </p>
     </div>
   );

@@ -3,6 +3,7 @@ import Icon from './Icon.jsx';
 import { shareResult, canNativeShare } from '../lib/shareService.js';
 import { useToast } from '../context/ToastContext.jsx';
 import { emit } from '../lib/eventBus.js';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 /**
  * ShareButton (SHARE-03)
@@ -15,6 +16,7 @@ import { emit } from '../lib/eventBus.js';
  * @param {React.ReactNode} [props.children] - Optional custom label
  */
 export default function ShareButton({ data, surface, className = '', children }) {
+  const { t } = useLocalization();
   const { addToast } = useToast();
   const [busy, setBusy] = useState(false);
   const native = canNativeShare();
@@ -32,14 +34,14 @@ export default function ShareButton({ data, surface, className = '', children })
       if (result.success) {
         if (result.method === 'clipboard') {
           addToast({
-            title: 'Copied to clipboard!',
-            description: 'Your result is ready to paste and share.',
+            title: t('ui.shareButton.copiedTitle', 'Copied to clipboard!'),
+            description: t('ui.shareButton.copiedDescription', 'Your result is ready to paste and share.'),
             icon: '📋',
             tone: 'success',
           });
         } else if (result.method === 'native') {
           addToast({
-            title: 'Shared!',
+            title: t('ui.shareButton.shared', 'Shared!'),
             icon: '🎉',
             tone: 'success',
           });
@@ -47,24 +49,24 @@ export default function ShareButton({ data, surface, className = '', children })
         emit('share:success', { surface, method: result.method, mode: data?.mode });
       } else if (result.method === 'none') {
         addToast({
-          title: 'Could not share',
-          description: 'Try taking a screenshot of the card instead!',
+          title: t('ui.shareButton.couldNotShareTitle', 'Could not share'),
+          description: t('ui.shareButton.couldNotShareDescription', 'Try taking a screenshot of the card instead!'),
           icon: '📸',
         });
       }
       // If native share was dismissed (success=false, method=native), do nothing
     } catch {
       addToast({
-        title: 'Share failed',
-        description: 'Something went wrong. Try again!',
+        title: t('ui.shareButton.failedTitle', 'Share failed'),
+        description: t('ui.shareButton.failedDescription', 'Something went wrong. Try again!'),
         icon: '⚠️',
       });
     } finally {
       setBusy(false);
     }
-  }, [busy, data, surface, addToast]);
+  }, [busy, data, surface, addToast, t]);
 
-  const label = children ?? (native ? 'Share' : 'Copy Result');
+  const label = children ?? (native ? t('ui.shareButton.share', 'Share') : t('ui.shareButton.copyResult', 'Copy Result'));
   const icon = native ? 'share' : 'content_copy';
 
   return (

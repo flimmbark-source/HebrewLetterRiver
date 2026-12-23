@@ -4,6 +4,7 @@ import { usePremium } from '../context/PremiumContext.jsx';
 import { useProgress } from '../context/ProgressContext.jsx';
 import { emit } from '../lib/eventBus.js';
 import Icon from './Icon.jsx';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 const PLAN_ORDER = ['monthly', 'annual', 'lifetime'];
 
@@ -14,6 +15,7 @@ const PLAN_EXTRAS = {
 };
 
 export default function PaywallModal({ isOpen, onClose, surface = 'unknown', feature = '' }) {
+  const { t } = useLocalization();
   const { setPremiumStatus } = usePremium();
   const { player } = useProgress();
   const [selectedPlan, setSelectedPlan] = React.useState('annual');
@@ -44,8 +46,8 @@ export default function PaywallModal({ isOpen, onClose, surface = 'unknown', fea
   };
 
   const contextTitle = feature
-    ? `Unlock ${feature}`
-    : 'Upgrade to Premium';
+    ? t('ui.paywallModal.unlockFeature', 'Unlock {{feature}}', { feature })
+    : t('ui.paywallModal.upgrade', 'Upgrade to Premium');
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center px-4" style={{ background: 'rgba(0,0,0,0.5)' }}>
@@ -74,7 +76,7 @@ export default function PaywallModal({ isOpen, onClose, surface = 'unknown', fea
           ].map((item) => (
             <div key={item.icon} className="flex items-center gap-3">
               <Icon name={item.icon} className="text-lg" filled style={{ color: 'var(--app-primary)' }} />
-              <span className="text-sm font-medium" style={{ color: 'var(--app-on-surface)' }}>{item.text}</span>
+              <span className="text-sm font-medium" style={{ color: 'var(--app-on-surface)' }}>{t(`ui.paywallModal.features.${item.icon}`, item.text)}</span>
             </div>
           ))}
         </div>
@@ -98,16 +100,20 @@ export default function PaywallModal({ isOpen, onClose, surface = 'unknown', fea
               >
                 <div>
                   <div className="flex items-center gap-2">
-                    <span className="font-bold" style={{ color: 'var(--app-on-surface)' }}>{plan.label}</span>
+                    <span className="font-bold" style={{ color: 'var(--app-on-surface)' }}>{t(`ui.paywallModal.plans.${planId}`, plan.label)}</span>
                     {extra.badge && (
                       <span className="rounded-full px-2 py-0.5 text-[10px] font-bold" style={{ background: 'var(--app-primary)', color: '#fff' }}>
-                        {extra.badge}
+                        {t(`ui.paywallModal.badges.${planId}`, extra.badge)}
                       </span>
                     )}
                   </div>
                   <span className="text-xs" style={{ color: 'var(--app-muted)' }}>
-                    {plan.period ? `$${plan.amount}/${plan.period}` : `$${plan.amount} one-time`}
-                    {planId === 'annual' ? ' ($3.99/mo)' : ''}
+                    {plan.period === 'month'
+                    ? t('ui.paywallModal.pricePerMonth', '${{amount}}/month', { amount: plan.amount })
+                    : plan.period === 'year'
+                      ? t('ui.paywallModal.pricePerYear', '${{amount}}/year', { amount: plan.amount })
+                      : t('ui.paywallModal.priceOneTime', '${{amount}} one-time', { amount: plan.amount })}
+                    {planId === 'annual' ? ` ${t('ui.paywallModal.monthlyEquivalent', '($3.99/mo)')}` : ''}
                   </span>
                 </div>
                 <div className="flex h-5 w-5 items-center justify-center rounded-full" style={{ border: `2px solid ${isSelected ? 'var(--app-primary)' : 'var(--app-muted)'}` }}>
@@ -124,7 +130,7 @@ export default function PaywallModal({ isOpen, onClose, surface = 'unknown', fea
           onClick={handlePurchase}
           className="btn-cta mt-5 w-full py-4 text-base font-bold"
         >
-          Start Premium
+          {t('ui.paywallModal.startPremium', 'Start Premium')}
         </button>
 
         {/* Dismiss */}
@@ -134,11 +140,11 @@ export default function PaywallModal({ isOpen, onClose, surface = 'unknown', fea
           className="mt-3 w-full py-2 text-center text-sm font-medium"
           style={{ color: 'var(--app-muted)' }}
         >
-          Not now
+          {t('ui.paywallModal.notNow', 'Not now')}
         </button>
 
         <p className="mt-2 text-center text-[10px]" style={{ color: 'var(--app-muted)' }}>
-          7-day free trial. Cancel anytime.
+          {t('ui.paywallModal.trialNote', '7-day free trial. Cancel anytime.')}
         </p>
       </div>
     </div>

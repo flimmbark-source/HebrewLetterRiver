@@ -32,6 +32,7 @@ import { applyQuizMastery } from '../../lib/quizMastery.js';
 import { getLanguageName } from '../../lib/vocabLanguageAdapter.js';
 import { useLanguage } from '../../context/LanguageContext.jsx';
 import './BridgeBuilderSetup.css';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 // Quiz vocab pool: difficulty ≤ 2 words, computed once at module load
 const QUIZ_VOCAB_WORDS = bridgeBuilderWords.filter((w) => w.difficulty <= 2);
@@ -54,11 +55,11 @@ function getSectionMeta(sectionId) {
 
 /* ─── Status helpers ─────────────────────────────────────── */
 
-function getPackStatusInfo(progress, unlocked) {
-  if (!unlocked) return { label: 'Locked', modifier: 'locked' };
-  if (progress.completed) return { label: 'Done', modifier: 'completed' };
-  if (progress.wordsIntroducedCount > 0) return { label: 'Started', modifier: 'progress' };
-  return { label: 'New', modifier: 'new' };
+function getPackStatusInfo(progress, unlocked, t) {
+  if (!unlocked) return { label: t('ui.bridgeBuilderSetup.statusLocked', 'Locked'), modifier: 'locked' };
+  if (progress.completed) return { label: t('ui.bridgeBuilderSetup.statusDone', 'Done'), modifier: 'completed' };
+  if (progress.wordsIntroducedCount > 0) return { label: t('ui.bridgeBuilderSetup.statusStarted', 'Started'), modifier: 'progress' };
+  return { label: t('ui.bridgeBuilderSetup.statusNew', 'New'), modifier: 'new' };
 }
 
 /* ─── Game mode resolver ─────────────────────────────────── */
@@ -86,27 +87,33 @@ function setLastStudyMethod(packId, method) {
   try { localStorage.setItem(LAST_METHOD_KEY, JSON.stringify(all)); } catch {}
 }
 
+function formatMinutes(seconds, t) {
+  const count = parseInt(formatEstimatedMinutes(seconds), 10);
+  return t('ui.bridgeBuilderSetup.minutes', '{{count}} min', { count });
+}
+
 /* ─── Support line ───────────────────────────────────────── */
 
-function buildSupportLine(pack, progress, completion) {
+function buildSupportLine(pack, progress, completion, t) {
   const comp = completion || { loosePlanksComplete: false, deepScriptComplete: false };
   const level = getCompletionLevel(comp);
 
-  if (level === 'full') return 'Complete';
+  if (level === 'full') return t('ui.bridgeBuilderSetup.complete', 'Complete');
 
   const parts = [];
   if (level === 'partial') {
-    const done = comp.loosePlanksComplete ? 'Planks' : 'Deep Script';
-    parts.push(`${done} done`);
+    parts.push(comp.loosePlanksComplete
+      ? t('ui.bridgeBuilderSetup.planksDone', 'Planks done')
+      : t('ui.bridgeBuilderSetup.deepScriptDone', 'Deep Script done'));
   }
 
   const newCount = pack.targetsNewCount || pack.wordIds.length;
   const introduced = progress.wordsIntroducedCount || 0;
   const remaining = Math.max(0, newCount - introduced);
-  if (remaining > 0) parts.push(`${remaining} new`);
-  else if (parts.length === 0) parts.push(`${newCount} words`);
+  if (remaining > 0) parts.push(t('ui.bridgeBuilderSetup.newCount', '{{count}} new', { count: remaining }));
+  else if (parts.length === 0) parts.push(t('ui.bridgeBuilderSetup.wordCount', '{{count}} words', { count: newCount }));
 
-  if (parts.length === 0 && pack.estimatedTimeSec) parts.push(formatEstimatedMinutes(pack.estimatedTimeSec));
+  if (parts.length === 0 && pack.estimatedTimeSec) parts.push(formatMinutes(pack.estimatedTimeSec, t));
 
   return parts.join(' \u00b7 ');
 }
@@ -140,11 +147,12 @@ function getSnakePosition(index) {
    ═══════════════════════════════════════════════════════════ */
 
 function PathNode({ pack, progress, unlocked, isCurrent, isExpanded, lastMethod, position, onToggle, onLaunch, onQuizLaunch, accent, completion }) {
+  const { t } = useLocalization();
   const defaultCompletion = { bridgeBuilderComplete: false, loosePlanksComplete: false, deepScriptComplete: false };
   const comp = completion || defaultCompletion;
   const state = getNodeState(progress, unlocked, isCurrent, comp);
   const completionLevel = unlocked ? getCompletionLevel(comp) : 'none';
-  const support = buildSupportLine(pack, progress, comp);
+  const support = buildSupportLine(pack, progress, comp, t);
 
   const handleLaunch = (method) => {
     if (!unlocked) return;
@@ -176,23 +184,23 @@ function PathNode({ pack, progress, unlocked, isCurrent, isExpanded, lastMethod,
           {unlocked && state !== 'locked' && (
             <span
               className="bbs-completion-modes"
-              aria-label={completionLevel === 'full' ? 'Fully completed' : completionLevel === 'partial' ? 'Partially completed' : 'Not completed'}
+              aria-label={completionLevel === 'full' ? t('ui.bridgeBuilderSetup.fullyCompleted', 'Fully completed') : completionLevel === 'partial' ? t('ui.bridgeBuilderSetup.partiallyCompleted', 'Partially completed') : t('ui.bridgeBuilderSetup.notCompleted', 'Not completed')}
             >
               <span
                 className={`bbs-completion-mode ${comp.bridgeBuilderComplete ? 'bbs-completion-mode--done' : ''}`}
-                title={comp.bridgeBuilderComplete ? 'Bridge Builder complete' : 'Bridge Builder not complete'}
+                title={comp.bridgeBuilderComplete ? t('ui.bridgeBuilderSetup.bridgeBuilderComplete', 'Bridge Builder complete') : t('ui.bridgeBuilderSetup.bridgeBuilderNotComplete', 'Bridge Builder not complete')}
               >
                 <Icon name="conversion_path" className="bbs-completion-mode-icon" />
               </span>
               <span
                 className={`bbs-completion-mode ${comp.loosePlanksComplete ? 'bbs-completion-mode--done' : ''}`}
-                title={comp.loosePlanksComplete ? 'Floating Planks complete' : 'Floating Planks not complete'}
+                title={comp.loosePlanksComplete ? t('ui.bridgeBuilderSetup.floatingPlanksComplete', 'Floating Planks complete') : t('ui.bridgeBuilderSetup.floatingPlanksNotComplete', 'Floating Planks not complete')}
               >
                 <Icon name="water" className="bbs-completion-mode-icon" />
               </span>
               <span
                 className={`bbs-completion-mode ${comp.deepScriptComplete ? 'bbs-completion-mode--done' : ''}`}
-                title={comp.deepScriptComplete ? 'Deep Script complete' : 'Deep Script not complete'}
+                title={comp.deepScriptComplete ? t('ui.bridgeBuilderSetup.deepScriptComplete', 'Deep Script complete') : t('ui.bridgeBuilderSetup.deepScriptNotComplete', 'Deep Script not complete')}
               >
                 <Icon name="ink_pen" className="bbs-completion-mode-icon" />
               </span>
@@ -203,7 +211,7 @@ function PathNode({ pack, progress, unlocked, isCurrent, isExpanded, lastMethod,
           <span className="bbs-node-title">{pack.title}</span>
           <span className="bbs-node-support">{support}</span>
           {(comp.quizMastered || comp.sentenceReady) && (
-            <span className="bbs-quiz-badge" title="Covered in skill check quiz">✦ Quiz Passed!</span>
+            <span className="bbs-quiz-badge" title={t('ui.bridgeBuilderSetup.quizCovered', 'Covered in skill check quiz')}>✦ {t('ui.bridgeBuilderSetup.quizPassed', 'Quiz Passed!')}</span>
           )}
         </div>
       </div>
@@ -220,9 +228,9 @@ function PathNode({ pack, progress, unlocked, isCurrent, isExpanded, lastMethod,
             <Icon name="conversion_path" className="bbs-method-ic" />
             <div className="bbs-method-text">
               <span className="bbs-method-name">
-                {lastMethod === 'vocab' ? 'Continue Vocab Builder' : 'Vocab Builder'}
+                {lastMethod === 'vocab' ? t('ui.bridgeBuilderSetup.continueVocabBuilder', 'Continue Vocab Builder') : t('ui.bridgeBuilderSetup.vocabBuilder', 'Vocab Builder')}
               </span>
-              <span className="bbs-method-sub">Structured pack practice</span>
+              <span className="bbs-method-sub">{t('ui.bridgeBuilderSetup.vocabBuilderDesc', 'Structured pack practice')}</span>
             </div>
             <Icon name="arrow_forward" className="bbs-method-go" />
           </button>
@@ -234,9 +242,9 @@ function PathNode({ pack, progress, unlocked, isCurrent, isExpanded, lastMethod,
             <Icon name="ink_pen" className="bbs-method-ic" />
             <div className="bbs-method-text">
               <span className="bbs-method-name">
-                {lastMethod === 'deep_script' ? 'Continue Deep Script' : 'Deep Script Floor'}
+                {lastMethod === 'deep_script' ? t('ui.bridgeBuilderSetup.continueDeepScript', 'Continue Deep Script') : t('ui.bridgeBuilderSetup.deepScriptFloor', 'Deep Script Floor')}
               </span>
-              <span className="bbs-method-sub">A dungeon floor built from this pack</span>
+              <span className="bbs-method-sub">{t('ui.bridgeBuilderSetup.deepScriptFloorDesc', 'A dungeon floor built from this pack')}</span>
             </div>
             <Icon name="arrow_forward" className="bbs-method-go" />
           </button>
@@ -249,15 +257,17 @@ function PathNode({ pack, progress, unlocked, isCurrent, isExpanded, lastMethod,
             >
               <Icon name="quiz" className="bbs-method-ic" />
               <div className="bbs-method-text">
-                <span className="bbs-method-name">Quick Word Check</span>
-                <span className="bbs-method-sub">Already know these? Skip the intro</span>
+                <span className="bbs-method-name">{t('ui.bridgeBuilderSetup.quickWordCheck', 'Quick Word Check')}</span>
+                <span className="bbs-method-sub">{t('ui.bridgeBuilderSetup.quickWordCheckDesc', 'Already know these? Skip the intro')}</span>
               </div>
               <Icon name="arrow_forward" className="bbs-method-go" />
             </button>
           )}
           {lastMethod && (
             <div className="bbs-chooser-hint">
-              Last used: {lastMethod === 'deep_script' ? 'Deep Script' : 'Vocab Builder'}
+              {lastMethod === 'deep_script'
+                ? t('ui.bridgeBuilderSetup.lastUsedDeepScript', 'Last used: Deep Script')
+                : t('ui.bridgeBuilderSetup.lastUsedVocabBuilder', 'Last used: Vocab Builder')}
             </div>
           )}
         </div>
@@ -295,6 +305,7 @@ function PathConnector({ fromPos, toPos, state }) {
    ═══════════════════════════════════════════════════════════ */
 
 function SectionBlock({ section, sectionProgress, unlocked, packData, activePackId, expandedPack, lastMethods, onTogglePack, onLaunch, onQuizLaunch }) {
+  const { t } = useLocalization();
   const { packsCompleted, totalPacks } = sectionProgress;
   const meta = getSectionMeta(section.id);
   const accent = meta.accent;
@@ -311,7 +322,7 @@ function SectionBlock({ section, sectionProgress, unlocked, packData, activePack
           <div className="bbs-block-top">
             <h3 className="bbs-block-title">{section.title}</h3>
             <span className={`bbs-block-count bbs-block-count--${accent}`}>
-              {unlocked ? `${packsCompleted}/${totalPacks}` : `${totalPacks} packs`}
+              {unlocked ? `${packsCompleted}/${totalPacks}` : t('ui.bridgeBuilderSetup.packCount', '{{count}} packs', { count: totalPacks })}
             </span>
           </div>
           <p className="bbs-block-desc">{section.description}</p>
@@ -362,14 +373,15 @@ function SectionBlock({ section, sectionProgress, unlocked, packData, activePack
    ═══════════════════════════════════════════════════════════ */
 
 function ProgressDots({ completion, modeOverride, unlocked, packId, onDotClick }) {
+  const { t } = useLocalization();
   const { bridgeBuilderComplete, loosePlanksComplete, deepScriptComplete } = completion;
   const dots = [
-    { complete: bridgeBuilderComplete, override: modeOverride === 'bridge_builder', mode: 'bridge_builder', icon: 'conversion_path', label: 'Bridge Builder' },
-    { complete: loosePlanksComplete, override: modeOverride === 'loose_planks', mode: 'loose_planks', icon: 'view_stream', label: 'Loose Planks' },
-    { complete: deepScriptComplete, override: modeOverride === 'deep_script', mode: 'deep_script', icon: 'ink_pen', label: 'Deep Script' },
+    { complete: bridgeBuilderComplete, override: modeOverride === 'bridge_builder', mode: 'bridge_builder', icon: 'conversion_path', label: t('ui.bridgeBuilderSetup.bridgeBuilder', 'Bridge Builder') },
+    { complete: loosePlanksComplete, override: modeOverride === 'loose_planks', mode: 'loose_planks', icon: 'view_stream', label: t('ui.bridgeBuilderSetup.loosePlanks', 'Loose Planks') },
+    { complete: deepScriptComplete, override: modeOverride === 'deep_script', mode: 'deep_script', icon: 'ink_pen', label: t('ui.bridgeBuilderSetup.deepScript', 'Deep Script') },
   ];
   return (
-    <div className="bbs-dots" aria-label="Progress dots">
+    <div className="bbs-dots" aria-label={t('ui.bridgeBuilderSetup.progressDots', 'Progress dots')}>
       {dots.map((dot, i) => {
         let cls = 'bbs-dot';
         if (dot.override) cls += ' bbs-dot--override';
@@ -388,9 +400,12 @@ function ProgressDots({ completion, modeOverride, unlocked, packId, onDotClick }
 }
 
 function PackRow({ pack, progress, unlocked, completion, modeOverride, onDotClick, onPlay, compact = false, entryPoint = 'guided' }) {
+  const { t } = useLocalization();
   const { completed } = progress;
-  const statusInfo = getPackStatusInfo(progress, unlocked);
-  const buttonLabel = getPackButtonLabel(progress);
+  const statusInfo = getPackStatusInfo(progress, unlocked, t);
+  const buttonLabel = getPackButtonLabel(progress) === 'Continue'
+    ? t('ui.bridgeBuilderSetup.continue', 'Continue')
+    : t('ui.bridgeBuilderSetup.play', 'Play');
   const handlePlay = (e) => {
     e.stopPropagation();
     if (!unlocked) return;
@@ -419,11 +434,11 @@ function PackRow({ pack, progress, unlocked, completion, modeOverride, onDotClic
         </div>
         {!compact && <div className="bbs-pack-row-subtitle">{pack.description}</div>}
         <div className="bbs-pack-meta">
-          <span className="bbs-pack-chip">{pack.primaryType || 'mixed'}</span>
-          <span className="bbs-pack-chip">{pack.difficultyBand || 'Core'}</span>
-          <span className="bbs-pack-chip">{pack.targetsNewCount || pack.wordIds.length} new</span>
-          <span className="bbs-pack-chip">{pack.supportReviewCount || 0} review</span>
-          <span className="bbs-pack-chip">{formatEstimatedMinutes(pack.estimatedTimeSec)}</span>
+          <span className="bbs-pack-chip">{t(`ui.bridgeBuilderSetup.primaryType.${pack.primaryType || 'mixed'}`, pack.primaryType || 'mixed')}</span>
+          <span className="bbs-pack-chip">{t(`ui.bridgeBuilderSetup.difficultyBand.${pack.difficultyBand || 'Core'}`, pack.difficultyBand || 'Core')}</span>
+          <span className="bbs-pack-chip">{t('ui.bridgeBuilderSetup.newCount', '{{count}} new', { count: pack.targetsNewCount || pack.wordIds.length })}</span>
+          <span className="bbs-pack-chip">{t('ui.bridgeBuilderSetup.reviewCount', '{{count}} review', { count: pack.supportReviewCount || 0 })}</span>
+          <span className="bbs-pack-chip">{formatMinutes(pack.estimatedTimeSec, t)}</span>
         </div>
         {!compact && <div className="bbs-pack-why">{pack.whyItMatters}</div>}
         <div className="bbs-pack-row-bottom">
@@ -438,6 +453,7 @@ function PackRow({ pack, progress, unlocked, completion, modeOverride, onDotClic
 /* ─── Review Card ────────────────────────────────────────── */
 
 function ReviewCard({ dueCount, weakCount, onPlay }) {
+  const { t } = useLocalization();
   const available = dueCount > 0 || weakCount > 0;
   return (
     <div className="bbs-review-wrap">
@@ -446,13 +462,15 @@ function ReviewCard({ dueCount, weakCount, onPlay }) {
           <Icon name="casino" filled style={{ fontSize: 36, color: 'var(--m3-primary)' }} />
         </div>
         <div className="bbs-review-info">
-          <h3 className="bbs-review-title">Review Due Now</h3>
+          <h3 className="bbs-review-title">{t('ui.bridgeBuilderSetup.reviewDueNow', 'Review Due Now')}</h3>
           <p className="bbs-review-desc">
-            {available ? `${dueCount} due \u00b7 ${weakCount} weak items` : 'Complete a pack first to unlock review.'}
+            {available
+              ? t('ui.bridgeBuilderSetup.reviewSummary', '{{due}} due · {{weak}} weak items', { due: dueCount, weak: weakCount })
+              : t('ui.bridgeBuilderSetup.reviewLocked', 'Complete a pack first to unlock review.')}
           </p>
         </div>
         <button type="button" className="bbs-review-btn" onClick={() => available && onPlay()} disabled={!available}>
-          Start Due Review
+          {t('ui.bridgeBuilderSetup.startDueReview', 'Start Due Review')}
         </button>
       </div>
     </div>
@@ -464,6 +482,7 @@ function ReviewCard({ dueCount, weakCount, onPlay }) {
    ═══════════════════════════════════════════════════════════ */
 
 export default function BridgeBuilderSetup({ onPlay, onBack }) {
+  const { t } = useLocalization();
   const { languageId } = useLanguage();
   const languageName = getLanguageName(languageId);
   const [goalFilter, setGoalFilter] = useState('all');
@@ -670,13 +689,13 @@ export default function BridgeBuilderSetup({ onPlay, onBack }) {
       onOpenBrowse={() => setActiveSubview('packs')}
     />
 )}
-<div className="bbs-mode-tabs" role="tablist" aria-label="Vocabulary views">
+<div className="bbs-mode-tabs" role="tablist" aria-label={t('ui.bridgeBuilderSetup.vocabularyViews', 'Vocabulary views')}>
   <button
     type="button"
     className={`bbs-mode-tab ${activeSubview === 'journey' ? 'active' : ''}`}
     onClick={() => setActiveSubview('journey')}
   >
-    Journey
+    {t('ui.bridgeBuilderSetup.tabJourney', 'Journey')}
   </button>
 
   <button
@@ -684,7 +703,7 @@ export default function BridgeBuilderSetup({ onPlay, onBack }) {
     className={`bbs-mode-tab ${activeSubview === 'packs' ? 'active' : ''}`}
     onClick={() => setActiveSubview('packs')}
   >
-    All Packs
+    {t('ui.bridgeBuilderSetup.tabAllPacks', 'All Packs')}
   </button>
 
   <button
@@ -695,7 +714,7 @@ export default function BridgeBuilderSetup({ onPlay, onBack }) {
       emit('analytics:bridge_setup', { event: 'open_goal_browse' });
     }}
   >
-    Browse by goal
+    {t('ui.bridgeBuilderSetup.tabBrowseByGoal', 'Browse by goal')}
   </button>
 
   <button
@@ -706,19 +725,19 @@ export default function BridgeBuilderSetup({ onPlay, onBack }) {
       emit('analytics:bridge_setup', { event: 'open_expert_browse' });
     }}
   >
-    Advanced tools
+    {t('ui.bridgeBuilderSetup.tabAdvancedTools', 'Advanced tools')}
   </button>
 </div>
 
         {activeSubview === 'goal' && (
           <div className="bbs-mode-panel">
-            <h3 className="bbs-mode-title">What do you want to do today?</h3>
-            <button type="button" className="bbs-subview-close" onClick={() => setActiveSubview(null)}>Back to guided</button>
+            <h3 className="bbs-mode-title">{t('ui.bridgeBuilderSetup.goalTitle', 'What do you want to do today?')}</h3>
+            <button type="button" className="bbs-subview-close" onClick={() => setActiveSubview(null)}>{t('ui.bridgeBuilderSetup.backToGuided', 'Back to guided')}</button>
             <div className="bbs-goal-filters">
               {GOAL_FILTERS.map(goal => (
                 <button key={goal.id} type="button" className={`bbs-goal-chip ${goalFilter === goal.id ? 'active' : ''}`}
                   onClick={() => { setGoalFilter(goal.id); emit('analytics:bridge_setup', { event: 'goal_filter_change', goalId: goal.id }); }}>
-                  {goal.label}
+                  {t(`ui.bridgeBuilderSetup.goals.${goal.id}`, goal.label)}
                 </button>
               ))}
             </div>
@@ -734,15 +753,15 @@ export default function BridgeBuilderSetup({ onPlay, onBack }) {
 
         {activeSubview === 'expert' && (
           <div className="bbs-mode-panel">
-            <h3 className="bbs-mode-title">Search & filter your library</h3>
-            <button type="button" className="bbs-subview-close" onClick={() => setActiveSubview(null)}>Back to guided</button>
+            <h3 className="bbs-mode-title">{t('ui.bridgeBuilderSetup.expertTitle', 'Search & filter your library')}</h3>
+            <button type="button" className="bbs-subview-close" onClick={() => setActiveSubview(null)}>{t('ui.bridgeBuilderSetup.backToGuided', 'Back to guided')}</button>
             <div className="bbs-expert-controls">
-              <input type="search" className="bbs-search" placeholder="Search packs or goals" value={query}
+              <input type="search" className="bbs-search" placeholder={t('ui.bridgeBuilderSetup.searchPlaceholder', 'Search packs or goals')} value={query}
                 onChange={(e) => { setQuery(e.target.value); emit('analytics:bridge_setup', { event: 'expert_search_change', queryLength: e.target.value.length }); }} />
               <select className="bbs-sort" value={sortBy} onChange={(e) => { setSortBy(e.target.value); emit('analytics:bridge_setup', { event: 'expert_sort_change', sortBy: e.target.value }); e.target.blur(); }}>
-                <option value="recommended">Recommended</option>
-                <option value="time">Shortest time</option>
-                <option value="difficulty">Difficulty</option>
+                <option value="recommended">{t('ui.bridgeBuilderSetup.sortRecommended', 'Recommended')}</option>
+                <option value="time">{t('ui.bridgeBuilderSetup.sortTime', 'Shortest time')}</option>
+                <option value="difficulty">{t('ui.bridgeBuilderSetup.sortDifficulty', 'Difficulty')}</option>
               </select>
             </div>
             <div className="bbs-upnext-list">
@@ -761,11 +780,11 @@ export default function BridgeBuilderSetup({ onPlay, onBack }) {
               <div className="bbs-skill-check-banner">
                 <Icon name="quiz" className="bbs-skill-check-icon" />
                 <div className="bbs-skill-check-text">
-                  <span className="bbs-skill-check-title">{`Already know some ${languageName}?`}</span>
-                  <span className="bbs-skill-check-sub">Take a quick skill check to unlock packs you've mastered</span>
+                  <span className="bbs-skill-check-title">{t('ui.bridgeBuilderSetup.alreadyKnow', 'Already know some {{language}}?', { language: languageName })}</span>
+                  <span className="bbs-skill-check-sub">{t('ui.bridgeBuilderSetup.skillCheckDesc', 'Take a quick skill check to unlock packs you\'ve mastered')}</span>
                 </div>
                 <button type="button" className="bbs-skill-check-btn" onClick={() => setShowSkillCheck(true)}>
-                  Start
+                  {t('ui.bridgeBuilderSetup.start', 'Start')}
                 </button>
               </div>
             )}
@@ -776,20 +795,24 @@ export default function BridgeBuilderSetup({ onPlay, onBack }) {
                   {quizResult.type === 'pack' ? (
                     <>
                       {quizResult.correctWordCount > 0
-                        ? `${quizResult.correctWordCount}/${quizResult.testedWordCount} word${quizResult.testedWordCount !== 1 ? 's' : ''} confirmed in ${quizResult.packTitle}`
-                        : `Word check complete for ${quizResult.packTitle} — keep practicing!`}
+                        ? (quizResult.testedWordCount !== 1
+                          ? t('ui.bridgeBuilderSetup.wordsConfirmedInPack', '{{correct}}/{{total}} words confirmed in {{pack}}', { correct: quizResult.correctWordCount, total: quizResult.testedWordCount, pack: quizResult.packTitle })
+                          : t('ui.bridgeBuilderSetup.wordConfirmedInPack', '{{correct}}/{{total}} word confirmed in {{pack}}', { correct: quizResult.correctWordCount, total: quizResult.testedWordCount, pack: quizResult.packTitle }))
+                        : t('ui.bridgeBuilderSetup.packCheckComplete', 'Word check complete for {{pack}} — keep practicing!', { pack: quizResult.packTitle })}
                       {quizResult.sentenceReady && (
-                        <span className="bbs-quiz-result-detail"> · Now sentence-ready!</span>
+                        <span className="bbs-quiz-result-detail"> · {t('ui.bridgeBuilderSetup.sentenceReady', 'Now sentence-ready!')}</span>
                       )}
                     </>
                   ) : (
                     <>
                       {quizResult.correctWordCount > 0
-                        ? `${quizResult.correctWordCount} word${quizResult.correctWordCount !== 1 ? 's' : ''} confirmed from your skill check`
-                        : 'Skill check complete — keep practicing to confirm more words!'}
+                        ? (quizResult.correctWordCount !== 1
+                          ? t('ui.bridgeBuilderSetup.wordsConfirmed', '{{count}} words confirmed from your skill check', { count: quizResult.correctWordCount })
+                          : t('ui.bridgeBuilderSetup.wordConfirmed', '{{count}} word confirmed from your skill check', { count: quizResult.correctWordCount }))
+                        : t('ui.bridgeBuilderSetup.skillCheckComplete', 'Skill check complete — keep practicing to confirm more words!')}
                       {quizResult.sentenceReadyPackTitles?.length > 0 && (
                         <span className="bbs-quiz-result-detail">
-                          {` · Ready for sentence practice: ${quizResult.sentenceReadyPackTitles.join(', ')}`}
+                          {` · ${t('ui.bridgeBuilderSetup.readyForSentences', 'Ready for sentence practice: {{packs}}', { packs: quizResult.sentenceReadyPackTitles.join(', ') })}`}
                         </span>
                       )}
                     </>

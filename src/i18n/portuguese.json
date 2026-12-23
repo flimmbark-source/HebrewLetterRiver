@@ -66,8 +66,8 @@
       "play": "Jogar"
     },
     "quest": {
-      "claim": "Reivindicar",
-      "claimed": "Reivindicado",
+      "claim": "Resgatar",
+      "claimed": "Resgatado",
       "locked": "Em Progresso",
       "label": "Missão {{current}} de {{total}}",
       "complete": "Missão completa",

@@ -5,6 +5,7 @@ import { useSRS } from '../context/SRSContext.jsx';
 import { useGame } from '../context/GameContext.jsx';
 import { getSessionRecommendation } from '../lib/progressTerms.js';
 import Icon from './Icon.jsx';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 /**
  * PATH-05: End-of-Session Next Step
@@ -22,6 +23,7 @@ import Icon from './Icon.jsx';
  */
 
 export default function SessionNextStep({ sessionResults }) {
+  const { t } = useLocalization();
   const { player, streak, daily } = useProgress();
   const { statistics } = useSRS();
   const { openGame, setShowPlayModal } = useGame();
@@ -64,7 +66,7 @@ export default function SessionNextStep({ sessionResults }) {
       }}
     >
       <p className="mb-3 text-sm font-bold" style={{ color: '#4a2208' }}>
-        What's Next
+        {t('ui.sessionNextStep.whatsNext', "What's Next")}
       </p>
 
       {/* Session summary */}
@@ -73,8 +75,13 @@ export default function SessionNextStep({ sessionResults }) {
           <div className="flex items-center gap-2 text-sm" style={{ color: '#6c3b14' }}>
             <Icon name="check_circle" className="text-base" style={{ color: '#10B981' }} filled />
             <span>
-              {practicedCount} letter{practicedCount === 1 ? '' : 's'} practiced
-              {improvedCount > 0 && `, ${improvedCount} improved`}
+              {improvedCount > 0
+                ? practicedCount === 1
+                  ? t('ui.sessionNextStep.practicedImprovedOne', '{{count}} letter practiced, {{improved}} improved', { count: practicedCount, improved: improvedCount })
+                  : t('ui.sessionNextStep.practicedImprovedOther', '{{count}} letters practiced, {{improved}} improved', { count: practicedCount, improved: improvedCount })
+                : practicedCount === 1
+                  ? t('ui.sessionNextStep.practicedOne', '{{count}} letter practiced', { count: practicedCount })
+                  : t('ui.sessionNextStep.practicedOther', '{{count}} letters practiced', { count: practicedCount })}
             </span>
           </div>
         )}
@@ -82,7 +89,9 @@ export default function SessionNextStep({ sessionResults }) {
           <div className="flex items-center gap-2 text-sm" style={{ color: '#6c3b14' }}>
             <Icon name="error" className="text-base" style={{ color: '#E57373' }} />
             <span>
-              {weakLetters.map(l => l.symbol || l.name || l.id).join(', ')} need{weakLetters.length === 1 ? 's' : ''} more practice
+              {weakLetters.length === 1
+                ? t('ui.sessionNextStep.needsPracticeOne', '{{letters}} needs more practice', { letters: weakLetters.map(l => l.symbol || l.name || l.id).join(', ') })
+                : t('ui.sessionNextStep.needsPracticeOther', '{{letters}} need more practice', { letters: weakLetters.map(l => l.symbol || l.name || l.id).join(', ') })}
             </span>
           </div>
         )}

@@ -198,7 +198,7 @@ function getTypeLabel(type) {
  *   sentences: object[] — sentence objects (needed for 'sentence' type)
  */
 export default function SkillCheckScreen({ onComplete, onSkip, questionTypes = ['letter'], vocabWords = [], sentences = [], questionCounts = null }) {
-  const { languagePack } = useLocalization();
+  const { languagePack, t } = useLocalization();
   const textDirection = languagePack?.metadata?.textDirection ?? 'ltr';
   const questions = useMemo(
     () => buildAllQuestions(languagePack, vocabWords, sentences, questionTypes, questionCounts),
@@ -313,7 +313,7 @@ export default function SkillCheckScreen({ onComplete, onSkip, questionTypes = [
             className="text-lg font-bold sm:text-xl"
             style={{ fontFamily: '"Baloo 2", system-ui, sans-serif', color: 'var(--app-on-surface)' }}
           >
-            Quick Skill Check
+            {t('ui.skillCheck.title', 'Quick Skill Check')}
           </h2>
           <button
             type="button"
@@ -321,7 +321,7 @@ export default function SkillCheckScreen({ onComplete, onSkip, questionTypes = [
             className="rounded-full px-4 py-1.5 text-sm font-semibold transition-colors"
             style={{ color: 'var(--app-muted)', background: 'var(--app-surface, transparent)' }}
           >
-            Skip
+            {t('ui.skillCheck.skip', 'Skip')}
           </button>
         </div>
 
@@ -354,14 +354,14 @@ export default function SkillCheckScreen({ onComplete, onSkip, questionTypes = [
               color: 'var(--app-primary)'
             }}
           >
-            {getTypeLabel(question.type)}
+            {t(`ui.skillCheck.types.${question.type}`, getTypeLabel(question.type))}
           </span>
         </div>
 
         {/* Display area */}
         <div className="mt-6 mb-6">
           <p className="mb-3 text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--app-muted)' }}>
-            {question.prompt}
+            {t(`ui.skillCheck.prompts.${question.type}`, question.prompt)}
           </p>
           {isCompactScriptDisplay ? (
             <div
@@ -442,7 +442,7 @@ export default function SkillCheckScreen({ onComplete, onSkip, questionTypes = [
         </div>
 
         <p className="mt-5 text-xs" style={{ color: 'var(--app-muted)' }}>
-          {currentIndex + 1} of {totalQuestions}
+          {t('ui.skillCheck.progress', '{{current}} of {{total}}', { current: currentIndex + 1, total: totalQuestions })}
         </p>
       </div>
     </div>

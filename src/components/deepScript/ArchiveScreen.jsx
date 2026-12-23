@@ -3,8 +3,10 @@ import { ARCHIVE_REWARDS } from '../../data/deepScript/roomGenerator.js';
 import { allDeepScriptLetters, getLetterPoolForWords } from '../../data/deepScript/words.js';
 import { getTextDirection } from '../../lib/vocabLanguageAdapter.js';
 import RunStatusBar from './RunStatusBar.jsx';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 export default function ArchiveScreen({ room, runState, onComplete }) {
+  const { t } = useLocalization();
   const [collected, setCollected] = useState(false);
   const reward = ARCHIVE_REWARDS.find(r => r.id === room.rewardId) || ARCHIVE_REWARDS[0];
 
@@ -23,19 +25,19 @@ export default function ArchiveScreen({ room, runState, onComplete }) {
 
       <div className="ds-archive-content">
         <div className="ds-archive-icon">{reward.icon}</div>
-        <h2 className="ds-archive-title">Archive Chamber</h2>
+        <h2 className="ds-archive-title">{t('ui.archiveScreen.title', 'Archive Chamber')}</h2>
         <p className="ds-archive-desc">{reward.description}</p>
 
         {reward.id === 'free-letter' && (
           <div className="ds-archive-letter" dir={getTextDirection(runState?.customWords?.[0]?.languageId || 'hebrew')}>
             <span className="ds-archive-letter-char">{bonusLetter}</span>
-            <span className="ds-archive-letter-label">Added to your next combat</span>
+            <span className="ds-archive-letter-label">{t('ui.archiveScreen.addedToCombat', 'Added to your next combat')}</span>
           </div>
         )}
 
         {reward.id === 'insight' && (
           <div className="ds-archive-insight">
-            <p>You study the ancient texts and gain understanding of letter patterns.</p>
+            <p>{t('ui.archiveScreen.insight', 'You study the ancient texts and gain understanding of letter patterns.')}</p>
           </div>
         )}
 
@@ -45,7 +47,7 @@ export default function ArchiveScreen({ room, runState, onComplete }) {
           onClick={handleCollect}
           disabled={collected}
         >
-          {collected ? 'Collected' : 'Collect'}
+          {collected ? t('ui.archiveScreen.collected', 'Collected') : t('ui.archiveScreen.collect', 'Collect')}
         </button>
       </div>
     </div>

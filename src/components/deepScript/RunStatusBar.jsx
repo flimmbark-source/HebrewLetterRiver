@@ -1,6 +1,8 @@
 import React from 'react';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 export default function RunStatusBar({ runState }) {
+  const { t } = useLocalization();
   if (!runState) return null;
 
   const healthPips = [];
@@ -21,7 +23,7 @@ export default function RunStatusBar({ runState }) {
         {healthPips}
       </div>
       <div className="ds-status-progress">
-        {runState.combatsWon} won
+        {t('ui.runStatusBar.won', '{{count}} won', { count: runState.combatsWon })}
       </div>
     </div>
   );

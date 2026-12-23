@@ -4,19 +4,21 @@ import { useFontSettings } from '../../hooks/useFontSettings.js';
 import { getDisplayScript } from '../../lib/vocabLanguageAdapter.js';
 import { getTextDirection } from '../../lib/vocabLanguageAdapter.js';
 import './BridgeBuilder.css';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 /* ─── HUD (compact strip) ──────────────────────────────── */
 
 function HUD({ score, streak, hearts, maxHearts, completedCount, totalWords }) {
+  const { t } = useLocalization();
   return (
     <div className="bb-hud">
       <span className="bb-hud-stat">
-        {score}<span className="bb-hud-stat-label"> pts</span>
+        {score}<span className="bb-hud-stat-label"> {t('ui.bridgeBuilderGame.pts', 'pts')}</span>
       </span>
       <span className="bb-hud-stat bb-hud-streak">
         {streak}x
       </span>
-      <span className="bb-hud-hearts" aria-label={`${hearts} of ${maxHearts} hearts`}>
+      <span className="bb-hud-hearts" aria-label={t('ui.bridgeBuilderGame.heartsLabel', '{{hearts}} of {{maxHearts}} hearts', { hearts, maxHearts })}>
         {Array.from({ length: maxHearts }).map((_, i) => (
           <span key={i} className={i < hearts ? 'bb-heart' : 'bb-heart bb-heart--lost'} />
         ))}
@@ -87,6 +89,7 @@ function ChoicePlank({ text, onClick, state, disabled, variant, exiting, fontCla
 /* ─── End Screen ───────────────────────────────────────── */
 
 function EndScreen({ score, bridgeSegments, isGameOver, onRestart, onBack, onNext, getFontClass }) {
+  const { t } = useLocalization();
   // Deduplicate segments by wordId — words may appear multiple times
   // during a session (learn + recall), but show each only once on results
   const uniqueSegments = [];
@@ -102,11 +105,11 @@ function EndScreen({ score, bridgeSegments, isGameOver, onRestart, onBack, onNex
     <div className="bb-end">
       <div className="bb-end-card">
         <h2 className="bb-end-title">
-          {isGameOver ? 'Bridge Collapsed!' : 'Bridge Complete!'}
+          {isGameOver ? t('ui.bridgeBuilderGame.bridgeCollapsed', 'Bridge Collapsed!') : t('ui.bridgeBuilderGame.bridgeComplete', 'Bridge Complete!')}
         </h2>
         {isGameOver && (
           <p className="bb-end-status" role="status" aria-live="polite">
-            ⚠️ The bridge gave out. Regroup before heading into chat.
+            ⚠️ {t('ui.bridgeBuilderGame.bridgeGaveOut', 'The bridge gave out. Regroup before heading into chat.')}
           </p>
         )}
         <div className="bb-end-bridge-mini">
@@ -119,23 +122,23 @@ function EndScreen({ score, bridgeSegments, isGameOver, onRestart, onBack, onNex
             </div>
           ))}
         </div>
-        <p className="bb-end-score">{score} points</p>
+        <p className="bb-end-score">{t('ui.bridgeBuilderGame.points', '{{count}} points', { count: score })}</p>
         <div className="bb-end-actions">
           {onNext && !isGameOver && (
             <button className="bb-end-btn bb-end-btn--primary" onClick={onNext} type="button">
-              Next
+              {t('ui.bridgeBuilderGame.next', 'Next')}
             </button>
           )}
           {onNext && isGameOver && (
             <button className="bb-end-btn bb-end-btn--primary" onClick={onNext} type="button">
-              Continue to Chat
+              {t('ui.bridgeBuilderGame.continueToChat', 'Continue to Chat')}
             </button>
           )}
           <button className={`bb-end-btn ${onNext ? 'bb-end-btn--secondary' : 'bb-end-btn--primary'}`} onClick={onRestart} type="button">
-            Build Again
+            {t('ui.bridgeBuilderGame.buildAgain', 'Build Again')}
           </button>
           <button className="bb-end-btn bb-end-btn--secondary" onClick={onBack} type="button">
-            Back
+            {t('ui.bridgeBuilderGame.back', 'Back')}
           </button>
         </div>
       </div>
@@ -146,6 +149,7 @@ function EndScreen({ score, bridgeSegments, isGameOver, onRestart, onBack, onNex
 /* ─── Main ─────────────────────────────────────────────── */
 
 export default function BridgeBuilderGame({ sessionConfig, wordPool, onBack, onRoundComplete, onNext }) {
+  const { t } = useLocalization();
   const { getGameFontClass, getNativeScriptFontClass } = useFontSettings();
   const {
     phase,
@@ -220,7 +224,7 @@ export default function BridgeBuilderGame({ sessionConfig, wordPool, onBack, onR
     return (
       <div className="bb-world">
         <div className="bb-topbar">
-          <button className="bb-back" onClick={onBack} type="button">Back</button>
+          <button className="bb-back" onClick={onBack} type="button">{t('ui.bridgeBuilderGame.back', 'Back')}</button>
         </div>
         <EndScreen
           score={score}
@@ -245,7 +249,7 @@ export default function BridgeBuilderGame({ sessionConfig, wordPool, onBack, onR
     <div className="bb-world">
       {/* Top: back + HUD */}
       <div className="bb-topbar">
-        <button className="bb-back" onClick={onBack} type="button">Back</button>
+        <button className="bb-back" onClick={onBack} type="button">{t('ui.bridgeBuilderGame.back', 'Back')}</button>
         <HUD
           score={score}
           streak={streak}

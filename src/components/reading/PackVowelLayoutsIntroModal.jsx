@@ -11,6 +11,7 @@ import { VowelLayoutIcon } from './VowelLayoutIcon.jsx';
 import { deriveLayoutFromTransliteration } from '../../lib/vowelLayoutDerivation.js';
 import { setShownPackIntro } from '../../lib/vowelLayoutProgress.js';
 import VowelLayoutTeachingModal from './VowelLayoutTeachingModal.jsx';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 export function PackVowelLayoutsIntroModal({
   isVisible,
@@ -23,6 +24,7 @@ export function PackVowelLayoutsIntroModal({
   practiceFontClass = '',
   appFontClass = ''
 }) {
+  const { t } = useLocalization();
   const [teachingLayoutId, setTeachingLayoutId] = useState(null);
 
   if (!isVisible) {
@@ -68,7 +70,7 @@ export function PackVowelLayoutsIntroModal({
           {/* Header */}
           <div className="mb-6 text-center">
             <h2 className={`${appFontClass} mb-2 text-2xl font-bold text-white`}>
-              Vowel Patterns
+              {t('ui.packVowelLayoutsIntro.title', 'Vowel Patterns')}
             </h2>
             {packTitle && (
               <p className={`${appFontClass} text-base text-slate-400`}>
@@ -76,7 +78,7 @@ export function PackVowelLayoutsIntroModal({
               </p>
             )}
             <p className={`${appFontClass} mt-3 text-sm text-slate-300`}>
-              Tap an icon to learn its vowel pattern.
+              {t('ui.packVowelLayoutsIntro.instructions', 'Tap an icon to learn its vowel pattern.')}
             </p>
           </div>
 
@@ -108,7 +110,9 @@ export function PackVowelLayoutsIntroModal({
                     {/* Layout Info */}
                     <div className="text-center">
                       <div className={`${appFontClass} text-sm font-semibold text-slate-300 group-hover:text-white`}>
-                        {beatCount} {beatCount === '1' ? 'Beat' : 'Beats'}
+                        {beatCount === '1'
+                          ? t('ui.packVowelLayoutsIntro.beatOne', '{{count}} Beat', { count: beatCount })
+                          : t('ui.packVowelLayoutsIntro.beatOther', '{{count}} Beats', { count: beatCount })}
                       </div>
                       <div className={`${appFontClass} text-xs text-slate-400`}>
                         {vowelSequence}
@@ -127,7 +131,7 @@ export function PackVowelLayoutsIntroModal({
             </div>
           ) : (
             <div className={`${appFontClass} mb-6 text-center text-slate-400`}>
-              No vowel layouts tagged in this pack yet.
+              {t('ui.packVowelLayoutsIntro.empty', 'No vowel layouts tagged in this pack yet.')}
             </div>
           )}
 
@@ -137,7 +141,7 @@ export function PackVowelLayoutsIntroModal({
               onClick={handleStart}
               className={`${appFontClass} rounded-full bg-blue-600 px-10 py-4 text-lg font-semibold text-white transition-colors hover:bg-blue-500`}
             >
-              Start Practice
+              {t('ui.packVowelLayoutsIntro.startPractice', 'Start Practice')}
             </button>
           </div>
         </div>

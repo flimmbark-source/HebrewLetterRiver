@@ -13,6 +13,7 @@ import {
 } from './dsSounds.js';
 import { useFontSettings } from '../../hooks/useFontSettings.js';
 import Icon from '../Icon.jsx';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 /**
  * SentenceCombatScreen — Deep Script sentence-mode battle.
@@ -32,6 +33,7 @@ export default function SentenceCombatScreen({
   isPaused = false,
   encounterProgress = '',
 }) {
+  const { t } = useLocalization();
   const { getGameFontClass, getNativeScriptFontClass } = useFontSettings();
 
   const initialState = useMemo(
@@ -161,7 +163,7 @@ export default function SentenceCombatScreen({
     onEnd('victory');
   }, [onEnd]);
 
-  if (!combat) return <div className="ds-screen">Loading...</div>;
+  if (!combat) return <div className="ds-screen">{t('ui.sentenceCombatScreen.loading', 'Loading...')}</div>;
 
   const completedSlots = combat.wordSlots.filter(s => s.correct).length;
   const totalSlots = combat.wordSlots.length;
@@ -182,7 +184,7 @@ export default function SentenceCombatScreen({
       {/* ═══ TOP HUD ═══ */}
       <div className="ds-top-hud">
         <div className="ds-hud-left">
-          <button type="button" className="ds-hamburger-btn" onClick={onOpenMenu} aria-label="Open game menu">
+          <button type="button" className="ds-hamburger-btn" onClick={onOpenMenu} aria-label={t('ui.sentenceCombatScreen.openGameMenu', 'Open game menu')}>
             ☰
           </button>
           <div className="ds-hud-health">
@@ -258,7 +260,7 @@ export default function SentenceCombatScreen({
                     disabled={slot.correct || combat.phase !== 'active'}
                     aria-label={
                       connectorInfo
-                        ? `Connector slot: tap to reveal meaning`
+                        ? t('ui.sentenceCombatScreen.connectorSlot', 'Connector slot: tap to reveal meaning')
                         : undefined
                     }
                   >
@@ -294,7 +296,7 @@ export default function SentenceCombatScreen({
         {/* Word block tray */}
         <div className="ds-tile-row ds-tile-row--solo">
           <div className="ds-inv-tray">
-            <div className="ds-inv-label">Word Blocks</div>
+            <div className="ds-inv-label">{t('ui.sentenceCombatScreen.wordBlocks', 'Word Blocks')}</div>
             <div className="ds-inv-tiles ds-inv-tiles--flow ds-inv-tiles--words">
               {combat.tray.map(tile => {
                 let tileCls = 'ds-inv-tile ds-inv-tile--word';
@@ -331,7 +333,7 @@ export default function SentenceCombatScreen({
             <div className="ds-ability-icon-center">
               <Icon name="dictionary" style={{ fontSize: 22 }} />
             </div>
-            <div className="ds-ability-effect">Pack Words</div>
+            <div className="ds-ability-effect">{t('ui.sentenceCombatScreen.packWords', 'Pack Words')}</div>
           </button>
 
           <button
@@ -343,7 +345,7 @@ export default function SentenceCombatScreen({
             <div className="ds-ability-icon-center">
               <Icon name="link" style={{ fontSize: 22 }} />
             </div>
-            <div className="ds-ability-effect">Connectors</div>
+            <div className="ds-ability-effect">{t('ui.sentenceCombatScreen.connectors', 'Connectors')}</div>
           </button>
         </div>
       </div>
@@ -352,7 +354,7 @@ export default function SentenceCombatScreen({
       {combat.phase === 'victory' && (
         <div className="ds-phase-overlay ds-phase-victory">
           <div className="ds-phase-message">
-            {isFinalEncounter ? 'Expedition Complete!' : 'Sentence Complete!'}
+            {isFinalEncounter ? t('ui.sentenceCombatScreen.expeditionComplete', 'Expedition Complete!') : t('ui.sentenceCombatScreen.sentenceComplete', 'Sentence Complete!')}
           </div>
           <div className={`ds-phase-word ${getGameFontClass('sentence-victory-translation')}`}>
             {combat.translation}
@@ -365,7 +367,7 @@ export default function SentenceCombatScreen({
           <div
             className="ds-sentence-breakdown"
             dir={getTextDirection(langId)}
-            aria-label="Word by word breakdown"
+            aria-label={t('ui.sentenceCombatScreen.wordBreakdown', 'Word by word breakdown')}
           >
             {combat.wordSlots.map((slot, index) => {
               const isConnector = slot.source === 'connector';
@@ -395,7 +397,7 @@ export default function SentenceCombatScreen({
                     className={`ds-breakdown-meaning ${!isConnector ? 'ds-breakdown-meaning--pack' : ''}`}
                     dir="ltr"
                   >
-                    {info?.meaning || (isConnector ? '' : 'pack word')}
+                    {info?.meaning || (isConnector ? '' : t('ui.sentenceCombatScreen.packWord', 'pack word'))}
                   </span>
                 </div>
               );
@@ -407,13 +409,13 @@ export default function SentenceCombatScreen({
             className="ds-phase-proceed-btn"
             onClick={handleProceed}
           >
-            {isFinalEncounter ? 'Finish' : 'Proceed'}
+            {isFinalEncounter ? t('ui.sentenceCombatScreen.finish', 'Finish') : t('ui.sentenceCombatScreen.proceed', 'Proceed')}
           </button>
         </div>
       )}
       {combat.phase === 'defeat' && (
         <div className="ds-phase-overlay ds-phase-defeat">
-          <div className="ds-phase-message">Overwhelmed...</div>
+          <div className="ds-phase-message">{t('ui.sentenceCombatScreen.overwhelmed', 'Overwhelmed...')}</div>
           <div className={`ds-phase-word ${getGameFontClass('sentence-defeat-translation')}`}>
             {combat.translation}
           </div>

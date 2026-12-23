@@ -66,15 +66,15 @@
       "play": "プレイ"
     },
     "quest": {
-      "claim": "請求",
-      "claimed": "請求済み",
+      "claim": "受け取る",
+      "claimed": "受け取り済み",
       "locked": "進行中",
       "label": "クエスト {{current}} / {{total}}",
       "complete": "クエスト完了",
       "inProgress": "進行中...",
       "collected": "報酬を受け取りました",
       "collectedShort": "✓ 受取済み",
-      "claiming": "請求中..."
+      "claiming": "受け取り中..."
     },
     "dailyQuests": {
       "title": "デイリークエスト",
@@ -276,8 +276,8 @@
     "complete": "すべての階層が完了しました",
     "earnStars": "このティアのロックを解除すると、+{{stars}} ⭐を獲得できます。",
     "maxed": "バッジを完全にマスター — 輝きをお楽しみください!",
-    "claimStarsAria": "{{label}}のために{{stars}}スターを請求",
-    "claiming": "請求中...",
+    "claimStarsAria": "{{label}}の{{stars}}スターを受け取る",
+    "claiming": "受け取り中...",
     "moreTiers": "+{{count}} 追加ティア",
     "moreTiersPlural": "+{{count}} 追加ティア",
     "profile": {
@@ -286,9 +286,9 @@
       "starsToNextLevel": "次のレベルまでのスター",
       "totalStarsEarned": "獲得した総スター数",
       "currentStarBalance": "現在のスターバランス",
-      "starsReadyToClaim": "請求可能なスター",
+      "starsReadyToClaim": "受け取れるスター",
       "dailyBadgeReady": "デイリーバッジ準備完了",
-      "claimStarsToLevel": "+{{stars}} ⭐ を請求してレベルに追加しましょう。"
+      "claimStarsToLevel": "+{{stars}} ⭐ を受け取ってレベルに加えましょう。"
     },
     "levelNames": {
       "1": "忍耐強いパドラー",
@@ -870,7 +870,7 @@
   "daily": {
     "badge": {
       "title": "毎日のバッジ",
-      "claimStars": "スターを請求する",
+      "claimStars": "スターを受け取る",
       "rewardsCollected": "報酬が収集されました",
       "completeQuests": "クエストを完了してスターを獲得",
       "starsReady": "完了したクエスト全体で +{{stars}} ⭐ の準備ができています。",

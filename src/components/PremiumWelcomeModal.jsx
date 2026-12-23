@@ -3,6 +3,7 @@ import Icon from './Icon.jsx';
 import { loadState, saveState } from '../lib/storage.js';
 import { usePremium } from '../context/PremiumContext.jsx';
 import { celebrate } from '../lib/celebration.js';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 const UNLOCKED_FEATURES = [
   { icon: 'extension', text: 'All vocabulary packs are now unlocked' },
@@ -12,6 +13,7 @@ const UNLOCKED_FEATURES = [
 ];
 
 export default function PremiumWelcomeModal() {
+  const { t } = useLocalization();
   const { isPremium } = usePremium();
   const [isVisible, setIsVisible] = React.useState(false);
 
@@ -41,10 +43,10 @@ export default function PremiumWelcomeModal() {
         </div>
 
         <h2 className="text-2xl font-bold" style={{ fontFamily: '"Baloo 2", system-ui, sans-serif', color: 'var(--app-on-surface)' }}>
-          Welcome to Premium!
+          {t('ui.premiumWelcomeModal.title', 'Welcome to Premium!')}
         </h2>
         <p className="mt-2 text-sm" style={{ color: 'var(--app-muted)' }}>
-          Thank you for supporting Letter River. Here's what just unlocked:
+          {t('ui.premiumWelcomeModal.thankYou', "Thank you for supporting Letter River. Here's what just unlocked:")}
         </p>
 
         {/* Unlocked features */}
@@ -54,21 +56,21 @@ export default function PremiumWelcomeModal() {
               <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg" style={{ background: 'rgba(212, 160, 23, 0.15)' }}>
                 <Icon name={feature.icon} className="text-base" filled style={{ color: '#D4A017' }} />
               </div>
-              <span className="text-sm font-medium" style={{ color: 'var(--app-on-surface)' }}>{feature.text}</span>
+              <span className="text-sm font-medium" style={{ color: 'var(--app-on-surface)' }}>{t(`ui.premiumWelcomeModal.features.${feature.icon}`, feature.text)}</span>
             </div>
           ))}
         </div>
 
         {/* Suggestion */}
         <div className="mt-5 rounded-xl p-3" style={{ background: 'var(--app-surface)', border: '1px solid var(--app-card-border)' }}>
-          <p className="text-xs font-bold" style={{ color: 'var(--app-primary)' }}>Try this first</p>
+          <p className="text-xs font-bold" style={{ color: 'var(--app-primary)' }}>{t('ui.premiumWelcomeModal.tryThisFirst', 'Try this first')}</p>
           <p className="mt-1 text-sm" style={{ color: 'var(--app-on-surface)' }}>
-            Explore a new vocabulary pack in Bridge Builder — all packs are now unlocked!
+            {t('ui.premiumWelcomeModal.suggestion', 'Explore a new vocabulary pack in Bridge Builder — all packs are now unlocked!')}
           </p>
         </div>
 
         <button type="button" onClick={handleContinue} className="btn-cta mt-5 w-full py-4 text-base font-bold">
-          Continue
+          {t('ui.premiumWelcomeModal.continue', 'Continue')}
         </button>
       </div>
     </div>

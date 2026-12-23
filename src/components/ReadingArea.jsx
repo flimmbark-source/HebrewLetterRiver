@@ -925,7 +925,7 @@ useEffect(() => {
                       <path strokeLinecap="round" strokeLinejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
                     </svg>
                     <span className="text-xs font-medium text-cyan-300">
-                      Reviewing previous word
+                      {t('ui.readingArea.reviewingPrevious', 'Reviewing previous word')}
                     </span>
                     <svg className="w-4 h-4 text-cyan-300" fill="none" strokeWidth="2" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
@@ -955,7 +955,7 @@ useEffect(() => {
                         size={40}
                         showNewDot={!isLearned}
                         onClick={() => setTeachingTransliteration(transliteration)}
-                        accessibilityLabel="Vowel layout hint"
+                        accessibilityLabel={t('ui.readingArea.vowelLayoutHint', 'Vowel layout hint')}
                         className="cursor-pointer transition-all hover:scale-110 pointer-events-auto"
                       />
                     );
@@ -1135,7 +1135,7 @@ useEffect(() => {
                     value={fullSentenceInput}
                     onChange={handleInputChange}
                     onKeyDown={handleKeyDown}
-                    placeholder="Type the full sentence..."
+                    placeholder={t('ui.readingArea.typeFullSentence', 'Type the full sentence...')}
                     className={`w-full bg-slate-800/50 border border-slate-600 rounded-lg px-4 py-3 text-xl text-white focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent ${appFontClass}`}
                     style={{ direction: appDirection }}
                     readOnly={fullSentenceGraded}
@@ -1161,19 +1161,19 @@ useEffect(() => {
                                   <svg className="w-5 h-5 text-emerald-400" fill="currentColor" viewBox="0 0 20 20">
                                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                                   </svg>
-                                  <span className="text-emerald-300 font-semibold">Perfect!</span>
+                                  <span className="text-emerald-300 font-semibold">{t('ui.readingArea.perfect', 'Perfect!')}</span>
                                 </>
                               ) : (
                                 <>
                                   <svg className="w-5 h-5 text-amber-400" fill="currentColor" viewBox="0 0 20 20">
                                     <path fillRule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clipRule="evenodd" />
                                   </svg>
-                                  <span className="text-amber-300 font-semibold">Close! The correct answer is:</span>
+                                  <span className="text-amber-300 font-semibold">{t('ui.readingArea.closeCorrectAnswer', 'Close! The correct answer is:')}</span>
                                 </>
                               )}
                             </div>
                             <div className="text-white text-base">{correctAnswer}</div>
-                            <div className="mt-2 text-xs text-slate-400">Press Enter to continue to the next sentence</div>
+                            <div className="mt-2 text-xs text-slate-400">{t('ui.readingArea.pressEnterNext', 'Press Enter to continue to the next sentence')}</div>
                           </div>
                         );
                       })()}

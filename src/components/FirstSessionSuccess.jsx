@@ -2,8 +2,10 @@ import React, { useEffect, useRef } from 'react';
 import Icon from './Icon.jsx';
 import { celebrate } from '../lib/celebration.js';
 import { saveState } from '../lib/storage.js';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 export default function FirstSessionSuccess({ lettersLearned = 0, starsEarned = 0, onContinue }) {
+  const { t } = useLocalization();
   const celebratedRef = useRef(false);
 
   useEffect(() => {
@@ -46,10 +48,10 @@ export default function FirstSessionSuccess({ lettersLearned = 0, starsEarned = 
           className="mt-5 text-2xl font-bold sm:text-3xl"
           style={{ fontFamily: '"Baloo 2", system-ui, sans-serif', color: 'var(--app-on-surface)' }}
         >
-          Great start!
+          {t('ui.firstSessionSuccess.title', 'Great start!')}
         </h2>
         <p className="mt-2 text-sm sm:text-base" style={{ color: 'var(--app-muted)' }}>
-          You completed your first session. Keep going!
+          {t('ui.firstSessionSuccess.message', 'You completed your first session. Keep going!')}
         </p>
 
         {/* Stats */}
@@ -63,7 +65,7 @@ export default function FirstSessionSuccess({ lettersLearned = 0, starsEarned = 
                 {lettersLearned}
               </div>
               <p className="text-xs font-semibold uppercase tracking-wider" style={{ color: 'var(--app-muted)' }}>
-                Letters learned
+                {t('ui.firstSessionSuccess.lettersLearned', 'Letters learned')}
               </p>
             </div>
           )}
@@ -76,7 +78,7 @@ export default function FirstSessionSuccess({ lettersLearned = 0, starsEarned = 
                 {starsEarned}
               </div>
               <p className="text-xs font-semibold uppercase tracking-wider" style={{ color: 'var(--app-muted)' }}>
-                Stars earned
+                {t('ui.firstSessionSuccess.starsEarned', 'Stars earned')}
               </p>
             </div>
           )}
@@ -88,7 +90,7 @@ export default function FirstSessionSuccess({ lettersLearned = 0, starsEarned = 
           style={{ background: 'var(--app-surface, var(--app-card-bg))', border: '1px solid var(--app-card-border)' }}
         >
           <p className="text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--app-muted)' }}>
-            What's next
+            {t('ui.firstSessionSuccess.whatsNext', "What's next")}
           </p>
           <div className="mt-2 space-y-2">
             <div className="flex items-center gap-3">
@@ -99,7 +101,7 @@ export default function FirstSessionSuccess({ lettersLearned = 0, starsEarned = 
                 filled
               />
               <p className="text-sm" style={{ color: 'var(--app-on-surface)' }}>
-                Come back tomorrow for your daily quests
+                {t('ui.firstSessionSuccess.dailyQuests', 'Come back tomorrow for your daily quests')}
               </p>
             </div>
             <div className="flex items-center gap-3">
@@ -110,7 +112,7 @@ export default function FirstSessionSuccess({ lettersLearned = 0, starsEarned = 
                 filled
               />
               <p className="text-sm" style={{ color: 'var(--app-on-surface)' }}>
-                Try Vocab Builder for word practice
+                {t('ui.firstSessionSuccess.tryVocabBuilder', 'Try Vocab Builder for word practice')}
               </p>
             </div>
           </div>
@@ -121,7 +123,7 @@ export default function FirstSessionSuccess({ lettersLearned = 0, starsEarned = 
           onClick={onContinue}
           className="btn-cta mt-6 w-full px-5 py-3.5 text-base sm:w-auto sm:px-8"
         >
-          Continue
+          {t('ui.firstSessionSuccess.continue', 'Continue')}
         </button>
       </div>
     </div>

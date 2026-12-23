@@ -4,12 +4,14 @@ import { getReadingTextById } from '../data/readingTexts/index.js';
 import { getLanguageCode } from '../lib/languageUtils';
 import { useLanguage } from '../context/LanguageContext';
 import { getLanguageName } from '../lib/vocabLanguageAdapter.js';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 /**
  * ModuleDictionaryModal - Displays all vocab and grammar words for a module
  * Shows Hebrew word, transliteration, and English meaning in a table
  */
 export default function ModuleDictionaryModal({ module, isOpen, onClose }) {
+  const { t } = useLocalization();
   const { appLanguageId, languageId: practiceLanguageId } = useLanguage();
   const practiceLanguageName = getLanguageName(practiceLanguageId);
   const appLanguageName = getLanguageName(appLanguageId);
@@ -78,7 +80,7 @@ export default function ModuleDictionaryModal({ module, isOpen, onClose }) {
           <div className="flex items-center gap-3">
             <BookOpen className="h-6 w-6 text-blue-500" />
             <h2 className="text-2xl font-bold text-white">
-              {module.title} Dictionary
+              {t('ui.moduleDictionary.title', '{{module}} Dictionary', { module: module.title })}
             </h2>
           </div>
           <button
@@ -94,14 +96,14 @@ export default function ModuleDictionaryModal({ module, isOpen, onClose }) {
           {/* Vocabulary Section */}
           <div className="mb-8">
             <h3 className="text-lg font-semibold text-white mb-4 sticky top-0 bg-slate-900 py-2">
-              Vocabulary ({vocabWords.length} words)
+              {t('ui.moduleDictionary.vocabularyCount', 'Vocabulary ({{count}} words)', { count: vocabWords.length })}
             </h3>
             <div className="rounded-lg border border-slate-700 bg-slate-800/50 overflow-hidden">
               <table className="w-full">
                 <thead className="bg-slate-800">
                   <tr className="border-b border-slate-700">
                     <th className="p-3 text-left font-semibold text-slate-300 text-sm">{practiceLanguageName}</th>
-                    <th className="p-3 text-left font-semibold text-slate-300 text-sm">Transliteration</th>
+                    <th className="p-3 text-left font-semibold text-slate-300 text-sm">{t('ui.moduleDictionary.transliteration', 'Transliteration')}</th>
                     <th className="p-3 text-left font-semibold text-slate-300 text-sm">{appLanguageName}</th>
                   </tr>
                 </thead>
@@ -121,14 +123,14 @@ export default function ModuleDictionaryModal({ module, isOpen, onClose }) {
           {/* Grammar Section */}
           <div>
             <h3 className="text-lg font-semibold text-white mb-4 sticky top-0 bg-slate-900 py-2">
-              Grammar ({grammarWords.length} words)
+              {t('ui.moduleDictionary.grammarCount', 'Grammar ({{count}} words)', { count: grammarWords.length })}
             </h3>
             <div className="rounded-lg border border-slate-700 bg-slate-800/50 overflow-hidden">
               <table className="w-full">
                 <thead className="bg-slate-800">
                   <tr className="border-b border-slate-700">
                     <th className="p-3 text-left font-semibold text-slate-300 text-sm">{practiceLanguageName}</th>
-                    <th className="p-3 text-left font-semibold text-slate-300 text-sm">Transliteration</th>
+                    <th className="p-3 text-left font-semibold text-slate-300 text-sm">{t('ui.moduleDictionary.transliteration', 'Transliteration')}</th>
                     <th className="p-3 text-left font-semibold text-slate-300 text-sm">{appLanguageName}</th>
                   </tr>
                 </thead>
@@ -152,7 +154,7 @@ export default function ModuleDictionaryModal({ module, isOpen, onClose }) {
             onClick={onClose}
             className="rounded-lg border border-emerald-600 bg-emerald-500 px-6 py-3 font-semibold text-white transition-colors hover:bg-emerald-600"
           >
-            Close
+            {t('ui.moduleDictionary.close', 'Close')}
           </button>
         </div>
       </div>

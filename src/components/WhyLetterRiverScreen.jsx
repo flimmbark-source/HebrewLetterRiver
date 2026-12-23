@@ -1,19 +1,23 @@
 import React, { useState } from 'react';
 import Icon from './Icon.jsx';
 import { loadState, saveState } from '../lib/storage.js';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 const blocks = [
   {
+    id: 'letters',
     icon: 'waves',
     title: 'Learn letters through play',
     description: 'Catch letters as they flow down the river and build recognition naturally.'
   },
   {
+    id: 'words',
     icon: 'extension',
     title: 'Build words through guided practice',
     description: 'Combine letters into words with vocabulary games and bridge-building challenges.'
   },
   {
+    id: 'reading',
     icon: 'menu_book',
     title: 'Progress into reading and conversation',
     description: 'Go from letters to sentences to real reading fluency at your own pace.'
@@ -21,6 +25,7 @@ const blocks = [
 ];
 
 export default function WhyLetterRiverScreen({ onContinue }) {
+  const { t } = useLocalization();
   const [dontShowAgain, setDontShowAgain] = useState(false);
 
   const handleContinue = () => {
@@ -47,10 +52,10 @@ export default function WhyLetterRiverScreen({ onContinue }) {
           className="text-2xl font-bold sm:text-3xl"
           style={{ fontFamily: '"Baloo 2", system-ui, sans-serif', color: 'var(--app-on-surface)' }}
         >
-          How Letter River Works
+          {t('ui.whyLetterRiver.title', 'How Letter River Works')}
         </h2>
         <p className="mt-2 text-sm" style={{ color: 'var(--app-muted)' }}>
-          Three steps to fluency
+          {t('ui.whyLetterRiver.subtitle', 'Three steps to fluency')}
         </p>
 
         <div className="mt-6 space-y-4 text-left">
@@ -82,10 +87,10 @@ export default function WhyLetterRiverScreen({ onContinue }) {
                   >
                     {index + 1}
                   </span>
-                  {block.title}
+                  {t(`ui.whyLetterRiver.blocks.${block.id}.title`, block.title)}
                 </p>
                 <p className="mt-1 text-xs leading-relaxed" style={{ color: 'var(--app-muted)' }}>
-                  {block.description}
+                  {t(`ui.whyLetterRiver.blocks.${block.id}.description`, block.description)}
                 </p>
               </div>
             </div>
@@ -97,7 +102,7 @@ export default function WhyLetterRiverScreen({ onContinue }) {
           onClick={handleContinue}
           className="btn-cta mt-6 w-full px-5 py-3.5 text-base sm:w-auto sm:px-8"
         >
-          Let's start!
+          {t('ui.whyLetterRiver.start', "Let's start!")}
         </button>
 
         <label className="mt-4 flex items-center justify-center gap-2 text-xs cursor-pointer" style={{ color: 'var(--app-muted)' }}>
@@ -107,7 +112,7 @@ export default function WhyLetterRiverScreen({ onContinue }) {
             onChange={(e) => setDontShowAgain(e.target.checked)}
             className="h-3.5 w-3.5 rounded"
           />
-          Don't show this again
+          {t('ui.whyLetterRiver.dontShowAgain', "Don't show this again")}
         </label>
       </div>
     </div>

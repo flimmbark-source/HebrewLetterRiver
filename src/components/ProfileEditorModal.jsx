@@ -1,8 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { DEFAULT_PROFILE_NAME, PROFILE_AVATARS } from '../data/profileAvatars.js';
 import Modal from './ui/Modal.jsx';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 export default function ProfileEditorModal({ isOpen, initialName, initialAvatar, onClose, onSave }) {
+  const { t } = useLocalization();
   const [name, setName] = useState(initialName || DEFAULT_PROFILE_NAME);
   const [avatar, setAvatar] = useState(initialAvatar || PROFILE_AVATARS[0]);
 
@@ -16,12 +18,12 @@ export default function ProfileEditorModal({ isOpen, initialName, initialAvatar,
     <Modal isOpen={isOpen} onClose={onClose} titleId="profile-editor-title">
       <div className="p-5">
         <div className="mb-4 flex items-center justify-between">
-          <h3 id="profile-editor-title" className="text-lg font-bold" style={{ color: 'var(--app-primary)' }}>Edit profile</h3>
-          <button type="button" onClick={onClose} className="rounded-full p-2 transition-colors" style={{ color: 'var(--app-muted)' }} aria-label="Close">✕</button>
+          <h3 id="profile-editor-title" className="text-lg font-bold" style={{ color: 'var(--app-primary)' }}>{t('ui.profileEditorModal.title', 'Edit profile')}</h3>
+          <button type="button" onClick={onClose} className="rounded-full p-2 transition-colors" style={{ color: 'var(--app-muted)' }} aria-label={t('ui.profileEditorModal.close', 'Close')}>✕</button>
         </div>
 
         <label className="mb-4 block">
-          <span className="mb-2 block text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--app-muted)' }}>Display name</span>
+          <span className="mb-2 block text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--app-muted)' }}>{t('ui.profileEditorModal.displayName', 'Display name')}</span>
           <input
             value={name}
             onChange={(event) => setName(event.target.value)}
@@ -36,7 +38,7 @@ export default function ProfileEditorModal({ isOpen, initialName, initialAvatar,
         </label>
 
         <div>
-          <p className="mb-2 text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--app-muted)' }}>Choose avatar</p>
+          <p className="mb-2 text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--app-muted)' }}>{t('ui.profileEditorModal.chooseAvatar', 'Choose avatar')}</p>
           <div className="grid grid-cols-3 gap-3">
             {PROFILE_AVATARS.map((item) => {
               const selected = item === avatar;
@@ -50,7 +52,7 @@ export default function ProfileEditorModal({ isOpen, initialName, initialAvatar,
                     borderColor: selected ? 'var(--app-primary)' : 'transparent',
                   }}
                 >
-                  <img src={item} alt="Avatar option" className="h-full w-full object-cover" />
+                  <img src={item} alt={t('ui.profileEditorModal.avatarOption', 'Avatar option')} className="h-full w-full object-cover" />
                 </button>
               );
             })}
@@ -58,14 +60,14 @@ export default function ProfileEditorModal({ isOpen, initialName, initialAvatar,
         </div>
 
         <div className="mt-5 flex justify-end gap-2">
-          <button type="button" onClick={onClose} className="rounded-full px-4 py-2 font-semibold" style={{ color: 'var(--app-muted)' }}>Cancel</button>
+          <button type="button" onClick={onClose} className="rounded-full px-4 py-2 font-semibold" style={{ color: 'var(--app-muted)' }}>{t('ui.profileEditorModal.cancel', 'Cancel')}</button>
           <button
             type="button"
             onClick={() => onSave({ name: name.trim() || DEFAULT_PROFILE_NAME, avatar })}
             className="rounded-full px-5 py-2 font-semibold"
             style={{ background: 'var(--app-primary)', color: 'var(--app-on-primary)' }}
           >
-            Save
+            {t('ui.profileEditorModal.save', 'Save')}
           </button>
         </div>
       </div>

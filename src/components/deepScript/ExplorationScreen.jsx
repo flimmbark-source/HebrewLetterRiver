@@ -8,6 +8,7 @@ import PillarMiniGame from './PillarMiniGame.jsx';
 import FloatingCapsulesGame from '../FloatingCapsulesGame.jsx';
 import { deepScriptWords } from '../../data/deepScript/words.js';
 import MemoryGateMiniGame from './MemoryGateMiniGame.jsx';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 /**
  * ExplorationScreen — first-person dungeon traversal.
@@ -34,6 +35,7 @@ export default function ExplorationScreen({
   canEnterMemoryGate = true,
   memoryGateWordsRemaining = 0,
 }) {
+  const { t } = useLocalization();
   const [inspecting, setInspecting] = useState(null);
   const [transitioning, setTransitioning] = useState(false);
   const [transDir, setTransDir] = useState(null);
@@ -65,15 +67,15 @@ export default function ExplorationScreen({
 
   const getBlockedDoorTitle = useCallback((targetChamber, fallbackText) => {
     if (targetChamber?.type === CHAMBER_TYPES.MINIBOSS && !isMemoryGateUnlocked) {
-      return 'A memory seal blocks this door. Score 80%+ in the Memory Gate to enter.';
+      return t('ui.explorationScreen.memorySeal', 'A memory seal blocks this door. Score 80%+ in the Memory Gate to enter.');
     }
     if (isMemoryGateDoorLocked(targetChamber)) {
       return memoryGateWordsRemaining === 1
-        ? 'Clear 1 more pack word before the Memory Gate opens.'
-        : `Clear ${memoryGateWordsRemaining} more pack words before the Memory Gate opens.`;
+        ? t('ui.explorationScreen.clearOneMoreWord', 'Clear 1 more pack word before the Memory Gate opens.')
+        : t('ui.explorationScreen.clearMoreWords', 'Clear {{count}} more pack words before the Memory Gate opens.', { count: memoryGateWordsRemaining });
     }
     return targetChamber?.visited ? getChamberDisplayName(targetChamber.type) : fallbackText;
-  }, [isMemoryGateDoorLocked, isMemoryGateUnlocked, memoryGateWordsRemaining]);
+  }, [isMemoryGateDoorLocked, isMemoryGateUnlocked, memoryGateWordsRemaining, t]);
 
   // Click a door directly
   const handleDoorClick = useCallback((chamberId, direction) => {
@@ -192,7 +194,7 @@ export default function ExplorationScreen({
       {/* ═══ TOP HUD ═══ */}
       <div className="ds-explore-top-hud">
         <div className="ds-hud-left">
-          <button type="button" className="ds-hamburger-btn" onClick={onOpenMenu} aria-label="Open game menu">
+          <button type="button" className="ds-hamburger-btn" onClick={onOpenMenu} aria-label={t('ui.explorationScreen.openGameMenu', 'Open game menu')}>
             ☰
           </button>
           <div className="ds-hud-health">
@@ -204,7 +206,7 @@ export default function ExplorationScreen({
         <div className="ds-explore-chamber-name">
           {getChamberDisplayName(chamber.type)}
         </div>
-        <div className="ds-explore-compass">N</div>
+        <div className="ds-explore-compass">{t('ui.explorationScreen.compassNorth', 'N')}</div>
       </div>
 
       {/* ═══ DUNGEON VIEWPORT ═══ */}
@@ -219,7 +221,7 @@ export default function ExplorationScreen({
                 type="button"
                 className={`ds-explore-door ds-explore-door--forward ${forwardChamber?.visited ? 'ds-explore-door--visited' : ''} ${(forwardChamber?.type === CHAMBER_TYPES.MINIBOSS && !isMemoryGateUnlocked) || isMemoryGateDoorLocked(forwardChamber) ? 'ds-explore-door--locked' : ''}`}
                 onClick={() => handleDoorClick(forwardDoor, 'forward')}
-                title={getBlockedDoorTitle(forwardChamber, 'Unexplored passage')}
+                title={getBlockedDoorTitle(forwardChamber, t('ui.explorationScreen.unexploredPassage', 'Unexplored passage'))}
               >
                 <div className="ds-explore-door-arch" />
                 <div className="ds-explore-door-label">
@@ -234,7 +236,7 @@ export default function ExplorationScreen({
                 type="button"
                 className={`ds-explore-door ds-explore-door--side ds-explore-door--left ${leftChamber?.visited ? 'ds-explore-door--visited' : ''} ${(leftChamber?.type === CHAMBER_TYPES.MINIBOSS && !isMemoryGateUnlocked) || isMemoryGateDoorLocked(leftChamber) ? 'ds-explore-door--locked' : ''}`}
                 onClick={() => handleDoorClick(leftDoor, 'left')}
-                title={getBlockedDoorTitle(leftChamber, 'Unexplored passage')}
+                title={getBlockedDoorTitle(leftChamber, t('ui.explorationScreen.unexploredPassage', 'Unexplored passage'))}
               >
                 <div className="ds-explore-door-arch" />
               </button>
@@ -246,7 +248,7 @@ export default function ExplorationScreen({
                 type="button"
                 className={`ds-explore-door ds-explore-door--side ds-explore-door--right ${rightChamber?.visited ? 'ds-explore-door--visited' : ''} ${(rightChamber?.type === CHAMBER_TYPES.MINIBOSS && !isMemoryGateUnlocked) || isMemoryGateDoorLocked(rightChamber) ? 'ds-explore-door--locked' : ''}`}
                 onClick={() => handleDoorClick(rightDoor, 'right')}
-                title={getBlockedDoorTitle(rightChamber, 'Unexplored passage')}
+                title={getBlockedDoorTitle(rightChamber, t('ui.explorationScreen.unexploredPassage', 'Unexplored passage'))}
               >
                 <div className="ds-explore-door-arch" />
               </button>
@@ -258,7 +260,7 @@ export default function ExplorationScreen({
               type="button"
               className={`ds-explore-door ds-explore-door--back ${backChamber?.visited ? 'ds-explore-door--visited' : ''} ${(backChamber?.type === CHAMBER_TYPES.MINIBOSS && !isMemoryGateUnlocked) || isMemoryGateDoorLocked(backChamber) ? 'ds-explore-door--locked' : ''}`}
               onClick={() => handleDoorClick(visibleBackDoor, 'back')}
-              title={getBlockedDoorTitle(backChamber, 'Unexplored passage behind you')}
+              title={getBlockedDoorTitle(backChamber, t('ui.explorationScreen.unexploredBehind', 'Unexplored passage behind you'))}
             >
               <div className="ds-explore-door-arch" />
               <div className="ds-explore-door-label">
@@ -299,8 +301,8 @@ export default function ExplorationScreen({
                   disabled={(obj.resolved && obj.action !== 'flavor') || (obj.action === 'trigger-memory-gate' && !canEnterMemoryGate)}
                   title={obj.action === 'trigger-memory-gate' && !canEnterMemoryGate
                     ? (memoryGateWordsRemaining === 1
-                      ? 'Clear 1 more pack word before the Memory Gate opens.'
-                      : `Clear ${memoryGateWordsRemaining} more pack words before the Memory Gate opens.`)
+                      ? t('ui.explorationScreen.clearOneMoreWord', 'Clear 1 more pack word before the Memory Gate opens.')
+                      : t('ui.explorationScreen.clearMoreWords', 'Clear {{count}} more pack words before the Memory Gate opens.', { count: memoryGateWordsRemaining }))
                     : obj.label}
                 >
                   <span className="ds-hotspot-icon">
@@ -313,7 +315,7 @@ export default function ExplorationScreen({
           </div>
 
           {isMiniGameOpenInThisRoom && activeMiniGame?.miniGameId === 'pillar' && (
-            <div className="ds-room-object ds-room-object--pillar" aria-label="Pillar game object">
+            <div className="ds-room-object ds-room-object--pillar" aria-label={t('ui.explorationScreen.pillarObject', 'Pillar game object')}>
               <PillarMiniGame
                 onSolved={onCompleteMiniGame}
                 compact
@@ -324,7 +326,7 @@ export default function ExplorationScreen({
           )}
 
           {isMiniGameOpenInThisRoom && activeMiniGame?.miniGameId === 'capsules' && (
-            <div className="ds-bubbles-overlay" role="dialog" aria-label="Bubble matching minigame">
+            <div className="ds-bubbles-overlay" role="dialog" aria-label={t('ui.explorationScreen.bubbleMinigame', 'Bubble matching minigame')}>
               <FloatingCapsulesGame
                 wordPairs={capsulePairs}
                 onComplete={onCompleteMiniGame}
@@ -343,7 +345,7 @@ export default function ExplorationScreen({
 
           {/* Chamber state indicator */}
           {chamber.resolved && chamber.type === CHAMBER_TYPES.COMBAT && (
-            <div className="ds-explore-cleared-badge">CLEARED</div>
+            <div className="ds-explore-cleared-badge">{t('ui.explorationScreen.cleared', 'CLEARED')}</div>
           )}
         </div>
       </div>

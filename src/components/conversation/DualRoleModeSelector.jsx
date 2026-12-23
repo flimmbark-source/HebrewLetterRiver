@@ -11,16 +11,16 @@ export default function DualRoleModeSelector({ onSelectMode, onBack }) {
   const modes = [
     {
       id: 'dual-role',
-      title: 'Dual-Role Conversation',
-      subtitle: 'Play both sides of a dialogue',
-      description: 'Learn by playing both Speaker A and Speaker B in short conversations. Each turn alternates between listening/speaking and typing/choosing.',
+      title: t('ui.dualRoleModeSelector.dualRoleTitle', 'Dual-Role Conversation'),
+      subtitle: t('ui.dualRoleModeSelector.dualRoleSubtitle', 'Play both sides of a dialogue'),
+      description: t('ui.dualRoleModeSelector.dualRoleDescription', 'Learn by playing both Speaker A and Speaker B in short conversations. Each turn alternates between listening/speaking and typing/choosing.'),
       icon: '🎭',
       recommended: true,
       features: [
-        'Shorter, focused sessions (4 turns)',
-        'Alternating module pairs (Listen→Shadow, Type→Choose)',
-        'Conversation-like progression',
-        'Reinforcement for new phrases'
+        t('ui.dualRoleModeSelector.featureShortSessions', 'Shorter, focused sessions (4 turns)'),
+        t('ui.dualRoleModeSelector.featureAlternating', 'Alternating module pairs (Listen→Shadow, Type→Choose)'),
+        t('ui.dualRoleModeSelector.featureProgression', 'Conversation-like progression'),
+        t('ui.dualRoleModeSelector.featureReinforcement', 'Reinforcement for new phrases')
       ]
     }
   ];
@@ -36,7 +36,7 @@ export default function DualRoleModeSelector({ onSelectMode, onBack }) {
               className="mb-3 flex items-center gap-2 text-slate-400 hover:text-slate-200 transition-colors"
             >
               <span className="text-xl">←</span>
-              <span className="text-sm">Back</span>
+              <span className="text-sm">{t('ui.dualRoleModeSelector.back', 'Back')}</span>
             </button>
           )}
 
@@ -59,7 +59,7 @@ export default function DualRoleModeSelector({ onSelectMode, onBack }) {
               {/* Recommended badge */}
               {mode.recommended && (
                 <div className="absolute top-2 right-2 sm:top-3 sm:right-3 px-2 py-1 bg-gradient-to-r from-emerald-500 to-teal-500 text-white text-[10px] sm:text-xs font-bold rounded-full">
-                  ★ RECOMMENDED
+                  {t('ui.dualRoleModeSelector.recommended', '★ RECOMMENDED')}
                 </div>
               )}
 

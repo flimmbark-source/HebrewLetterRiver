@@ -108,7 +108,7 @@
       "playAgain": "Jugar de nuevo",
       "install": "Instalar aplicación",
       "accessibility": "Opciones de accesibilidad",
-      "close": "Cerca"
+      "close": "Cerrar"
     },
     "setup": {
       "title": "Río de letras",
@@ -145,12 +145,12 @@
       "hiragana": {
         "label": "hiragana",
         "description": "Practica los caracteres hiragana básicos.",
-        "noun": "personaje"
+        "noun": "carácter"
       },
       "characters": {
         "label": "Personajes",
         "description": "Practica los personajes esenciales.",
-        "noun": "personaje"
+        "noun": "carácter"
       },
       "accents": {
         "label": "Acentos y tildes",
@@ -175,12 +175,12 @@
       "katakana": {
         "label": "Katakana",
         "description": "Practica los caracteres katakana.",
-        "noun": "personaje"
+        "noun": "carácter"
       },
       "romaji": {
         "label": "Romaji",
         "description": "Practica la romanización del japonés.",
-        "noun": "personaje"
+        "noun": "carácter"
       },
       "pinyin": {
         "label": "Pinyin",

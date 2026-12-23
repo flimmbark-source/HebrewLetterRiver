@@ -1,5 +1,6 @@
 import React from 'react';
 import Icon from '../Icon.jsx';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 /**
  * Reusable empty-state component.
@@ -71,33 +72,36 @@ export default function EmptyState({
 // ─── Pre-built empty states ─────────────────────────────────
 
 export function DailyQuestsEmpty() {
+  const { t } = useLocalization();
   return (
     <EmptyState
       icon="task_alt"
-      title="All quests complete!"
-      description="Come back tomorrow for new daily challenges."
+      title={t('ui.emptyState.questsCompleteTitle', 'All quests complete!')}
+      description={t('ui.emptyState.questsCompleteDescription', 'Come back tomorrow for new daily challenges.')}
     />
   );
 }
 
 export function AchievementsEmpty({ onAction }) {
+  const { t } = useLocalization();
   return (
     <EmptyState
       icon="emoji_events"
-      title="No achievements yet"
-      description="Start playing to earn your first achievement!"
-      actionLabel="Start playing"
+      title={t('ui.emptyState.noAchievementsTitle', 'No achievements yet')}
+      description={t('ui.emptyState.noAchievementsDescription', 'Start playing to earn your first achievement!')}
+      actionLabel={t('ui.emptyState.startPlaying', 'Start playing')}
       onAction={onAction}
     />
   );
 }
 
 export function ReviewsEmpty() {
+  const { t } = useLocalization();
   return (
     <EmptyState
       icon="check_circle"
-      title="Nothing to review"
-      description="Great work! You're all caught up."
+      title={t('ui.emptyState.nothingToReviewTitle', 'Nothing to review')}
+      description={t('ui.emptyState.nothingToReviewDescription', "Great work! You're all caught up.")}
     />
   );
 }

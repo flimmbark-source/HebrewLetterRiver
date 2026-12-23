@@ -15,6 +15,7 @@ import {
 } from './dsSounds.js';
 import { useFontSettings } from '../../hooks/useFontSettings.js';
 import GuardianSigilEncounter from './GuardianSigilEncounter.jsx';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 /**
  * CombatScreen — roguelike dungeon-crawler combat encounter.
@@ -36,6 +37,7 @@ export default function CombatScreen({
   onGuardianStrike = null,
   isPaused = false,
 }) {
+  const { t } = useLocalization();
   const { getGameFontClass, getNativeScriptFontClass } = useFontSettings();
   const initialState = useMemo(() => {
     const state = createCombatState(wordId, {
@@ -240,7 +242,7 @@ export default function CombatScreen({
     prevLogLengthRef.current = nextLog.length;
   }, [combat?.log]);
 
-  if (!combat) return <div className="ds-screen">Loading...</div>;
+  if (!combat) return <div className="ds-screen">{t('ui.combatScreen.loading', 'Loading...')}</div>;
   const isGuardianSigil = isMiniboss && floorWords.length > 0;
 
   const word = combat.word;
@@ -264,7 +266,7 @@ export default function CombatScreen({
       {/* ═══ TOP HUD — health left, progress right ═══ */}
       <div className="ds-top-hud">
         <div className="ds-hud-left">
-          <button type="button" className="ds-hamburger-btn" onClick={onOpenMenu} aria-label="Open game menu">
+          <button type="button" className="ds-hamburger-btn" onClick={onOpenMenu} aria-label={t('ui.combatScreen.openGameMenu', 'Open game menu')}>
             ☰
           </button>
           <div className="ds-hud-health">
@@ -276,7 +278,7 @@ export default function CombatScreen({
 
         <div className="ds-hud-progress">
           <span className="ds-hud-progress-text">
-            {isGuardianSigil ? '⚔ Battle' : `${completedSlots}/${totalSlots}`}
+            {isGuardianSigil ? `⚔ ${t('ui.combatScreen.battle', 'Battle')}` : `${completedSlots}/${totalSlots}`}
           </span>
         </div>
       </div>
@@ -369,7 +371,7 @@ export default function CombatScreen({
         </div>
         <div className="ds-tile-row ds-tile-row--solo">
           <div className="ds-inv-tray">
-            <div className="ds-inv-label">Letter Tray</div>
+            <div className="ds-inv-label">{t('ui.combatScreen.letterTray', 'Letter Tray')}</div>
             <div className="ds-inv-tiles ds-inv-tiles--flow">
               {combat.tray.map(tile => {
                 let tileCls = 'ds-inv-tile';
@@ -408,7 +410,7 @@ export default function CombatScreen({
                 disabled={combat.phase !== 'active'}
               >
                 <div className="ds-ability-icon-center">{getConsonantSymbol(wordLanguageId)}</div>
-                <div className="ds-ability-effect">Consonants</div>
+                <div className="ds-ability-effect">{t('ui.combatScreen.consonants', 'Consonants')}</div>
               </button>
 
               <button
@@ -418,7 +420,7 @@ export default function CombatScreen({
                 disabled={combat.phase !== 'active'}
               >
                 <div className="ds-ability-icon-center">{getVowelSymbol(wordLanguageId)}</div>
-                <div className="ds-ability-effect">Vowels</div>
+                <div className="ds-ability-effect">{t('ui.combatScreen.vowels', 'Vowels')}</div>
               </button>
             </>
           ) : (
@@ -429,7 +431,7 @@ export default function CombatScreen({
               disabled={combat.phase !== 'active'}
             >
               <div className="ds-ability-icon-center">◌</div>
-              <div className="ds-ability-effect">Generate Letter</div>
+              <div className="ds-ability-effect">{t('ui.combatScreen.generateLetter', 'Generate Letter')}</div>
             </button>
           )}
         </div>
@@ -464,7 +466,7 @@ export default function CombatScreen({
       {!isGuardianSigil && combat.choiceBundle && (
         <div className="ds-choice-overlay">
           <div className="ds-choice-modal">
-            <h3 className="ds-choice-title">Choose a Rune</h3>
+            <h3 className="ds-choice-title">{t('ui.combatScreen.chooseRune', 'Choose a Rune')}</h3>
             <div className="ds-choice-options">
               {combat.choiceBundle.map((letter, i) => (
                 <button
@@ -484,7 +486,7 @@ export default function CombatScreen({
       {/* Phase Overlays */}
       {!isGuardianSigil && combat.phase === 'victory' && (
         <div className="ds-phase-overlay ds-phase-victory">
-          <div className="ds-phase-message">Word Vanquished!</div>
+          <div className="ds-phase-message">{t('ui.combatScreen.wordVanquished', 'Word Vanquished!')}</div>
           <div className={`ds-phase-word ${getNativeScriptFontClass(`${word.id}-phase-hebrew`, word.languageId)}`} dir={getTextDirection(word.languageId || 'hebrew')}>{getDisplayScript(word)}</div>
           {getMeaning(word) && (
             <div className={`ds-phase-translation ${getGameFontClass(`${word.id}-phase-translation`)}`}>{getMeaning(word)}</div>
@@ -494,13 +496,13 @@ export default function CombatScreen({
             className="ds-phase-proceed-btn"
             onClick={handleProceed}
           >
-            Proceed
+            {t('ui.combatScreen.proceed', 'Proceed')}
           </button>
         </div>
       )}
       {!isGuardianSigil && combat.phase === 'defeat' && (
         <div className="ds-phase-overlay ds-phase-defeat">
-          <div className="ds-phase-message">Overwhelmed...</div>
+          <div className="ds-phase-message">{t('ui.combatScreen.overwhelmed', 'Overwhelmed...')}</div>
           <div className={`ds-phase-word ${getNativeScriptFontClass(`${word.id}-defeat`, word.languageId)}`} dir={getTextDirection(word.languageId || 'hebrew')}>{getDisplayScript(word)} — {getMeaning(word)}</div>
         </div>
       )}
