@@ -29,14 +29,14 @@
     },
     "languagePicker": {
       "label": "Idioma de la aplicación",
-      "helper": "Configure el idioma de la interfaz.",
+      "helper": "Configura el idioma de la interfaz.",
       "onboardingTitle": "Elige tus idiomas",
       "onboardingSubtitle": "Elige el idioma de la interfaz y el alfabeto que deseas practicar.",
       "confirm": "Empezar a aprender"
     },
     "practicePicker": {
       "label": "Practica el idioma",
-      "helper": "Elija qué paquete de idioma desea explorar."
+      "helper": "Elige qué paquete de idioma deseas explorar."
     },
     "footer": {
       "resetNotice": "El reinicio se realiza diariamente a las 00:00 Asia/Jerusalén."
@@ -59,7 +59,7 @@
     },
     "languagePicker": {
       "label": "Practica el idioma",
-      "helper": "Cambie en cualquier momento para entrenar en otro guión."
+      "helper": "Cambia en cualquier momento para practicar otra escritura."
     },
     "cta": {
       "start": "Iniciar una nueva ejecución",
@@ -112,7 +112,7 @@
     },
     "setup": {
       "title": "Río de letras",
-      "subtitleFallback": "Arrastra la {{noun}} en movimiento a la casilla correcta.",
+      "subtitleFallback": "¡Arrastra las letras a las casillas correctas!",
       "prompt": "Elige lo que quieres practicar:",
       "installDescription": "Instalar aplicación",
       "defaultNoun": "letra",
@@ -272,7 +272,7 @@
       "bonusRound": "¡Ronda de bonificación!",
       "bonusInstruction": "¡Atrapa las gemas!",
       "lives": "Vidas",
-      "levelUp": "¡Elevar a mismo nivel!"
+      "levelUp": "¡Subes de nivel!"
     },
     "pause": {
       "title": "Pausado",
@@ -344,7 +344,7 @@
   "badges": {
     "firstFlow": {
       "name": "Primer flujo",
-      "summary": "Juega una serie completa de {{gameName}}.",
+      "summary": "Completa partidas: {{goal}}.",
       "tiers": {
         "1": "Corriente de Bronce",
         "2": "Oleada de plata",
@@ -353,7 +353,7 @@
     },
     "steadyStreak": {
       "name": "Guardián de la racha",
-      "summary": "Inicia sesión y juega en días consecutivos.",
+      "summary": "Juega {{goal}} días seguidos.",
       "tiers": {
         "1": "Ola de fin de semana",
         "2": "Carrera iluminada por la luna",
@@ -362,7 +362,7 @@
     },
     "letterMaster": {
       "name": "Maestro de letras",
-      "summary": "Atrapa elementos sin perderlos.",
+      "summary": "Atrapa {{goal}} letras seguidas sin fallar.",
       "tiers": {
         "1": "Salpicadura enfocada",
         "2": "Flujo de precisión",
@@ -371,7 +371,7 @@
     },
     "gemChaser": {
       "name": "Cazador de gemas",
-      "summary": "Gana rondas de bonificación y reúne gemas de río.",
+      "summary": "Gana {{goal}} rondas de bonificación.",
       "tiers": {
         "1": "Corriente chispeante",
         "2": "Rápido brillante",
@@ -380,7 +380,7 @@
     },
     "dedicatedScholar": {
       "name": "Estudiante Dedicado",
-      "summary": "Atrapa un número total de elementos en todas las sesiones",
+      "summary": "Atrapa {{goal}} letras en total.",
       "tiers": {
         "1": "Principiante Estudioso",
         "2": "Lector Devoto",
@@ -389,7 +389,7 @@
     },
     "accuracyAce": {
       "name": "As de la Precisión",
-      "summary": "Completa sesiones con 90% o más de precisión",
+      "summary": "Completa {{goal}} partidas con 90% o más de precisión.",
       "tiers": {
         "1": "Ojo Agudo",
         "2": "Enfoque Certero",
@@ -398,7 +398,7 @@
     },
     "speedDemon": {
       "name": "Demonio de la Velocidad",
-      "summary": "Completa sesiones con velocidad de flujo rápido habilitada",
+      "summary": "Completa {{goal}} partidas a velocidad rápida.",
       "tiers": {
         "1": "Corriente Rápida",
         "2": "Corredor Veloz",
@@ -407,7 +407,7 @@
     },
     "explorer": {
       "name": "Explorador",
-      "summary": "Prueba diferentes modos de juego y desafíos",
+      "summary": "Prueba {{goal}} modos de juego diferentes.",
       "tiers": {
         "1": "Vagabundo Curioso",
         "2": "Viajero Valiente",
@@ -416,7 +416,7 @@
     },
     "perfectionist": {
       "name": "Perfeccionista",
-      "summary": "Completa sesiones sin errores",
+      "summary": "Completa partidas perfectas (sin errores): {{goal}}.",
       "tiers": {
         "1": "Atrapador Cuidadoso",
         "2": "Maestro de la Precisión",
@@ -425,7 +425,7 @@
     },
     "earlyBird": {
       "name": "Madrugador",
-      "summary": "Juega sesiones en las horas de la mañana (5am-11am)",
+      "summary": "Juega {{goal}} partidas por la mañana (5am-11am).",
       "tiers": {
         "1": "Remero del Amanecer",
         "2": "Nadador del Alba",
@@ -434,7 +434,7 @@
     },
     "nightOwl": {
       "name": "Búho Nocturno",
-      "summary": "Juega sesiones en las horas de la noche (8pm-2am)",
+      "summary": "Juega {{goal}} partidas por la noche (8pm-2am).",
       "tiers": {
         "1": "Viajero del Crepúsculo",
         "2": "Navegante Lunar",
@@ -443,7 +443,7 @@
     },
     "comebackKid": {
       "name": "El que Vuelve",
-      "summary": "Regresa a jugar después de romper una racha",
+      "summary": "Regresa a jugar {{goal}} veces después de romper una racha.",
       "tiers": {
         "1": "Nuevo Comienzo",
         "2": "Espíritu Resiliente",
@@ -452,7 +452,7 @@
     },
     "marathonRunner": {
       "name": "Corredor de Maratón",
-      "summary": "Juega sesiones extendidas con 30+ atrapadas",
+      "summary": "Completa {{goal}} partidas largas (30+ atrapadas).",
       "tiers": {
         "1": "Remero Resistente",
         "2": "Nadador de Distancia",
@@ -461,7 +461,7 @@
     },
     "weekendWarrior": {
       "name": "Guerrero del Fin de Semana",
-      "summary": "Juega sesiones en fines de semana (sábado o domingo)",
+      "summary": "Juega {{goal}} partidas en fines de semana.",
       "tiers": {
         "1": "Iniciador Sabatino",
         "2": "Regular de Fin de Semana",
@@ -470,7 +470,7 @@
     },
     "varietySeeker": {
       "name": "Buscador de Variedad",
-      "summary": "Practica muchas letras únicas diferentes",
+      "summary": "Practica {{goal}} letras diferentes.",
       "tiers": {
         "1": "Aprendiz Diverso",
         "2": "Explorador Amplio",
@@ -479,7 +479,7 @@
     },
     "rapidLearner": {
       "name": "Aprendiz Rápido",
-      "summary": "Mejora la precisión en letras que antes eran débiles",
+      "summary": "Mejora {{goal}} letras débiles hasta un 50% o más de precisión.",
       "tiers": {
         "1": "Aprendiz Veloz",
         "2": "Mejorador Rápido",
@@ -1019,7 +1019,7 @@
   },
   "tutorial": {
     "stepCounter": "Paso {{current}} de {{total}}",
-    "clickToContinue": "👆 Haga clic en el elemento resaltado para continuar",
+    "clickToContinue": "👆 Haz clic en el elemento resaltado para continuar",
     "back": "Atrás",
     "next": "Siguiente",
     "gotIt": "¡Entendido!",
@@ -1028,24 +1028,24 @@
   "tutorials": {
     "firstTime": {
       "welcome": {
-        "title": "¡Bienvenidos a Río Letra!",
-        "description": "Letter River te ayuda a aprender letras a través de un juego interactivo. Primero, ¡configuremos sus idiomas!"
+        "title": "¡Te damos la bienvenida a Río de Letras!",
+        "description": "Letter River te ayuda a aprender letras a través de un juego interactivo. Primero, ¡configuremos tus idiomas!"
       },
       "appLanguage": {
-        "title": "Elija el idioma de su interfaz",
-        "description": "Esto establece el idioma de todos los menús, botones e instrucciones. Elija el idioma con el que se sienta más cómodo leyendo."
+        "title": "Elige el idioma de tu interfaz",
+        "description": "Esto establece el idioma de todos los menús, botones e instrucciones. Elige el idioma con el que te sientas más cómodo leyendo."
       },
       "practiceLanguage": {
-        "title": "Elija qué aprender",
+        "title": "Elige qué aprender",
         "description": "¡Selecciona el idioma que quieres practicar! Esto determina qué letras verás en el juego."
       },
       "confirmLanguages": {
         "title": "¡Comencemos!",
-        "description": "Haga clic en Continuar cuando esté listo. Siempre puedes cambiarlos más tarde en Configuración."
+        "description": "Haz clic en Continuar cuando estés listo. Siempre puedes cambiarlos más tarde en Configuración."
       },
       "navigation": {
         "title": "Navegación",
-        "description": "Utilice la navegación inferior para explorar. Inicio muestra tu progreso, Aprender muestra información de idioma, Logros muestra insignias y Configuración te permite personalizar."
+        "description": "Usa la navegación inferior para explorar. Inicio muestra tu progreso, Jugar empieza una partida, Leer te permite practicar la lectura de textos, Logros muestra insignias y Ajustes te permite personalizar."
       },
       "progress": {
         "title": "Tu progreso",
@@ -1077,7 +1077,7 @@
       },
       "accessibilityOptions": {
         "title": "Funciones de accesibilidad",
-        "description": "Ajuste la velocidad del juego, use fuentes aptas para dislexia, habilite el modo de clic en lugar de arrastrar y mucho más. ¡Pruebe diferentes configuraciones para encontrar la que funcione mejor para usted!"
+        "description": "Ajusta la velocidad del juego, usa fuentes aptas para dislexia, habilita el modo de clic en lugar de arrastrar y mucho más. ¡Prueba diferentes configuraciones para encontrar la que funcione mejor para ti!"
       },
       "backToHome": {
         "title": "¿Listo para jugar?",
@@ -1099,7 +1099,7 @@
       },
       "tourAchievements": {
         "title": "Logros",
-        "description": "Vea todas las insignias disponibles y realice un seguimiento de sus logros."
+        "description": "Mira todas las insignias disponibles y sigue tus logros."
       },
       "tourSettings": {
         "title": "Configuración y accesibilidad",
@@ -1107,7 +1107,7 @@
       },
       "tourRead": {
         "title": "aprender",
-        "description": "Explore información sobre idiomas y materiales de referencia."
+        "description": "Practica traducir textos palabra por palabra. Elige un texto, escribe las traducciones y pulsa Enter para continuar."
       },
       "tourComplete": {
         "title": "¡Tour completo!",
@@ -1125,11 +1125,11 @@
       },
       "goalSetting": {
         "title": "Establece tu objetivo",
-        "description": "Utilice + y - para establecer el nivel que debes superar para ganar un partido. ¡Comienza bajo si eres nuevo, aumenta para mejorar!"
+        "description": "Utiliza + y - para establecer el nivel que debes superar para ganar un partido. ¡Comienza bajo si eres nuevo, aumenta para mejorar!"
       },
       "startGame": {
         "title": "¿Listo? ¡Vamos a jugar!",
-        "description": "¡Haga clic en Iniciar para comenzar! Las letras fluirán por la pantalla; arrastre cada una a su cuadro correspondiente en la parte inferior."
+        "description": "¡Haz clic en Iniciar para comenzar! Las letras fluirán por la pantalla; arrastra cada una a su cuadro correspondiente en la parte inferior."
       }
     }
   },

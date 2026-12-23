@@ -73,3 +73,21 @@ Most of the untranslated strings are newer screens that pass an English default 
 3. **Preview languages:** complete the alphabets, or keep Words and Sentences locked until the letters are taught.
 4. **Cafe Talk:** add sense notes to the headwords.
 5. **Conversation:** allow a per-sentence romanization override before adding sentences with gender or context homographs.
+
+## Addendum: interface translation and form of address (2026-12-23)
+
+- Interface coverage: every en.json key is translated in Hebrew, Arabic, Russian,
+  Japanese, Mandarin and Amharic; 97-99% elsewhere (remaining: names and cognates).
+  696 hardcoded English strings in 58 components now go through `t()`.
+- Adversarial review used planted errors to measure the reviewers: 8/8, 10/10 and 7/7 caught.
+  The sample of the last batch (386 of ~3,000 strings) had 2 real errors (0.5%).
+  Errors clustered in single-word glosses (`reading.meaning.*`) whose English is ambiguous
+  ("still", "yet", "just", "late").
+- Form of address is now one register per language: French tu, Spanish tú,
+  Portuguese você, Russian вы, Hebrew gender-neutral plural, Arabic masculine singular,
+  Hindi आप, Bengali আপনি, Mandarin 你, Japanese polite, Amharic polite (~740 strings).
+- Stale translations found: 16 badge goals omitted the `{{goal}}` count in all languages;
+  the Read-tab tour text still described the old "language info" tab; the setup modal
+  showed a literal `{{noun}}` in 9 languages. All fixed.
+- Native-speaker review still recommended, Amharic, Bengali and Hindi first (reviewer
+  confidence was medium there).

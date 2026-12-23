@@ -28,9 +28,13 @@ export const interfaceTranslations = {
           "description": "እውነተኛ ውይይቶችን ይለማመዱ እና በአውድ ውስጥ ያንብቡ",
           "name": "ውይይት"
         }
-      }
+      },
+      "tagline": "ይፍሰሱ፣ ይማሩ፣ እያንዳንዱን ስኬት ያክብሩ።"
     },
     "badges": {
+      "accuracyAce": {
+        "summary": "በ90% ወይም ከዚያ በላይ ትክክለኛነት {{goal}} ጨዋታዎችን ያጠናቅቁ"
+      },
       "bridgeArchitect": {
         "name": "የቃላት አርክቴክት",
         "summary": "{{goal}} የቃላት ገንቢ ክፍለ ጊዜዎችን ያጠናቅቁ።",
@@ -49,6 +53,12 @@ export const interfaceTranslations = {
           "3": "የማይሰበር የቃላት እውቀት"
         }
       },
+      "comebackKid": {
+        "summary": "ተከታታይነት ከተቋረጠ በኋላ {{goal}} ጊዜ ወደ ጨዋታው ይመለሱ"
+      },
+      "dedicatedScholar": {
+        "summary": "በድምሩ {{goal}} ፊደላትን ይያዙ"
+      },
       "dungeonDelver": {
         "name": "የዋሻ አሳሽ",
         "summary": "በጥልቅ ጽሕፈት {{goal}} ውጊያዎችን ያሸንፉ።",
@@ -57,6 +67,18 @@ export const interfaceTranslations = {
           "2": "የሩን ተዋጊ",
           "3": "የዋሻው ጌታ"
         }
+      },
+      "earlyBird": {
+        "summary": "በማለዳ (5:00-11:00) {{goal}} ጨዋታዎችን ይጫወቱ"
+      },
+      "explorer": {
+        "summary": "{{goal}} የተለያዩ የጨዋታ ሁነታዎችን ይሞክሩ"
+      },
+      "firstFlow": {
+        "summary": "{{goal}} ጨዋታ ያጠናቅቁ።"
+      },
+      "gemChaser": {
+        "summary": "{{goal}} የቦነስ ዙሮችን ያሸንፉ።"
       },
       "ironWill": {
         "name": "የብረት ፈቃድ",
@@ -67,6 +89,21 @@ export const interfaceTranslations = {
           "3": "አፈ ታሪካዊ ሻምፒዮን"
         }
       },
+      "letterMaster": {
+        "summary": "ሳያመልጥዎ {{goal}} ፊደላትን በተከታታይ ይያዙ።"
+      },
+      "marathonRunner": {
+        "summary": "{{goal}} ረጃጅም ጨዋታዎችን (30+ ካፕቸሮች) ያጠናቅቁ"
+      },
+      "nightOwl": {
+        "summary": "በምሽት (20:00-2:00) {{goal}} ጨዋታዎችን ይጫወቱ"
+      },
+      "perfectionist": {
+        "summary": "{{goal}} ፍጹም ጨዋታ (ያለ ስህተት) ያጠናቅቁ"
+      },
+      "rapidLearner": {
+        "summary": "{{goal}} ደካማ ፊደላትን ወደ 50% ወይም ከዚያ በላይ ትክክለኛነት ያሻሽሉ"
+      },
       "runeVanquisher": {
         "name": "የሩን ድል አድራጊ",
         "summary": "በጥልቅ ጽሕፈት {{goal}} ትናንሽ አለቆችን ያሸንፉ።",
@@ -75,6 +112,18 @@ export const interfaceTranslations = {
           "2": "ሩን ሰባሪ",
           "3": "የበላይ ድል አድራጊ"
         }
+      },
+      "speedDemon": {
+        "summary": "በፈጣን ፍጥነት {{goal}} ጨዋታዎችን ያጠናቅቁ"
+      },
+      "steadyStreak": {
+        "summary": "ለ{{goal}} ተከታታይ ቀናት ይጫወቱ።"
+      },
+      "varietySeeker": {
+        "summary": "{{goal}} የተለያዩ ፊደላትን ይለማመዱ"
+      },
+      "weekendWarrior": {
+        "summary": "በሳምንት መጨረሻዎች {{goal}} ጨዋታዎችን ይጫወቱ"
       },
       "wordCollector": {
         "name": "የቃላት ሰብሳቢ",
@@ -183,7 +232,7 @@ export const interfaceTranslations = {
           "check": "አረጋግጥ",
           "emptyAnswer": "አረፍተ ነገሩን ለመገንባት ከታች ያሉትን ቃላት ይንኩ",
           "hint": "የቃላቱን ካርዶች በትክክለኛው ቅደም ተከተል ይንኩ።",
-          "instruction": "መስመሩን ገንባ",
+          "instruction": "መስመሩን ይገንቡ",
           "reset": "ዳግም አስጀምር",
           "targetLabel": "ይህን ትርጉም ይገንቡ",
           "wordBankLabel": "የቃላት ማከማቻ"
@@ -192,7 +241,7 @@ export const interfaceTranslations = {
           "contextLabel": "እንዴት ይመልሳሉ?",
           "hideTransliterations": "አጠራር ደብቅ",
           "hint": "ለዚህ ቅጽበት የሚስማማውን መስመር ይምረጡ።",
-          "instruction": "ምላሹን ምረጥ",
+          "instruction": "ምላሹን ይምረጡ",
           "showTransliterations": "አጠራር አሳይ"
         },
         "correct": "ትክክል!",
@@ -216,7 +265,7 @@ export const interfaceTranslations = {
         "partial": "ተቃርበዋል! ከታች ያለውን ትክክለኛ መልስ ይመልከቱ።",
         "readAndMatch": {
           "hint": "ሙሉውን መስመር ያንብቡ፣ ከዚያ የሚዛመደውን ይምረጡ።",
-          "instruction": "አንብብ እና አዛምድ",
+          "instruction": "ያንብቡ እና ያዛምዱ",
           "submitHint": "ለማስገባት የተመረጠውን መልስ እንደገና ይንኩ"
         },
         "shadowRepeat": {
@@ -226,7 +275,7 @@ export const interfaceTranslations = {
           "hebrewLabel": "ዕብራይስጥ",
           "hideText": "ጽሑፍ ደብቅ",
           "hint": "ሐረጉን ያዳምጡ እና ጮክ ብለው ይድገሙት",
-          "instruction": "ተከትለህ ድገም",
+          "instruction": "ተከትለው ይድገሙ",
           "name": "ተከትለህ ድገም",
           "playHint": "የሚያስፈልግዎትን ያህል ጊዜ ያዳምጡ",
           "pronunciationLabel": "አጠራር",
@@ -734,7 +783,7 @@ export const interfaceTranslations = {
         "happy": "ደስተኛ",
         "hate": "መጥላት",
         "hear": "መስማት",
-        "hello": "ሰላም፤ ሃይ",
+        "hello": "ሰላም",
         "help": "መርዳት",
         "home": "መኖሪያ ቤት",
         "house": "ቤት",
@@ -858,6 +907,30 @@ export const interfaceTranslations = {
         "learning": "በመማር ላይ",
         "mature": "የበሰለ",
         "young": "አዲስ"
+      }
+    },
+    "tutorials": {
+      "firstTime": {
+        "navigation": {
+          "description": "ለማሰስ የታችኛውን ዳሰሳ ይጠቀሙ። ዋና ገጽ እድገትዎን ያሳያል፣ ተጫወት ጨዋታ ይጀምራል፣ ማንበብ ጽሑፎችን ማንበብ እንዲለማመዱ ያስችላል፣ ስኬቶች ባጆችን ያሳያል፣ ቅንብሮች ደግሞ እንዲያበጁ ያስችልዎታል።"
+        },
+        "practiceLanguage": {
+          "title": "ምን መማር እንዳለብዎ ይምረጡ"
+        }
+      },
+      "gameSetup": {
+        "goalSetting": {
+          "description": "+ እና - ግጥሚያ ለማሸነፍ ማሸነፍ ያለብዎትን ደረጃ ለማዘጋጀት ይጠቀሙ። አዲስ ከሆኑ ዝቅተኛ ይጀምሩ፣ ለማሻሻል ይጨምሩ!",
+          "title": "ግብዎን ያውጡ"
+        }
+      },
+      "tour": {
+        "tourComplete": {
+          "description": "ሁሉንም ዋና ዋና ባህሪያት አይተዋል። ልምምድ ለመጀመር በማንኛውም ጊዜ «ተጫወት» የሚለውን ቁልፍ ይጫኑ!"
+        },
+        "tourRead": {
+          "description": "ጽሑፎችን ቃል በቃል መተርጎም ይለማመዱ። ጽሑፍ ይምረጡ፣ ትርጉሞችን ይጻፉ፣ ለመቀጠል Enter ይጫኑ።"
+        }
       }
     },
     "ui": {
@@ -1199,11 +1272,11 @@ export const interfaceTranslations = {
         "chooseType": "የጉዞ ዓይነትዎን ይምረጡ",
         "noSeenPacks": "እዚህ ለመክፈት መጀመሪያ በቃላት ገንቢ ውስጥ አንድ ጥቅል ይጫወቱ።",
         "packSentencesDesc": "ከተማሩት ጥቅል ቃላትን ይጠቀሙ",
-        "packWordsDesc": "ከተመረጠ ጥቅል ቃላትን ውሰድ",
+        "packWordsDesc": "ከተመረጠ ጥቅል ቃላትን ይውሰዱ",
         "random": "በዘፈቀደ",
         "randomSeenPack": "በዘፈቀደ የታየ ጥቅል",
-        "randomSentencesDesc": "ከተማሯቸው ቃላት ሁሉ ውሰድ",
-        "randomWordsDesc": "ከሙሉው የቃላት ክምችት ውሰድ",
+        "randomSentencesDesc": "ከተማሯቸው ቃላት ሁሉ ይውሰዱ",
+        "randomWordsDesc": "ከሙሉው የቃላት ክምችት ይውሰዱ",
         "sentenceExpedition": "የአረፍተ ነገር ጉዞ",
         "sentences": "አረፍተ ነገሮች",
         "sentencesDesc": "ከቃላት ብሎኮች አረፍተ ነገሮችን ይገንቡ",
@@ -1759,6 +1832,9 @@ export const interfaceTranslations = {
       }
     },
     "badges": {
+      "accuracyAce": {
+        "summary": "أكمل ألعابًا بدقة 90٪ أو أعلى، بالعدد التالي: {{goal}}."
+      },
       "bridgeArchitect": {
         "name": "معماري المفردات",
         "summary": "أكمل جلسات باني المفردات: {{goal}}",
@@ -1777,6 +1853,12 @@ export const interfaceTranslations = {
           "3": "مفردات لا تنكسر"
         }
       },
+      "comebackKid": {
+        "summary": "عد للعب بعد كسر سلسلة، بعدد مرات: {{goal}}."
+      },
+      "dedicatedScholar": {
+        "summary": "اصطد أحرفًا بعدد إجمالي: {{goal}}."
+      },
       "dungeonDelver": {
         "name": "مستكشف الزنزانة",
         "summary": "انتصر في معارك الكتابة العميقة: {{goal}}",
@@ -1785,6 +1867,18 @@ export const interfaceTranslations = {
           "2": "مقاتل الرونات",
           "3": "سيد الزنزانة"
         }
+      },
+      "earlyBird": {
+        "summary": "العب ألعابًا في الصباح (5 صباحًا-11 صباحًا) بالعدد التالي: {{goal}}."
+      },
+      "explorer": {
+        "summary": "جرّب أوضاع لعب مختلفة بالعدد التالي: {{goal}}."
+      },
+      "firstFlow": {
+        "summary": "أكمل ألعابًا بالعدد التالي: {{goal}}."
+      },
+      "gemChaser": {
+        "summary": "اربح جولات إضافية بالعدد التالي: {{goal}}."
       },
       "ironWill": {
         "name": "إرادة حديدية",
@@ -1795,6 +1889,22 @@ export const interfaceTranslations = {
           "3": "بطل أسطوري"
         }
       },
+      "letterMaster": {
+        "name": "سيد الحروف",
+        "summary": "التقط أحرفًا متتالية دون تفويت أي منها، بالعدد التالي: {{goal}}."
+      },
+      "marathonRunner": {
+        "summary": "أكمل ألعابًا طويلة (30+ لقطة) بالعدد التالي: {{goal}}."
+      },
+      "nightOwl": {
+        "summary": "العب ألعابًا في الليل (8 مساءً-2 صباحًا) بالعدد التالي: {{goal}}."
+      },
+      "perfectionist": {
+        "summary": "أكمل ألعابًا مثالية (بدون أخطاء) بالعدد التالي: {{goal}}."
+      },
+      "rapidLearner": {
+        "summary": "حسّن أحرفًا ضعيفة إلى دقة 50٪ أو أعلى، بالعدد التالي: {{goal}}."
+      },
       "runeVanquisher": {
         "name": "قاهر الرونات",
         "summary": "اهزم الزعماء الصغار في الكتابة العميقة: {{goal}}",
@@ -1803,6 +1913,18 @@ export const interfaceTranslations = {
           "2": "محطّم الرونات",
           "3": "القاهر الأعظم"
         }
+      },
+      "speedDemon": {
+        "summary": "أكمل ألعابًا بسرعة عالية، بالعدد التالي: {{goal}}."
+      },
+      "steadyStreak": {
+        "summary": "العب أيامًا متتالية بالعدد التالي: {{goal}}."
+      },
+      "varietySeeker": {
+        "summary": "تدرب على أحرف مختلفة بالعدد التالي: {{goal}}."
+      },
+      "weekendWarrior": {
+        "summary": "العب ألعابًا في عطلات نهاية الأسبوع بالعدد التالي: {{goal}}."
       },
       "wordCollector": {
         "name": "جامع الكلمات",
@@ -2094,7 +2216,8 @@ export const interfaceTranslations = {
       "setup": {
         "letterPreview": "معاينة: تُعلّم هذه الدورة حتى الآن {{taught}} من أصل {{total}} حرفًا.",
         "letterPreviewOpen": "معاينة: تُعلّم هذه الدورة حتى الآن {{taught}} من الرموز التمهيدية.",
-        "selectAtLeastOne": "يرجى اختيار خيار واحد على الأقل قبل بدء اللعبة."
+        "selectAtLeastOne": "يرجى اختيار خيار واحد على الأقل قبل بدء اللعبة.",
+        "subtitleFallback": "اسحب الحروف إلى المربعات الصحيحة!"
       }
     },
     "home": {
@@ -2477,7 +2600,7 @@ export const interfaceTranslations = {
         "later": "لاحقاً",
         "leave": "غادر",
         "lehitraot": "وداعًا؛ إلى اللقاء",
-        "like": "أعجبه",
+        "like": "يحبّ",
         "lose": "خسر",
         "love": "أحب",
         "make": "صنع",
@@ -2553,7 +2676,7 @@ export const interfaceTranslations = {
         "well": "حسناً",
         "when": "متى",
         "while": "بينما",
-        "who": "من",
+        "who": "مَن",
         "wonderful": "مدهش",
         "word": "كلمة",
         "work": "عمل",
@@ -2586,6 +2709,25 @@ export const interfaceTranslations = {
         "learning": "قيد التعلّم",
         "mature": "راسخ",
         "young": "حديث"
+      }
+    },
+    "tutorials": {
+      "firstTime": {
+        "navigateToAchievements": {
+          "description": "دعنا نرى ما هي الشارات التي يمكنك الحصول عليها. سوف ننتقل إلى صفحة الإنجازات الآن.",
+          "title": "لنتحقق من الإنجازات!"
+        },
+        "navigation": {
+          "description": "استخدم شريط التنقل السفلي للاستكشاف. تعرض الرئيسية تقدمك، ويبدأ «العب» لعبة، وتتيح لك القراءة التدرّب على قراءة النصوص، وتعرض الإنجازات الشارات، وتتيح لك الإعدادات التخصيص."
+        },
+        "welcome": {
+          "title": "مرحبا بك في نهر الحروف!"
+        }
+      },
+      "tour": {
+        "tourRead": {
+          "description": "تدرّب على ترجمة النصوص كلمة بكلمة. اختر نصًا، واكتب الترجمات، واضغط Enter للمتابعة."
+        }
       }
     },
     "ui": {
@@ -3219,7 +3361,7 @@ export const interfaceTranslations = {
         "wordBreakdown": "تحليل كلمة بكلمة"
       },
       "sentenceIntroPopup": {
-        "skip": "تخطّي",
+        "skip": "تخطَّ",
         "skipAria": "تخطي المقدمة",
         "title": "تعلّم هذه الكلمات"
       },
@@ -3341,7 +3483,7 @@ export const interfaceTranslations = {
           "sentence": "ماذا تعني هذه الجملة؟",
           "vocab": "ماذا تعني هذه الكلمة؟"
         },
-        "skip": "تخطّي",
+        "skip": "تخطَّ",
         "title": "فحص سريع للمهارة",
         "types": {
           "letter": "حرف",
@@ -3465,7 +3607,7 @@ export const interfaceTranslations = {
     "achievementSections": {
       "bridgeBuilder": "ভোক্যাব বিল্ডার",
       "deepScript": "Deep Script",
-      "letterRiver": "চিঠি নদী"
+      "letterRiver": "লেটার রিভার"
     },
     "app": {
       "brand": {
@@ -3504,6 +3646,9 @@ export const interfaceTranslations = {
       }
     },
     "badges": {
+      "accuracyAce": {
+        "summary": "90% বা তার বেশি নির্ভুলতার সাথে {{goal}}টি গেম সম্পূর্ণ করুন"
+      },
       "bridgeArchitect": {
         "name": "শব্দ স্থপতি",
         "summary": "ভোক্যাব বিল্ডারের {{goal}}টি সেশন সম্পূর্ণ করুন।",
@@ -3522,6 +3667,12 @@ export const interfaceTranslations = {
           "3": "অটুট শব্দভান্ডার"
         }
       },
+      "comebackKid": {
+        "summary": "ধারা ভাঙার পরে {{goal}} বার খেলতে ফিরে আসুন"
+      },
+      "dedicatedScholar": {
+        "summary": "মোট {{goal}}টি অক্ষর ধরুন"
+      },
       "dungeonDelver": {
         "name": "ডানজন অভিযাত্রী",
         "summary": "Deep Script-এ {{goal}}টি লড়াই জিতুন।",
@@ -3530,6 +3681,18 @@ export const interfaceTranslations = {
           "2": "রুন যোদ্ধা",
           "3": "ডানজন মাস্টার"
         }
+      },
+      "earlyBird": {
+        "summary": "সকালে (5:00-11:00) {{goal}}টি গেম খেলুন"
+      },
+      "explorer": {
+        "summary": "{{goal}}টি ভিন্ন গেম মোড চেষ্টা করুন"
+      },
+      "firstFlow": {
+        "summary": "{{goal}}টি গেম সম্পূর্ণ করুন।"
+      },
+      "gemChaser": {
+        "summary": "{{goal}}টি বোনাস রাউন্ড জিতুন।"
       },
       "ironWill": {
         "name": "লৌহ সংকল্প",
@@ -3540,6 +3703,21 @@ export const interfaceTranslations = {
           "3": "কিংবদন্তি চ্যাম্পিয়ন"
         }
       },
+      "letterMaster": {
+        "summary": "ভুল না করে পরপর {{goal}}টি অক্ষর ধরুন।"
+      },
+      "marathonRunner": {
+        "summary": "{{goal}}টি দীর্ঘ গেম (30+ ক্যাচ) সম্পূর্ণ করুন"
+      },
+      "nightOwl": {
+        "summary": "রাতে (20:00-2:00) {{goal}}টি গেম খেলুন"
+      },
+      "perfectionist": {
+        "summary": "{{goal}}টি নিখুঁত গেম (কোনো ভুল ছাড়া) সম্পূর্ণ করুন"
+      },
+      "rapidLearner": {
+        "summary": "{{goal}}টি দুর্বল অক্ষরের নির্ভুলতা 50% বা তার বেশিতে উন্নত করুন"
+      },
       "runeVanquisher": {
         "name": "রুন বিজয়ী",
         "summary": "Deep Script-এ {{goal}}টি মিনিবস হারান।",
@@ -3548,6 +3726,18 @@ export const interfaceTranslations = {
           "2": "রুন ভঙ্গকারী",
           "3": "সর্বোচ্চ বিজয়ী"
         }
+      },
+      "speedDemon": {
+        "summary": "দ্রুত গতিতে {{goal}}টি গেম সম্পূর্ণ করুন"
+      },
+      "steadyStreak": {
+        "summary": "পরপর {{goal}} দিন খেলুন।"
+      },
+      "varietySeeker": {
+        "summary": "{{goal}}টি ভিন্ন অক্ষর অনুশীলন করুন"
+      },
+      "weekendWarrior": {
+        "summary": "সপ্তাহান্তে {{goal}}টি গেম খেলুন"
       },
       "wordCollector": {
         "name": "শব্দ সংগ্রাহক",
@@ -3626,7 +3816,7 @@ export const interfaceTranslations = {
       },
       "brief": {
         "back": "পরিস্থিতির তালিকায় ফিরুন",
-        "difficulty": "কঠিনতা",
+        "difficulty": "কাঠিন্য",
         "goal1": "প্রচলিত হিব্রু বাক্যাংশ চিনুন ও বুঝুন",
         "goal2": "সঠিক উচ্চারণ অনুশীলন করুন",
         "goal3": "মনে রাখা ও টাইপ করার সাবলীলতা বাড়ান",
@@ -3874,7 +4064,8 @@ export const interfaceTranslations = {
       "setup": {
         "letterPreview": "প্রিভিউ: এই কোর্সে এখন পর্যন্ত {{total}}টির মধ্যে {{taught}}টি অক্ষর শেখানো হয়।",
         "letterPreviewOpen": "প্রিভিউ: এই কোর্সে এখন পর্যন্ত {{taught}}টি প্রাথমিক অক্ষর শেখানো হয়।",
-        "selectAtLeastOne": "গেম শুরু করার আগে অন্তত 1টি অপশন বেছে নিন।"
+        "selectAtLeastOne": "গেম শুরু করার আগে অন্তত 1টি অপশন বেছে নিন।",
+        "subtitleFallback": "অক্ষরগুলো সঠিক ঘরে রাখুন!"
       }
     },
     "home": {
@@ -3882,19 +4073,19 @@ export const interfaceTranslations = {
         "aboutStage": "এখানে আমি কী শিখব?",
         "available": "খোলা আছে",
         "common": {
-          "continue": "চালিয়ে যাও"
+          "continue": "চালিয়ে যান"
         },
         "deepScript": {
-          "reinforceSubtitle": "পাকা করো: অক্ষর, শব্দ ও বাক্য"
+          "reinforceSubtitle": "পাকা করুন: অক্ষর, শব্দ ও বাক্য"
         },
-        "lockedCta": "{{stage}}-এ এগিয়ে চলো",
+        "lockedCta": "{{stage}}-এ এগিয়ে চলুন",
         "lockedStatus": "লক করা",
         "lockedSubtitle": "লক করা · {{requirement}}",
         "plan": {
           "core": "মূল",
-          "questsSubtitle": "আজকের কোয়েস্ট থেকে তারা জেতো",
+          "questsSubtitle": "আজকের কোয়েস্ট থেকে তারা জিতুন",
           "questsTitle": "দৈনিক কোয়েস্ট",
-          "reinforce": "পাকা করো",
+          "reinforce": "পাকা করুন",
           "reviewSubtitle": "{{count}}টি আইটেম পুনরাবৃত্তির জন্য প্রস্তুত",
           "reviewTitle": "দৈনিক পুনরাবৃত্তি",
           "warmup": "ওয়ার্ম-আপ"
@@ -3902,13 +4093,13 @@ export const interfaceTranslations = {
         "reading": {
           "detail": "বাক্যের গঠন ও গাইডেড পড়া",
           "planTitle": "বাক্য ও পড়া",
-          "subtitle": "তোমার চেনা শব্দ দিয়ে তৈরি লেখা পড়ো",
+          "subtitle": "আপনার চেনা শব্দ দিয়ে তৈরি লেখা পড়ুন",
           "title": "বাক্য ও পড়া"
         },
-        "testOut": "আগে থেকেই জানো? পরীক্ষা দিয়ে এগিয়ে যাও",
+        "testOut": "আগে থেকেই জানেন? পরীক্ষা দিয়ে এগিয়ে যান",
         "words": {
-          "continuePack": "{{pack}} চালিয়ে যাও",
-          "defaultPack": "তোমার শব্দ প্যাক"
+          "continuePack": "{{pack}} চালিয়ে যান",
+          "defaultPack": "আপনার শব্দ প্যাক"
         }
       }
     },
@@ -4103,7 +4294,7 @@ export const interfaceTranslations = {
       "sentence": {
         "card": {
           "callToAction": "বাক্য অনুশীলন খুলুন",
-          "progress": "অনুশীলন করা"
+          "progress": "অনুশীলিত"
         },
         "dictionary": "অভিধানের ভুক্তি",
         "dictionaryTab": "অভিধান",
@@ -4378,6 +4569,21 @@ export const interfaceTranslations = {
       "startJourney": "আপনার যাত্রা শুরু করুন!",
       "todayComplete": "আজ: সম্পূর্ণ",
       "todayNotYet": "আজ: এখনও হয়নি"
+    },
+    "tutorials": {
+      "firstTime": {
+        "navigation": {
+          "description": "ঘুরে দেখতে নিচের নেভিগেশন ব্যবহার করুন। হোম আপনার অগ্রগতি দেখায়, খেলা থেকে খেলা শুরু হয়, পড়ুন-এ লেখা পড়ার অনুশীলন করা যায়, অর্জন ব্যাজ দেখায় এবং সেটিংসে আপনি পছন্দমতো সাজাতে পারেন।"
+        }
+      },
+      "tour": {
+        "tourRead": {
+          "description": "লেখা শব্দে শব্দে অনুবাদের অনুশীলন করুন। একটি লেখা বেছে নিন, অনুবাদ টাইপ করুন এবং এগোতে Enter চাপুন।"
+        },
+        "tourStart": {
+          "description": "চলুন লেটার নদীর চটজলদি ঘুরে আসি! আমরা প্রতিটি প্রধান বিভাগে পরিদর্শন করব."
+        }
+      }
     },
     "ui": {
       "achievementShareCard": {
@@ -5258,14 +5464,31 @@ export const interfaceTranslations = {
       "deepScript": "Deep Script",
       "letterRiver": "Rivière des Lettres"
     },
+    "achievements": {
+      "description": "Avance dans chaque niveau pour collecter des étoiles. Chaque étape alimente ton voyage sur la rivière des lettres hébraïques.",
+      "earnStars": "Gagne +{{stars}} ⭐ lorsque tu débloques ce niveau.",
+      "maxed": "Badge entièrement maîtrisé — profite de l'éclat !",
+      "profile": {
+        "claimStarsToLevel": "Réclame +{{stars}} ⭐ pour les ajouter à ton niveau.",
+        "description": "Suis ta progression d'étoiles et réclame des récompenses pour monter dans les rangs de la Rivière."
+      },
+      "title": "Succès"
+    },
     "app": {
+      "languagePicker": {
+        "confirm": "Commence à apprendre",
+        "helper": "Définis la langue de l'interface.",
+        "onboardingSubtitle": "Choisis la langue de l'interface et l'alphabet que tu souhaites pratiquer.",
+        "onboardingTitle": "Choisis tes langues"
+      },
       "languagePreview": "Aperçu",
       "nav": {
+        "achievements": "Succès",
         "primary": "Navigation principale",
         "read": "Lire"
       },
       "notFound": {
-        "body": "La page que vous avez ouverte ne fait pas partie de la Rivière des Lettres. Revenez à l’accueil pour continuer à apprendre.",
+        "body": "La page que tu as ouverte ne fait pas partie de la Rivière des Lettres. Reviens à l’accueil pour continuer à apprendre.",
         "eyebrow": "Page introuvable",
         "home": "Aller à l’accueil",
         "title": "Ce méandre de la rivière n’existe pas encore"
@@ -5275,15 +5498,32 @@ export const interfaceTranslations = {
           "description": "Pratique de vraies conversations et lis en contexte",
           "name": "Conversation"
         }
-      }
+      },
+      "practicePicker": {
+        "helper": "Choisis le pack de langue que tu souhaites explorer."
+      },
+      "tagline": "Coule, apprends et célèbre chaque prise."
     },
     "badges": {
+      "accessibilityAlly": {
+        "summary": "Joue {{goal}} sessions avec des fonctionnalités d'accessibilité."
+      },
+      "accuracyAce": {
+        "summary": "Termine {{goal}} parties avec 90% ou plus de précision."
+      },
       "alphabetAce": {
+        "summary": "Maîtrise le mode de base dans {{goal}} langues différentes.",
         "tiers": {
           "1": "2 alphabets",
           "2": "4 alphabets",
           "3": "6 alphabets"
         }
+      },
+      "anniversaryAce": {
+        "summary": "Joue le jour de ton anniversaire de compte de {{goal}} an(s)."
+      },
+      "associationExpert": {
+        "summary": "Joue {{goal}} sessions avec le mode association."
       },
       "bridgeArchitect": {
         "name": "Architecte du vocabulaire",
@@ -5303,6 +5543,33 @@ export const interfaceTranslations = {
           "3": "Vocabulaire inébranlable"
         }
       },
+      "centuryClub": {
+        "summary": "Complète {{goal}} sessions au total."
+      },
+      "clickChampion": {
+        "summary": "Gagne {{goal}} sessions avec le mode clic activé."
+      },
+      "clutchWinner": {
+        "summary": "Gagne {{goal}} sessions avec seulement 1 vie restante."
+      },
+      "comebackChampion": {
+        "summary": "Gagne {{goal}} sessions après avoir perdu 2 vies."
+      },
+      "comebackKid": {
+        "summary": "Reviens jouer {{goal}} fois après avoir cassé une série."
+      },
+      "consistencyKing": {
+        "summary": "Joue {{goal}} jours d'affilée."
+      },
+      "culturalAmbassador": {
+        "summary": "Essaie {{goal}} langues différentes."
+      },
+      "dawnPatrol": {
+        "summary": "Joue {{goal}} sessions au lever du soleil (5h-7h)."
+      },
+      "dedicatedScholar": {
+        "summary": "Attrape {{goal}} lettres au total."
+      },
       "dungeonDelver": {
         "name": "Explorateur de donjons",
         "summary": "Gagne {{goal}} combats dans Deep Script.",
@@ -5311,6 +5578,33 @@ export const interfaceTranslations = {
           "2": "Combattant des runes",
           "3": "Maître du donjon"
         }
+      },
+      "earlyBird": {
+        "summary": "Joue {{goal}} parties le matin (5h-11h)."
+      },
+      "explorer": {
+        "summary": "Essaie {{goal}} modes de jeu différents."
+      },
+      "finalFormMaster": {
+        "summary": "Complète {{goal}} sessions en mode caractères spéciaux."
+      },
+      "firstFlow": {
+        "summary": "Termine des parties : {{goal}}."
+      },
+      "flameKeeper": {
+        "summary": "Construis une série de {{goal}} captures sans erreur."
+      },
+      "flowState": {
+        "summary": "Attrape {{goal}} lettres parfaitement d'affilée."
+      },
+      "fontChameleon": {
+        "summary": "Joue {{goal}} sessions avec le mélange de polices activé."
+      },
+      "gemChaser": {
+        "summary": "Gagne {{goal}} tours bonus."
+      },
+      "grandMaster": {
+        "summary": "Attrape {{goal}} lettres correctes au total."
       },
       "ironWill": {
         "name": "Volonté de fer",
@@ -5321,12 +5615,76 @@ export const interfaceTranslations = {
           "3": "Champion légendaire"
         }
       },
+      "languageSampler": {
+        "summary": "Essaie une nouvelle langue {{goal}} fois."
+      },
+      "letterMaster": {
+        "summary": "Attrape {{goal}} lettres d’affilée sans en manquer."
+      },
+      "levelingLegend": {
+        "summary": "Atteins le niveau {{goal}} dans une seule session."
+      },
+      "lunchLearner": {
+        "summary": "Joue {{goal}} sessions pendant le déjeuner (11h-14h)."
+      },
+      "marathonRunner": {
+        "summary": "Termine {{goal}} longues parties (30+ captures)."
+      },
+      "midnightScholar": {
+        "summary": "Joue {{goal}} sessions après minuit (00h-3h)."
+      },
+      "modeMixer": {
+        "summary": "Joue {{goal}} sessions avec plusieurs modes simultanément.",
+        "tiers": {
+          "1": "Mélange-Toi"
+        }
+      },
+      "monthlyMaven": {
+        "summary": "Joue 20+ jours dans un mois ({{goal}} mois)."
+      },
+      "morningGlory": {
+        "summary": "Joue {{goal}} sessions tôt le matin (5h-8h)."
+      },
+      "nightOwl": {
+        "summary": "Joue {{goal}} parties la nuit (20h-2h)."
+      },
+      "noIntroductions": {
+        "summary": "Joue {{goal}} sessions sans les introductions de lettres."
+      },
+      "oneShotWonder": {
+        "summary": "Obtiens {{goal}} lettres correctes à la première tentative."
+      },
+      "perfectWeek": {
+        "summary": "Joue tous les jours pendant 7 jours consécutifs ({{goal}} fois)."
+      },
+      "perfectionist": {
+        "summary": "Termine des parties parfaites (sans erreur) : {{goal}}."
+      },
       "pointHunter": {
+        "summary": "Marque {{goal}} points dans une seule session.",
         "tiers": {
           "1": "500 points",
           "2": "1000 points",
           "3": "2000 points"
         }
+      },
+      "polyglotPioneer": {
+        "summary": "Essaie {{goal}} packs de langues différents."
+      },
+      "primeTimePlayer": {
+        "summary": "Joue {{goal}} sessions en soirée (18h-21h)."
+      },
+      "randomMaster": {
+        "summary": "Joue {{goal}} sessions avec les lettres aléatoires activées."
+      },
+      "rapidLearner": {
+        "summary": "Fais progresser {{goal}} lettres faibles jusqu’à 50% de précision ou plus."
+      },
+      "risingStar": {
+        "summary": "Monte de niveau {{goal}} fois en une session."
+      },
+      "rtlExpert": {
+        "summary": "Complète {{goal}} sessions en langues de droite à gauche."
       },
       "runeVanquisher": {
         "name": "Vainqueur des runes",
@@ -5337,17 +5695,49 @@ export const interfaceTranslations = {
           "3": "Vainqueur suprême"
         }
       },
+      "scriptScholar": {
+        "summary": "Atteins 90%+ de précision dans {{goal}} écritures différentes."
+      },
+      "seasonVeteran": {
+        "summary": "Joue pendant les {{goal}} saisons de l'année."
+      },
+      "slowSteady": {
+        "summary": "Complète {{goal}} sessions parfaites en mode rivière lente."
+      },
+      "speedDemon": {
+        "summary": "Termine {{goal}} parties à vitesse rapide."
+      },
+      "starCollector": {
+        "summary": "Gagne {{goal}} étoiles au total."
+      },
+      "steadyStreak": {
+        "summary": "Joue {{goal}} jours d’affilée."
+      },
+      "unicodeChampion": {
+        "summary": "Pratique {{goal}} systèmes d'écriture différents."
+      },
       "unstoppable": {
+        "summary": "Complète {{goal}} sessions complètes.",
         "tiers": {
           "1": "5 sessions",
           "2": "15 sessions",
           "3": "30 sessions"
         }
       },
+      "varietySeeker": {
+        "summary": "Pratique {{goal}} lettres différentes."
+      },
+      "vowelVirtuoso": {
+        "summary": "Complète {{goal}} sessions en mode de pratique avancée."
+      },
       "waveRider": {
+        "summary": "Attrape {{goal}} lettres dans une seule vague.",
         "tiers": {
           "3": "Tsunami"
         }
+      },
+      "weekendWarrior": {
+        "summary": "Joue {{goal}} parties le week-end."
       },
       "wordCollector": {
         "name": "Collectionneur de mots",
@@ -5361,6 +5751,7 @@ export const interfaceTranslations = {
     },
     "bridgeBuilder": {
       "vocabJourney": {
+        "currentGoal": "Appuie pour plus de détails",
         "optionBridgeBuilderSubtitle": "Enrichis ton vocabulaire avec des leçons guidées.",
         "optionBridgeBuilderTitle": "Apprendre — Bridge Builder",
         "packActionContinue": "Continuer",
@@ -5591,7 +5982,19 @@ export const interfaceTranslations = {
       }
     },
     "daily": {
+      "badge": {
+        "claimStars": "Réclame tes étoiles",
+        "completeQuests": "Complète des quêtes pour gagner des étoiles",
+        "finishQuests": "Termine les quêtes pour débloquer leurs récompenses en étoiles.",
+        "starsReady": "Tu as +{{stars}} ⭐ prêts sur les quêtes terminées."
+      },
       "tasks": {
+        "accuracyChallenge": {
+          "description": "Termine une session avec 90% ou plus de précision."
+        },
+        "associationPractice": {
+          "description": "Termine une session avec le mode association activé."
+        },
         "bridgePerfect": {
           "description": "Termine une session du Constructeur de vocabulaire sans perdre de cœurs.",
           "title": "Vocabulaire parfait"
@@ -5604,6 +6007,9 @@ export const interfaceTranslations = {
           "description": "Complète 5 mots dans le Constructeur de vocabulaire.",
           "title": "Bâtisseur de mots"
         },
+        "clickMaster": {
+          "description": "Gagne une session avec le mode clic activé."
+        },
         "deepScriptCombat": {
           "description": "Gagne 3 combats dans Deep Script.",
           "title": "Guerrier du donjon"
@@ -5613,14 +6019,80 @@ export const interfaceTranslations = {
           "title": "Conquérant du donjon"
         },
         "doubleSession": {
+          "description": "Termine deux sessions aujourd'hui.",
           "title": "Double session"
         },
+        "finalFormsPractice": {
+          "description": "Termine une session en mode caractères spéciaux."
+        },
+        "flameBuilder": {
+          "description": "Construis une série parfaite de 15 captures."
+        },
         "focus": {
+          "description": "Attrape cinq correspondances parfaites avec {{letter}}.",
           "title": "Concentration"
+        },
+        "fontFlexibility": {
+          "description": "Termine une session avec le mélange de polices activé."
+        },
+        "gemCollector": {
+          "description": "Gagne deux tours bonus aujourd'hui."
+        },
+        "languageExplorer": {
+          "description": "Essaie une nouvelle langue aujourd'hui."
+        },
+        "levelClimber": {
+          "description": "Atteins le niveau 12 ou plus dans une session."
+        },
+        "multiModeMaster": {
+          "description": "Termine une session avec deux modes ou plus activés."
+        },
+        "noLivesLost": {
+          "description": "Termine une session sans perdre de vie."
+        },
+        "perfectRun": {
+          "description": "Termine une session sans aucune erreur."
+        },
+        "pointSurge": {
+          "description": "Marque 400 points ou plus dans une session."
+        },
+        "powerSession": {
+          "description": "Attrape 25 éléments ou plus dans une seule session."
+        },
+        "randomChallenge": {
+          "description": "Termine une session avec les lettres aléatoires activées."
+        },
+        "slowRiverZen": {
+          "description": "Termine une session en mode rivière lente avec une précision parfaite."
+        },
+        "speedPractice": {
+          "description": "Termine une session avec la vitesse de flux rapide activée."
+        },
+        "spice": {
+          "description": "Gagne un tour avec le {{constraint}} actif."
+        },
+        "tripleThread": {
+          "description": "Joue trois sessions complètes aujourd'hui."
+        },
+        "varietyPack": {
+          "description": "Attrape au moins huit lettres uniques différentes."
+        },
+        "vowelFocus": {
+          "description": "Termine une session en mode de pratique avancée."
+        },
+        "warmup": {
+          "description": "Joue deux courses rapides pour agiter le courant."
+        },
+        "waveChallenge": {
+          "description": "Attrape 8 lettres dans une seule vague."
         }
       }
     },
     "game": {
+      "bonus": {
+        "catchHere": "Attrape ici !",
+        "instruction": "Attrape les gemmes !"
+      },
       "labels": {
         "bestStreak": "Meilleure série",
         "bestWave": "Meilleure vague",
@@ -5628,7 +6100,15 @@ export const interfaceTranslations = {
       },
       "modes": {
         "accents": {
+          "description": "Apprends les accents et les caractères spéciaux.",
           "noun": "accent"
+        },
+        "characters": {
+          "description": "Pratique les caractères essentiels.",
+          "noun": "caractère"
+        },
+        "conjuncts": {
+          "description": "Apprends les formes consonantiques combinées."
         },
         "consonants-basic": {
           "description": "Pratique א–ת sans niqqud ni formes finales.",
@@ -5636,45 +6116,119 @@ export const interfaceTranslations = {
           "noun": "lettre"
         },
         "cursive": {
+          "description": "Pratique les formes d'écriture cursive.",
           "label": "Cursive"
+        },
+        "expert": {
+          "description": "Mélange les lettres et les voyelles pour un défi supplémentaire."
         },
         "final-forms": {
           "description": "Pratique les formes finales des lettres : ך, ם, ן, ף, ץ",
           "label": "Formes finales",
           "noun": "lettre"
         },
+        "harakat": {
+          "description": "Pratique les marques de voyelles et les diacritiques."
+        },
         "hiragana": {
-          "label": "Hiragana"
+          "description": "Pratique les caractères hiragana de base.",
+          "label": "Hiragana",
+          "noun": "caractère"
         },
         "katakana": {
-          "label": "Katakana"
+          "description": "Pratique les caractères katakana.",
+          "label": "Katakana",
+          "noun": "caractère"
+        },
+        "letterforms": {
+          "description": "Apprends les formes isolées, initiales, médianes et finales."
+        },
+        "letters": {
+          "description": "Pratique l’ensemble de lettres de base."
         },
         "liaison": {
+          "description": "Pratique les prononciations liées.",
           "label": "Liaison"
+        },
+        "matras": {
+          "description": "Pratique les marques de voyelles en devanagari."
+        },
+        "nasals": {
+          "description": "Pratique les sons et les marques nasales."
         },
         "niqqud": {
           "description": "Pratique les signes vocaliques sur une lettre support.",
           "label": "Voyelles (Niqqud)",
           "noun": "voyelle"
         },
+        "phonetics": {
+          "description": "Pratique les modèles sonores et la prononciation."
+        },
         "pinyin": {
+          "description": "Pratique le système de prononciation chinois.",
           "label": "Pinyin"
         },
+        "pronunciation": {
+          "description": "Pratique les modèles sonores spéciaux."
+        },
         "radicals": {
+          "description": "Apprends les blocs de construction des caractères.",
           "noun": "radical"
         },
         "romaji": {
-          "label": "Romaji"
+          "description": "Pratique la romanisation du japonais.",
+          "label": "Romaji",
+          "noun": "caractère"
+        },
+        "vowelmarks": {
+          "description": "Pratique les diacritiques de voyelles."
+        },
+        "vowels1": {
+          "description": "Pratique les marques de voyelles Patach et Holam."
+        },
+        "vowels2": {
+          "description": "Pratique les marques de voyelles Segol et Hirik."
         }
       },
       "setup": {
+        "defaultModeDescription": "Pratique l’ensemble principal des caractères.",
+        "goalTooltip": "Bats ce niveau pour gagner le jeu !",
         "letterPreview": "Aperçu : ce cours enseigne pour l’instant {{taught}} lettres sur {{total}}.",
         "letterPreviewOpen": "Aperçu : ce cours enseigne pour l’instant {{taught}} caractères de départ.",
-        "selectAtLeastOne": "Sélectionne au moins 1 option avant de lancer le jeu."
+        "prompt": "Choisis ce que tu souhaites pratiquer :",
+        "selectAtLeastOne": "Sélectionne au moins 1 option avant de lancer le jeu.",
+        "subtitleFallback": "Fais glisser les lettres vers les bonnes cases !"
+      },
+      "status": {
+        "bonusInstruction": "Attrape les gemmes !",
+        "levelUp": "Niveau supérieur !"
+      },
+      "summary": {
+        "practice": "Pratique ceci",
+        "weakestLinkDescription": "Concentre-toi sur cet élément la prochaine fois."
+      },
+      "win": {
+        "message": "Tu as atteint ton objectif !",
+        "sessionCorrectPrefix": "Tu as attrapé",
+        "title": "Tu as gagné !"
       }
     },
     "home": {
+      "hero": {
+        "description": "Commence avec des lettres simples ou plonge dans des mots complets",
+        "heading": "Choisis ton aventure sur la rivière",
+        "modeSelectTitle": "Sélectionne un mode",
+        "modes": {
+          "letters": {
+            "description": "Attrape les lettres flottantes et dépose-les dans les bons paniers"
+          }
+        }
+      },
+      "languagePicker": {
+        "helper": "Change à tout moment pour t’entraîner dans un autre script."
+      },
       "progress": {
+        "playToUnlock": "Joue une session pour commencer à débloquer des succès.",
         "totalStars": "{{count}} ⭐ au total"
       },
       "scenic": {
@@ -5892,6 +6446,7 @@ export const interfaceTranslations = {
         "translation": "Traduction",
         "words": "mots"
       },
+      "intro": "Plonge dans des leçons organisées pour maîtriser chaque lettre. De nouveaux modules d'apprentissage apparaîtront bientôt ici !",
       "logbook": {
         "subtitle": "Pratique de vraies conversations en descendant la rivière.",
         "title": "Carnet de bord",
@@ -6058,7 +6613,7 @@ export const interfaceTranslations = {
         "however": "cependant",
         "idea": "idée",
         "instead": "à la place",
-        "just": "juste",
+        "just": "seulement ; juste",
         "ken": "oui",
         "know": "savoir",
         "language": "langue",
@@ -6149,7 +6704,7 @@ export const interfaceTranslations = {
         "worried": "inquiet",
         "yes": "oui",
         "yesterday": "hier",
-        "yet": "pas encore",
+        "yet": "encore ; toujours",
         "you": "tu ; vous"
       },
       "meaningNotPronunciation": "Ça, c’est le sens. Écris maintenant comment le mot se prononce.",
@@ -6170,6 +6725,9 @@ export const interfaceTranslations = {
       "typeHere": "Écris la traduction...",
       "word": "Mot"
     },
+    "settings": {
+      "subtitle": "Configure tes préférences"
+    },
     "srs": {
       "maturity": {
         "learning": "En apprentissage",
@@ -6177,10 +6735,96 @@ export const interfaceTranslations = {
         "young": "Jeune"
       }
     },
+    "tutorial": {
+      "clickToContinue": "👆 Clique sur l'élément en surbrillance pour continuer"
+    },
     "tutorials": {
       "firstTime": {
+        "accessibilityOptions": {
+          "description": "Ajuste la vitesse du jeu, utilise des polices adaptées à la dyslexie, active le mode clic au lieu de glisser, et bien plus encore. Essaie différents paramètres pour trouver ce qui te convient le mieux !"
+        },
+        "achievementsOverview": {
+          "description": "Gagne des badges en relevant des défis ! Chaque badge suit tes progrès.",
+          "title": "Ta collection de badges"
+        },
+        "appLanguage": {
+          "description": "Cela définit la langue de tous les menus, boutons et instructions. Choisis la langue dans laquelle tu es le plus à l'aise pour lire.",
+          "title": "Choisis la langue de ton interface"
+        },
+        "backToHome": {
+          "description": "Super! Maintenant, rentrons à la maison et commençons ta première partie."
+        },
+        "badgeTiers": {
+          "description": "Chaque badge comporte des niveaux Bronze, Argent et Or. Remplis des objectifs plus difficiles pour passer au niveau supérieur et gagner plus d'étoiles !"
+        },
+        "confirmLanguages": {
+          "description": "Clique sur Continuer lorsque tu es prêt. Tu pourras toujours les modifier ultérieurement dans Paramètres."
+        },
+        "navigateToAchievements": {
+          "description": "Voyons quels badges tu peux gagner. Nous allons maintenant ouvrir la page Succès.",
+          "title": "Allons voir les succès !"
+        },
+        "navigateToSettings": {
+          "description": "Visite maintenant les paramètres pour voir comment tu peux adapter le jeu à ton style d'apprentissage.",
+          "title": "Personnalise ton expérience"
+        },
         "navigation": {
+          "description": "Utilise la navigation du bas pour explorer. Accueil affiche tes progrès, Jouer lance une partie, Lire te permet de t’entraîner à lire des textes, Succès affiche tes badges et Paramètres te permet de personnaliser.",
           "title": "Navigation"
+        },
+        "playButton": {
+          "description": "Clique sur le bouton Jouer ci-dessous chaque fois que tu es prêt à t’entraîner ! Nous te guiderons dans la configuration du jeu.",
+          "title": "Commence ton premier jeu"
+        },
+        "practiceLanguage": {
+          "description": "Sélectionne la langue que tu souhaites pratiquer ! Cela détermine les lettres que tu verras dans le jeu.",
+          "title": "Choisis ce que tu veux apprendre"
+        },
+        "progress": {
+          "description": "Ici, tu peux suivre ta séquence, ton niveau et ton dernier badge. Chaque jeu auquel tu joues rapporte des étoiles pour passer au niveau supérieur !",
+          "title": "Ta progression"
+        },
+        "quests": {
+          "description": "Termine des quêtes quotidiennes pour gagner des étoiles bonus. Les quêtes sont réinitialisées chaque jour à minuit, heure de Jérusalem."
+        },
+        "settingsIntro": {
+          "description": "Ici, tu peux personnaliser le fonctionnement du jeu en fonction de tes besoins. Tout le monde apprend différemment !"
+        },
+        "welcome": {
+          "description": "Letter River t’aide à apprendre les lettres grâce à un jeu interactif. Commençons par configurer tes langues !"
+        }
+      },
+      "gameSetup": {
+        "goalSetting": {
+          "description": "Utilise + et - pour définir le niveau que tu dois battre pour gagner un match. Commence bas si tu es nouveau, augmente pour t’améliorer !",
+          "title": "Fixe ton objectif"
+        },
+        "practiceModes": {
+          "description": "Sélectionne des consonnes, des voyelles ou des lettres combinées. Tu peux pratiquer un type ou les mélanger !"
+        },
+        "setupIntro": {
+          "description": "Choisis quoi pratiquer et fixe ton objectif avant de jouer !"
+        },
+        "startGame": {
+          "description": "Clique sur Démarrer pour commencer ! Les lettres circuleront sur l'écran - fais glisser chacune vers sa case correspondante en bas."
+        }
+      },
+      "tour": {
+        "homeFeatures": {
+          "description": "Suis tes progrès, accomplis des quêtes quotidiennes et accède au jeu à partir d'ici."
+        },
+        "tourAchievements": {
+          "description": "Affiche tous les badges disponibles et suis tes progrès.",
+          "title": "Succès"
+        },
+        "tourComplete": {
+          "description": "Tu as vu toutes les fonctionnalités principales. Clique sur le bouton Jouer à tout moment pour commencer à t’entraîner !"
+        },
+        "tourRead": {
+          "description": "Entraîne-toi à traduire des textes mot à mot. Choisis un texte, tape les traductions et appuie sur Entrée pour continuer."
+        },
+        "tourSettings": {
+          "description": "Personnalise la vitesse du jeu, les polices et les options d'accessibilité en fonction de ton style d'apprentissage."
         }
       }
     },
@@ -7058,55 +7702,135 @@ export const interfaceTranslations = {
     }
   },
   "hebrew": {
+    "achievements": {
+      "claimStarsAria": "קבלו {{stars}} כוכבים עבור {{label}}",
+      "profile": {
+        "claimStarsToLevel": "קבלו +{{stars}} ⭐ כדי להוסיף אותם לרמה שלכם.",
+        "description": "עקבו אחר התקדמות הכוכבים שלכם וקבלו פרסים כדי לעלות בדרגות הנהר."
+      }
+    },
     "app": {
       "languagePreview": "תצוגה מקדימה",
       "nav": {
+        "play": "שחקו",
         "primary": "ניווט ראשי",
         "read": "קריאה"
       },
       "notFound": {
-        "body": "הדף שפתחת אינו חלק מנהר האותיות. חזור לדף הבית כדי להמשיך ללמוד.",
+        "body": "הדף שפתחתם אינו חלק מנהר האותיות. חזרו לדף הבית כדי להמשיך ללמוד.",
         "eyebrow": "הדף לא נמצא",
         "home": "לדף הבית",
         "title": "הפיתול הזה בנהר עדיין לא קיים"
       },
       "playMode": {
+        "close": "סגרו",
         "conversation": {
-          "description": "תרגל שיחות אמיתיות וקרא בהקשר",
+          "description": "תרגלו שיחות אמיתיות וקראו בהקשר",
           "name": "שיחה"
+        },
+        "deepScript": {
+          "description": "חקרו מבוך אינסופי בעזרת מילים מאוצר המילים"
+        },
+        "letterRiver": {
+          "description": "תפסו אותיות כשהן זורמות במורד הנהר"
+        },
+        "title": "בחרו מצב",
+        "vocabBuilder": {
+          "description": "שחקו כדי ללמוד ולתרגל אוצר מילים"
         }
       }
     },
     "badges": {
+      "accuracyAce": {
+        "summary": "השלימו {{goal}} משחקים עם דיוק של 90% ומעלה."
+      },
+      "comebackKid": {
+        "summary": "חזרו לשחק {{goal}} פעמים לאחר שבירת רצף."
+      },
+      "dedicatedScholar": {
+        "summary": "תפסו {{goal}} אותיות בסך הכול."
+      },
+      "earlyBird": {
+        "summary": "שחקו {{goal}} משחקים בבוקר (5:00-11:00)."
+      },
+      "explorer": {
+        "summary": "נסו {{goal}} מצבי משחק שונים."
+      },
+      "firstFlow": {
+        "summary": "השלימו משחקים: {{goal}}."
+      },
+      "gemChaser": {
+        "summary": "נצחו ב־{{goal}} סיבובי בונוס."
+      },
+      "letterMaster": {
+        "summary": "תפסו {{goal}} אותיות ברצף בלי להחטיא."
+      },
       "levelingLegend": {
         "tiers": {
           "1": "שלב 10",
           "2": "שלב 15",
           "3": "שלב 20"
         }
+      },
+      "marathonRunner": {
+        "summary": "השלימו {{goal}} משחקים ארוכים (30+ תפיסות)."
+      },
+      "nightOwl": {
+        "summary": "שחקו {{goal}} משחקים בלילה (20:00-02:00)."
+      },
+      "perfectionist": {
+        "summary": "השלימו משחקים מושלמים (ללא שגיאות): {{goal}}."
+      },
+      "rapidLearner": {
+        "summary": "שפרו {{goal}} אותיות חלשות לדיוק של 50% ומעלה."
+      },
+      "speedDemon": {
+        "summary": "השלימו {{goal}} משחקים במהירות גבוהה."
+      },
+      "steadyStreak": {
+        "summary": "שחקו {{goal}} ימים ברצף."
+      },
+      "varietySeeker": {
+        "summary": "תרגלו {{goal}} אותיות שונות."
+      },
+      "weekendWarrior": {
+        "summary": "שחקו {{goal}} משחקים בסופי שבוע."
       }
     },
     "bridgeBuilder": {
       "vocabJourney": {
-        "optionBridgeBuilderSubtitle": "בנה אוצר מילים בעזרת שיעורים מודרכים.",
+        "closePackDetails": "סגרו פרטי חבילה",
+        "continueLearningWords": "המשיכו ללמוד מילים חדשות.",
+        "currentGoal": "לחצו לפרטים נוספים",
+        "learnEverydayWords": "למדו {{count}} מילים יומיומיות",
+        "openDetailsFor": "פתחו פרטים עבור {{title}}",
+        "optionBridgeBuilderSubtitle": "בנו אוצר מילים בעזרת שיעורים מודרכים.",
         "optionBridgeBuilderTitle": "לימוד — בונה אוצר מילים",
+        "optionLoosePlanksSubtitle": "חזקו בעזרת תרגול ממוקד.",
         "packActionContinue": "המשך",
         "packActionReview": "תרגול חוזר",
-        "packActionStart": "התחל",
+        "packActionStart": "התחילו",
         "packSceneDone": "הושלם",
         "packStatusComplete": "הושלם",
         "packStatusCurrent": "נוכחית",
         "packStatusLocked": "נעולה",
         "packStatusNext": "הבאה",
         "packsInSection": "חבילות ב{{section}}",
-        "pickPackInSection": "בחר חבילה מהקטע הזה.",
+        "pickPackInSection": "בחרו חבילה מהקטע הזה.",
         "readInContextDone": "הסצנה הושלמה — אפשר לשחק שוב בכל עת.",
+        "savePack": "שמרו חבילה",
         "sectionPackCount": "{{section}} · {{count}} חבילות",
         "sectionPackDrawer": "חבילות {{section}}",
         "sectionPackTray": "חבילות ב{{section}}",
-        "showAllPacks": "הצג את כל החבילות",
+        "showAllPacks": "הציגו את כל החבילות",
+        "startPath": "התחילו את מסלול הלמידה שלכם",
+        "tapForPackDetails": "הקישו כדי לראות פרטי חבילה",
         "wordDetailsUnavailable": "הפרטים אינם זמינים"
       }
+    },
+    "common": {
+      "close": "סגרו",
+      "play": "שחקו"
     },
     "conversation": {
       "beat": {
@@ -7115,10 +7839,10 @@ export const interfaceTranslations = {
         "errorNoLine": "השורה לא נמצאה",
         "errorUnknownModule": "סוג תרגיל לא מוכר",
         "exit": "יציאה",
-        "keepGoing": "המשך לתרגל!",
+        "keepGoing": "המשיכו לתרגל!",
         "next": "המשך",
         "progress": "צעד {{current}} מתוך {{total}}",
-        "savePhrase": "שמור ביטוי לחזרה (SRS)",
+        "savePhrase": "שמרו ביטוי לחזרה (SRS)",
         "transcript": "תמליל",
         "transcriptTitle": "צעדים קודמים"
       },
@@ -7130,19 +7854,19 @@ export const interfaceTranslations = {
         "goal3": "לחזק את הזיכרון ואת שטף ההקלדה",
         "goal4": "לקשר מילים בעברית לשימוש בחיים האמיתיים",
         "goals": "מטרות הלמידה",
-        "modulesDescription": "תתרגל כל ביטוי בעזרת התרגילים האלה:",
+        "modulesDescription": "תתרגלו כל ביטוי בעזרת התרגילים האלה:",
         "noRouteStops": "אין עדיין תחנות במסלול לשיחה הזו.",
         "phrases": "ביטויים",
         "practiceModules": "תרגילים",
-        "start": "התחל תרגול",
-        "tip1": "לחץ על כפתור השמע כדי לשמוע הגייה של דוברים ילידיים",
-        "tip2": "שמור ביטויים שתרצה לחזור עליהם אחר כך",
-        "tip3": "קח את הזמן - אין צורך למהר!",
+        "start": "התחילו תרגול",
+        "tip1": "לחצו על כפתור השמע כדי לשמוע הגייה של דוברים ילידיים",
+        "tip2": "שמרו ביטויים שתרצו לחזור עליהם אחר כך",
+        "tip3": "קחו את הזמן - אין צורך למהר!",
         "tips": "טיפים",
         "totalBeats": "סך הצעדים"
       },
       "card": {
-        "description": "תרגל שיחות בעברית מהחיים האמיתיים בעזרת תרגילים אינטראקטיביים",
+        "description": "תרגלו שיחות בעברית מהחיים האמיתיים בעזרת תרגילים אינטראקטיביים",
         "feature1": "הקשבה",
         "feature2": "דיבור",
         "feature3": "הקלדה",
@@ -7152,7 +7876,7 @@ export const interfaceTranslations = {
       "list": {
         "back": "חזרה",
         "beats": "צעדים",
-        "continue": "המשך לתרגל",
+        "continue": "המשיכו לתרגל",
         "difficulty": {
           "easy": "קל",
           "hard": "קשה",
@@ -7166,111 +7890,111 @@ export const interfaceTranslations = {
         "phrases": "ביטויים",
         "practiced": "תורגלו",
         "progress": "התקדמות",
-        "start": "התחל ללמוד",
-        "subtitle": "תרגל שיחות בעברית מהחיים האמיתיים",
-        "subtitleDualRole": "תרגל את שני הצדדים בשיחה",
+        "start": "התחילו ללמוד",
+        "subtitle": "תרגלו שיחות בעברית מהחיים האמיתיים",
+        "subtitleDualRole": "תרגלו את שני הצדדים בשיחה",
         "title": "תרגול שיחה",
         "titleDualRole": "שיחות בשני תפקידים",
         "unavailable": "אין עדיין תרגול שיחה לשפה הזו."
       },
       "modeSelector": {
-        "subtitle": "בחר את מצב התרגול",
+        "subtitle": "בחרו את מצב התרגול",
         "title": "תרגול שיחה"
       },
       "modules": {
         "buildLine": {
-          "answerLabel": "השורה שלך",
-          "check": "בדוק",
-          "emptyAnswer": "הקש על האריחים למטה כדי לבנות את המשפט",
-          "hint": "הקש על המילים בסדר הנכון.",
-          "instruction": "בנה את השורה",
+          "answerLabel": "השורה שלכם",
+          "check": "בדקו",
+          "emptyAnswer": "הקישו על האריחים למטה כדי לבנות את המשפט",
+          "hint": "הקישו על המילים בסדר הנכון.",
+          "instruction": "בנו את השורה",
           "reset": "איפוס",
-          "targetLabel": "בנה את המשמעות הזו",
+          "targetLabel": "בנו את המשמעות הזו",
           "wordBankLabel": "מאגר מילים"
         },
         "chooseReply": {
-          "contextLabel": "איך תגיב?",
-          "hideTransliterations": "הסתר הגייה",
-          "hint": "בחר את השורה שמתאימה לרגע הזה.",
-          "instruction": "בחר את התשובה",
-          "showTransliterations": "הצג הגייה"
+          "contextLabel": "איך תגיבו?",
+          "hideTransliterations": "הסתירו הגייה",
+          "hint": "בחרו את השורה שמתאימה לרגע הזה.",
+          "instruction": "בחרו את התשובה",
+          "showTransliterations": "הציגו הגייה"
         },
         "correct": "נכון!",
         "guidedReplyChoice": {
-          "contextLabel": "אתה רוצה לומר:",
-          "description": "בחר את הביטוי הנכון בעברית מבין כמה אפשרויות",
-          "hideTransliterations": "הסתר תעתיק",
-          "hint": "בחר את התשובה הנכונה בעברית",
-          "instruction": "בחר את הביטוי בעברית",
-          "name": "בחר תשובה בעברית",
-          "showTransliterations": "הצג תעתיק"
+          "contextLabel": "אתם רוצים לומר:",
+          "description": "בחרו את הביטוי הנכון בעברית מבין כמה אפשרויות",
+          "hideTransliterations": "הסתירו תעתיק",
+          "hint": "בחרו את התשובה הנכונה בעברית",
+          "instruction": "בחרו את הביטוי בעברית",
+          "name": "בחרו תשובה בעברית",
+          "showTransliterations": "הציגו תעתיק"
         },
         "incorrect": "לא בדיוק. הנה התשובה הנכונה:",
         "listenMeaningChoice": {
-          "description": "הקשב לעברית ובחר את התרגום הנכון לאנגלית",
-          "hint": "הפעל את השמע ובחר את התרגום הנכון לאנגלית",
-          "instruction": "הקשב ובחר את המשמעות",
-          "name": "הקשב ובחר משמעות",
-          "playHint": "לחץ כדי לשמוע את הביטוי בעברית"
+          "description": "הקשיבו לעברית ובחרו את התרגום הנכון לאנגלית",
+          "hint": "הפעילו את השמע ובחרו את התרגום הנכון לאנגלית",
+          "instruction": "הקשיבו ובחרו את המשמעות",
+          "name": "הקשיבו ובחרו משמעות",
+          "playHint": "לחצו כדי לשמוע את הביטוי בעברית"
         },
-        "partial": "קרוב! בדוק את התשובה הנכונה למטה.",
+        "partial": "קרוב! בדקו את התשובה הנכונה למטה.",
         "readAndMatch": {
-          "hint": "קרא את השורה המלאה ובחר את ההתאמה.",
-          "instruction": "קרא והתאם",
-          "submitHint": "הקש שוב על התשובה שנבחרה כדי לשלוח"
+          "hint": "קראו את השורה המלאה ובחרו את ההתאמה.",
+          "instruction": "קראו והתאימו",
+          "submitHint": "הקישו שוב על התשובה שנבחרה כדי לשלוח"
         },
         "shadowRepeat": {
-          "description": "הקשב לביטוי בעברית וחזור עליו בקול",
+          "description": "הקשיבו לביטוי בעברית וחזרו עליו בקול",
           "encouragement": "חזרה אחרי הדובר עוזרת לבנות זיכרון שרירי להגייה",
           "feedback": "תרגול מעולה!",
           "hebrewLabel": "עברית",
-          "hideText": "הסתר טקסט",
-          "hint": "הקשב לביטוי וחזור עליו בקול",
-          "instruction": "הקשב וחזור",
-          "name": "הקשב וחזור",
-          "playHint": "הקשב כמה פעמים שצריך",
+          "hideText": "הסתירו טקסט",
+          "hint": "הקשיבו לביטוי וחזרו עליו בקול",
+          "instruction": "הקשיבו וחזרו",
+          "name": "הקשיבו וחזרו",
+          "playHint": "הקשיבו כמה פעמים שצריך",
           "pronunciationLabel": "הגייה",
-          "showText": "הצג טקסט לעזרה",
-          "skip": "דלג בינתיים",
+          "showText": "הציגו טקסט לעזרה",
+          "skip": "דלגו בינתיים",
           "success": "אמרתי את זה!"
         },
         "speechLineRecognition": {
-          "emptyTranscript": "השורה שתאמר תופיע כאן.",
-          "error": "לא הצלחתי לשמוע בבירור. נסה שוב או דלג בינתיים.",
+          "emptyTranscript": "השורה שתאמרו תופיע כאן.",
+          "error": "לא הצלחתי לשמוע בבירור. נסו שוב או דלגו בינתיים.",
           "heardLabel": "שמעתי",
           "heardResponse": "שמעתי: {{transcript}}",
-          "hint": "הקשב קודם, ואז לחץ על המיקרופון ואמור את המשפט בעברית.",
-          "instruction": "אמור את השורה בקול",
+          "hint": "הקשיבו קודם, ואז לחצו על המיקרופון ואמרו את המשפט בעברית.",
+          "instruction": "אמרו את השורה בקול",
           "kicker": "חימום קולי",
           "listening": "מקשיב...",
           "matchGood": "זה נשמע מתאים.",
           "matchLow": "זה עדיין לא נשמע קרוב.",
           "matchPartial": "קרוב. אולי חסרות כמה מילים.",
           "missingWords": "חסר: {{words}}",
-          "skip": "דלג",
+          "skip": "דלגו",
           "skipped": "ניסיון הדיבור דולג",
-          "startListening": "התחל לדבר",
-          "stopListening": "הפסק להקשיב",
-          "submit": "השתמש בתשובה הזו",
+          "startListening": "התחילו לדבר",
+          "stopListening": "הפסיקו להקשיב",
+          "submit": "השתמשו בתשובה הזו",
           "targetLabel": "שורת היעד",
-          "unsupported": "זיהוי דיבור עדיין לא זמין בדפדפן הזה. דלג בינתיים, או נסה ב-Chrome/Edge במכשיר עם גישה למיקרופון."
+          "unsupported": "זיהוי דיבור עדיין לא זמין בדפדפן הזה. דלגו בינתיים, או נסו ב-Chrome/Edge במכשיר עם גישה למיקרופון."
         },
-        "submit": "שלח",
+        "submit": "שלחו",
         "typeInput": {
-          "contextLabel": "אתה רוצה לומר:",
+          "contextLabel": "אתם רוצים לומר:",
           "correctAnswer": "התשובה הנכונה:",
-          "description": "הקלד את הביטוי בעברית או בתעתיק",
+          "description": "הקלידו את הביטוי בעברית או בתעתיק",
           "hebrew": "עברית",
-          "hint": "טיפ: הקשב לשמע כדי לקבל עזרה בהגייה",
-          "hintHebrew": "הקלד את הביטוי בעברית",
-          "hintTranslit": "הקלד את התעתיק (ההגייה)",
-          "instruction": "הקלד את התשובה",
-          "name": "הקלד את התשובה",
-          "placeholderHebrew": "הקלד בעברית...",
-          "placeholderTranslit": "הקלד את התעתיק...",
-          "switchToEnglish": "הצג אנגלית",
-          "switchToHebrew": "עבור לעברית",
-          "switchToTranslit": "עבור לתעתיק",
+          "hint": "טיפ: הקשיבו לשמע כדי לקבל עזרה בהגייה",
+          "hintHebrew": "הקלידו את הביטוי בעברית",
+          "hintTranslit": "הקלידו את התעתיק (ההגייה)",
+          "instruction": "הקלידו את התשובה",
+          "name": "הקלידו את התשובה",
+          "placeholderHebrew": "הקלידו בעברית...",
+          "placeholderTranslit": "הקלידו את התעתיק...",
+          "switchToEnglish": "הציגו אנגלית",
+          "switchToHebrew": "עברו לעברית",
+          "switchToTranslit": "עברו לתעתיק",
           "transliteration": "תעתיק"
         }
       },
@@ -7281,20 +8005,20 @@ export const interfaceTranslations = {
         "completed": "המפגש הושלם",
         "correct": "נכון",
         "excellent": "מצוין!",
-        "excellentMsg": "אתה משתלט על הביטויים האלה!",
+        "excellentMsg": "אתם משתלטים על הביטויים האלה!",
         "finish": "סיום",
         "good": "מאמץ יפה!",
-        "goodMsg": "המשך לתרגל ותשתפר!",
+        "goodMsg": "המשיכו לתרגל ותשתפרו!",
         "great": "עבודה נהדרת!",
-        "greatMsg": "אתה מתקדם יפה!",
+        "greatMsg": "אתם מתקדמים יפה!",
         "incorrect": "שגוי",
-        "keepGoing": "המשך כך!",
-        "keepGoingMsg": "למידה לוקחת זמן - אתה בדרך הנכונה!",
+        "keepGoing": "המשיכו כך!",
+        "keepGoingMsg": "למידה לוקחת זמן - אתם בדרך הנכונה!",
         "partial": "חלקי",
         "phrasesPracticed": "ביטויים שתורגלו",
-        "practiceAgain": "תרגל שוב",
-        "reviewSaved": "חזור על השמורים",
-        "savedCount": "שמרת {{count}} ביטויים לחזרה",
+        "practiceAgain": "תרגלו שוב",
+        "reviewSaved": "חזרו על השמורים",
+        "savedCount": "שמרתם {{count}} ביטויים לחזרה",
         "savedPhrases": "ביטויים שמורים",
         "reviewShort": "חזרה"
       },
@@ -7317,17 +8041,65 @@ export const interfaceTranslations = {
         }
       }
     },
+    "daily": {
+      "badge": {
+        "claimStars": "קבלו את הכוכבים שלכם",
+        "completeQuests": "השלימו משימות כדי לזכות בכוכבים",
+        "finishQuests": "סיימו משימות כדי לפתוח את פרסי הכוכבים שלהן.",
+        "starsReady": "יש לכם +{{stars}} ⭐ מוכנים במשימות שהושלמו."
+      },
+      "tasks": {
+        "focus": {
+          "description": "תפסו חמישה התאמות מושלמות עם {{letter}}."
+        },
+        "spice": {
+          "description": "נצחו סיבוב עם {{constraint}} פעיל."
+        },
+        "warmup": {
+          "description": "שחקו שתי ריצות מהירות כדי לערבב את הזרם."
+        }
+      }
+    },
+    "dailyReview": {
+      "checkBackTomorrow": "עבודה מצוינת. חזרו מחר.",
+      "focusOn": "התמקדו ב־{{symbol}} ({{name}})"
+    },
     "game": {
+      "accessibility": {
+        "showIntroductions": "הציגו הצגות"
+      },
+      "controls": {
+        "install": "התקינו אפליקציה",
+        "playAgain": "שחקו שוב",
+        "start": "התחילו משחק"
+      },
       "labels": {
         "bestStreak": "רצף שיא",
         "bestWave": "גל שיא"
       },
       "setup": {
+        "installDescription": "התקינו אפליקציה",
         "letterPreview": "תצוגה מקדימה: הקורס הזה מלמד בינתיים {{taught}} מתוך {{total}} אותיות.",
-        "letterPreviewOpen": "תצוגה מקדימה: הקורס הזה מלמד בינתיים {{taught}} תווי פתיחה."
+        "letterPreviewOpen": "תצוגה מקדימה: הקורס הזה מלמד בינתיים {{taught}} תווי פתיחה.",
+        "subtitleFallback": "גררו את האותיות לתיבות הנכונות!"
+      },
+      "win": {
+        "continue": "המשיכו לשחק",
+        "message": "הגעתם ליעד שלכם!",
+        "sessionCorrectPrefix": "תפסתם",
+        "title": "ניצחתם!"
       }
     },
     "home": {
+      "cta": {
+        "play": "שחקו"
+      },
+      "languagePicker": {
+        "helper": "החליפו בכל רגע כדי לתרגל כתב אחר."
+      },
+      "progress": {
+        "playToUnlock": "שחקו מושב כדי להתחיל לפתוח הישגים."
+      },
       "scenic": {
         "aboutStage": "מה לומדים כאן?",
         "available": "זמין",
@@ -7343,7 +8115,7 @@ export const interfaceTranslations = {
         "lockedSubtitle": "נעול · {{requirement}}",
         "plan": {
           "core": "ליבה",
-          "questsSubtitle": "צבור כוכבים במשימות של היום",
+          "questsSubtitle": "צברו כוכבים במשימות של היום",
           "questsTitle": "משימות יומיות",
           "reinforce": "חיזוק",
           "reviewSubtitle": "{{count}} פריטים מוכנים לחזרה",
@@ -7353,13 +8125,13 @@ export const interfaceTranslations = {
         "reading": {
           "detail": "מבנה משפט וקריאה מודרכת",
           "planTitle": "משפטים וקריאה",
-          "subtitle": "קרא טקסטים שבנויים ממילים שאתה מכיר",
+          "subtitle": "קראו טקסטים שבנויים ממילים שאתם מכירים",
           "title": "משפטים וקריאה"
         },
-        "testOut": "כבר יודע את זה? עבור מבחן",
+        "testOut": "כבר יודעים את זה? עברו מבחן",
         "words": {
-          "continuePack": "המשך את {{pack}}",
-          "defaultPack": "חבילת המילים שלך",
+          "continuePack": "המשיכו את {{pack}}",
+          "defaultPack": "חבילת המילים שלכם",
           "planTitle": "Bridge Builder",
           "title": "Bridge Builder"
         }
@@ -7378,9 +8150,9 @@ export const interfaceTranslations = {
         "howTitle": "איך לומדים את זה",
         "laterCta": "אולי אחר כך",
         "modesTitle": "המשחקים בשלב הזה",
-        "playCta": "שחק",
+        "playCta": "שחקו",
         "stageTitle": "שלב {{number}}: {{label}}",
-        "startCta": "התחל {{label}}",
+        "startCta": "התחילו {{label}}",
         "unlockedBanner": "שלב חדש נפתח!",
         "whatTitle": "מה לומדים"
       },
@@ -7396,11 +8168,11 @@ export const interfaceTranslations = {
       },
       "nextStep": {
         "nextUp": "השלב הבא: {{label}}",
-        "startCta": "התחל {{label}}",
-        "unlockedTitle": "אתה מוכן להתקדם: {{label}} נפתח!"
+        "startCta": "התחילו {{label}}",
+        "unlockedTitle": "אתם מוכנים להתקדם: {{label}} נפתח!"
       },
       "reinforcement": {
-        "dailyReview": "חזרה מרווחת על כל מה שלמדת",
+        "dailyReview": "חזרה מרווחת על כל מה שלמדתם",
         "deepScript": "ריצות מבוך שמחזקות אותיות, מילים ומשפטים"
       },
       "stages": {
@@ -7422,16 +8194,16 @@ export const interfaceTranslations = {
         }
       },
       "testOut": {
-        "failedBody": "המשך לתרגל — בקרוב תגיע לשם.",
+        "failedBody": "המשיכו לתרגל — בקרוב תגיעו לשם.",
         "failedTitle": "עוד לא לגמרי",
         "passedBody": "השלב הבא פתוח עכשיו.",
-        "passedTitle": "עברת!"
+        "passedTitle": "עברתם!"
       },
       "unlock": {
         "conversation": {
           "progress": "הושלמו {{current}} מתוך {{target}} סצנות קריאה",
           "remaining": "עוד {{remaining}} סצנות לפתיחה",
-          "requirement": "השלם {{target}} סצנות קריאה"
+          "requirement": "השלימו {{target}} סצנות קריאה"
         },
         "letters": {
           "requirement": "זמין מההתחלה"
@@ -7439,12 +8211,12 @@ export const interfaceTranslations = {
         "reading": {
           "progress": "הושלמו {{current}} מתוך {{target}} חבילות מילים",
           "remaining": "עוד {{remaining}} חבילות לפתיחה",
-          "requirement": "השלם {{target}} חבילות מילים ב-Bridge Builder"
+          "requirement": "השלימו {{target}} חבילות מילים ב-Bridge Builder"
         },
         "words": {
           "progress": "תורגלו {{current}} מתוך {{target}} אותיות",
           "remaining": "עוד {{remaining}} אותיות לפתיחה",
-          "requirement": "תרגל {{target}} אותיות ב-Letter River"
+          "requirement": "תרגלו {{target}} אותיות ב-Letter River"
         }
       }
     },
@@ -7453,15 +8225,15 @@ export const interfaceTranslations = {
         "back": "חזרה",
         "goalLabel": "מטרה: ",
         "sceneLabel": "סצנה",
-        "start": "התחל סצנה",
+        "start": "התחילו סצנה",
         "title": "תרגול בהקשר"
       },
       "buildLine": {
-        "answerPlaceholder": "הקש על מילים כדי לבנות את התשובה",
+        "answerPlaceholder": "הקישו על מילים כדי לבנות את התשובה",
         "continue": "המשך",
         "correctMessage": "תשובה יפה.",
-        "tapHint": "בחר את המילים לתשובה שלך.",
-        "tryAgain": "נסה שוב",
+        "tapHint": "בחרו את המילים לתשובה שלכם.",
+        "tryAgain": "נסו שוב",
         "tryAgainMessage": "זו לא בדיוק התשובה. אפשר לנסות שוב או להמשיך."
       },
       "chooseReply": {
@@ -7472,19 +8244,19 @@ export const interfaceTranslations = {
       "recap": {
         "finish": "חזרה למסע",
         "title": "הסצנה הושלמה!",
-        "youRecognised": "זיהית",
-        "youUsed": "השתמשת במילים"
+        "youRecognised": "זיהיתם",
+        "youUsed": "השתמשתם במילים"
       },
       "scene": {
         "exit": "יציאה מהסצנה"
       },
       "spotWords": {
         "continue": "המשך",
-        "hint": "הקש על המילים מהחבילה שלך.",
-        "instruction": "מצא את המילים שאתה מכיר",
-        "lineLabel": "הקש על מילים שאתה מזהה מהחבילה שלך",
+        "hint": "הקישו על המילים מהחבילה שלכם.",
+        "instruction": "מצאו את המילים שאתם מכירים",
+        "lineLabel": "הקישו על מילים שאתם מזהים מהחבילה שלכם",
         "packWordsFound": "מילים מהחבילה נמצאו",
-        "tapHint": "הקש על המילים שאתה מזהה מהחבילה הזו."
+        "tapHint": "הקישו על המילים שאתם מזהים מהחבילה הזו."
       },
       "unavailable": {
         "back": "חזרה",
@@ -7494,7 +8266,7 @@ export const interfaceTranslations = {
     "postGame": {
       "actions": {
         "home": "בית",
-        "playAgain": "שחק שוב"
+        "playAgain": "שחקו שוב"
       },
       "levelUp": {
         "more": "+{count} אותיות נוספות עודכנו",
@@ -7502,7 +8274,7 @@ export const interfaceTranslations = {
         "title": "עדכון התקדמות"
       },
       "missed": {
-        "hint": "האותיות האלה יופיעו יותר במפגש הבא שלך!",
+        "hint": "האותיות האלה יופיעו יותר במפגש הבא שלכם!",
         "title": "אותיות לחזרה"
       },
       "stats": {
@@ -7511,7 +8283,7 @@ export const interfaceTranslations = {
         "lettersLabel": "אותיות",
         "scoreLabel": "ניקוד"
       },
-      "subtitle": "עבודה מצוינת! כך הלך לך:",
+      "subtitle": "עבודה מצוינת! כך הלך לכם:",
       "title": "המפגש הושלם!"
     },
     "read": {
@@ -7520,12 +8292,12 @@ export const interfaceTranslations = {
       "contextualPack": {
         "eyebrow": "מתוך מסע אוצר מילים",
         "heading": "קריאה בהקשר: {{pack}}",
-        "start": "התחל קריאה בהקשר",
+        "start": "התחילו קריאה בהקשר",
         "title": "קריאה בהקשר",
         "unavailable": "קריאה בהקשר לחבילה הזו עדיין לא זמינה בשפה שנבחרה."
       },
       "logbook": {
-        "subtitle": "תרגל שיחות אמיתיות תוך כדי שיט במורד הנהר.",
+        "subtitle": "תרגלו שיחות אמיתיות תוך כדי שיט במורד הנהר.",
         "title": "יומן הנהר",
         "todayRoutes": "המסלולים של היום"
       },
@@ -7534,28 +8306,28 @@ export const interfaceTranslations = {
         "vocab": "תרגול מילים"
       },
       "route": {
-        "begin": "התחל מסלול",
-        "chooseStop": "בחר תחנה במסלול",
+        "begin": "התחילו מסלול",
+        "chooseStop": "בחרו תחנה במסלול",
         "continue": "המשך",
-        "start": "התחל מסלול",
+        "start": "התחילו מסלול",
         "stopLabel": "תחנה {{number}}"
       },
       "sentence": {
         "card": {
-          "callToAction": "פתח תרגול משפטים",
+          "callToAction": "פתחו תרגול משפטים",
           "progress": "תורגלו"
         },
         "dictionary": "ערך מילוני",
         "dictionaryTab": "מילון",
         "difficulty": "דרג {{level}}",
-        "freeResponsePlaceholder": "הקלד את התרגום שלך...",
+        "freeResponsePlaceholder": "הקלידו את התרגום שלכם...",
         "grade": {
           "correct": "נכון",
           "incorrect": "לא נכון",
           "partial": "חלקי"
         },
-        "gradeAction": "בדוק",
-        "gradeHint": "הקלד את התרגום ואז הקש על \"בדוק\"",
+        "gradeAction": "בדקו",
+        "gradeHint": "הקלידו את התרגום ואז הקישו על \"בדקו\"",
         "grammarBase": "בסיס",
         "grammarBaseMissing": "צורת הבסיס עדיין לא נמצאה",
         "grammarComingSoon": "הערות דקדוק מפורטות בקרוב.",
@@ -7570,25 +8342,25 @@ export const interfaceTranslations = {
         "grammarSegments": "חלקים",
         "grammarSuffixes": "סיומות",
         "grammarTab": "דקדוק",
-        "guidedPlaceholder": "בנה את התרגום שלך...",
+        "guidedPlaceholder": "בנו את התרגום שלכם...",
         "lastResult": "אחרון: {{result}}",
         "listeningMode": "קודם להקשיב",
-        "listeningPending": "כשיש שמע, הוא יושמע קודם. בינתיים, הקש כדי לחשוף את הטקסט.",
+        "listeningPending": "כשיש שמע, הוא יושמע קודם. בינתיים, הקישו כדי לחשוף את הטקסט.",
         "next": "הבא",
         "noDictionary": "עדיין לא נמצא ערך מילוני.",
         "noResponse": "אין תשובה",
         "noSentence": "אין עדיין משפט זמין.",
-        "restartCard": "התחל את הכרטיס מחדש",
-        "resultsSummary": "סיימת את הכרטיס! כך הלך לך.",
+        "restartCard": "התחילו את הכרטיס מחדש",
+        "resultsSummary": "סיימתם את הכרטיס! כך הלך לכם.",
         "resultsTitle": "תוצאות תרגול המשפטים",
-        "showText": "הצג טקסט",
-        "translationPrompt": "תרגם את המשפט הזה",
-        "useHint": "השתמש כרמז",
+        "showText": "הציגו טקסט",
+        "translationPrompt": "תרגמו את המשפט הזה",
+        "useHint": "השתמשו כרמז",
         "wordHelper": "עוזר המילים",
-        "yourAnswerLabel": "התשובה שלך"
+        "yourAnswerLabel": "התשובה שלכם"
       },
       "sentenceReadingTitle": "קריאת משפטים",
-      "sentencesIntro": "תרגל משפטים שלמים: הקש על מילים לקבלת עזרה, ואז נסה לתרגם.",
+      "sentencesIntro": "תרגלו משפטים שלמים: הקישו על מילים לקבלת עזרה, ואז נסו לתרגם.",
       "starter": "למתחילים",
       "starterDesc": "מושלם למתחילים. טקסטים קצרים ופשוטים לבניית הבסיס."
     },
@@ -7600,7 +8372,7 @@ export const interfaceTranslations = {
         },
         "coreStoryVerbs": {
           "subtitle": "פעלי פעולה חיוניים לסיפור סיפורים",
-          "title": "פעלים לסיפור"
+          "title": "פעלי ליבה לסיפור"
         },
         "everydayTopics": {
           "subtitle": "נושאי שיחה ודברים נפוצים",
@@ -7623,22 +8395,124 @@ export const interfaceTranslations = {
           "title": "זמן ורצף"
         }
       },
-      "meaningNotPronunciation": "זו המשמעות. עכשיו הקלד איך המילה נהגית.",
+      "hideAnswer": "הסתירו תשובה",
+      "meaningNotPronunciation": "זו המשמעות. עכשיו הקלידו איך המילה נהגית.",
       "results": {
         "back": "חזרה",
         "meaning": "משמעות",
         "practiceWord": "מילת תרגול",
         "title": "תוצאות קריאה",
         "translation": "תרגום",
-        "tryAgain": "נסה שוב",
-        "yourAnswer": "התשובה שלך"
-      }
+        "tryAgain": "נסו שוב",
+        "yourAnswer": "התשובה שלכם"
+      },
+      "showAnswer": "הציגו תשובה"
     },
     "srs": {
       "maturity": {
         "learning": "בלמידה",
         "mature": "בשל",
         "young": "צעיר"
+      }
+    },
+    "streak": {
+      "greatStart": "התחלה מצוינת! המשיכו כך",
+      "repair": "תקנו רצף (20 כוכבים)",
+      "restoreTo": "שחזרו ל־{{count}} ימים",
+      "startJourney": "התחילו את המסע שלכם!"
+    },
+    "tutorial": {
+      "clickToContinue": "👆 לחצו על האלמנט המודגש כדי להמשיך",
+      "skip": "דלגו על הדרכה"
+    },
+    "tutorials": {
+      "firstTime": {
+        "accessibilityOptions": {
+          "description": "התאימו את מהירות המשחק, השתמשו בגופנים ידידותיים לדיסלקציה, הפעילו מצב קליק במקום גרירה ועוד הרבה יותר. נסו הגדרות שונות כדי למצוא את מה שהכי מתאים לכם!"
+        },
+        "achievementsOverview": {
+          "description": "הרוויחו תגים על ידי השלמת אתגרים! כל תג עוקב אחר ההישגים שלכם.",
+          "title": "אוסף התגים שלכם"
+        },
+        "appLanguage": {
+          "description": "זה מגדיר את השפה עבור כל התפריטים, הלחצנים וההוראות. בחרו את השפה שהכי נוח לכם לקרוא.",
+          "title": "בחרו את שפת הממשק שלכם"
+        },
+        "backToHome": {
+          "title": "מוכנים לשחק?"
+        },
+        "badgeTiers": {
+          "description": "לכל תג יש שכבות ברונזה, כסף וזהב. השלימו יעדים קשים יותר כדי לעלות רמה ולהרוויח יותר כוכבים!"
+        },
+        "confirmLanguages": {
+          "description": "לחצו על המשך כשתהיו מוכנים. תמיד תוכלו לשנות אותם מאוחר יותר בהגדרות."
+        },
+        "navigateToAchievements": {
+          "description": "בואו נראה באילו תגים אתם יכולים לזכות. נעבור לדף ההישגים כעת."
+        },
+        "navigateToSettings": {
+          "description": "כעת נבקר בהגדרות כדי לראות כיצד תוכלו להתאים את המשחק לסגנון הלמידה שלכם.",
+          "title": "התאימו אישית את החוויה שלכם"
+        },
+        "navigation": {
+          "description": "השתמשו בניווט התחתון כדי לחקור. בית מציג את ההתקדמות שלכם, שחקו מתחיל משחק, קריאה מאפשרת לתרגל קריאה, הישגים מציג תגים, והגדרות מאפשרות לכם להתאים אישית."
+        },
+        "playButton": {
+          "description": "לחצו על כפתור ההפעלה למטה בכל פעם שאתם מוכנים להתאמן! אנו נדריך אתכם בהגדרת המשחק.",
+          "title": "התחילו את המשחק הראשון שלכם"
+        },
+        "practiceLanguage": {
+          "description": "בחרו את השפה שאתם רוצים לתרגל! זה קובע אילו אותיות תראו במשחק.",
+          "title": "בחרו מה ללמוד"
+        },
+        "progress": {
+          "description": "כאן תוכלו לעקוב אחר הרצף, הרמה והתג האחרון שלכם. כל משחק שאתם משחקים זוכה בכוכבים כדי לעלות רמה!",
+          "title": "ההתקדמות שלכם"
+        },
+        "quests": {
+          "description": "השלימו משימות יומיות כדי לזכות בכוכבי בונוס. קווסטים מתאפסים כל יום בחצות שעון ירושלים."
+        },
+        "settingsIntro": {
+          "description": "כאן תוכלו להתאים אישית את אופן הפעולה של המשחק כך שיתאים לצרכים שלכם. כל אחד לומד אחרת!"
+        },
+        "welcome": {
+          "description": "Letter River עוזר לכם ללמוד אותיות באמצעות משחק אינטראקטיבי. ראשית, בואו נגדיר את השפות שלכם!"
+        }
+      },
+      "gameSetup": {
+        "goalSetting": {
+          "description": "השתמשו ב-+ וב- כדי להגדיר את הרמה שעליכם להכות כדי לנצח במשחק. התחילו נמוך אם אתם חדשים, הגדילו כדי להשתפר!",
+          "title": "הגדירו את המטרה שלכם"
+        },
+        "practiceModes": {
+          "description": "בחרו עיצורים, תנועות או אותיות משולבות. אתם יכולים לתרגל סוג אחד או לערבב אותם!",
+          "title": "מה לתרגל"
+        },
+        "setupIntro": {
+          "description": "בחרו מה לתרגל והגדירו את המטרה שלכם לפני המשחק!"
+        },
+        "startGame": {
+          "description": "לחצו על \"התחילו\"! אותיות יזרמו על פני המסך – גררו כל אחת אל התיבה התואמת לה בתחתית.",
+          "title": "מוּכָנִים? בואו נשחק!"
+        }
+      },
+      "tour": {
+        "homeFeatures": {
+          "description": "עקבו אחר ההתקדמות שלכם, השלימו משימות יומיות וקבלו גישה למשחק מכאן."
+        },
+        "tourAchievements": {
+          "description": "הציגו את כל התגים הזמינים ועקבו אחר ההישגים שלכם."
+        },
+        "tourComplete": {
+          "description": "ראיתם את כל התכונות העיקריות. לחצו על כפתור שחקו בכל עת כדי להתחיל להתאמן!"
+        },
+        "tourRead": {
+          "description": "תרגלו תרגום טקסטים מילה אחר מילה. בחרו טקסט, הקלידו תרגומים ולחצו Enter כדי להמשיך.",
+          "title": "קריאה"
+        },
+        "tourSettings": {
+          "description": "התאימו אישית את מהירות המשחק, הגופנים ואפשרויות הנגישות כך שיתאימו לסגנון הלמידה שלכם."
+        }
       }
     },
     "ui": {
@@ -7907,7 +8781,7 @@ export const interfaceTranslations = {
         "completed": "הושלם!",
         "continue": "המשך",
         "mismatches": "אי־התאמות: {{count}}",
-        "showHint": "הצג רמז",
+        "showHint": "הציגו רמז",
         "time": "זמן: {{seconds}} שנ׳",
         "wordsLearned": "מילים שנלמדו:"
       },
@@ -7993,7 +8867,7 @@ export const interfaceTranslations = {
         "wordExpedition": "משלחת מילים",
         "wordPack": "חבילת מילים",
         "words": "מילים",
-        "wordsDesc": "איית מילים אות אחר אות"
+        "wordsDesc": "אייתו מילים אות אחר אות"
       },
       "loosePlanksGame": {
         "back": "חזרה",
@@ -8518,7 +9392,7 @@ export const interfaceTranslations = {
     "achievementSections": {
       "bridgeBuilder": "वोकैब बिल्डर",
       "deepScript": "Deep Script",
-      "letterRiver": "पत्र नदी"
+      "letterRiver": "लेटर रिवर"
     },
     "app": {
       "brand": {
@@ -8557,6 +9431,9 @@ export const interfaceTranslations = {
       }
     },
     "badges": {
+      "accuracyAce": {
+        "summary": "90% या अधिक सटीकता के साथ {{goal}} गेम पूरे करें"
+      },
       "bridgeArchitect": {
         "name": "शब्द वास्तुकार",
         "summary": "वोकैब बिल्डर के {{goal}} सत्र पूरे करें।",
@@ -8575,6 +9452,12 @@ export const interfaceTranslations = {
           "3": "अटूट शब्द-भंडार"
         }
       },
+      "comebackKid": {
+        "summary": "लकीर टूटने के बाद {{goal}} बार वापस आकर खेलें"
+      },
+      "dedicatedScholar": {
+        "summary": "कुल {{goal}} अक्षर पकड़ें"
+      },
       "dungeonDelver": {
         "name": "डंजन खोजी",
         "summary": "Deep Script में {{goal}} लड़ाइयाँ जीतें।",
@@ -8583,6 +9466,18 @@ export const interfaceTranslations = {
           "2": "रून योद्धा",
           "3": "डंजन मास्टर"
         }
+      },
+      "earlyBird": {
+        "summary": "सुबह (5:00-11:00) {{goal}} गेम खेलें"
+      },
+      "explorer": {
+        "summary": "{{goal}} अलग-अलग गेम मोड आज़माएं"
+      },
+      "firstFlow": {
+        "summary": "गेम पूरे करें: {{goal}}।"
+      },
+      "gemChaser": {
+        "summary": "{{goal}} बोनस राउंड जीतें।"
       },
       "ironWill": {
         "name": "लौह संकल्प",
@@ -8593,6 +9488,21 @@ export const interfaceTranslations = {
           "3": "महान चैंपियन"
         }
       },
+      "letterMaster": {
+        "summary": "बिना चूके लगातार {{goal}} अक्षर पकड़ें।"
+      },
+      "marathonRunner": {
+        "summary": "{{goal}} लंबे गेम (30+ पकड़) पूरे करें"
+      },
+      "nightOwl": {
+        "summary": "रात में (20:00-2:00) {{goal}} गेम खेलें"
+      },
+      "perfectionist": {
+        "summary": "परफेक्ट गेम (बिना किसी गलती के) पूरे करें: {{goal}}"
+      },
+      "rapidLearner": {
+        "summary": "{{goal}} कमजोर अक्षरों की सटीकता 50% या अधिक तक सुधारें"
+      },
       "runeVanquisher": {
         "name": "रून विजेता",
         "summary": "Deep Script में {{goal}} मिनीबॉस हराएँ।",
@@ -8601,6 +9511,18 @@ export const interfaceTranslations = {
           "2": "रून भंजक",
           "3": "सर्वोच्च विजेता"
         }
+      },
+      "speedDemon": {
+        "summary": "तेज़ गति से {{goal}} गेम पूरे करें"
+      },
+      "steadyStreak": {
+        "summary": "लगातार {{goal}} दिन खेलें।"
+      },
+      "varietySeeker": {
+        "summary": "{{goal}} अलग-अलग अक्षरों का अभ्यास करें"
+      },
+      "weekendWarrior": {
+        "summary": "सप्ताहांत पर {{goal}} गेम खेलें"
       },
       "wordCollector": {
         "name": "शब्द संग्राहक",
@@ -8903,6 +9825,14 @@ export const interfaceTranslations = {
       "title": "दैनिक समीक्षा"
     },
     "game": {
+      "bonus": {
+        "catchHere": "यहाँ पकड़ें!",
+        "instruction": "रत्न पकड़ें!"
+      },
+      "controls": {
+        "install": "एप्लिकेशन इंस्टॉल करें",
+        "leave": "खेल छोड़ें"
+      },
       "labels": {
         "bestStreak": "सबसे लंबी स्ट्रीक",
         "bestWave": "सबसे अच्छी वेव"
@@ -8925,9 +9855,14 @@ export const interfaceTranslations = {
         }
       },
       "setup": {
+        "installDescription": "एप्लिकेशन इंस्टॉल करें",
         "letterPreview": "प्रीव्यू: यह कोर्स अभी {{total}} में से {{taught}} अक्षर सिखाता है।",
         "letterPreviewOpen": "प्रीव्यू: यह कोर्स अभी {{taught}} शुरुआती वर्ण सिखाता है।",
-        "selectAtLeastOne": "गेम शुरू करने से पहले कम से कम 1 विकल्प चुनें।"
+        "selectAtLeastOne": "गेम शुरू करने से पहले कम से कम 1 विकल्प चुनें।",
+        "subtitleFallback": "अक्षरों को सही खानों में ले जाएँ!"
+      },
+      "status": {
+        "bonusInstruction": "रत्न पकड़ें!"
       }
     },
     "home": {
@@ -9307,7 +10242,7 @@ export const interfaceTranslations = {
         "ken": "हाँ",
         "know": "जानना",
         "language": "भाषा",
-        "late": "देर",
+        "late": "देर से",
         "later": "बाद में",
         "leave": "निकलना",
         "lehitraot": "अलविदा; फिर मिलेंगे",
@@ -9354,7 +10289,7 @@ export const interfaceTranslations = {
         "soon": "जल्द",
         "sorry": "माफ़ कीजिए; सुनिए",
         "start": "शुरू करना",
-        "still": "फिर भी",
+        "still": "अभी भी",
         "stop": "रुकना",
         "strange": "अजीब",
         "stranger": "अजनबी",
@@ -9379,7 +10314,7 @@ export const interfaceTranslations = {
         "tov": "अच्छा",
         "try": "कोशिश करना",
         "ugly": "बदसूरत",
-        "until": "जब तक",
+        "until": "तक",
         "wait": "इंतज़ार करना",
         "want": "चाहना",
         "water": "पानी",
@@ -9432,6 +10367,18 @@ export const interfaceTranslations = {
       "startJourney": "अपनी यात्रा शुरू करें!",
       "todayComplete": "आज: पूरा",
       "todayNotYet": "आज: अभी नहीं"
+    },
+    "tutorials": {
+      "firstTime": {
+        "navigation": {
+          "description": "नीचे दिए नेविगेशन से ऐप में घूमें। होम आपकी प्रगति दिखाता है, खेल से खेल शुरू होता है, पढ़ें में आप पाठ पढ़ने का अभ्यास करते हैं, उपलब्धियाँ बैज दिखाती हैं, और सेटिंग्स में आप बदलाव कर सकते हैं।"
+        }
+      },
+      "tour": {
+        "tourRead": {
+          "description": "पाठों का शब्द-दर-शब्द अनुवाद करने का अभ्यास करें। कोई पाठ चुनें, अनुवाद टाइप करें और आगे बढ़ने के लिए Enter दबाएँ।"
+        }
+      }
     },
     "ui": {
       "achievementShareCard": {
@@ -10328,13 +11275,25 @@ export const interfaceTranslations = {
         "conversation": {
           "description": "実際の会話を練習し、文脈の中で読みましょう",
           "name": "会話"
+        },
+        "deepScript": {
+          "description": "語彙の言葉で無限のダンジョンを探索しましょう"
+        },
+        "letterRiver": {
+          "description": "川を流れる文字をつかまえましょう"
+        },
+        "vocabBuilder": {
+          "description": "ゲームで語彙を学び、練習しましょう"
         }
       }
     },
     "badges": {
+      "accuracyAce": {
+        "summary": "90%以上の精度でゲームを{{goal}}回完了"
+      },
       "bridgeArchitect": {
         "name": "語彙の建築家",
-        "summary": "語彙ビルダーのセッションを{{goal}}回完了しよう。",
+        "summary": "語彙ビルダーのセッションを{{goal}}回完了しましょう。",
         "tiers": {
           "1": "板張り職人",
           "2": "語彙ビルダー",
@@ -10343,43 +11302,97 @@ export const interfaceTranslations = {
       },
       "bridgePerfectionist": {
         "name": "語彙の完璧主義者",
-        "summary": "ハートを失わずに語彙ビルダーのセッションを{{goal}}回完了しよう。",
+        "summary": "ハートを失わずに語彙ビルダーのセッションを{{goal}}回完了しましょう。",
         "tiers": {
           "1": "堅固な土台",
           "2": "完璧な建築",
           "3": "不屈の語彙"
         }
       },
+      "comebackKid": {
+        "summary": "連続記録が途切れた後に{{goal}}回戻ってプレイ"
+      },
+      "culturalAmbassador": {
+        "summary": "{{goal}}種類の異なる言語を試しましょう。"
+      },
+      "dedicatedScholar": {
+        "summary": "合計{{goal}}文字をキャッチ"
+      },
       "dungeonDelver": {
         "name": "ダンジョン探索者",
-        "summary": "ディープスクリプトの戦闘で{{goal}}回勝利しよう。",
+        "summary": "ディープスクリプトの戦闘で{{goal}}回勝利しましょう。",
         "tiers": {
           "1": "見習い書記",
           "2": "ルーン戦士",
           "3": "ダンジョンマスター"
         }
       },
+      "earlyBird": {
+        "summary": "朝にゲームを{{goal}}回プレイ（5:00-11:00）"
+      },
+      "explorer": {
+        "summary": "{{goal}}種類のゲームモードを試しましょう"
+      },
+      "firstFlow": {
+        "summary": "ゲームを{{goal}}回完了しましょう。"
+      },
+      "gemChaser": {
+        "summary": "ボーナスラウンドに{{goal}}回勝利しましょう。"
+      },
       "ironWill": {
         "name": "鉄の意志",
-        "summary": "ディープスクリプトの挑戦を{{goal}}回勝利で終えよう。",
+        "summary": "ディープスクリプトの挑戦を{{goal}}回勝利で終えましょう。",
         "tiers": {
           "1": "初めての制覇",
           "2": "歴戦の戦士",
           "3": "伝説の王者"
         }
       },
+      "languageSampler": {
+        "summary": "新しい言語を{{goal}}回試しましょう。"
+      },
+      "letterMaster": {
+        "summary": "ミスなしで{{goal}}文字連続キャッチ。"
+      },
+      "marathonRunner": {
+        "summary": "ロングゲーム（30回以上のキャッチ）を{{goal}}回完了"
+      },
+      "nightOwl": {
+        "summary": "夜にゲームを{{goal}}回プレイ（20:00-2:00）"
+      },
+      "perfectionist": {
+        "summary": "パーフェクトゲーム（ミスなし）を{{goal}}回達成"
+      },
+      "polyglotPioneer": {
+        "summary": "{{goal}}種類の異なる言語パックを試しましょう。"
+      },
+      "rapidLearner": {
+        "summary": "苦手な文字{{goal}}個の精度を50%以上に向上"
+      },
       "runeVanquisher": {
         "name": "ルーンの征服者",
-        "summary": "ディープスクリプトでミニボスを{{goal}}体倒そう。",
+        "summary": "ディープスクリプトでミニボスを{{goal}}体倒しましょう。",
         "tiers": {
           "1": "ボスキラー",
           "2": "ルーンブレイカー",
           "3": "至高の征服者"
         }
       },
+      "speedDemon": {
+        "summary": "速いスピードでゲームを{{goal}}回完了"
+      },
+      "steadyStreak": {
+        "summary": "{{goal}}日連続でプレイしてください。"
+      },
+      "varietySeeker": {
+        "summary": "{{goal}}種類の文字を練習"
+      },
+      "weekendWarrior": {
+        "summary": "週末にゲームを{{goal}}回プレイ"
+      },
       "wordCollector": {
         "name": "単語コレクター",
-        "summary": "語彙ビルダーで{{goal}}語を完成させよう。",
+        "summary": "語彙ビルダーで{{goal}}語を完成させましょう。",
         "tiers": {
           "1": "新米コレクター",
           "2": "単語愛好家",
@@ -10406,6 +11419,7 @@ export const interfaceTranslations = {
         "sectionPackDrawer": "{{section}}のパック",
         "sectionPackTray": "{{section}}のパック",
         "showAllPacks": "すべてのパックを表示",
+        "startPath": "学習ルートを始めましょう",
         "wordDetailsUnavailable": "詳細はありません"
       }
     },
@@ -10443,7 +11457,7 @@ export const interfaceTranslations = {
         "totalBeats": "総ステップ数"
       },
       "card": {
-        "description": "インタラクティブな練習で実生活のヘブライ語会話を身につけよう",
+        "description": "インタラクティブな練習で実生活のヘブライ語会話を身につけましょう",
         "feature1": "聞く",
         "feature2": "話す",
         "feature3": "入力",
@@ -10620,29 +11634,101 @@ export const interfaceTranslations = {
     },
     "daily": {
       "tasks": {
+        "accuracyChallenge": {
+          "description": "90%以上の精度でセッションを完了しましょう。"
+        },
+        "associationPractice": {
+          "description": "連想モードを有効にしてセッションを完了しましょう。"
+        },
         "bridgePerfect": {
-          "description": "ハートを失わずに語彙ビルダーのセッションを完了する。",
+          "description": "ハートを失わずに語彙ビルダーのセッションを完了しましょう。",
           "title": "完璧な語彙"
         },
         "bridgeSession": {
-          "description": "語彙ビルダーのセッションを1回完了する。",
+          "description": "語彙ビルダーのセッションを1回完了しましょう。",
           "title": "語彙の橋渡り"
         },
         "bridgeWords": {
-          "description": "語彙ビルダーで5語を完成させる。",
+          "description": "語彙ビルダーで5語を完成させましょう。",
           "title": "単語づくり"
         },
+        "clickMaster": {
+          "description": "クリックモードを有効にしてセッションで勝利しましょう。"
+        },
         "deepScriptCombat": {
-          "description": "ディープスクリプトの戦闘で3回勝利する。",
+          "description": "ディープスクリプトの戦闘で3回勝利しましょう。",
           "title": "ダンジョンの戦士"
         },
         "deepScriptRun": {
-          "description": "ディープスクリプトの挑戦を勝利で終える。",
+          "description": "ディープスクリプトの挑戦を勝利で終えましょう。",
           "title": "ダンジョン制覇者"
+        },
+        "doubleSession": {
+          "description": "今日、2回のセッションを完了しましょう。"
+        },
+        "finalFormsPractice": {
+          "description": "特殊文字モードでセッションを完了しましょう。"
+        },
+        "flameBuilder": {
+          "description": "15キャッチの完璧な連続を構築しましょう。"
+        },
+        "fontFlexibility": {
+          "description": "フォントシャッフルを有効にしてセッションを完了しましょう。"
+        },
+        "gemCollector": {
+          "description": "今日、2回のボーナスラウンドで勝利しましょう。"
+        },
+        "languageExplorer": {
+          "description": "今日、新しい言語を試しましょう。"
+        },
+        "levelClimber": {
+          "description": "1セッションでレベル12以上に到達しましょう。"
+        },
+        "multiModeMaster": {
+          "description": "2つ以上のモードを有効にしてセッションを完了しましょう。"
+        },
+        "noLivesLost": {
+          "description": "ライフを失わずにセッションを完了しましょう。"
+        },
+        "perfectRun": {
+          "description": "ミスなしで1セッションを完了しましょう。"
+        },
+        "pointSurge": {
+          "description": "1セッションで400ポイント以上を獲得しましょう。"
+        },
+        "powerSession": {
+          "description": "1回のセッションで25個以上のアイテムをキャッチしましょう。"
+        },
+        "randomChallenge": {
+          "description": "ランダム文字を有効にしてセッションを完了しましょう。"
+        },
+        "slowRiverZen": {
+          "description": "スローリバーモードで完璧な精度でセッションを完了しましょう。"
+        },
+        "speedPractice": {
+          "description": "速い流れ速度を有効にしてセッションを完了しましょう。"
+        },
+        "tripleThread": {
+          "description": "今日、3回の完全なセッションをプレイしましょう。"
+        },
+        "varietyPack": {
+          "description": "少なくとも8種類の異なる文字をキャッチしましょう。"
+        },
+        "vowelFocus": {
+          "description": "上級練習モードでセッションを完了しましょう。"
+        },
+        "waveChallenge": {
+          "description": "1つの波で8文字をキャッチしましょう。"
         }
       }
     },
     "game": {
+      "bonus": {
+        "instruction": "宝石を捕まえましょう！"
+      },
+      "controls": {
+        "close": "閉じる"
+      },
       "labels": {
         "bestStreak": "最長連続記録",
         "bestWave": "最高ウェーブ"
@@ -10667,10 +11753,22 @@ export const interfaceTranslations = {
       "setup": {
         "letterPreview": "プレビュー: このコースで現在学べる文字は{{total}}文字中{{taught}}文字です。",
         "letterPreviewOpen": "プレビュー: このコースで現在学べる入門文字は{{taught}}文字です。",
-        "selectAtLeastOne": "ゲームを始める前に、少なくとも1つ選んでください。"
+        "selectAtLeastOne": "ゲームを始める前に、少なくとも1つ選んでください。",
+        "subtitleFallback": "文字を正しい枠にドラッグしましょう！"
+      },
+      "status": {
+        "bonusInstruction": "宝石を捕まえましょう！"
       }
     },
     "home": {
+      "hero": {
+        "description": "単一の文字から始めるか、完全な単語に飛び込みましょう",
+        "modes": {
+          "letters": {
+            "description": "流れる文字をキャッチして正しいバスケットに入れましょう"
+          }
+        }
+      },
       "scenic": {
         "aboutStage": "ここでは何を学ぶ？",
         "available": "利用可能",
@@ -10695,10 +11793,10 @@ export const interfaceTranslations = {
         "reading": {
           "detail": "文の構造とガイド付き読解",
           "planTitle": "文と読解",
-          "subtitle": "知っている単語でできた文章を読もう",
+          "subtitle": "知っている単語でできた文章を読みましょう",
           "title": "文と読解"
         },
-        "testOut": "もう知っている？テストで飛ばす",
+        "testOut": "もう知っていますか？テストで飛ばす",
         "words": {
           "continuePack": "{{pack}}を続ける",
           "defaultPack": "単語パック"
@@ -10821,7 +11919,7 @@ export const interfaceTranslations = {
       "spotWords": {
         "continue": "続ける",
         "hint": "パックの単語をタップしてください。",
-        "instruction": "知っている単語を探そう",
+        "instruction": "知っている単語を探しましょう",
         "lineLabel": "パックで覚えた単語をタップ",
         "packWordsFound": "個のパック単語を発見",
         "tapHint": "このパックで覚えた単語をタップしてください。"
@@ -10882,7 +11980,7 @@ export const interfaceTranslations = {
         "todayRoutes": "今日のルート"
       },
       "mode": {
-        "sentences": "文章",
+        "sentences": "文",
         "vocab": "語彙を練習"
       },
       "noTexts": "この言語の読み物はまだありません。",
@@ -11037,7 +12135,7 @@ export const interfaceTranslations = {
         "hear": "聞く",
         "hello": "こんにちは; やあ",
         "help": "助ける",
-        "home": "我が家",
+        "home": "家",
         "house": "家",
         "however": "しかし",
         "idea": "アイデア",
@@ -11159,6 +12257,29 @@ export const interfaceTranslations = {
         "learning": "学習中",
         "mature": "定着",
         "young": "定着途中"
+      }
+    },
+    "streak": {
+      "startJourney": "旅を始めましょう！"
+    },
+    "tutorials": {
+      "firstTime": {
+        "navigateToAchievements": {
+          "title": "実績を確認してみましょう！"
+        },
+        "navigation": {
+          "description": "下部のナビゲーションで移動できます。[ホーム] では進捗を確認でき、[遊ぶ] でゲームを始め、[読む] で文章の読解を練習し、[実績] でバッジを見て、[設定] でカスタマイズできます。"
+        }
+      },
+      "gameSetup": {
+        "startGame": {
+          "title": "準備はいいですか？遊びましょう！"
+        }
+      },
+      "tour": {
+        "tourRead": {
+          "description": "文章を一語ずつ訳す練習をしましょう。文章を選び、訳を入力して Enter キーで次に進みます。"
+        }
       }
     },
     "ui": {
@@ -11688,7 +12809,7 @@ export const interfaceTranslations = {
         "suggestion": "ブリッジビルダーで新しい語彙パックを探してみましょう。全パックが開放されました！",
         "thankYou": "文字の川を応援していただきありがとうございます。開放された内容はこちらです:",
         "title": "プレミアムへようこそ！",
-        "tryThisFirst": "まずはこれを試そう"
+        "tryThisFirst": "まずはこれを試しましょう"
       },
       "profileEditorModal": {
         "avatarOption": "アバターの選択肢",
@@ -11703,7 +12824,7 @@ export const interfaceTranslations = {
         "allTiersComplete": "全ティア達成！+{{stars}} ⭐ 新しい実績に挑戦できます。",
         "claimErrorDescription": "スターをプロフィールに追加できませんでした。もう一度お試しください。",
         "claimErrorTitle": "報酬の受け取りエラー",
-        "claimFromQuest": "このクエストで +{{count}} ⭐ を受け取ろう！",
+        "claimFromQuest": "このクエストで +{{count}} ⭐ を受け取りましょう！",
         "claimedStars": "+{{stars}} ⭐ を受け取りました",
         "dailyRewardClaimed": "デイリー報酬を受け取りました",
         "dailyRewardsClaimed": "デイリー報酬を受け取りました",
@@ -11750,7 +12871,7 @@ export const interfaceTranslations = {
       },
       "roomChoiceScreen": {
         "choosePath": "道を選ぶ",
-        "guardianAwaits": "守護者が待っている",
+        "guardianAwaits": "守護者が待っています",
         "retreat": "撤退",
         "roomProgress": "部屋 {{current}} / {{total}}",
         "won": "{{count}}勝"
@@ -11794,7 +12915,7 @@ export const interfaceTranslations = {
       "sentenceIntroPopup": {
         "skip": "スキップ",
         "skipAria": "紹介をスキップ",
-        "title": "この単語を覚えよう"
+        "title": "これらの単語を覚えましょう"
       },
       "sessionNextStep": {
         "needsPracticeOne": "{{letters}}はもう少し練習が必要です",
@@ -11992,7 +13113,7 @@ export const interfaceTranslations = {
       },
       "weeklyRecapCard": {
         "brand": "文字の川",
-        "buildOne": "作ってみよう！",
+        "buildOne": "作ってみましょう！",
         "dismiss": "閉じる",
         "lettersPracticed": "練習した文字",
         "levelShort": "Lv. {{level}}",
@@ -12040,7 +13161,18 @@ export const interfaceTranslations = {
       "deepScript": "深层文字",
       "letterRiver": "字母河"
     },
+    "achievements": {
+      "description": "推进每一层以收集星星。每一个里程碑都会为你沿着希伯来字母河顺流而下的旅程提供动力。",
+      "profile": {
+        "claimStarsToLevel": "领取 +{{stars}} ⭐ 将它们添加到你的等级。",
+        "description": "追踪你的星星进度并领取奖励以在河流等级中提升。"
+      }
+    },
     "app": {
+      "languagePicker": {
+        "onboardingSubtitle": "选择你想要练习的界面语言和字母表。",
+        "onboardingTitle": "选择你的语言"
+      },
       "languagePreview": "预览",
       "nav": {
         "primary": "主导航",
@@ -12057,26 +13189,38 @@ export const interfaceTranslations = {
           "description": "练习真实对话，在语境中阅读",
           "name": "对话"
         }
+      },
+      "practicePicker": {
+        "helper": "选择你想要探索的语言包。"
       }
     },
     "badges": {
+      "accuracyAce": {
+        "summary": "以90%或更高的准确率完成 {{goal}} 局游戏"
+      },
       "bridgeArchitect": {
         "name": "词汇建筑师",
         "summary": "完成{{goal}}局词汇构建器。",
         "tiers": {
           "1": "铺板工",
-          "2": "词汇构建器",
+          "2": "词汇建造者",
           "3": "建筑大师"
         }
       },
       "bridgePerfectionist": {
         "name": "词汇完美主义者",
-        "summary": "不损失爱心完成{{goal}}局词汇构建器。",
+        "summary": "在词汇构建器中完成{{goal}}局，且不损失爱心。",
         "tiers": {
           "1": "坚实根基",
           "2": "无瑕建造",
           "3": "牢不可破的词汇"
         }
+      },
+      "comebackKid": {
+        "summary": "在连胜中断后回来玩 {{goal}} 次"
+      },
+      "dedicatedScholar": {
+        "summary": "累计接住 {{goal}} 个字母"
       },
       "dungeonDelver": {
         "name": "地牢探险者",
@@ -12087,6 +13231,18 @@ export const interfaceTranslations = {
           "3": "地牢主宰"
         }
       },
+      "earlyBird": {
+        "summary": "在早晨玩 {{goal}} 局游戏（5:00-11:00）"
+      },
+      "explorer": {
+        "summary": "尝试 {{goal}} 种不同的游戏模式"
+      },
+      "firstFlow": {
+        "summary": "完成 {{goal}} 局游戏。"
+      },
+      "gemChaser": {
+        "summary": "赢得 {{goal}} 个奖励回合。"
+      },
       "ironWill": {
         "name": "钢铁意志",
         "summary": "在深层文字中胜利通关{{goal}}次。",
@@ -12096,6 +13252,21 @@ export const interfaceTranslations = {
           "3": "传奇冠军"
         }
       },
+      "letterMaster": {
+        "summary": "连续接住 {{goal}} 个字母且无失误。"
+      },
+      "marathonRunner": {
+        "summary": "完成 {{goal}} 局长时游戏（接住30次以上）"
+      },
+      "nightOwl": {
+        "summary": "在夜间玩 {{goal}} 局游戏（20:00-2:00）"
+      },
+      "perfectionist": {
+        "summary": "完成 {{goal}} 局完美游戏（无错误）"
+      },
+      "rapidLearner": {
+        "summary": "将 {{goal}} 个薄弱字母的准确率提高到50%以上"
+      },
       "runeVanquisher": {
         "name": "符文征服者",
         "summary": "在深层文字中击败{{goal}}个小头目。",
@@ -12104,6 +13275,18 @@ export const interfaceTranslations = {
           "2": "破符者",
           "3": "至尊征服者"
         }
+      },
+      "speedDemon": {
+        "summary": "以快速速度完成 {{goal}} 局游戏"
+      },
+      "steadyStreak": {
+        "summary": "连续玩 {{goal}} 天。"
+      },
+      "varietySeeker": {
+        "summary": "练习 {{goal}} 个不同的字母"
+      },
+      "weekendWarrior": {
+        "summary": "在周末玩 {{goal}} 局游戏"
       },
       "wordCollector": {
         "name": "单词收藏家",
@@ -12347,9 +13530,12 @@ export const interfaceTranslations = {
       }
     },
     "daily": {
+      "badge": {
+        "starsReady": "你在已完成的任务中有 +{{stars}} ⭐ 准备就绪。"
+      },
       "tasks": {
         "bridgePerfect": {
-          "description": "不损失任何爱心完成一局词汇构建器。",
+          "description": "在词汇构建器中完成一局，且不损失任何爱心。",
           "title": "完美词汇"
         },
         "bridgeSession": {
@@ -12395,7 +13581,8 @@ export const interfaceTranslations = {
       "setup": {
         "letterPreview": "预览：本课程目前教授 {{total}} 个字母中的 {{taught}} 个。",
         "letterPreviewOpen": "预览：本课程目前教授 {{taught}} 个入门字符。",
-        "selectAtLeastOne": "开始游戏前，请至少选择 1 个选项。"
+        "selectAtLeastOne": "开始游戏前，请至少选择 1 个选项。",
+        "subtitleFallback": "把字母拖到正确的方框里！"
       }
     },
     "home": {
@@ -12882,11 +14069,82 @@ export const interfaceTranslations = {
       "typeHere": "输入翻译...",
       "word": "单词"
     },
+    "settings": {
+      "subtitle": "配置你的偏好"
+    },
     "srs": {
       "maturity": {
         "learning": "学习中",
         "mature": "熟练",
         "young": "初熟"
+      }
+    },
+    "tutorials": {
+      "firstTime": {
+        "accessibilityOptions": {
+          "description": "调整游戏速度、使用适合阅读障碍的字体、启用点击模式而不是拖动等等。尝试不同的设置，找到最适合你的设置！"
+        },
+        "achievementsOverview": {
+          "description": "通过完成挑战来赢得徽章！每个徽章都会记录你的成就。",
+          "title": "你的徽章收藏"
+        },
+        "appLanguage": {
+          "description": "这将设置所有菜单、按钮和说明的语言。选择你阅读起来最舒服的语言。",
+          "title": "选择你的界面语言"
+        },
+        "confirmLanguages": {
+          "description": "准备好后单击“继续”。你可以稍后在“设置”中更改这些内容。"
+        },
+        "navigateToAchievements": {
+          "description": "让我们看看你可以获得哪些徽章。我们现在将导航到成就页面。"
+        },
+        "navigateToSettings": {
+          "description": "现在，让我们访问“设置”，看看如何根据你的学习风格定制游戏。",
+          "title": "定制你的体验"
+        },
+        "navigation": {
+          "description": "使用底部导航进行探索。首页显示你的进度，游戏开始一局，阅读让你练习阅读文本，成就显示徽章，设置让你自定义。"
+        },
+        "playButton": {
+          "description": "当你准备好练习时，请点击下面的“播放”按钮！我们将指导你完成游戏设置。"
+        },
+        "practiceLanguage": {
+          "description": "选择你要练习的语言！这决定了你将在游戏中看到哪些字母。"
+        },
+        "progress": {
+          "description": "在这里你可以追踪你的连胜记录、等级和最新徽章。你玩的每场游戏都会赢得星星来升级！"
+        },
+        "settingsIntro": {
+          "description": "在这里你可以自定义游戏的运行方式以满足你的需求。每个人的学习方式都不一样！"
+        },
+        "welcome": {
+          "description": "Letter River 可帮助你通过互动游戏学习字母。首先，让我们设置你的语言！"
+        }
+      },
+      "gameSetup": {
+        "goalSetting": {
+          "description": "使用 + 和 - 设置你必须击败才能赢得比赛的级别。如果你是新手，从低级别开始，提高以改进！"
+        },
+        "practiceModes": {
+          "description": "选择辅音、元音或组合字母。你可以练习一种类型或混合使用它们！"
+        }
+      },
+      "tour": {
+        "homeFeatures": {
+          "description": "跟踪你的进度、完成每日任务并从这里访问游戏。"
+        },
+        "tourAchievements": {
+          "description": "查看所有可用徽章并跟踪你的成就。"
+        },
+        "tourComplete": {
+          "description": "你已经看到了所有主要功能。随时单击“播放”按钮即可开始练习！"
+        },
+        "tourRead": {
+          "description": "逐词练习翻译文本。选择一篇文本，输入译文，然后按 Enter 继续。"
+        },
+        "tourSettings": {
+          "description": "自定义游戏速度、字体和辅助功能选项以匹配你的学习风格。"
+        }
       }
     },
     "ui": {
@@ -13788,6 +15046,9 @@ export const interfaceTranslations = {
       }
     },
     "badges": {
+      "accuracyAce": {
+        "summary": "Complete {{goal}} partidas com 90% ou mais de precisão."
+      },
       "bridgeArchitect": {
         "name": "Arquiteto do Vocabulário",
         "summary": "Conclua {{goal}} sessões no Construtor de Vocabulário.",
@@ -13806,6 +15067,12 @@ export const interfaceTranslations = {
           "3": "Vocabulário Inabalável"
         }
       },
+      "comebackKid": {
+        "summary": "Volte a jogar {{goal}} vezes depois de quebrar uma sequência."
+      },
+      "dedicatedScholar": {
+        "summary": "Capture {{goal}} letras no total."
+      },
       "dungeonDelver": {
         "name": "Explorador de Masmorras",
         "summary": "Vença {{goal}} combates no Deep Script.",
@@ -13815,10 +15082,22 @@ export const interfaceTranslations = {
           "3": "Mestre da Masmorra"
         }
       },
+      "earlyBird": {
+        "summary": "Jogue {{goal}} partidas de manhã (5h-11h)."
+      },
+      "explorer": {
+        "summary": "Experimente {{goal}} modos de jogo diferentes."
+      },
+      "firstFlow": {
+        "summary": "Complete partidas: {{goal}}."
+      },
       "flameKeeper": {
         "tiers": {
           "3": "Inferno de Chamas"
         }
+      },
+      "gemChaser": {
+        "summary": "Ganhe {{goal}} rodadas de bônus."
       },
       "ironWill": {
         "name": "Vontade de Ferro",
@@ -13829,6 +15108,21 @@ export const interfaceTranslations = {
           "3": "Campeão Lendário"
         }
       },
+      "letterMaster": {
+        "summary": "Pegue {{goal}} letras seguidas sem errar."
+      },
+      "marathonRunner": {
+        "summary": "Complete {{goal}} partidas longas (30+ capturas)."
+      },
+      "nightOwl": {
+        "summary": "Jogue {{goal}} partidas à noite (20h-2h)."
+      },
+      "perfectionist": {
+        "summary": "Complete partidas perfeitas (sem erros): {{goal}}."
+      },
+      "rapidLearner": {
+        "summary": "Melhore {{goal}} letras fracas até 50% ou mais de precisão."
+      },
       "runeVanquisher": {
         "name": "Conquistador de Runas",
         "summary": "Derrote {{goal}} minichefes no Deep Script.",
@@ -13838,10 +15132,22 @@ export const interfaceTranslations = {
           "3": "Conquistador Supremo"
         }
       },
+      "speedDemon": {
+        "summary": "Complete {{goal}} partidas em velocidade rápida."
+      },
+      "steadyStreak": {
+        "summary": "Jogue {{goal}} dias seguidos."
+      },
+      "varietySeeker": {
+        "summary": "Pratique {{goal}} letras diferentes."
+      },
       "waveRider": {
         "tiers": {
           "3": "Tsunami"
         }
+      },
+      "weekendWarrior": {
+        "summary": "Jogue {{goal}} partidas nos fins de semana."
       },
       "wordCollector": {
         "name": "Colecionador de Palavras",
@@ -14160,7 +15466,8 @@ export const interfaceTranslations = {
       "setup": {
         "letterPreview": "Prévia: este curso ensina até agora {{taught}} de {{total}} letras.",
         "letterPreviewOpen": "Prévia: este curso ensina até agora {{taught}} caracteres iniciais.",
-        "selectAtLeastOne": "Selecione pelo menos 1 opção antes de começar o jogo."
+        "selectAtLeastOne": "Selecione pelo menos 1 opção antes de começar o jogo.",
+        "subtitleFallback": "Arraste as letras para os espaços corretos!"
       },
       "summary": {
         "gameOver": "Fim de jogo"
@@ -14639,7 +15946,7 @@ export const interfaceTranslations = {
         "worried": "preocupado",
         "yes": "sim",
         "yesterday": "ontem",
-        "yet": "ainda não",
+        "yet": "ainda",
         "you": "você"
       },
       "meaningNotPronunciation": "Esse é o significado. Agora digite como a palavra é pronunciada.",
@@ -14665,6 +15972,26 @@ export const interfaceTranslations = {
         "learning": "Aprendendo",
         "mature": "Madura",
         "young": "Jovem"
+      }
+    },
+    "tutorials": {
+      "firstTime": {
+        "navigation": {
+          "description": "Use a navegação inferior para explorar. Início mostra seu progresso, Jogar começa uma partida, Ler permite praticar a leitura de textos, Conquistas mostra selos e Configurações permite personalizar."
+        },
+        "welcome": {
+          "title": "Bem-vindo ao Rio de Letras!"
+        }
+      },
+      "gameSetup": {
+        "startGame": {
+          "title": "Preparado? Vamos jogar!"
+        }
+      },
+      "tour": {
+        "tourRead": {
+          "description": "Pratique traduzir textos palavra por palavra. Escolha um texto, digite as traduções e pressione Enter para continuar."
+        }
       }
     },
     "ui": {
@@ -15560,12 +16887,24 @@ export const interfaceTranslations = {
       },
       "playMode": {
         "conversation": {
-          "description": "Практикуй живые разговоры и читай в контексте",
+          "description": "Практикуйте живые разговоры и читайте в контексте",
           "name": "Разговор"
+        },
+        "deepScript": {
+          "description": "Исследуйте бесконечное подземелье со словами"
+        },
+        "letterRiver": {
+          "description": "Ловите буквы, пока они плывут по реке"
+        },
+        "vocabBuilder": {
+          "description": "Играйте, чтобы учить и повторять слова"
         }
       }
     },
     "badges": {
+      "accuracyAce": {
+        "summary": "Завершите игры с точностью 90% или выше: {{goal}}."
+      },
       "bridgeArchitect": {
         "name": "Архитектор словаря",
         "summary": "Завершите сессии в «Конструкторе словаря»: {{goal}}.",
@@ -15584,6 +16923,12 @@ export const interfaceTranslations = {
           "3": "Несокрушимый словарь"
         }
       },
+      "comebackKid": {
+        "summary": "Вернитесь к игре после прерывания серии нужное число раз: {{goal}}."
+      },
+      "dedicatedScholar": {
+        "summary": "Поймайте буквы, всего: {{goal}}."
+      },
       "dungeonDelver": {
         "name": "Исследователь подземелий",
         "summary": "Победите в боях в «Глубоком письме»: {{goal}}.",
@@ -15592,6 +16937,18 @@ export const interfaceTranslations = {
           "2": "Боец рун",
           "3": "Хозяин подземелья"
         }
+      },
+      "earlyBird": {
+        "summary": "Сыграйте в игры утром (5:00-11:00): {{goal}}."
+      },
+      "explorer": {
+        "summary": "Попробуйте разные игровые режимы: {{goal}}."
+      },
+      "firstFlow": {
+        "summary": "Завершите игры: {{goal}}."
+      },
+      "gemChaser": {
+        "summary": "Выиграйте бонусные раунды: {{goal}}."
       },
       "ironWill": {
         "name": "Железная воля",
@@ -15602,6 +16959,26 @@ export const interfaceTranslations = {
           "3": "Легендарный чемпион"
         }
       },
+      "letterMaster": {
+        "summary": "Поймайте буквы подряд без промахов: {{goal}}."
+      },
+      "marathonRunner": {
+        "summary": "Завершите длинные игры (30+ захватов): {{goal}}."
+      },
+      "modeMixer": {
+        "tiers": {
+          "1": "Всё вперемешку"
+        }
+      },
+      "nightOwl": {
+        "summary": "Сыграйте в игры ночью (20:00-2:00): {{goal}}."
+      },
+      "perfectionist": {
+        "summary": "Завершите идеальные игры (без ошибок): {{goal}}."
+      },
+      "rapidLearner": {
+        "summary": "Улучшите точность на слабых буквах до 50% или выше. Букв: {{goal}}."
+      },
       "runeVanquisher": {
         "name": "Покоритель рун",
         "summary": "Одолейте мини-боссов в «Глубоком письме»: {{goal}}.",
@@ -15610,6 +16987,18 @@ export const interfaceTranslations = {
           "2": "Крушитель рун",
           "3": "Верховный покоритель"
         }
+      },
+      "speedDemon": {
+        "summary": "Завершите игры на высокой скорости: {{goal}}."
+      },
+      "steadyStreak": {
+        "summary": "Играйте дней подряд: {{goal}}."
+      },
+      "varietySeeker": {
+        "summary": "Практикуйте разные буквы: {{goal}}."
+      },
+      "weekendWarrior": {
+        "summary": "Сыграйте в игры в выходные дни: {{goal}}."
       },
       "wordCollector": {
         "name": "Собиратель слов",
@@ -15623,8 +17012,11 @@ export const interfaceTranslations = {
     },
     "bridgeBuilder": {
       "vocabJourney": {
-        "optionBridgeBuilderSubtitle": "Пополняй словарный запас с пошаговыми уроками.",
+        "continueLearningWords": "Продолжайте учить новые слова.",
+        "learnEverydayWords": "Выучите {{count}} повседневных слов",
+        "optionBridgeBuilderSubtitle": "Пополняйте словарный запас с пошаговыми уроками.",
         "optionBridgeBuilderTitle": "Обучение — Строитель мостов",
+        "optionLoosePlanksSubtitle": "Закрепляйте с целевой практикой.",
         "packActionContinue": "Продолжить",
         "packActionReview": "Повторить",
         "packActionStart": "Начать",
@@ -15634,12 +17026,14 @@ export const interfaceTranslations = {
         "packStatusLocked": "Закрыт",
         "packStatusNext": "Следующий",
         "packsInSection": "Наборы в разделе «{{section}}»",
-        "pickPackInSection": "Выбери набор из этого раздела.",
+        "pickPackInSection": "Выберите набор из этого раздела.",
         "readInContextDone": "Сцена пройдена — можно сыграть снова в любое время.",
         "sectionPackCount": "{{section}} · наборов: {{count}}",
         "sectionPackDrawer": "Наборы: {{section}}",
         "sectionPackTray": "Наборы в разделе «{{section}}»",
         "showAllPacks": "Показать все наборы",
+        "startPath": "Начните свой путь обучения",
+        "tapForPackDetails": "Нажмите, чтобы увидеть детали набора",
         "wordDetailsUnavailable": "Подробности недоступны"
       }
     },
@@ -15650,7 +17044,7 @@ export const interfaceTranslations = {
         "errorNoLine": "Реплика не найдена",
         "errorUnknownModule": "Неизвестный тип задания",
         "exit": "Выйти",
-        "keepGoing": "Продолжай практиковаться!",
+        "keepGoing": "Продолжайте практиковаться!",
         "next": "Продолжить",
         "progress": "Шаг {{current}} из {{total}}",
         "savePhrase": "Сохранить фразу для повторения",
@@ -15665,23 +17059,23 @@ export const interfaceTranslations = {
         "goal3": "Укрепить память и беглость набора",
         "goal4": "Связывать слова на иврите с реальным употреблением",
         "goals": "Цели обучения",
-        "modulesDescription": "Каждую фразу ты отработаешь в этих упражнениях:",
+        "modulesDescription": "Каждую фразу вы отработаете в этих упражнениях:",
         "noRouteStops": "Для этого разговора пока нет остановок маршрута.",
         "phrases": "Фразы",
         "practiceModules": "Модули практики",
         "start": "Начать практику",
-        "tip1": "Нажми кнопку аудио, чтобы услышать произношение носителя",
-        "tip2": "Сохраняй фразы, которые хочешь повторить позже",
-        "tip3": "Не торопись — спешить некуда!",
+        "tip1": "Нажмите кнопку аудио, чтобы услышать произношение носителя",
+        "tip2": "Сохраняйте фразы, которые хотите повторить позже",
+        "tip3": "Не торопитесь — спешить некуда!",
         "tips": "Советы",
         "totalBeats": "Всего шагов"
       },
       "card": {
-        "description": "Практикуй настоящие разговоры на иврите с интерактивными упражнениями",
-        "feature1": "Слушай",
-        "feature2": "Говори",
-        "feature3": "Печатай",
-        "feature4": "Выбирай",
+        "description": "Практикуйте настоящие разговоры на иврите с интерактивными упражнениями",
+        "feature1": "Слушайте",
+        "feature2": "Говорите",
+        "feature3": "Печатайте",
+        "feature4": "Выбирайте",
         "title": "Разговорная практика"
       },
       "list": {
@@ -15695,87 +17089,87 @@ export const interfaceTranslations = {
         },
         "empty": "Пока нет доступных сценариев",
         "intro": {
-          "description": "В каждом сценарии ты осваиваешь полезные фразы, слушая, говоря и печатая.",
-          "title": "Учись в разговоре"
+          "description": "В каждом сценарии вы осваиваете полезные фразы, слушая, говоря и печатая.",
+          "title": "Учитесь в разговоре"
         },
         "phrases": "фраз",
         "practiced": "отработано",
         "progress": "Прогресс",
         "start": "Начать учиться",
-        "subtitle": "Практикуй разговоры на иврите из реальной жизни",
-        "subtitleDualRole": "Практикуй обе стороны разговора",
+        "subtitle": "Практикуйте разговоры на иврите из реальной жизни",
+        "subtitleDualRole": "Практикуйте обе стороны разговора",
         "title": "Разговорная практика",
         "titleDualRole": "Разговоры за обе роли",
         "unavailable": "Для этого языка разговорная практика пока недоступна."
       },
       "modeSelector": {
-        "subtitle": "Выбери режим практики",
+        "subtitle": "Выберите режим практики",
         "title": "Разговорная практика"
       },
       "modules": {
         "buildLine": {
-          "answerLabel": "Твоя реплика",
+          "answerLabel": "Ваша реплика",
           "check": "Проверить",
-          "emptyAnswer": "Нажимай на слова ниже, чтобы составить предложение",
-          "hint": "Нажимай на слова в правильном порядке.",
-          "instruction": "Составь реплику",
+          "emptyAnswer": "Нажимайте на слова ниже, чтобы составить предложение",
+          "hint": "Нажимайте на слова в правильном порядке.",
+          "instruction": "Составьте реплику",
           "reset": "Сбросить",
-          "targetLabel": "Составь фразу с этим смыслом",
+          "targetLabel": "Составьте фразу с этим смыслом",
           "wordBankLabel": "Банк слов"
         },
         "chooseReply": {
-          "contextLabel": "Как бы ты ответил?",
+          "contextLabel": "Как бы вы ответили?",
           "hideTransliterations": "Скрыть произношение",
-          "hint": "Выбери реплику, подходящую к этому моменту.",
-          "instruction": "Выбери ответ",
+          "hint": "Выберите реплику, подходящую к этому моменту.",
+          "instruction": "Выберите ответ",
           "showTransliterations": "Показать произношение"
         },
         "correct": "Верно!",
         "guidedReplyChoice": {
-          "contextLabel": "Ты хочешь сказать:",
-          "description": "Выбери правильную фразу на иврите из нескольких вариантов",
+          "contextLabel": "Вы хотите сказать:",
+          "description": "Выберите правильную фразу на иврите из нескольких вариантов",
           "hideTransliterations": "Скрыть транслитерацию",
-          "hint": "Выбери правильный ответ на иврите",
-          "instruction": "Выбери фразу на иврите",
-          "name": "Выбери ответ на иврите",
+          "hint": "Выберите правильный ответ на иврите",
+          "instruction": "Выберите фразу на иврите",
+          "name": "Выберите ответ на иврите",
           "showTransliterations": "Показать транслитерацию"
         },
         "incorrect": "Не совсем. Вот правильный ответ:",
         "listenMeaningChoice": {
-          "description": "Послушай фразу на иврите и выбери правильный перевод на английский",
-          "hint": "Включи аудио и выбери правильный перевод на английский",
-          "instruction": "Послушай и выбери значение",
-          "name": "Слушай и выбирай значение",
-          "playHint": "Нажми, чтобы услышать фразу на иврите"
+          "description": "Послушайте фразу на иврите и выберите правильный перевод на английский",
+          "hint": "Включите аудио и выберите правильный перевод на английский",
+          "instruction": "Послушайте и выберите значение",
+          "name": "Слушайте и выбирайте значение",
+          "playHint": "Нажмите, чтобы услышать фразу на иврите"
         },
-        "partial": "Почти! Сверься с правильным ответом ниже.",
+        "partial": "Почти! Сверьтесь с правильным ответом ниже.",
         "readAndMatch": {
-          "hint": "Прочитай всю фразу, затем выбери соответствие.",
-          "instruction": "Прочитай и сопоставь",
-          "submitHint": "Нажми на выбранный ответ ещё раз, чтобы отправить"
+          "hint": "Прочитайте всю фразу, затем выберите соответствие.",
+          "instruction": "Прочитайте и сопоставьте",
+          "submitHint": "Нажмите на выбранный ответ ещё раз, чтобы отправить"
         },
         "shadowRepeat": {
-          "description": "Послушай и повтори фразу на иврите вслух",
+          "description": "Послушайте и повторите фразу на иврите вслух",
           "encouragement": "Повторение за диктором развивает мышечную память произношения",
           "feedback": "Отличная тренировка!",
           "hebrewLabel": "Иврит",
           "hideText": "Скрыть текст",
-          "hint": "Прослушай фразу и повтори её вслух",
-          "instruction": "Слушай и повторяй",
-          "name": "Повторяй за диктором",
-          "playHint": "Слушай столько раз, сколько нужно",
+          "hint": "Прослушайте фразу и повторите её вслух",
+          "instruction": "Слушайте и повторяйте",
+          "name": "Повторяйте за диктором",
+          "playHint": "Слушайте столько раз, сколько нужно",
           "pronunciationLabel": "Произношение",
           "showText": "Показать текст-подсказку",
           "skip": "Пока пропустить",
           "success": "Сказано!"
         },
         "speechLineRecognition": {
-          "emptyTranscript": "Здесь появится произнесённая тобой реплика.",
-          "error": "Не получилось чётко расслышать. Попробуй ещё раз или пока пропусти.",
+          "emptyTranscript": "Здесь появится произнесённая вами реплика.",
+          "error": "Не получилось чётко расслышать. Попробуйте ещё раз или пока пропустите.",
           "heardLabel": "Услышано",
           "heardResponse": "Услышано: {{transcript}}",
-          "hint": "Сначала послушай, затем нажми на микрофон и произнеси предложение на иврите.",
-          "instruction": "Произнеси реплику вслух",
+          "hint": "Сначала послушайте, затем нажмите на микрофон и произнесите предложение на иврите.",
+          "instruction": "Произнесите реплику вслух",
           "kicker": "Голосовая разминка",
           "listening": "Слушаю...",
           "matchGood": "Похоже, всё совпадает.",
@@ -15788,21 +17182,21 @@ export const interfaceTranslations = {
           "stopListening": "Остановить запись",
           "submit": "Использовать этот ответ",
           "targetLabel": "Нужная реплика",
-          "unsupported": "Распознавание речи пока недоступно в этом браузере. Нажми «Пропустить» или попробуй Chrome/Edge на устройстве с доступом к микрофону."
+          "unsupported": "Распознавание речи пока недоступно в этом браузере. Нажмите «Пропустить» или попробуйте Chrome/Edge на устройстве с доступом к микрофону."
         },
         "submit": "Отправить",
         "typeInput": {
-          "contextLabel": "Ты хочешь сказать:",
+          "contextLabel": "Вы хотите сказать:",
           "correctAnswer": "Правильный ответ:",
-          "description": "Напиши фразу на иврите или транслитерацию",
+          "description": "Напишите фразу на иврите или транслитерацию",
           "hebrew": "Иврит",
-          "hint": "Подсказка: послушай аудио, чтобы разобраться с произношением",
-          "hintHebrew": "Напиши фразу на иврите",
-          "hintTranslit": "Напиши транслитерацию (произношение)",
-          "instruction": "Напиши ответ",
-          "name": "Напиши ответ",
-          "placeholderHebrew": "Пиши на иврите...",
-          "placeholderTranslit": "Введи транслитерацию...",
+          "hint": "Подсказка: послушайте аудио, чтобы разобраться с произношением",
+          "hintHebrew": "Напишите фразу на иврите",
+          "hintTranslit": "Напишите транслитерацию (произношение)",
+          "instruction": "Напишите ответ",
+          "name": "Напишите ответ",
+          "placeholderHebrew": "Пишите на иврите...",
+          "placeholderTranslit": "Введите транслитерацию...",
           "switchToEnglish": "Показать английский",
           "switchToHebrew": "Перейти на иврит",
           "switchToTranslit": "Перейти на транслитерацию",
@@ -15816,15 +17210,15 @@ export const interfaceTranslations = {
         "completed": "Занятие завершено",
         "correct": "Верно",
         "excellent": "Превосходно!",
-        "excellentMsg": "Ты отлично осваиваешь эти фразы!",
+        "excellentMsg": "Вы отлично осваиваете эти фразы!",
         "finish": "Завершить",
         "good": "Хорошая работа!",
-        "goodMsg": "Продолжай практиковаться, и всё будет получаться лучше!",
+        "goodMsg": "Продолжайте практиковаться, и всё будет получаться лучше!",
         "great": "Отлично!",
-        "greatMsg": "У тебя уверенный прогресс!",
+        "greatMsg": "У вас уверенный прогресс!",
         "incorrect": "Неверно",
-        "keepGoing": "Не останавливайся!",
-        "keepGoingMsg": "Учёба требует времени — ты на верном пути!",
+        "keepGoing": "Не останавливайтесь!",
+        "keepGoingMsg": "Учёба требует времени — вы на верном пути!",
         "partial": "Частично",
         "phrasesPracticed": "Отработано фраз",
         "practiceAgain": "Повторить практику",
@@ -15835,19 +17229,19 @@ export const interfaceTranslations = {
       },
       "scenarios": {
         "at-home": {
-          "subtitle": "Говори о доме и семье",
+          "subtitle": "Говорите о доме и семье",
           "title": "Дома"
         },
         "food-eating": {
-          "subtitle": "Заказывай еду и говори о блюдах",
+          "subtitle": "Заказывайте еду и говорите о блюдах",
           "title": "Еда"
         },
         "greetings-introductions": {
-          "subtitle": "Здоровайся и знакомься на иврите",
+          "subtitle": "Здоровайтесь и знакомьтесь на иврите",
           "title": "Приветствия и знакомство"
         },
         "numbers-time": {
-          "subtitle": "Называй время и количество",
+          "subtitle": "Называйте время и количество",
           "title": "Числа и время"
         }
       }
@@ -15876,7 +17270,15 @@ export const interfaceTranslations = {
         }
       }
     },
+    "dailyReview": {
+      "checkBackTomorrow": "Отличная работа. Возвращайтесь завтра.",
+      "focusOn": "Сфокусируйтесь на: {{symbol}} ({{name}})"
+    },
     "game": {
+      "bonus": {
+        "catchHere": "Ловите здесь!",
+        "instruction": "Ловите драгоценные камни!"
+      },
       "labels": {
         "bestStreak": "Лучшая серия",
         "bestWave": "Лучшая волна"
@@ -15901,7 +17303,11 @@ export const interfaceTranslations = {
       "setup": {
         "letterPreview": "Превью: пока этот курс учит {{taught}} из {{total}} букв.",
         "letterPreviewOpen": "Превью: пока этот курс учит начальные символы ({{taught}}).",
-        "selectAtLeastOne": "Выбери хотя бы 1 вариант, прежде чем начать игру."
+        "selectAtLeastOne": "Выберите хотя бы 1 вариант, прежде чем начать игру.",
+        "subtitleFallback": "Перетащите буквы в нужные ячейки!"
+      },
+      "status": {
+        "bonusInstruction": "Ловите драгоценные камни!"
       }
     },
     "home": {
@@ -15914,12 +17320,12 @@ export const interfaceTranslations = {
         "deepScript": {
           "reinforceSubtitle": "Закрепление: буквы, слова и предложения"
         },
-        "lockedCta": "Продолжай этап «{{stage}}»",
+        "lockedCta": "Продолжайте этап «{{stage}}»",
         "lockedStatus": "Закрыто",
         "lockedSubtitle": "Закрыто · {{requirement}}",
         "plan": {
           "core": "Основное",
-          "questsSubtitle": "Зарабатывай звёзды за сегодняшние задания",
+          "questsSubtitle": "Зарабатывайте звёзды за сегодняшние задания",
           "questsTitle": "Ежедневные задания",
           "reinforce": "Закрепление",
           "reviewSubtitle": "Готово к повторению: {{count}}",
@@ -15929,13 +17335,13 @@ export const interfaceTranslations = {
         "reading": {
           "detail": "Строение предложений и чтение с подсказками",
           "planTitle": "Предложения и чтение",
-          "subtitle": "Читай тексты из знакомых слов",
+          "subtitle": "Читайте тексты из знакомых слов",
           "title": "Предложения и чтение"
         },
-        "testOut": "Уже знаешь это? Пройди тест",
+        "testOut": "Уже знаете это? Пройдите тест",
         "words": {
           "continuePack": "Продолжить: {{pack}}",
-          "defaultPack": "твой набор слов"
+          "defaultPack": "ваш набор слов"
         }
       }
     },
@@ -15949,14 +17355,14 @@ export const interfaceTranslations = {
         "stagesReadConversation": "Этапы 3–4 · Предложения и разговор"
       },
       "intro": {
-        "howTitle": "Как ты это освоишь",
+        "howTitle": "Как вы это освоите",
         "laterCta": "Может, позже",
         "modesTitle": "Игры этого этапа",
         "playCta": "Играть",
         "stageTitle": "Этап {{number}}: {{label}}",
         "startCta": "Начать: {{label}}",
         "unlockedBanner": "Открыт новый этап!",
-        "whatTitle": "Что ты изучишь"
+        "whatTitle": "Что вы изучите"
       },
       "modes": {
         "bridgeBuilder": "Строитель мостов",
@@ -15980,23 +17386,23 @@ export const interfaceTranslations = {
       "stages": {
         "conversation": {
           "label": "Разговор",
-          "tagline": "Применяй в диалоге"
+          "tagline": "Применяйте в диалоге"
         },
         "letters": {
           "label": "Буквы",
-          "tagline": "Узнавай алфавит"
+          "tagline": "Узнавайте алфавит"
         },
         "reading": {
           "label": "Предложения и чтение",
-          "tagline": "Читай и строй предложения"
+          "tagline": "Читайте и стройте предложения"
         },
         "words": {
           "label": "Слова",
-          "tagline": "Произноси и пополняй словарь"
+          "tagline": "Произносите и пополняйте словарь"
         }
       },
       "testOut": {
-        "failedBody": "Продолжай практиковаться — скоро всё получится.",
+        "failedBody": "Продолжайте практиковаться — скоро всё получится.",
         "failedTitle": "Пока не совсем",
         "passedBody": "Следующий этап теперь открыт.",
         "passedTitle": "Тест пройден!"
@@ -16005,7 +17411,7 @@ export const interfaceTranslations = {
         "conversation": {
           "progress": "Пройдено сцен для чтения: {{current}} из {{target}}",
           "remaining": "Сцен до открытия: {{remaining}}",
-          "requirement": "Пройди сцены для чтения: {{target}}"
+          "requirement": "Пройдите сцены для чтения: {{target}}"
         },
         "letters": {
           "requirement": "Доступно с самого начала"
@@ -16013,12 +17419,12 @@ export const interfaceTranslations = {
         "reading": {
           "progress": "Пройдено наборов слов: {{current}} из {{target}}",
           "remaining": "Наборов до открытия: {{remaining}}",
-          "requirement": "Пройди наборы слов в Строителе мостов: {{target}}"
+          "requirement": "Пройдите наборы слов в Строителе мостов: {{target}}"
         },
         "words": {
           "progress": "Отработано букв: {{current}} из {{target}}",
           "remaining": "Букв до открытия: {{remaining}}",
-          "requirement": "Отработай буквы в Реке букв: {{target}}"
+          "requirement": "Отработайте буквы в Реке букв: {{target}}"
         }
       }
     },
@@ -16031,10 +17437,10 @@ export const interfaceTranslations = {
         "title": "Практика в контексте"
       },
       "buildLine": {
-        "answerPlaceholder": "Нажимай на слова, чтобы составить ответ",
+        "answerPlaceholder": "Нажимайте на слова, чтобы составить ответ",
         "continue": "Продолжить",
         "correctMessage": "Хороший ответ.",
-        "tapHint": "Выбери слова для ответа.",
+        "tapHint": "Выберите слова для ответа.",
         "tryAgain": "Ещё раз",
         "tryAgainMessage": "Это не совсем тот ответ. Можно попробовать ещё раз или продолжить."
       },
@@ -16054,11 +17460,11 @@ export const interfaceTranslations = {
       },
       "spotWords": {
         "continue": "Продолжить",
-        "hint": "Нажимай на слова из своего набора.",
-        "instruction": "Найди знакомые слова",
-        "lineLabel": "Нажимай на слова из набора, которые узнаёшь",
+        "hint": "Нажимайте на слова из своего набора.",
+        "instruction": "Найдите знакомые слова",
+        "lineLabel": "Нажимайте на слова из набора, которые узнаёте",
         "packWordsFound": "слов из набора найдено",
-        "tapHint": "Нажимай на слова из этого набора, которые узнаёшь."
+        "tapHint": "Нажимайте на слова из этого набора, которые узнаёте."
       },
       "unavailable": {
         "back": "Назад",
@@ -16085,7 +17491,7 @@ export const interfaceTranslations = {
         "lettersLabel": "Буквы",
         "scoreLabel": "Счёт"
       },
-      "subtitle": "Отличная работа! Вот твои результаты:",
+      "subtitle": "Отличная работа! Вот ваши результаты:",
       "title": "Занятие завершено!"
     },
     "read": {
@@ -16111,7 +17517,7 @@ export const interfaceTranslations = {
         "words": "слов"
       },
       "logbook": {
-        "subtitle": "Практикуй живые разговоры, спускаясь вниз по реке.",
+        "subtitle": "Практикуйте живые разговоры, спускаясь вниз по реке.",
         "title": "Речной бортовой журнал",
         "todayRoutes": "Маршруты на сегодня"
       },
@@ -16122,7 +17528,7 @@ export const interfaceTranslations = {
       "noTexts": "Для этого языка пока нет текстов для чтения.",
       "route": {
         "begin": "Начать маршрут",
-        "chooseStop": "Выбери остановку маршрута",
+        "chooseStop": "Выберите остановку маршрута",
         "continue": "Продолжить",
         "start": "Начать маршрут",
         "stopLabel": "Остановка {{number}}"
@@ -16135,14 +17541,14 @@ export const interfaceTranslations = {
         "dictionary": "Словарная статья",
         "dictionaryTab": "Словарь",
         "difficulty": "Уровень {{level}}",
-        "freeResponsePlaceholder": "Введи свой перевод...",
+        "freeResponsePlaceholder": "Введите свой перевод...",
         "grade": {
           "correct": "Верно",
           "incorrect": "Неверно",
           "partial": "Частично"
         },
         "gradeAction": "Оценить",
-        "gradeHint": "Введи перевод и нажми «Оценить»",
+        "gradeHint": "Введите перевод и нажмите «Оценить»",
         "grammarBase": "Основа",
         "grammarBaseMissing": "Начальная форма пока не найдена",
         "grammarComingSoon": "Подробные заметки по грамматике скоро появятся.",
@@ -16157,25 +17563,25 @@ export const interfaceTranslations = {
         "grammarSegments": "Части слова",
         "grammarSuffixes": "Суффиксы",
         "grammarTab": "Грамматика",
-        "guidedPlaceholder": "Составь перевод...",
+        "guidedPlaceholder": "Составьте перевод...",
         "lastResult": "Прошлый раз: {{result}}",
         "listeningMode": "Сначала на слух",
-        "listeningPending": "Если есть аудио, сначала прозвучит оно. А пока нажми, чтобы показать текст.",
+        "listeningPending": "Если есть аудио, сначала прозвучит оно. А пока нажмите, чтобы показать текст.",
         "next": "Далее",
         "noDictionary": "Словарная статья пока не найдена.",
         "noResponse": "Нет ответа",
         "noSentence": "Пока нет доступных предложений.",
         "restartCard": "Начать карточку заново",
-        "resultsSummary": "Карточка пройдена! Вот твои результаты.",
+        "resultsSummary": "Карточка пройдена! Вот ваши результаты.",
         "resultsTitle": "Результаты практики предложений",
         "showText": "Показать текст",
-        "translationPrompt": "Переведи это предложение",
+        "translationPrompt": "Переведите это предложение",
         "useHint": "Взять как подсказку",
         "wordHelper": "Помощник по словам",
-        "yourAnswerLabel": "Твой ответ"
+        "yourAnswerLabel": "Ваш ответ"
       },
       "sentenceReadingTitle": "Чтение предложений",
-      "sentencesIntro": "Практикуй целые предложения: нажимай на слова для подсказки, а затем попробуй перевести.",
+      "sentencesIntro": "Практикуйте целые предложения: нажимайте на слова для подсказки, а затем попробуйте перевести.",
       "starter": "Для начинающих",
       "starterDesc": "Идеально для новичков. Короткие простые тексты, чтобы заложить основу."
     },
@@ -16214,7 +17620,7 @@ export const interfaceTranslations = {
         }
       },
       "hideAnswer": "Скрыть ответ",
-      "instruction": "Напиши и нажми «Пробел»",
+      "instruction": "Напишите и нажмите «Пробел»",
       "meaning": {
         "actually": "вообще-то; на самом деле",
         "after": "после",
@@ -16224,7 +17630,7 @@ export const interfaceTranslations = {
         "always": "всегда",
         "angry": "злой; сердитый",
         "answer": "ответ",
-        "anyway": "в любом случае; короче",
+        "anyway": "в любом случае",
         "arrive": "прибывать; приходить",
         "ask": "спрашивать",
         "bad": "плохой",
@@ -16370,8 +17776,8 @@ export const interfaceTranslations = {
         "yet": "ещё (не); пока",
         "you": "ты; вы"
       },
-      "meaningNotPronunciation": "Это значение. Теперь напиши, как произносится слово.",
-      "mobileInstruction": "Напиши перевод и нажми «Далее», чтобы продолжить",
+      "meaningNotPronunciation": "Это значение. Теперь напишите, как произносится слово.",
+      "mobileInstruction": "Напишите перевод и нажмите «Далее», чтобы продолжить",
       "next": "Далее",
       "results": {
         "back": "Назад",
@@ -16380,12 +17786,12 @@ export const interfaceTranslations = {
         "title": "Результаты чтения",
         "translation": "Перевод",
         "tryAgain": "Ещё раз",
-        "yourAnswer": "Твой ответ"
+        "yourAnswer": "Ваш ответ"
       },
       "showAnswer": "Показать ответ",
       "streak": "Серия",
       "textNotFound": "Текст для чтения не найден.",
-      "typeHere": "Введи перевод...",
+      "typeHere": "Введите перевод...",
       "word": "Слово"
     },
     "srs": {
@@ -16393,6 +17799,28 @@ export const interfaceTranslations = {
         "learning": "Изучается",
         "mature": "Зрелая",
         "young": "Молодая"
+      }
+    },
+    "streak": {
+      "greatStart": "Отличное начало! Продолжайте",
+      "startJourney": "Начните своё путешествие!"
+    },
+    "tutorials": {
+      "firstTime": {
+        "backToHome": {
+          "description": "Отлично! Теперь давайте вернемся домой и начнем вашу первую игру."
+        },
+        "navigation": {
+          "description": "Используйте нижнюю навигацию. На главной — ваш прогресс, «Играть» запускает игру, в разделе «Чтение» можно потренироваться в чтении текстов, в «Достижениях» — значки, а в «Настройках» можно всё настроить."
+        },
+        "playButton": {
+          "title": "Начните свою первую игру"
+        }
+      },
+      "tour": {
+        "tourRead": {
+          "description": "Тренируйтесь переводить тексты слово за словом. Выберите текст, вводите переводы и нажимайте Enter, чтобы продолжить."
+        }
       }
     },
     "ui": {
@@ -16422,8 +17850,8 @@ export const interfaceTranslations = {
         "claimStars": "ЗАБРАТЬ +{{stars}}",
         "claimableAwards": "Доступные награды",
         "claimingReward": "Получаем награду...",
-        "completeMilestones": "Пройди этапов: {{count}}.",
-        "completeOneMilestone": "Пройди этапов: {{count}}.",
+        "completeMilestones": "Пройдите этапов: {{count}}.",
+        "completeOneMilestone": "Пройдите этапов: {{count}}.",
         "currentMilestone": "ТЕКУЩИЙ ЭТАП • {{name}}",
         "groups": {
           "bridgeBuilder": "Строитель мостов",
@@ -16450,7 +17878,7 @@ export const interfaceTranslations = {
         "addedToCombat": "Добавлено в следующий бой",
         "collect": "Забрать",
         "collected": "Собрано",
-        "insight": "Ты изучаешь древние тексты и начинаешь понимать закономерности букв.",
+        "insight": "Вы изучаете древние тексты и начинаете понимать закономерности букв.",
         "title": "Зал архивов"
       },
       "battleTransition": {
@@ -16461,7 +17889,7 @@ export const interfaceTranslations = {
         "back": "Назад",
         "bridgeCollapsed": "Мост рухнул!",
         "bridgeComplete": "Мост построен!",
-        "bridgeGaveOut": "Мост не выдержал. Соберись с силами перед тем, как перейти в чат.",
+        "bridgeGaveOut": "Мост не выдержал. Соберитесь с силами перед тем, как перейти в чат.",
         "buildAgain": "Построить снова",
         "continueToChat": "Перейти в чат",
         "heartsLabel": "Жизни: {{hearts}} из {{maxHearts}}",
@@ -16470,7 +17898,7 @@ export const interfaceTranslations = {
         "pts": "очк."
       },
       "bridgeBuilderSetup": {
-        "alreadyKnow": "Уже немного знаешь {{language}}?",
+        "alreadyKnow": "Уже немного знаете {{language}}?",
         "backToGuided": "К пошаговому режиму",
         "bridgeBuilder": "Строитель мостов",
         "bridgeBuilderComplete": "«Строитель мостов» пройден",
@@ -16494,7 +17922,7 @@ export const interfaceTranslations = {
         "floatingPlanksComplete": "«Плавучие доски» пройдены",
         "floatingPlanksNotComplete": "«Плавучие доски» не пройдены",
         "fullyCompleted": "Пройдено полностью",
-        "goalTitle": "Чем хочешь заняться сегодня?",
+        "goalTitle": "Чем хотите заняться сегодня?",
         "goals": {
           "all": "Все цели",
           "ask-questions": "Задавать вопросы",
@@ -16509,7 +17937,7 @@ export const interfaceTranslations = {
         "minutes": "{{count}} мин",
         "newCount": "Новых: {{count}}",
         "notCompleted": "Не пройдено",
-        "packCheckComplete": "Проверка слов для «{{pack}}» завершена — продолжай тренироваться!",
+        "packCheckComplete": "Проверка слов для «{{pack}}» завершена — продолжайте тренироваться!",
         "packCount": "Наборов: {{count}}",
         "partiallyCompleted": "Пройдено частично",
         "planksDone": "Доски готовы",
@@ -16524,18 +17952,18 @@ export const interfaceTranslations = {
         },
         "progressDots": "Точки прогресса",
         "quickWordCheck": "Быстрая проверка слов",
-        "quickWordCheckDesc": "Уже знаешь эти слова? Пропусти вступление",
+        "quickWordCheckDesc": "Уже знаете эти слова? Пропустите вступление",
         "quizCovered": "Охвачено тестом навыков",
         "quizPassed": "Тест пройден!",
         "readyForSentences": "Можно практиковать предложения: {{packs}}",
         "reviewCount": "Повторить: {{count}}",
         "reviewDueNow": "Пора повторить",
-        "reviewLocked": "Сначала пройди набор, чтобы открыть повторение.",
+        "reviewLocked": "Сначала пройдите набор, чтобы открыть повторение.",
         "reviewSummary": "К повторению: {{due}} · слабых: {{weak}}",
         "searchPlaceholder": "Поиск по наборам и целям",
         "sentenceReady": "Готово для предложений!",
-        "skillCheckComplete": "Проверка навыков завершена — тренируйся дальше, чтобы подтвердить больше слов!",
-        "skillCheckDesc": "Пройди быструю проверку и открой наборы, которые уже освоены",
+        "skillCheckComplete": "Проверка навыков завершена — тренируйтесь дальше, чтобы подтвердить больше слов!",
+        "skillCheckDesc": "Пройдите быструю проверку и откройте наборы, которые уже освоены",
         "sortDifficulty": "Сложность",
         "sortRecommended": "Рекомендуемые",
         "sortTime": "Самые короткие",
@@ -16560,7 +17988,7 @@ export const interfaceTranslations = {
       },
       "combatScreen": {
         "battle": "Битва",
-        "chooseRune": "Выбери руну",
+        "chooseRune": "Выберите руну",
         "consonants": "Согласные",
         "generateLetter": "Создать букву",
         "letterTray": "Лоток букв",
@@ -16583,7 +18011,7 @@ export const interfaceTranslations = {
         "complete": "Выполнено",
         "inProgress": "В процессе",
         "inProgressEllipsis": "В процессе…",
-        "keepGoing": "Продолжай!",
+        "keepGoing": "Продолжайте!",
         "loading": "Загрузка ежедневных заданий…",
         "modes": {
           "bridgeBuilder": "Конструктор словаря",
@@ -16593,9 +18021,9 @@ export const interfaceTranslations = {
         "questComplete": "Задание выполнено",
         "questReward": "Награда за задание",
         "rewardCollected": "Награда получена",
-        "tipFocus": "«Фокус» считает идеальные поимки с буквой {{letter}} — бросай точно.",
-        "tipSpice": "«Специи» проверяют твоё условие: включи настройку до нажатия «Старт» и заверши сессию, чтобы выполнить задание.",
-        "tipWarmup": "«Разминка» выполняется, когда ты завершаешь две полные игровые сессии.",
+        "tipFocus": "«Фокус» считает идеальные поимки с буквой {{letter}} — бросайте точно.",
+        "tipSpice": "«Специи» проверяют ваше условие: включите настройку до нажатия «Старт» и завершите сессию, чтобы выполнить задание.",
+        "tipWarmup": "«Разминка» выполняется, когда вы завершаете две полные игровые сессии.",
         "tipsTitle": "Советы на сегодня"
       },
       "deepScriptMode": {
@@ -16606,10 +18034,10 @@ export const interfaceTranslations = {
       },
       "dualRoleModeSelector": {
         "back": "Назад",
-        "dualRoleDescription": "Учись, играя за обоих собеседников — A и B — в коротких диалогах. Ходы чередуются: то слушаешь и говоришь, то печатаешь и выбираешь.",
-        "dualRoleSubtitle": "Играй за обе стороны диалога",
+        "dualRoleDescription": "Учитесь, играя за обоих собеседников — A и B — в коротких диалогах. Ходы чередуются: то слушаете и говорите, то печатаете и выбираете.",
+        "dualRoleSubtitle": "Играйте за обе стороны диалога",
         "dualRoleTitle": "Разговор за обе роли",
-        "featureAlternating": "Чередование пар заданий (Слушай→Повторяй, Печатай→Выбирай)",
+        "featureAlternating": "Чередование пар заданий (Слушайте→Повторяйте, Печатайте→Выбирайте)",
         "featureProgression": "Развитие, как в настоящем разговоре",
         "featureReinforcement": "Закрепление новых фраз",
         "featureShortSessions": "Короткие сфокусированные занятия (4 хода)",
@@ -16619,11 +18047,11 @@ export const interfaceTranslations = {
         "loading": "Загрузка разговора..."
       },
       "emptyState": {
-        "noAchievementsDescription": "Начни играть, чтобы получить первое достижение!",
+        "noAchievementsDescription": "Начните играть, чтобы получить первое достижение!",
         "noAchievementsTitle": "Достижений пока нет",
         "nothingToReviewDescription": "Отличная работа! Всё уже повторено.",
         "nothingToReviewTitle": "Нечего повторять",
-        "questsCompleteDescription": "Возвращайся завтра за новыми заданиями.",
+        "questsCompleteDescription": "Возвращайтесь завтра за новыми заданиями.",
         "questsCompleteTitle": "Все задания выполнены!",
         "startPlaying": "Начать играть"
       },
@@ -16632,8 +18060,8 @@ export const interfaceTranslations = {
       },
       "explorationScreen": {
         "bubbleMinigame": "Мини-игра: подбор пар в пузырях",
-        "clearMoreWords": "Пройди ещё слов из набора: {{count}}, чтобы открылись Врата памяти.",
-        "clearOneMoreWord": "Пройди ещё 1 слово из набора, чтобы открылись Врата памяти.",
+        "clearMoreWords": "Пройдите ещё слов из набора: {{count}}, чтобы открылись Врата памяти.",
+        "clearOneMoreWord": "Пройдите ещё 1 слово из набора, чтобы открылись Врата памяти.",
         "cleared": "ПРОЙДЕНО",
         "compassNorth": "С",
         "memorySeal": "Печать памяти запирает эту дверь. Набери 80%+ во Вратах памяти, чтобы войти.",
@@ -16649,12 +18077,12 @@ export const interfaceTranslations = {
       },
       "firstSessionSuccess": {
         "continue": "Продолжить",
-        "dailyQuests": "Возвращайся завтра за ежедневными заданиями",
+        "dailyQuests": "Возвращайтесь завтра за ежедневными заданиями",
         "lettersLearned": "Изучено букв",
         "message": "Первая сессия пройдена. Так держать!",
         "starsEarned": "Заработано звёзд",
         "title": "Отличное начало!",
-        "tryVocabBuilder": "Попробуй «Конструктор словаря» для практики слов",
+        "tryVocabBuilder": "Попробуйте «Конструктор словаря» для практики слов",
         "whatsNext": "Что дальше"
       },
       "floatingCapsules": {
@@ -16667,10 +18095,10 @@ export const interfaceTranslations = {
       },
       "gameContext": {
         "adjustGoal": "Изменить цель",
-        "associationModeDescription": "В корзинах показаны картинки: перетащи букву к картинке, название которой начинается с её звука.",
+        "associationModeDescription": "В корзинах показаны картинки: перетащите букву к картинке, название которой начинается с её звука.",
         "associationModeLabel": "Режим ассоциаций",
         "associationModeTitle": "Режим ассоциаций",
-        "clickModeDescription": "Нажми на букву, чтобы выбрать её, затем на корзину, чтобы положить её туда, — вместо перетаскивания. Так играть проще, если перетаскивать трудно.",
+        "clickModeDescription": "Нажмите на букву, чтобы выбрать её, затем на корзину, чтобы положить её туда, — вместо перетаскивания. Так играть проще, если перетаскивать трудно.",
         "clickModeLabel": "Режим кликов",
         "clickModeTitle": "Режим кликов",
         "close": "Закрыть",
@@ -16680,7 +18108,7 @@ export const interfaceTranslations = {
         "decreaseGoal": "Уменьшить цель",
         "fontDefault": "По умолчанию",
         "fontLexendDyslexia": "Lexend / Noto Sans (удобен при дислексии)",
-        "gameFontDescription": "Выбирай из разных шрифтов, в том числе удобных при дислексии. Некоторые шрифты специально сделаны так, чтобы буквы было легче различать.",
+        "gameFontDescription": "Выбирайте из разных шрифтов, в том числе удобных при дислексии. Некоторые шрифты специально сделаны так, чтобы буквы было легче различать.",
         "gameFontLabel": "Шрифт игры",
         "gameFontTitle": "Шрифт игры",
         "gameSpeedDescription": "Определяет, как быстро буквы движутся по экрану. На низкой скорости больше времени, чтобы узнать и перетащить букву.",
@@ -16708,11 +18136,11 @@ export const interfaceTranslations = {
         "defaultText": {
           "altar": "Алтарь из полированного обсидиана. Руны по краю мягко светятся, ожидая, когда им уделят внимание.",
           "bookshelf": "Ряды древних текстов с потрескавшимися от времени корешками. Один том будто пульсирует слабым светом.",
-          "chest": "У стены стоит пыльный сундук. Внутри что-то блестит. Ты находишь маленький целебный эликсир.",
+          "chest": "У стены стоит пыльный сундук. Внутри что-то блестит. Вы находите маленький целебный эликсир.",
           "mural": "Настенная роспись: древние узоры корней ветвятся, словно огромное дерево.",
-          "other": "Ты внимательно осматриваешь предмет.",
+          "other": "Вы внимательно осматриваете предмет.",
           "scrollStand": "Свиток развёрнут на бронзовой подставке. Чернила всё ещё мерцают, будто только что нанесены.",
-          "sigil": "Перед тобой в воздухе горит печать — тебя ждёт словесное существо."
+          "sigil": "Перед вами в воздухе горит печать — вас ждёт словесное существо."
         },
         "take": "Взять"
       },
@@ -16730,9 +18158,9 @@ export const interfaceTranslations = {
       },
       "kitSelectScreen": {
         "beginExpedition": "Начать экспедицию",
-        "chooseSource": "Выбери источник слов",
-        "chooseType": "Выбери тип экспедиции",
-        "noSeenPacks": "Сначала сыграй с набором в «Конструкторе словаря», чтобы открыть его здесь.",
+        "chooseSource": "Выберите источник слов",
+        "chooseType": "Выберите тип экспедиции",
+        "noSeenPacks": "Сначала сыграйте с набором в «Конструкторе словаря», чтобы открыть его здесь.",
         "packSentencesDesc": "Слова из изученного набора",
         "packWordsDesc": "Слова из подобранного набора",
         "random": "Случайно",
@@ -16741,33 +18169,33 @@ export const interfaceTranslations = {
         "randomWordsDesc": "Из всего запаса слов",
         "sentenceExpedition": "Экспедиция предложений",
         "sentences": "Предложения",
-        "sentencesDesc": "Составляй предложения из блоков слов",
-        "sentencesLocked": "Пройди словарный набор, чтобы открыть",
+        "sentencesDesc": "Составляйте предложения из блоков слов",
+        "sentencesLocked": "Пройдите словарный набор, чтобы открыть",
         "title": "Глубокое письмо",
         "wordExpedition": "Экспедиция слов",
         "wordPack": "Набор слов",
         "words": "Слова",
-        "wordsDesc": "Составляй слова по буквам"
+        "wordsDesc": "Составляйте слова по буквам"
       },
       "loosePlanksGame": {
         "back": "Назад",
         "done": "Готово",
         "next": "Далее",
         "planksSecured": "Доски закреплены!",
-        "tapMatching": "Теперь нажми на подходящую доску",
-        "tapToSelect": "Нажми на доску, чтобы выбрать её"
+        "tapMatching": "Теперь нажмите на подходящую доску",
+        "tapToSelect": "Нажмите на доску, чтобы выбрать её"
       },
       "memoryGateMiniGame": {
-        "chooseMeaning": "Выбери правильное значение",
-        "chooseTransliteration": "Выбери правильную транслитерацию",
+        "chooseMeaning": "Выберите правильное значение",
+        "chooseTransliteration": "Выберите правильную транслитерацию",
         "correct": "Верно.",
-        "correctCheckMeaning": "Верно. Теперь проверь значение.",
-        "correctCheckTransliteration": "Верно. Теперь проверь транслитерацию.",
+        "correctCheckMeaning": "Верно. Теперь проверьте значение.",
+        "correctCheckTransliteration": "Верно. Теперь проверьте транслитерацию.",
         "gateUnsealed": "Врата открыты",
         "mistakes": "Ошибки: {{count}}",
         "notYet": "Пока нет. Это слово вернётся ближе к концу.",
         "proceed": "Дальше",
-        "sealRejects": "Печать отвергает твою попытку",
+        "sealRejects": "Печать отвергает вашу попытку",
         "success": "Успех: {{percent}}%",
         "title": "Врата памяти",
         "tryAgain": "Ещё раз"
@@ -16777,14 +18205,14 @@ export const interfaceTranslations = {
         "dictionary": "Словарь",
         "grammar": "Грамматика",
         "grammarPart": "Грамматика, часть {{number}}",
-        "locked": "Пройди предыдущий модуль, чтобы открыть этот урок",
-        "matchEmojis": "Соедини слова с эмодзи",
+        "locked": "Пройдите предыдущий модуль, чтобы открыть этот урок",
+        "matchEmojis": "Соедините слова с эмодзи",
         "noSentences": "Нет доступных предложений",
         "percentComplete": "Пройдено {{percent}}%",
         "playGame": "Играть",
         "practice": "Практика",
-        "practiceGrammar": "Отрабатывай грамматику на словах из словаря",
-        "practiceVocabulary": "Отрабатывай слова",
+        "practiceGrammar": "Отрабатывайте грамматику на словах из словаря",
+        "practiceVocabulary": "Отрабатывайте слова",
         "sentenceCount": "Предложений: {{count}}",
         "sentenceReading": "Чтение предложений",
         "startGame": "Начать игру",
@@ -16803,7 +18231,7 @@ export const interfaceTranslations = {
       "onboardingGoal": {
         "goals": {
           "beginner": {
-            "description": "Начни с нуля и выучи алфавит шаг за шагом.",
+            "description": "Начните с нуля и выучите алфавит шаг за шагом.",
             "title": "Я только начинаю"
           },
           "familiar": {
@@ -16815,14 +18243,14 @@ export const interfaceTranslations = {
             "title": "Хочу заниматься каждый день"
           }
         },
-        "subtitle": "Это поможет нам настроить твоё первое знакомство с приложением.",
-        "title": "Что привело тебя сюда?"
+        "subtitle": "Это поможет нам настроить ваше первое знакомство с приложением.",
+        "title": "Что привело вас сюда?"
       },
       "packVowelLayoutsIntro": {
         "beatOne": "{{count}} слог",
         "beatOther": "Слогов: {{count}}",
         "empty": "В этом наборе пока нет отмеченных схем гласных.",
-        "instructions": "Нажми на значок, чтобы изучить его схему гласных.",
+        "instructions": "Нажмите на значок, чтобы изучить его схему гласных.",
         "startPractice": "Начать практику",
         "title": "Схемы гласных"
       },
@@ -16860,7 +18288,7 @@ export const interfaceTranslations = {
       "premiumValueScreen": {
         "benefits": {
           "bar_chart": {
-            "desc": "Подробный анализ твоих успехов",
+            "desc": "Подробный анализ ваших успехов",
             "title": "Расширенная статистика"
           },
           "block": {
@@ -16868,7 +18296,7 @@ export const interfaceTranslations = {
             "title": "Без рекламы"
           },
           "explore": {
-            "desc": "Без дневного лимита забегов — исследуй сколько хочешь",
+            "desc": "Без дневного лимита забегов — исследуйте сколько хотите",
             "title": "Безлимитное «Глубокое письмо»"
           },
           "extension": {
@@ -16876,15 +18304,15 @@ export const interfaceTranslations = {
             "title": "Все словарные наборы"
           },
           "favorite": {
-            "desc": "Помоги нам добавлять новые языки и функции",
+            "desc": "Помогите нам добавлять новые языки и функции",
             "title": "Поддержка разработки"
           },
           "forum": {
-            "desc": "Отрабатывай все сценарии диалогов",
+            "desc": "Отрабатывайте все сценарии диалогов",
             "title": "Безлимитные разговоры"
           },
           "palette": {
-            "desc": "Настрой учебное пространство под себя",
+            "desc": "Настройте учебное пространство под себя",
             "title": "Свои темы оформления"
           },
           "waves": {
@@ -16905,11 +18333,11 @@ export const interfaceTranslations = {
         "pricePerMonth": "${{amount}}/мес.",
         "pricePerYear": "${{amount}}/год",
         "startPremium": "Оформить Premium",
-        "subtitle": "Открой все возможности обучения",
-        "thankYou": "Спасибо, что поддерживаешь «Реку букв». Все функции открыты.",
+        "subtitle": "Откройте все возможности обучения",
+        "thankYou": "Спасибо, что поддерживаете «Реку букв». Все функции открыты.",
         "title": "Река букв Premium",
         "trialNote": "7 дней бесплатно. Отмена в любой момент. Цены в долларах США.",
-        "youArePremium": "У тебя Premium!"
+        "youArePremium": "У вас Premium!"
       },
       "premiumWelcomeModal": {
         "continue": "Продолжить",
@@ -16919,15 +18347,15 @@ export const interfaceTranslations = {
           "extension": "Все словарные наборы теперь открыты",
           "forum": "Доступны все сценарии разговоров"
         },
-        "suggestion": "Загляни в новый словарный набор в «Строителе мостов» — все наборы уже открыты!",
-        "thankYou": "Спасибо, что поддерживаешь «Реку букв». Вот что теперь открыто:",
+        "suggestion": "Загляните в новый словарный набор в «Строителе мостов» — все наборы уже открыты!",
+        "thankYou": "Спасибо, что поддерживаете «Реку букв». Вот что теперь открыто:",
         "title": "Добро пожаловать в Premium!",
-        "tryThisFirst": "Начни с этого"
+        "tryThisFirst": "Начните с этого"
       },
       "profileEditorModal": {
         "avatarOption": "Вариант аватара",
         "cancel": "Отмена",
-        "chooseAvatar": "Выбери аватар",
+        "chooseAvatar": "Выберите аватар",
         "close": "Закрыть",
         "displayName": "Отображаемое имя",
         "save": "Сохранить",
@@ -16935,9 +18363,9 @@ export const interfaceTranslations = {
       },
       "progressContext": {
         "allTiersComplete": "Все уровни пройдены! +{{stars}} ⭐ Доступно новое достижение.",
-        "claimErrorDescription": "Не удалось добавить звёзды в профиль. Попробуй ещё раз.",
+        "claimErrorDescription": "Не удалось добавить звёзды в профиль. Попробуйте ещё раз.",
         "claimErrorTitle": "Ошибка получения награды",
-        "claimFromQuest": "Забери +{{count}} ⭐ за это задание!",
+        "claimFromQuest": "Заберите +{{count}} ⭐ за это задание!",
         "claimedStars": "Получено +{{stars}} ⭐",
         "dailyRewardClaimed": "Ежедневная награда получена",
         "dailyRewardsClaimed": "Ежедневные награды получены",
@@ -16953,7 +18381,7 @@ export const interfaceTranslations = {
         "milestone30": "Месячное пламя",
         "milestone7": "Недельное пламя",
         "milestoneDescription": "Звёзды за серию дней ({{days}}): +{{stars}}!",
-        "questCompleteClaim": "Задание выполнено! Забери награду.",
+        "questCompleteClaim": "Задание выполнено! Заберите награду.",
         "questCompleteTitle": "{{title}}: выполнено",
         "starsAdded": "+{{stars}} ⭐ добавлено в профиль",
         "streakRestoredDescription": "Серия восстановлена за звёзды: {{count}}.",
@@ -16962,7 +18390,7 @@ export const interfaceTranslations = {
         "tierReady": "Уровень {{tier}}: награда ждёт! +{{stars}} ⭐"
       },
       "pwaInstallPrompt": {
-        "description": "Добавь на главный экран для быстрого доступа и игры без интернета!",
+        "description": "Добавьте на главный экран для быстрого доступа и игры без интернета!",
         "install": "Установить",
         "notNow": "Не сейчас",
         "title": "Установить «Реку букв»"
@@ -16970,20 +18398,20 @@ export const interfaceTranslations = {
       "readingArea": {
         "closeCorrectAnswer": "Почти! Правильный ответ:",
         "perfect": "Идеально!",
-        "pressEnterNext": "Нажми Enter, чтобы перейти к следующему предложению",
+        "pressEnterNext": "Нажмите Enter, чтобы перейти к следующему предложению",
         "reviewingPrevious": "Повторение предыдущего слова",
-        "typeFullSentence": "Напиши всё предложение...",
+        "typeFullSentence": "Напишите всё предложение...",
         "vowelLayoutHint": "Подсказка по схеме гласных"
       },
       "reminderPrompt": {
         "enable": "Включить",
-        "gentleNudge": "Мы будем мягко напоминать тебе каждый день.",
+        "gentleNudge": "Мы будем мягко напоминать вам каждый день.",
         "notNow": "Не сейчас",
-        "personalReminder": "Настрой личное напоминание, чтобы заниматься каждый день.",
+        "personalReminder": "Настройте личное напоминание, чтобы заниматься каждый день.",
         "question": "Напоминать каждый день, чтобы не прерывать серию?"
       },
       "roomChoiceScreen": {
-        "choosePath": "Выбери свой путь",
+        "choosePath": "Выберите свой путь",
         "guardianAwaits": "Страж ждёт",
         "retreat": "Отступить",
         "roomProgress": "Комната {{current}} / {{total}}",
@@ -16995,7 +18423,7 @@ export const interfaceTranslations = {
         "encountersCleared": "Пройдено схваток",
         "expeditionComplete": "Экспедиция завершена!",
         "floorCleared": "Этаж {{floor}} пройден!",
-        "guardianFallenDescend": "Страж повержен. Спустись на следующий этаж или вернись к мосту.",
+        "guardianFallenDescend": "Страж повержен. Спуститесь на следующий этаж или вернитесь к мосту.",
         "guardianFallenDone": "Страж повержен. Экспедиция по этому набору завершена.",
         "newExpedition": "Новая экспедиция",
         "nextFloor": "Следующий этаж",
@@ -17011,7 +18439,7 @@ export const interfaceTranslations = {
         "won": "Побед: {{count}}"
       },
       "sentenceCombatScreen": {
-        "connectorSlot": "Ячейка связки: нажми, чтобы узнать значение",
+        "connectorSlot": "Ячейка связки: нажмите, чтобы узнать значение",
         "connectors": "Связки",
         "expeditionComplete": "Экспедиция завершена!",
         "finish": "Завершить",
@@ -17028,7 +18456,7 @@ export const interfaceTranslations = {
       "sentenceIntroPopup": {
         "skip": "Пропустить",
         "skipAria": "Пропустить знакомство",
-        "title": "Выучи эти слова"
+        "title": "Выучите эти слова"
       },
       "sessionNextStep": {
         "needsPracticeOne": "{{letters}}: нужно ещё потренироваться",
@@ -17057,10 +18485,10 @@ export const interfaceTranslations = {
         "darkModeLabel": "Тёмная тема",
         "darkModeTitle": "Тёмная тема",
         "fontDefault": "По умолчанию",
-        "fontShuffleDescription": "Во время игры меняет начертания букв случайным образом, чтобы ты узнавал их в разных шрифтах.",
+        "fontShuffleDescription": "Во время игры меняет начертания букв случайным образом, чтобы вы узнавали их в разных шрифтах.",
         "fontShuffleLabel": "Смена шрифтов",
         "fontShuffleTitle": "Смена шрифтов",
-        "gameFontDescription": "Выбирай из разных шрифтов, в том числе удобных при дислексии, чтобы читать было легче и комфортнее.",
+        "gameFontDescription": "Выбирайте из разных шрифтов, в том числе удобных при дислексии, чтобы читать было легче и комфортнее.",
         "gameFontHeading": "Шрифт игры",
         "gameFontLabel": "Шрифт игры",
         "gameFontTitle": "Шрифт игры",
@@ -17078,7 +18506,7 @@ export const interfaceTranslations = {
         "reducedMotionDescription": "Упрощает анимацию: картинка спокойнее, а следить за буквами легче.",
         "showInfoFor": "{{name}}: показать информацию",
         "showIntroductionsDescription": "Перед игрой показывает экран знакомства с каждой новой буквой, чтобы заранее узнать её звук и форму.",
-        "showVowelPointsDescription": "Показывает ивритские слова с огласовками (никуд), как в книгах для начинающих. Отключи, чтобы учиться читать иврит без огласовок, как в обычных текстах.",
+        "showVowelPointsDescription": "Показывает ивритские слова с огласовками (никуд), как в книгах для начинающих. Отключите, чтобы учиться читать иврит без огласовок, как в обычных текстах.",
         "showVowelPointsTitle": "Огласовки иврита",
         "slowRiverDescription": "Буквы дольше остаются на экране, так что есть время узнать и разместить каждую.",
         "slowRiverLabel": "Режим медленной реки",
@@ -17097,9 +18525,9 @@ export const interfaceTranslations = {
         "copiedDescription": "Результат можно вставить и отправить.",
         "copiedTitle": "Скопировано!",
         "copyResult": "Копировать результат",
-        "couldNotShareDescription": "Лучше сделай снимок экрана с карточкой!",
+        "couldNotShareDescription": "Лучше сделайте снимок экрана с карточкой!",
         "couldNotShareTitle": "Не удалось поделиться",
-        "failedDescription": "Что-то пошло не так. Попробуй ещё раз!",
+        "failedDescription": "Что-то пошло не так. Попробуйте ещё раз!",
         "failedTitle": "Не удалось поделиться",
         "share": "Поделиться",
         "shared": "Отправлено!"
@@ -17138,7 +18566,7 @@ export const interfaceTranslations = {
       "shrineScreen": {
         "accept": "Принять благословение",
         "blessed": "Благословение получено",
-        "subtitle": "Выбери благословение, которое возьмёшь с собой",
+        "subtitle": "Выберите благословение, которое возьмёте с собой",
         "title": "Древнее святилище"
       },
       "skillCheck": {
@@ -17183,8 +18611,8 @@ export const interfaceTranslations = {
         "colorsHeading": "Цвета = гласные звуки",
         "gotIt": "Понятно!",
         "howToAppear": "Значки появляются в области чтения рядом с каждым словом",
-        "howToClick": "Нажми на любой значок, чтобы увидеть подробную схему гласных этого слова",
-        "howToGuide": "Используй значки как наглядную подсказку при чтении",
+        "howToClick": "Нажмите на любой значок, чтобы увидеть подробную схему гласных этого слова",
+        "howToGuide": "Используйте значки как наглядную подсказку при чтении",
         "howToHeading": "Как пользоваться значками",
         "howToNewDot": "Точка «NEW» значит, что эта схема ещё не изучена",
         "shapes": {
@@ -17205,7 +18633,7 @@ export const interfaceTranslations = {
         },
         "subtitle": "Как устроена визуальная система",
         "title": "Схемы гласных",
-        "whatAreIconsBody": "В словах есть схемы гласных. Эти цветные значки помогают увидеть и запомнить порядок гласных в каждом слове. Они читаются по часовой стрелке, начиная с верхней точки фигуры (12 часов). Пока ты тренируешься в чтении, значки стоят рядом с изучаемым текстом.",
+        "whatAreIconsBody": "В словах есть схемы гласных. Эти цветные значки помогают увидеть и запомнить порядок гласных в каждом слове. Они читаются по часовой стрелке, начиная с верхней точки фигуры (12 часов). Пока вы тренируетесь в чтении, значки стоят рядом с изучаемым текстом.",
         "whatAreIconsHeading": "Что это за значки?"
       },
       "vowelLayoutTeaching": {
@@ -17226,7 +18654,7 @@ export const interfaceTranslations = {
       },
       "weeklyRecapCard": {
         "brand": "Река букв",
-        "buildOne": "Начни серию!",
+        "buildOne": "Начните серию!",
         "dismiss": "Закрыть",
         "lettersPracticed": "Отработано букв",
         "levelShort": "Ур. {{level}}",
@@ -17243,22 +18671,22 @@ export const interfaceTranslations = {
         "starsEarned": "Заработано звёзд",
         "streak": "Серия",
         "streakDays": "Дней: {{count}}",
-        "subtitle": "Твой прогресс за эту неделю",
+        "subtitle": "Ваш прогресс за эту неделю",
         "title": "Итоги недели"
       },
       "whyLetterRiver": {
         "blocks": {
           "letters": {
-            "description": "Лови буквы, пока они плывут по реке, и запоминай их естественно.",
-            "title": "Учи буквы играя"
+            "description": "Ловите буквы, пока они плывут по реке, и запоминайте их естественно.",
+            "title": "Учите буквы играя"
           },
           "reading": {
-            "description": "Иди от букв к предложениям и беглому чтению в своём темпе.",
-            "title": "Переходи к чтению и разговору"
+            "description": "Идите от букв к предложениям и беглому чтению в своём темпе.",
+            "title": "Переходите к чтению и разговору"
           },
           "words": {
-            "description": "Складывай буквы в слова в словарных играх и при строительстве мостов.",
-            "title": "Составляй слова с пошаговой практикой"
+            "description": "Складывайте буквы в слова в словарных играх и при строительстве мостов.",
+            "title": "Составляйте слова с пошаговой практикой"
           }
         },
         "dontShowAgain": "Больше не показывать",
@@ -17275,6 +18703,9 @@ export const interfaceTranslations = {
       "letterRiver": "Río de letras"
     },
     "app": {
+      "languagePicker": {
+        "helper": "Configura el idioma de la interfaz."
+      },
       "languagePreview": "Vista previa",
       "nav": {
         "primary": "Navegación principal",
@@ -17291,9 +18722,15 @@ export const interfaceTranslations = {
           "description": "Practica conversaciones reales y lee en contexto",
           "name": "Conversación"
         }
+      },
+      "practicePicker": {
+        "helper": "Elige qué paquete de idioma deseas explorar."
       }
     },
     "badges": {
+      "accuracyAce": {
+        "summary": "Completa {{goal}} partidas con 90% o más de precisión."
+      },
       "bridgeArchitect": {
         "name": "Arquitecto de vocabulario",
         "summary": "Completa {{goal}} sesiones de Vocab Builder.",
@@ -17312,6 +18749,12 @@ export const interfaceTranslations = {
           "3": "Vocabulario inquebrantable"
         }
       },
+      "comebackKid": {
+        "summary": "Regresa a jugar {{goal}} veces después de romper una racha."
+      },
+      "dedicatedScholar": {
+        "summary": "Atrapa {{goal}} letras en total."
+      },
       "dungeonDelver": {
         "name": "Explorador de mazmorras",
         "summary": "Gana {{goal}} combates en Deep Script.",
@@ -17320,6 +18763,18 @@ export const interfaceTranslations = {
           "2": "Luchador rúnico",
           "3": "Señor de la mazmorra"
         }
+      },
+      "earlyBird": {
+        "summary": "Juega {{goal}} partidas por la mañana (5am-11am)."
+      },
+      "explorer": {
+        "summary": "Prueba {{goal}} modos de juego diferentes."
+      },
+      "firstFlow": {
+        "summary": "Completa partidas: {{goal}}."
+      },
+      "gemChaser": {
+        "summary": "Gana {{goal}} rondas de bonificación."
       },
       "ironWill": {
         "name": "Voluntad de hierro",
@@ -17330,6 +18785,21 @@ export const interfaceTranslations = {
           "3": "Campeón legendario"
         }
       },
+      "letterMaster": {
+        "summary": "Atrapa {{goal}} letras seguidas sin fallar."
+      },
+      "marathonRunner": {
+        "summary": "Completa {{goal}} partidas largas (30+ atrapadas)."
+      },
+      "nightOwl": {
+        "summary": "Juega {{goal}} partidas por la noche (8pm-2am)."
+      },
+      "perfectionist": {
+        "summary": "Completa partidas perfectas (sin errores): {{goal}}."
+      },
+      "rapidLearner": {
+        "summary": "Mejora {{goal}} letras débiles hasta un 50% o más de precisión."
+      },
       "runeVanquisher": {
         "name": "Vencedor de runas",
         "summary": "Derrota a {{goal}} minijefes en Deep Script.",
@@ -17339,10 +18809,22 @@ export const interfaceTranslations = {
           "3": "Vencedor supremo"
         }
       },
+      "speedDemon": {
+        "summary": "Completa {{goal}} partidas a velocidad rápida."
+      },
+      "steadyStreak": {
+        "summary": "Juega {{goal}} días seguidos."
+      },
+      "varietySeeker": {
+        "summary": "Practica {{goal}} letras diferentes."
+      },
       "waveRider": {
         "tiers": {
           "3": "Tsunami"
         }
+      },
+      "weekendWarrior": {
+        "summary": "Juega {{goal}} partidas en fines de semana."
       },
       "wordCollector": {
         "name": "Coleccionista de palabras",
@@ -17649,10 +19131,17 @@ export const interfaceTranslations = {
       "setup": {
         "letterPreview": "Vista previa: por ahora este curso enseña {{taught}} de {{total}} letras.",
         "letterPreviewOpen": "Vista previa: por ahora este curso enseña {{taught}} caracteres iniciales.",
-        "selectAtLeastOne": "Selecciona al menos 1 opción antes de empezar el juego."
+        "selectAtLeastOne": "Selecciona al menos 1 opción antes de empezar el juego.",
+        "subtitleFallback": "¡Arrastra las letras a las casillas correctas!"
+      },
+      "status": {
+        "levelUp": "¡Subes de nivel!"
       }
     },
     "home": {
+      "languagePicker": {
+        "helper": "Cambia en cualquier momento para practicar otra escritura."
+      },
       "progress": {
         "totalStars": "{{count}} ⭐ en total"
       },
@@ -17922,7 +19411,7 @@ export const interfaceTranslations = {
       },
       "sentenceReadingTitle": "Lectura de oraciones",
       "sentencesIntro": "Practica oraciones completas: toca las palabras para obtener ayuda y luego intenta traducir.",
-      "starter": "Inicial",
+      "starter": "Principiante",
       "starterDesc": "Perfecto para principiantes. Textos cortos y sencillos para construir tu base."
     },
     "reading": {
@@ -17987,6 +19476,49 @@ export const interfaceTranslations = {
         "learning": "En aprendizaje",
         "mature": "Madura",
         "young": "Joven"
+      }
+    },
+    "tutorial": {
+      "clickToContinue": "👆 Haz clic en el elemento resaltado para continuar"
+    },
+    "tutorials": {
+      "firstTime": {
+        "accessibilityOptions": {
+          "description": "Ajusta la velocidad del juego, usa fuentes aptas para dislexia, habilita el modo de clic en lugar de arrastrar y mucho más. ¡Prueba diferentes configuraciones para encontrar la que funcione mejor para ti!"
+        },
+        "appLanguage": {
+          "description": "Esto establece el idioma de todos los menús, botones e instrucciones. Elige el idioma con el que te sientas más cómodo leyendo.",
+          "title": "Elige el idioma de tu interfaz"
+        },
+        "confirmLanguages": {
+          "description": "Haz clic en Continuar cuando estés listo. Siempre puedes cambiarlos más tarde en Configuración."
+        },
+        "navigation": {
+          "description": "Usa la navegación inferior para explorar. Inicio muestra tu progreso, Jugar empieza una partida, Leer te permite practicar la lectura de textos, Logros muestra insignias y Ajustes te permite personalizar."
+        },
+        "practiceLanguage": {
+          "title": "Elige qué aprender"
+        },
+        "welcome": {
+          "description": "Letter River te ayuda a aprender letras a través de un juego interactivo. Primero, ¡configuremos tus idiomas!",
+          "title": "¡Te damos la bienvenida a Río de Letras!"
+        }
+      },
+      "gameSetup": {
+        "goalSetting": {
+          "description": "Utiliza + y - para establecer el nivel que debes superar para ganar un partido. ¡Comienza bajo si eres nuevo, aumenta para mejorar!"
+        },
+        "startGame": {
+          "description": "¡Haz clic en Iniciar para comenzar! Las letras fluirán por la pantalla; arrastra cada una a su cuadro correspondiente en la parte inferior."
+        }
+      },
+      "tour": {
+        "tourAchievements": {
+          "description": "Mira todas las insignias disponibles y sigue tus logros."
+        },
+        "tourRead": {
+          "description": "Practica traducir textos palabra por palabra. Elige un texto, escribe las traducciones y pulsa Enter para continuar."
+        }
       }
     },
     "ui": {

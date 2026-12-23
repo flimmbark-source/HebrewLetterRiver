@@ -30,13 +30,13 @@
     "languagePicker": {
       "label": "应用程序语言",
       "helper": "设置界面语言。",
-      "onboardingTitle": "选择您的语言",
-      "onboardingSubtitle": "选择您想要练习的界面语言和字母表。",
+      "onboardingTitle": "选择你的语言",
+      "onboardingSubtitle": "选择你想要练习的界面语言和字母表。",
       "confirm": "开始学习"
     },
     "practicePicker": {
       "label": "练习语言",
-      "helper": "选择您想要探索的语言包。"
+      "helper": "选择你想要探索的语言包。"
     },
     "footer": {
       "resetNotice": "重置时间为每天 00:00 亚洲/耶路撒冷。"
@@ -112,7 +112,7 @@
     },
     "setup": {
       "title": "字母河",
-      "subtitleFallback": "把移动的{{noun}}拖到正确的方框！",
+      "subtitleFallback": "把字母拖到正确的方框里！",
       "prompt": "选择你想要练习的内容：",
       "installDescription": "安装应用程序",
       "defaultNoun": "字",
@@ -283,7 +283,7 @@
   },
   "achievements": {
     "title": "成就",
-    "description": "推进每一层以收集星星。每一个里程碑都会为您沿着希伯来字母河顺流而下的旅程提供动力。",
+    "description": "推进每一层以收集星星。每一个里程碑都会为你沿着希伯来字母河顺流而下的旅程提供动力。",
     "tier": "等级",
     "tierProgress": "层 {{current}} / {{total}}",
     "next": "下一页：{{label}}",
@@ -296,13 +296,13 @@
     "moreTiersPlural": "+{{count}} 个级别",
     "profile": {
       "title": "玩家资料",
-      "description": "追踪您的星星进度并领取奖励以在河流等级中提升。",
+      "description": "追踪你的星星进度并领取奖励以在河流等级中提升。",
       "starsToNextLevel": "升级所需星星",
       "totalStarsEarned": "总共获得的星星",
       "currentStarBalance": "当前星星余额",
       "starsReadyToClaim": "准备领取的星星",
       "dailyBadgeReady": "每日徽章已准备",
-      "claimStarsToLevel": "领取 +{{stars}} ⭐ 将它们添加到您的等级。"
+      "claimStarsToLevel": "领取 +{{stars}} ⭐ 将它们添加到你的等级。"
     },
     "levelNames": {
       "1": "耐心的桨手",
@@ -326,14 +326,14 @@
   },
   "settings": {
     "title": "设置",
-    "subtitle": "配置您的偏好",
+    "subtitle": "配置你的偏好",
     "languageSettings": "语言设置",
     "gameSettings": "游戏设置"
   },
   "badges": {
     "firstFlow": {
       "name": "第一流",
-      "summary": "完整播放 {{gameName}}。",
+      "summary": "完成 {{goal}} 局游戏。",
       "tiers": {
         "1": "青铜电流",
         "2": "银价飙升",
@@ -342,7 +342,7 @@
     },
     "steadyStreak": {
       "name": "连胜保持者",
-      "summary": "连续几天登录并玩。",
+      "summary": "连续玩 {{goal}} 天。",
       "tiers": {
         "1": "周末浪潮",
         "2": "月光奔跑",
@@ -351,7 +351,7 @@
     },
     "letterMaster": {
       "name": "信大师",
-      "summary": "抓住物品而不丢失。",
+      "summary": "连续接住 {{goal}} 个字母且无失误。",
       "tiers": {
         "1": "聚焦飞溅",
         "2": "精密流量",
@@ -360,7 +360,7 @@
     },
     "gemChaser": {
       "name": "宝石追逐者",
-      "summary": "赢得奖励回合并收集河流宝石。",
+      "summary": "赢得 {{goal}} 个奖励回合。",
       "tiers": {
         "1": "波光粼粼的溪流",
         "2": "快速闪烁",
@@ -369,7 +369,7 @@
     },
     "dedicatedScholar": {
       "name": "专注学者",
-      "summary": "在所有会话中捕获总数量的项目",
+      "summary": "累计接住 {{goal}} 个字母",
       "tiers": {
         "1": "勤奋新手",
         "2": "专注读者",
@@ -378,7 +378,7 @@
     },
     "accuracyAce": {
       "name": "精准高手",
-      "summary": "以90%或更高的准确率完成会话",
+      "summary": "以90%或更高的准确率完成 {{goal}} 局游戏",
       "tiers": {
         "1": "锐利之眼",
         "2": "敏锐专注",
@@ -387,7 +387,7 @@
     },
     "speedDemon": {
       "name": "速度恶魔",
-      "summary": "启用快速流动速度完成会话",
+      "summary": "以快速速度完成 {{goal}} 局游戏",
       "tiers": {
         "1": "急流",
         "2": "快速跑者",
@@ -396,7 +396,7 @@
     },
     "explorer": {
       "name": "探险家",
-      "summary": "尝试不同的游戏模式和挑战",
+      "summary": "尝试 {{goal}} 种不同的游戏模式",
       "tiers": {
         "1": "好奇旅者",
         "2": "勇敢航海家",
@@ -405,7 +405,7 @@
     },
     "perfectionist": {
       "name": "完美主义者",
-      "summary": "无错误完成会话",
+      "summary": "完成 {{goal}} 局完美游戏（无错误）",
       "tiers": {
         "1": "细心捕手",
         "2": "精准大师",
@@ -414,7 +414,7 @@
     },
     "earlyBird": {
       "name": "早起鸟",
-      "summary": "在早晨时段玩会话（5:00-11:00）",
+      "summary": "在早晨玩 {{goal}} 局游戏（5:00-11:00）",
       "tiers": {
         "1": "黎明划手",
         "2": "日出游泳者",
@@ -423,7 +423,7 @@
     },
     "nightOwl": {
       "name": "夜猫子",
-      "summary": "在晚上时段玩会话（20:00-2:00）",
+      "summary": "在夜间玩 {{goal}} 局游戏（20:00-2:00）",
       "tiers": {
         "1": "暮光旅者",
         "2": "月光导航者",
@@ -432,7 +432,7 @@
     },
     "comebackKid": {
       "name": "回归者",
-      "summary": "在打破连胜后回来玩",
+      "summary": "在连胜中断后回来玩 {{goal}} 次",
       "tiers": {
         "1": "全新开始",
         "2": "坚韧精神",
@@ -441,7 +441,7 @@
     },
     "marathonRunner": {
       "name": "马拉松跑者",
-      "summary": "玩30次以上捕获的延长会话",
+      "summary": "完成 {{goal}} 局长时游戏（接住30次以上）",
       "tiers": {
         "1": "耐力划手",
         "2": "长距离游泳者",
@@ -450,7 +450,7 @@
     },
     "weekendWarrior": {
       "name": "周末勇士",
-      "summary": "在周末玩会话（周六或周日）",
+      "summary": "在周末玩 {{goal}} 局游戏",
       "tiers": {
         "1": "周六新手",
         "2": "周末常客",
@@ -459,7 +459,7 @@
     },
     "varietySeeker": {
       "name": "多样化追求者",
-      "summary": "练习许多不同的独特字母",
+      "summary": "练习 {{goal}} 个不同的字母",
       "tiers": {
         "1": "多样化学习者",
         "2": "广泛探索者",
@@ -468,7 +468,7 @@
     },
     "rapidLearner": {
       "name": "快速学习者",
-      "summary": "在以前薄弱的字母上提高准确性",
+      "summary": "将 {{goal}} 个薄弱字母的准确率提高到50%以上",
       "tiers": {
         "1": "快速学生",
         "2": "迅速进步者",
@@ -887,7 +887,7 @@
       "claimStars": "领取你的星星",
       "rewardsCollected": "奖励已收集",
       "completeQuests": "完成任务以赚取星星",
-      "starsReady": "您在已完成的任务中有 +{{stars}} ⭐ 准备就绪。",
+      "starsReady": "你在已完成的任务中有 +{{stars}} ⭐ 准备就绪。",
       "finishQuests": "完成任务以解锁他们的星星奖励。"
     },
     "tasks": {
@@ -1018,27 +1018,27 @@
     "firstTime": {
       "welcome": {
         "title": "欢迎来到信河！",
-        "description": "Letter River 可帮助您通过互动游戏学习字母。首先，让我们设置您的语言！"
+        "description": "Letter River 可帮助你通过互动游戏学习字母。首先，让我们设置你的语言！"
       },
       "appLanguage": {
-        "title": "选择您的界面语言",
-        "description": "这将设置所有菜单、按钮和说明的语言。选择您阅读起来最舒服的语言。"
+        "title": "选择你的界面语言",
+        "description": "这将设置所有菜单、按钮和说明的语言。选择你阅读起来最舒服的语言。"
       },
       "practiceLanguage": {
         "title": "选择要学的内容",
-        "description": "选择您要练习的语言！这决定了您将在游戏中看到哪些字母。"
+        "description": "选择你要练习的语言！这决定了你将在游戏中看到哪些字母。"
       },
       "confirmLanguages": {
         "title": "让我们开始吧！",
-        "description": "准备好后单击“继续”。您可以稍后在“设置”中更改这些内容。"
+        "description": "准备好后单击“继续”。你可以稍后在“设置”中更改这些内容。"
       },
       "navigation": {
         "title": "导航",
-        "description": "使用底部导航进行探索。主页显示您的进度，学习显示语言信息，成就显示徽章，设置允许您自定义。"
+        "description": "使用底部导航进行探索。首页显示你的进度，游戏开始一局，阅读让你练习阅读文本，成就显示徽章，设置让你自定义。"
       },
       "progress": {
         "title": "你的进步",
-        "description": "在这里您可以追踪您的连胜记录、等级和最新徽章。您玩的每场游戏都会赢得星星来升级！"
+        "description": "在这里你可以追踪你的连胜记录、等级和最新徽章。你玩的每场游戏都会赢得星星来升级！"
       },
       "quests": {
         "title": "每日任务",
@@ -1046,27 +1046,27 @@
       },
       "navigateToAchievements": {
         "title": "让我们来检查一下成就吧！",
-        "description": "让我们看看您可以获得哪些徽章。我们现在将导航到成就页面。"
+        "description": "让我们看看你可以获得哪些徽章。我们现在将导航到成就页面。"
       },
       "achievementsOverview": {
-        "title": "您的徽章收藏",
-        "description": "通过完成挑战来赢得徽章！每个徽章都会记录您的成就。"
+        "title": "你的徽章收藏",
+        "description": "通过完成挑战来赢得徽章！每个徽章都会记录你的成就。"
       },
       "badgeTiers": {
         "title": "徽章等级",
         "description": "每个徽章都分为铜牌、银牌和金牌。完成更艰巨的目标来升级并赢得更多星星！"
       },
       "navigateToSettings": {
-        "title": "定制您的体验",
-        "description": "现在，让我们访问“设置”，看看如何根据您的学习风格定制游戏。"
+        "title": "定制你的体验",
+        "description": "现在，让我们访问“设置”，看看如何根据你的学习风格定制游戏。"
       },
       "settingsIntro": {
         "title": "设置和辅助功能",
-        "description": "在这里您可以自定义游戏的运行方式以满足您的需求。每个人的学习方式都不一样！"
+        "description": "在这里你可以自定义游戏的运行方式以满足你的需求。每个人的学习方式都不一样！"
       },
       "accessibilityOptions": {
         "title": "辅助功能",
-        "description": "调整游戏速度、使用适合阅读障碍的字体、启用点击模式而不是拖动等等。尝试不同的设置，找到最适合您的设置！"
+        "description": "调整游戏速度、使用适合阅读障碍的字体、启用点击模式而不是拖动等等。尝试不同的设置，找到最适合你的设置！"
       },
       "backToHome": {
         "title": "准备好玩了吗？",
@@ -1074,7 +1074,7 @@
       },
       "playButton": {
         "title": "开始你的第一个游戏",
-        "description": "当您准备好练习时，请点击下面的“播放”按钮！我们将指导您完成游戏设置。"
+        "description": "当你准备好练习时，请点击下面的“播放”按钮！我们将指导你完成游戏设置。"
       }
     },
     "tour": {
@@ -1084,23 +1084,23 @@
       },
       "homeFeatures": {
         "title": "主屏幕",
-        "description": "跟踪您的进度、完成每日任务并从这里访问游戏。"
+        "description": "跟踪你的进度、完成每日任务并从这里访问游戏。"
       },
       "tourAchievements": {
         "title": "成就",
-        "description": "查看所有可用徽章并跟踪您的成就。"
+        "description": "查看所有可用徽章并跟踪你的成就。"
       },
       "tourSettings": {
         "title": "设置和辅助功能",
-        "description": "自定义游戏速度、字体和辅助功能选项以匹配您的学习风格。"
+        "description": "自定义游戏速度、字体和辅助功能选项以匹配你的学习风格。"
       },
       "tourRead": {
         "title": "学习",
-        "description": "浏览语言信息和参考资料。"
+        "description": "逐词练习翻译文本。选择一篇文本，输入译文，然后按 Enter 继续。"
       },
       "tourComplete": {
         "title": "游览结束！",
-        "description": "您已经看到了所有主要功能。随时单击“播放”按钮即可开始练习！"
+        "description": "你已经看到了所有主要功能。随时单击“播放”按钮即可开始练习！"
       }
     },
     "gameSetup": {
@@ -1110,11 +1110,11 @@
       },
       "practiceModes": {
         "title": "练习什么",
-        "description": "选择辅音、元音或组合字母。您可以练习一种类型或混合使用它们！"
+        "description": "选择辅音、元音或组合字母。你可以练习一种类型或混合使用它们！"
       },
       "goalSetting": {
         "title": "设定你的目标",
-        "description": "使用 + 和 - 设置您必须击败才能赢得比赛的级别。如果你是新手，从低级别开始，提高以改进！"
+        "description": "使用 + 和 - 设置你必须击败才能赢得比赛的级别。如果你是新手，从低级别开始，提高以改进！"
       },
       "startGame": {
         "title": "准备好？让我们玩！",

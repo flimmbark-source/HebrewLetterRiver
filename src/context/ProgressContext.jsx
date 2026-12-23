@@ -1139,7 +1139,9 @@ export function ProgressProvider({ children }) {
       const tierSpec = badgeSpec.tiers.find((item) => item.tier === reward.tier) ?? reward;
       const badgeName = badgeSpec.nameKey ? t(badgeSpec.nameKey) : badgeSpec.name ?? badgeId;
       const tierLabel = tierSpec.labelKey ? t(tierSpec.labelKey) : tierSpec.label ?? t('ui.progressContext.tierNumber', 'Tier {{tier}}', { tier: reward.tier });
-      const summary = badgeSpec.summaryKey ? t(badgeSpec.summaryKey) : badgeSpec.summary ?? '';
+      const summary = badgeSpec.summaryKey
+        ? t(badgeSpec.summaryKey, { goal: tierSpec.goal ?? reward.goal, gameName: t('app.title') })
+        : badgeSpec.summary ?? '';
 
       console.log('claimBadgeReward: Awarding stars', {
         badgeId,
