@@ -161,7 +161,7 @@
       "katakana": {
         "label": "Katakana",
         "description": "Pratique caracteres katakana.",
-        "noun": "personagem"
+        "noun": "caractere"
       },
       "romaji": {
         "label": "Romaji",

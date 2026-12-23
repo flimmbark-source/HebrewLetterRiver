@@ -283,7 +283,7 @@
   },
   "achievements": {
     "title": "Logros",
-    "description": "Avanza por cada nivel para recolectar estrellas. Cada hito impulsa tu viaje por el río Letra Hebrea.",
+    "description": "Avanza por cada nivel para recolectar estrellas.",
     "tier": "Nivel",
     "tierProgress": "Nivel {{current}} / {{total}}",
     "next": "Siguiente: {{label}}",
