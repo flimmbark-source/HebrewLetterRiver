@@ -91,3 +91,26 @@ Most of the untranslated strings are newer screens that pass an English default 
   showed a literal `{{noun}}` in 9 languages. All fixed.
 - Native-speaker review still recommended, Amharic, Bengali and Hindi first (reviewer
   confidence was medium there).
+
+## Addendum: word glosses checked against Hebrew (2026-12-23)
+
+The 160 word glosses (`reading.meaning.*`) and the Cafe Talk practice lexicons were
+checked concept by concept against the Hebrew source word, in all 12 languages.
+Four reviewers checked every line and caught all 11 planted errors.
+
+- Glosses: 164 changed. Six (so, I, he, we, go, do) were raw English in 9 languages,
+  and "no" was English too (in Portuguese it reads as "in the"). Ambiguous English
+  words had been translated in the wrong sense: "too" as "excessively", "yet" as
+  "however", "either" as "neither", Spanish "mañana" for בוקר, Portuguese
+  "estranho" for זר. Regression test: `src/i18n/readingGlosses.test.js`.
+- Practice words (what learners study in Arabic, Russian, Spanish, French, Portuguese,
+  Japanese and Mandarin Cafe Talk): 129 changed, with transliterations updated.
+  Same wrong senses as above, plus verbs taught as nouns (love → "amor"), false friends
+  (Portuguese "entretanto" = "however"), formal "you" for אתה, and Spanish "book" taught
+  as "reservar".
+- Data notes, not changed:
+  - Hebrew uses one word for several concept pairs: still/yet עדיין, also/too גם,
+    like/love לאהוב, make/do לעשות, home/house בית, so/then אז, fine/good טוב.
+    Learners cannot tell these pairs apart from the Hebrew.
+  - "either" is או ("or"), and "neither" is a phrase.
+  - The Hindi, Bengali and Amharic lexicons are still English, so their Cafe Talk stays hidden.
