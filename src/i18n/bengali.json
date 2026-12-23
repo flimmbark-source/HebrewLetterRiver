@@ -7,7 +7,7 @@
     "title": "চিঠি নদী",
     "tagline": "প্রবাহ, শিখুন, এবং প্রতিটি ক্যাচ উদযাপন.",
     "nav": {
-      "home": "বাড়ি",
+      "home": "হোম",
       "play": "খেলা",
       "achievements": "অর্জন",
       "learn": "শিখুন",
@@ -257,7 +257,7 @@
     "status": {
       "bonusRound": "বোনাস রাউন্ড!",
       "bonusInstruction": "রত্ন ধরা!",
-      "lives": "বাস করে",
+      "lives": "জীবন",
       "levelUp": "লেভেল আপ!"
     },
     "pause": {

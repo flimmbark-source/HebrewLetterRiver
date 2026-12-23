@@ -7,10 +7,10 @@
     "title": "文字の川",
     "tagline": "流れ、学び、獲物をすべて祝いましょう。",
     "nav": {
-      "home": "家",
+      "home": "ホーム",
       "play": "遊ぶ",
-      "achievements": "業績",
-      "learn": "学ぶ",
+      "achievements": "実績",
+      "learn": "学習",
       "settings": "設定"
     },
     "languagePicker": {
@@ -257,7 +257,7 @@
     "status": {
       "bonusRound": "ボーナスラウンド！",
       "bonusInstruction": "宝石を捕まえよう！",
-      "lives": "生きる",
+      "lives": "ライフ",
       "levelUp": "レベルアップ！"
     },
     "pause": {

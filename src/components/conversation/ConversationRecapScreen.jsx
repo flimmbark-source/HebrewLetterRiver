@@ -200,7 +200,7 @@ export default function ConversationRecapScreen({
                   onClick={onReviewSaved}
                   className="py-2.5 sm:py-3 px-3 sm:px-4 bg-slate-700 hover:bg-slate-600 text-slate-200 font-medium text-sm sm:text-base rounded-lg transition-all duration-200"
                 >
-                  📚 <span className="hidden sm:inline">{t('conversation.recap.reviewSaved', 'Review saved')}</span><span className="sm:hidden">Review</span>
+                  📚 <span className="hidden sm:inline">{t('conversation.recap.reviewSaved', 'Review saved')}</span><span className="sm:hidden">{t('conversation.recap.reviewShort', 'Review')}</span>
                 </button>
               )}
             </div>

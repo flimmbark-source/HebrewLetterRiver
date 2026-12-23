@@ -21,8 +21,8 @@
     "title": "字母河",
     "tagline": "流动、学习并庆祝每一次捕获。",
     "nav": {
-      "home": "家",
-      "play": "玩",
+      "home": "首页",
+      "play": "游戏",
       "achievements": "成就",
       "learn": "学习",
       "settings": "设置"
@@ -271,7 +271,7 @@
     "status": {
       "bonusRound": "奖金回合！",
       "bonusInstruction": "抓住宝石！",
-      "lives": "生活",
+      "lives": "生命",
       "levelUp": "升级！"
     },
     "pause": {

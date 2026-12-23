@@ -7,10 +7,10 @@
     "title": "نهر الحروف",
     "tagline": "تدفق، وتعلم، والاحتفال بكل صيد.",
     "nav": {
-      "home": "بيت",
-      "play": "يلعب",
+      "home": "الرئيسية",
+      "play": "العب",
       "achievements": "الإنجازات",
-      "learn": "يتعلم",
+      "learn": "تعلّم",
       "settings": "الإعدادات"
     },
     "languagePicker": {
@@ -257,7 +257,7 @@
     "status": {
       "bonusRound": "جولة المكافأة!",
       "bonusInstruction": "قبض على الأحجار الكريمة!",
-      "lives": "حياة",
+      "lives": "الأرواح",
       "levelUp": "المستوى الأعلى!"
     },
     "pause": {
