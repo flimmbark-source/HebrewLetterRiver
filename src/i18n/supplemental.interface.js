@@ -6,10 +6,16 @@
  */
 export const interfaceTranslations = {
   "amharic": {
+    "achievementSections": {
+      "bridgeBuilder": "የቃላት ገንቢ",
+      "deepScript": "ጥልቅ ጽሕፈት",
+      "letterRiver": "የፊደል ወንዝ"
+    },
     "app": {
       "languagePreview": "ቅድመ እይታ",
       "nav": {
-        "primary": "ዋና ዳሰሳ"
+        "primary": "ዋና ዳሰሳ",
+        "read": "ማንበብ"
       },
       "notFound": {
         "body": "የከፈቱት ገጽ የፊደል ወንዝ አካል አይደለም። መማርዎን ለመቀጠል ወደ ዋና ገጽ ይመለሱ።",
@@ -21,6 +27,62 @@ export const interfaceTranslations = {
         "conversation": {
           "description": "እውነተኛ ውይይቶችን ይለማመዱ እና በአውድ ውስጥ ያንብቡ",
           "name": "ውይይት"
+        }
+      }
+    },
+    "badges": {
+      "bridgeArchitect": {
+        "name": "የቃላት አርክቴክት",
+        "summary": "{{goal}} የቃላት ገንቢ ክፍለ ጊዜዎችን ያጠናቅቁ።",
+        "tiers": {
+          "1": "ሳንቃ ደርዳሪ",
+          "2": "የቃላት ገንቢ",
+          "3": "ዋና አርክቴክት"
+        }
+      },
+      "bridgePerfectionist": {
+        "name": "የቃላት ፍጽምና ፈላጊ",
+        "summary": "ልብ ሳያጡ {{goal}} የቃላት ገንቢ ክፍለ ጊዜዎችን ያጠናቅቁ።",
+        "tiers": {
+          "1": "ጠንካራ መሠረት",
+          "2": "እንከን የለሽ ግንባታ",
+          "3": "የማይሰበር የቃላት እውቀት"
+        }
+      },
+      "dungeonDelver": {
+        "name": "የዋሻ አሳሽ",
+        "summary": "በጥልቅ ጽሕፈት {{goal}} ውጊያዎችን ያሸንፉ።",
+        "tiers": {
+          "1": "ተለማማጅ ጸሐፊ",
+          "2": "የሩን ተዋጊ",
+          "3": "የዋሻው ጌታ"
+        }
+      },
+      "ironWill": {
+        "name": "የብረት ፈቃድ",
+        "summary": "{{goal}} የጥልቅ ጽሕፈት ጉዞዎችን በድል ያጠናቅቁ።",
+        "tiers": {
+          "1": "የመጀመሪያ ድል",
+          "2": "ልምድ ያለው ተዋጊ",
+          "3": "አፈ ታሪካዊ ሻምፒዮን"
+        }
+      },
+      "runeVanquisher": {
+        "name": "የሩን ድል አድራጊ",
+        "summary": "በጥልቅ ጽሕፈት {{goal}} ትናንሽ አለቆችን ያሸንፉ።",
+        "tiers": {
+          "1": "አለቃ ገዳይ",
+          "2": "ሩን ሰባሪ",
+          "3": "የበላይ ድል አድራጊ"
+        }
+      },
+      "wordCollector": {
+        "name": "የቃላት ሰብሳቢ",
+        "summary": "በቃላት ገንቢ {{goal}} ቃላትን ያጠናቅቁ።",
+        "tiers": {
+          "1": "ጀማሪ ሰብሳቢ",
+          "2": "የቃላት አፍቃሪ",
+          "3": "የመዝገበ ቃላት ጌታ"
         }
       }
     },
@@ -55,26 +117,56 @@ export const interfaceTranslations = {
         "exit": "ውጣ",
         "keepGoing": "ልምምድዎን ይቀጥሉ!",
         "next": "ቀጥል",
-        "progress": "እርምጃ {{current}} ከ{{total}}"
+        "progress": "እርምጃ {{current}} ከ{{total}}",
+        "savePhrase": "ሐረጉን ለክለሳ (SRS) አስቀምጥ",
+        "transcript": "የጽሑፍ ግልባጭ",
+        "transcriptTitle": "ቀዳሚ እርምጃዎች"
       },
       "brief": {
         "back": "ወደ ሁኔታዎች ተመለስ",
+        "difficulty": "የክብደት ደረጃ",
+        "goal1": "የተለመዱ የዕብራይስጥ ሐረጎችን መለየትና መረዳት",
+        "goal2": "ትክክለኛ አጠራርን መለማመድ",
+        "goal3": "የማስታወስ እና የመጻፍ ቅልጥፍናን ማዳበር",
+        "goal4": "የዕብራይስጥ ቃላትን ከእውነተኛ አጠቃቀም ጋር ማገናኘት",
+        "goals": "የመማር ግቦች",
+        "modulesDescription": "እያንዳንዱን ሐረግ በእነዚህ መልመጃዎች ይለማመዳሉ፦",
         "noRouteStops": "ለዚህ ውይይት እስካሁን የጉዞ ማቆሚያዎች የሉም።",
         "phrases": "ሐረጎች",
+        "practiceModules": "የልምምድ ሞጁሎች",
+        "start": "ልምምድ ጀምር",
+        "tip1": "የአፍ መፍቻ ተናጋሪ አጠራርን ለመስማት የድምፅ ቁልፉን ይጠቀሙ",
+        "tip2": "በኋላ መከለስ የሚፈልጓቸውን ሐረጎች ያስቀምጡ",
+        "tip3": "ጊዜ ይውሰዱ - ችኮላ የለም!",
+        "tips": "ምክሮች",
         "totalBeats": "ጠቅላላ እርምጃዎች"
+      },
+      "card": {
+        "description": "በይነተገናኝ መልመጃዎች የእውነተኛ ሕይወት የዕብራይስጥ ውይይቶችን ይለማመዱ",
+        "feature1": "ያዳምጡ",
+        "feature2": "ይናገሩ",
+        "feature3": "ይጻፉ",
+        "feature4": "ይምረጡ",
+        "title": "የውይይት ልምምድ"
       },
       "list": {
         "back": "ተመለስ",
         "beats": "እርምጃዎች",
+        "continue": "ልምምድ ቀጥል",
         "difficulty": {
           "easy": "ቀላል",
           "hard": "ከባድ",
           "medium": "መካከለኛ"
         },
         "empty": "እስካሁን ምንም ሁኔታዎች የሉም",
+        "intro": {
+          "description": "እያንዳንዱ ሁኔታ በማዳመጥ፣ በመናገር እና በመጻፍ መልመጃዎች ጠቃሚ ሐረጎችን ያስተምርዎታል።",
+          "title": "በውይይት ይማሩ"
+        },
         "phrases": "ሐረጎች",
         "practiced": "የተለማመዷቸው",
         "progress": "እድገት",
+        "start": "መማር ጀምር",
         "subtitle": "ከእውነተኛ ሕይወት የተወሰዱ የዕብራይስጥ ውይይቶችን ይለማመዱ",
         "subtitleDualRole": "የውይይቱን ሁለቱንም ወገኖች ይለማመዱ",
         "title": "የውይይት ልምምድ",
@@ -103,16 +195,39 @@ export const interfaceTranslations = {
           "instruction": "ምላሹን ምረጥ",
           "showTransliterations": "አጠራር አሳይ"
         },
+        "correct": "ትክክል!",
+        "guidedReplyChoice": {
+          "contextLabel": "ማለት የሚፈልጉት፦",
+          "description": "ከበርካታ አማራጮች ትክክለኛውን የዕብራይስጥ ሐረግ ይምረጡ",
+          "hideTransliterations": "አጠራር ደብቅ",
+          "hint": "ትክክለኛውን የዕብራይስጥ ምላሽ ይምረጡ",
+          "instruction": "የዕብራይስጡን ሐረግ ይምረጡ",
+          "name": "የዕብራይስጥ ምላሽ ምረጥ",
+          "showTransliterations": "አጠራር አሳይ"
+        },
+        "incorrect": "አልተሳካም። ትክክለኛው መልስ ይህ ነው፦",
+        "listenMeaningChoice": {
+          "description": "ዕብራይስጡን ያዳምጡና ትክክለኛውን የእንግሊዝኛ ትርጉም ይምረጡ",
+          "hint": "ድምፁን ያጫውቱና ትክክለኛውን የእንግሊዝኛ ትርጉም ይምረጡ",
+          "instruction": "ያዳምጡና ትርጉሙን ይምረጡ",
+          "name": "አዳምጥና ትርጉም ምረጥ",
+          "playHint": "የዕብራይስጡን ሐረግ ለመስማት ጠቅ ያድርጉ"
+        },
+        "partial": "ተቃርበዋል! ከታች ያለውን ትክክለኛ መልስ ይመልከቱ።",
         "readAndMatch": {
           "hint": "ሙሉውን መስመር ያንብቡ፣ ከዚያ የሚዛመደውን ይምረጡ።",
           "instruction": "አንብብ እና አዛምድ",
           "submitHint": "ለማስገባት የተመረጠውን መልስ እንደገና ይንኩ"
         },
         "shadowRepeat": {
+          "description": "የዕብራይስጡን ሐረግ ያዳምጡና ጮክ ብለው ይድገሙት",
+          "encouragement": "ተከትሎ መድገም ለአጠራር የጡንቻ ትውስታን ለማዳበር ይረዳል",
+          "feedback": "ግሩም ልምምድ!",
           "hebrewLabel": "ዕብራይስጥ",
           "hideText": "ጽሑፍ ደብቅ",
           "hint": "ሐረጉን ያዳምጡ እና ጮክ ብለው ይድገሙት",
           "instruction": "ተከትለህ ድገም",
+          "name": "ተከትለህ ድገም",
           "playHint": "የሚያስፈልግዎትን ያህል ጊዜ ያዳምጡ",
           "pronunciationLabel": "አጠራር",
           "showText": "ለእገዛ ጽሑፉን አሳይ",
@@ -143,19 +258,28 @@ export const interfaceTranslations = {
         "submit": "አስገባ",
         "typeInput": {
           "contextLabel": "ማለት የሚፈልጉት፦",
+          "correctAnswer": "ትክክለኛው መልስ፦",
+          "description": "የዕብራይስጡን ሐረግ ወይም አጠራሩን በላቲን ፊደል ይጻፉ",
+          "hebrew": "ዕብራይስጥ",
+          "hint": "ጠቃሚ ምክር፦ ለአጠራር እገዛ ድምፁን ያዳምጡ",
           "hintHebrew": "የዕብራይስጡን ሐረግ ይጻፉ",
           "hintTranslit": "አጠራሩን በላቲን ፊደላት ይጻፉ",
           "instruction": "መልሱን ይጻፉ",
+          "name": "መልሱን ጻፍ",
           "placeholderHebrew": "በዕብራይስጥ ይጻፉ...",
           "placeholderTranslit": "አጠራሩን በላቲን ፊደላት ይጻፉ...",
           "switchToEnglish": "እንግሊዝኛ አሳይ",
-          "switchToHebrew": "ወደ ዕብራይስጥ ቀይር"
+          "switchToHebrew": "ወደ ዕብራይስጥ ቀይር",
+          "switchToTranslit": "ወደ ላቲን ፊደል አጠራር ቀይር",
+          "transliteration": "አጠራር በላቲን ፊደል"
         }
       },
       "recap": {
         "accuracy": "ትክክለኛነት",
         "beatsCompleted": "የተጠናቀቁ እርምጃዎች",
+        "breakdown": "የአፈጻጸም ዝርዝር",
         "completed": "ክፍለ ጊዜው ተጠናቋል",
+        "correct": "ትክክል",
         "excellent": "እጅግ በጣም ጥሩ!",
         "excellentMsg": "እነዚህን ሐረጎች እየተካኑ ነው!",
         "finish": "ጨርስ",
@@ -163,19 +287,81 @@ export const interfaceTranslations = {
         "goodMsg": "ልምምድዎን ከቀጠሉ ይሻሻላሉ!",
         "great": "ግሩም ሥራ!",
         "greatMsg": "ጠንካራ እድገት እያሳዩ ነው!",
+        "incorrect": "ስህተት",
         "keepGoing": "ቀጥሉ!",
         "keepGoingMsg": "መማር ጊዜ ይወስዳል - በትክክለኛው መንገድ ላይ ነዎት!",
+        "partial": "በከፊል",
         "phrasesPracticed": "የተለማመዷቸው ሐረጎች",
         "practiceAgain": "እንደገና ተለማመድ",
         "reviewSaved": "የተቀመጡትን ከልስ",
         "savedCount": "{{count}} ሐረጎችን ለክለሳ አስቀምጠዋል",
+        "savedPhrases": "የተቀመጡ ሐረጎች",
         "reviewShort": "ክለሳ"
+      },
+      "scenarios": {
+        "at-home": {
+          "subtitle": "ስለ ቤትና ቤተሰብ ይነጋገሩ",
+          "title": "በቤት ውስጥ"
+        },
+        "food-eating": {
+          "subtitle": "ምግብ ይዘዙና ስለ ምግቦች ይነጋገሩ",
+          "title": "ምግብ እና አመጋገብ"
+        },
+        "greetings-introductions": {
+          "subtitle": "በዕብራይስጥ ሰላምታ ይለዋወጡና ይተዋወቁ",
+          "title": "ሰላምታ እና ትውውቅ"
+        },
+        "numbers-time": {
+          "subtitle": "ጊዜንና ብዛትን ይግለጹ",
+          "title": "ቁጥሮች እና ጊዜ"
+        }
+      }
+    },
+    "daily": {
+      "tasks": {
+        "bridgePerfect": {
+          "description": "ምንም ልብ ሳያጡ አንድ የቃላት ገንቢ ክፍለ ጊዜ ያጠናቅቁ።",
+          "title": "ፍጹም የቃላት ልምምድ"
+        },
+        "bridgeSession": {
+          "description": "አንድ የቃላት ገንቢ ክፍለ ጊዜ ያጠናቅቁ።",
+          "title": "የቃላት መሻገሪያ"
+        },
+        "bridgeWords": {
+          "description": "በቃላት ገንቢ 5 ቃላትን ያጠናቅቁ።",
+          "title": "ቃል ገንቢ"
+        },
+        "deepScriptCombat": {
+          "description": "በጥልቅ ጽሕፈት 3 ውጊያዎችን ያሸንፉ።",
+          "title": "የዋሻ ተዋጊ"
+        },
+        "deepScriptRun": {
+          "description": "አንድ የጥልቅ ጽሕፈት ጉዞ በድል ያጠናቅቁ።",
+          "title": "የዋሻ ድል አድራጊ"
+        }
       }
     },
     "game": {
       "labels": {
         "bestStreak": "ምርጥ ተከታታይ",
         "bestWave": "ምርጥ ሞገድ"
+      },
+      "modes": {
+        "consonants-basic": {
+          "description": "ያለ ኒቁድ እና ያለ የመጨረሻ ቅርጾች א–ת ይለማመዱ።",
+          "label": "ተነባቢዎች",
+          "noun": "ፊደል"
+        },
+        "final-forms": {
+          "description": "የመጨረሻ የፊደል ቅርጾችን ይለማመዱ፦ ך, ם, ן, ף, ץ",
+          "label": "የመጨረሻ ቅርጾች",
+          "noun": "ፊደል"
+        },
+        "niqqud": {
+          "description": "በተሸካሚ ፊደል ላይ የአናባቢ ምልክቶችን ይለማመዱ።",
+          "label": "አናባቢዎች (ኒቁድ)",
+          "noun": "አናባቢ"
+        }
       },
       "setup": {
         "letterPreview": "ቅድመ እይታ፦ ይህ ኮርስ እስካሁን ከ{{total}} ፊደላት {{taught}} ያስተምራል።",
@@ -368,6 +554,9 @@ export const interfaceTranslations = {
       "title": "ክፍለ ጊዜው ተጠናቋል!"
     },
     "read": {
+      "cafeTalk": "የካፌ ወግ",
+      "cafeTalkDesc": "ለዕለት ተዕለት ግንኙነት አስፈላጊ የንግግር ቃላት።",
+      "comingSoon": "ለተጨማሪ የልምምድ ይዘት በቅርቡ ተመልሰው ይመልከቱ!",
       "contextualPack": {
         "eyebrow": "ከቃላት ጉዞ",
         "heading": "በአውድ ውስጥ አንብብ፦ {{pack}}",
@@ -376,6 +565,7 @@ export const interfaceTranslations = {
         "unavailable": "የዚህ ጥቅል አውዳዊ ንባብ በተመረጠው ቋንቋ እስካሁን አይገኝም።"
       },
       "dictionary": {
+        "button": "መዝገበ ቃላት",
         "meaning": "ትርጉም",
         "noResults": "ከፍለጋዎ ጋር የሚዛመድ ቃል የለም።",
         "noWords": "በዚህ ክፍል ምንም ቃላት የሉም።",
@@ -390,6 +580,11 @@ export const interfaceTranslations = {
         "title": "የወንዝ ማስታወሻ ደብተር",
         "todayRoutes": "የዛሬ ጉዞዎች"
       },
+      "mode": {
+        "sentences": "አረፍተ ነገሮች",
+        "vocab": "ቃላት ተለማመድ"
+      },
+      "noTexts": "ለዚህ ቋንቋ እስካሁን የንባብ ጽሑፎች የሉም።",
       "route": {
         "begin": "ጉዞውን ጀምር",
         "chooseStop": "የጉዞ ማቆሚያ ይምረጡ",
@@ -398,6 +593,10 @@ export const interfaceTranslations = {
         "stopLabel": "ማቆሚያ {{number}}"
       },
       "sentence": {
+        "card": {
+          "callToAction": "የአረፍተ ነገር ልምምድ ክፈት",
+          "progress": "ተለማምደዋል"
+        },
         "dictionary": "የመዝገበ ቃላት ግቤት",
         "dictionaryTab": "መዝገበ ቃላት",
         "difficulty": "እርከን {{level}}",
@@ -409,13 +608,19 @@ export const interfaceTranslations = {
         },
         "gradeAction": "ገምግም",
         "gradeHint": "ትርጉምዎን ይጻፉ፣ ከዚያ ገምግምን ይንኩ",
+        "grammarBase": "መሠረት",
         "grammarBaseMissing": "መሠረታዊው ቅርጽ ገና አልተገኘም",
+        "grammarComingSoon": "ዝርዝር የሰዋሰው ማስታወሻዎች በቅርቡ ይመጣሉ።",
         "grammarConfidence": "እርግጠኝነት",
         "grammarFallback": "እስካሁን የቃል አወቃቀር ፍንጮች የሉም።",
         "grammarMeaning": "የተጣመረ ትርጉም",
         "grammarMeaningFallback": "የትርጉም ፍንጮች በቅርቡ ይመጣሉ",
+        "grammarNotes": "ማስታወሻዎች",
         "grammarOriginal": "የመጀመሪያው",
+        "grammarPlaceholder": "የሰዋሰው ትንተና",
+        "grammarPrefixes": "ቅድመ ቅጥያዎች",
         "grammarSegments": "ክፍሎች",
+        "grammarSuffixes": "ድህረ ቅጥያዎች",
         "grammarTab": "ሰዋሰው",
         "guidedPlaceholder": "ትርጉምዎን ይገንቡ...",
         "lastResult": "የመጨረሻ፦ {{result}}",
@@ -435,14 +640,203 @@ export const interfaceTranslations = {
         "yourAnswerLabel": "የእርስዎ መልስ"
       },
       "sentenceReadingTitle": "የአረፍተ ነገር ንባብ",
-      "sentencesIntro": "ለእገዛ ቃላትን እየነኩ ሙሉ አረፍተ ነገሮችን ይለማመዱ፣ ከዚያ ለመተርጎም ይሞክሩ።"
+      "sentencesIntro": "ለእገዛ ቃላትን እየነኩ ሙሉ አረፍተ ነገሮችን ይለማመዱ፣ ከዚያ ለመተርጎም ይሞክሩ።",
+      "starter": "ጀማሪ",
+      "starterDesc": "ለጀማሪዎች ምርጥ። መሠረትዎን ለመገንባት አጫጭርና ቀላል ጽሑፎች።"
     },
     "reading": {
       "accepted": "ተቀባይነት አግኝቷል",
       "answer": "መልስ",
       "back": "ተመለስ",
+      "cafeTalk": {
+        "conversationGlue": {
+          "subtitle": "አስፈላጊ የንግግር ምልክቶች እና አያያዦች",
+          "title": "የውይይት ማያያዣዎች"
+        },
+        "coreStoryVerbs": {
+          "subtitle": "ታሪክ ለመተረክ አስፈላጊ የድርጊት ግሶች",
+          "title": "ዋና የትረካ ግሶች"
+        },
+        "everydayTopics": {
+          "subtitle": "የተለመዱ የውይይት ርዕሶች እና ነገሮች",
+          "title": "የዕለት ተዕለት ርዕሶች"
+        },
+        "lifeLogistics": {
+          "subtitle": "የዕለት ተዕለት ሕይወት እና ጠቃሚ ቃላት",
+          "title": "የኑሮ ጉዳዮች"
+        },
+        "peopleWords": {
+          "subtitle": "ተውላጠ ስሞች እና ሰዎችን ማመልከቻዎች",
+          "title": "ሰዎችን የሚያመለክቱ ቃላት"
+        },
+        "reactionsFeelings": {
+          "subtitle": "ስሜታዊ ምላሾች እና መግለጫዎች",
+          "title": "ምላሾች እና ስሜቶች"
+        },
+        "timeSequencing": {
+          "subtitle": "ነገሮች መቼ እንደሚከሰቱ የሚገልጹ ቃላት",
+          "title": "ጊዜ እና ቅደም ተከተል"
+        }
+      },
       "hideAnswer": "መልስ ደብቅ",
+      "instruction": "ይጻፉና Space ይጫኑ",
+      "meaning": {
+        "actually": "በእውነቱ",
+        "after": "በኋላ",
+        "almost": "ከሞላ ጎደል",
+        "already": "ቀድሞውኑ",
+        "also": "በተጨማሪም",
+        "always": "ሁልጊዜ",
+        "angry": "የተናደደ",
+        "answer": "መልስ",
+        "anyway": "ለማንኛውም",
+        "arrive": "መድረስ",
+        "ask": "መጠየቅ",
+        "bad": "መጥፎ",
+        "basically": "በመሠረቱ",
+        "beautiful": "ውብ",
+        "before": "በፊት",
+        "besides": "ከዚህም በላይ",
+        "boker": "ጥዋት",
+        "book": "መጽሐፍ",
+        "bored": "የሰለቸው",
+        "but": "ግን",
+        "buy": "መግዛት",
+        "car": "መኪና",
+        "child": "ልጅ",
+        "city": "ከተማ",
+        "coffee": "ቡና",
+        "come": "መምጣት",
+        "confused": "ግራ የተጋባ",
+        "country": "አገር",
+        "day": "ቀን",
+        "drink": "መጠጣት",
+        "during": "በ... ወቅት",
+        "early": "ቀደም ብሎ",
+        "eat": "መብላት",
+        "either": "ከሁለቱ አንዱ",
+        "emet": "እውነት",
+        "erev": "ምሽት",
+        "even": "እንኳን",
+        "everyone": "ሁሉም ሰው",
+        "everything": "ሁሉም ነገር",
+        "excited": "የጓጓ",
+        "family": "ቤተሰብ",
+        "find": "ማግኘት (ፈልጎ)",
+        "fine": "ደህና",
+        "finish": "መጨረስ",
+        "food": "ምግብ",
+        "friend": "ጓደኛ",
+        "get": "ማግኘት (መቀበል)",
+        "give": "መስጠት",
+        "goodbye": "ደህና ሁን፤ ቻው",
+        "great": "ግሩም",
+        "happy": "ደስተኛ",
+        "hate": "መጥላት",
+        "hear": "መስማት",
+        "hello": "ሰላም፤ ሃይ",
+        "help": "መርዳት",
+        "home": "መኖሪያ ቤት",
+        "house": "ቤት",
+        "however": "ሆኖም",
+        "idea": "ሐሳብ",
+        "instead": "በምትኩ",
+        "just": "ልክ፤ ብቻ",
+        "ken": "አዎ",
+        "know": "ማወቅ",
+        "language": "ቋንቋ",
+        "late": "ዘግይቶ",
+        "later": "ቆየት ብሎ",
+        "leave": "መውጣት፤ መሄድ",
+        "lehitraot": "ደህና ሁን፤ እንገናኝ",
+        "like": "መውደድ",
+        "lose": "ማጣት",
+        "love": "ማፍቀር",
+        "make": "መሥራት (ማዘጋጀት)",
+        "maybe": "ምናልባት",
+        "meanwhile": "በዚህ መካከል",
+        "money": "ገንዘብ",
+        "need": "ማስፈለግ",
+        "neighbor": "ጎረቤት",
+        "neither": "ሁለቱም አይደለም",
+        "never": "በጭራሽ",
+        "nice": "ደስ የሚል",
+        "nobody": "ማንም",
+        "nothing": "ምንም ነገር",
+        "now": "አሁን",
+        "often": "ብዙ ጊዜ",
+        "okay": "እሺ",
+        "otherwise": "አለበለዚያ",
+        "parent": "ወላጅ",
+        "pay": "መክፈል",
+        "people": "ሰዎች",
+        "person": "ሰው",
+        "phone": "ስልክ",
+        "place": "ቦታ",
+        "please": "እባክዎ",
+        "probably": "ሳይሆን አይቀርም",
+        "problem": "ችግር",
+        "question": "ጥያቄ",
+        "quite": "በጣም",
+        "sad": "ያዘነ",
+        "say": "ማለት",
+        "scared": "የፈራ",
+        "see": "ማየት",
+        "shalom": "ሰላም፤ ደህና ሁን",
+        "she": "እሷ",
+        "since": "ጀምሮ",
+        "sleep": "መተኛት",
+        "someone": "የሆነ ሰው",
+        "something": "የሆነ ነገር",
+        "sometimes": "አንዳንድ ጊዜ",
+        "soon": "በቅርቡ",
+        "sorry": "ይቅርታ",
+        "start": "መጀመር",
+        "still": "አሁንም",
+        "stop": "ማቆም",
+        "strange": "እንግዳ (ያልተለመደ)",
+        "stranger": "የማያውቁት ሰው",
+        "street": "መንገድ",
+        "study": "ማጥናት",
+        "surprised": "የተገረመ",
+        "take": "መውሰድ",
+        "tell": "መንገር",
+        "terrible": "አስከፊ",
+        "then": "ከዚያ",
+        "therefore": "ስለዚህ",
+        "they": "እነሱ",
+        "thing": "ነገር",
+        "think": "ማሰብ",
+        "time": "ጊዜ",
+        "tired": "የደከመው",
+        "todah": "አመሰግናለሁ",
+        "today": "ዛሬ",
+        "tomorrow": "ነገ",
+        "too": "ደግሞ (እንዲሁ)",
+        "torah": "ቶራ፤ የአይሁድ ሕግ",
+        "tov": "ጥሩ",
+        "try": "መሞከር",
+        "ugly": "አስቀያሚ",
+        "until": "እስከ",
+        "wait": "መጠበቅ",
+        "want": "መፈለግ",
+        "water": "ውሃ",
+        "weather": "የአየር ሁኔታ",
+        "well": "እንግዲህ",
+        "when": "መቼ",
+        "while": "እያለ",
+        "who": "ማን",
+        "wonderful": "ድንቅ",
+        "word": "ቃል",
+        "work": "መሥራት (ሥራ)",
+        "worried": "የተጨነቀ",
+        "yes": "አዎ",
+        "yesterday": "ትናንት",
+        "yet": "ገና",
+        "you": "አንተ፤ አንቺ"
+      },
       "meaningNotPronunciation": "ይህ ትርጉሙ ነው። አሁን ቃሉ እንዴት እንደሚነበብ ይጻፉ።",
+      "mobileInstruction": "ትርጉሙን ይጻፉና ለመቀጠል ቀጣይን ይንኩ",
       "next": "ቀጣይ",
       "results": {
         "back": "ተመለስ",
@@ -454,8 +848,10 @@ export const interfaceTranslations = {
         "yourAnswer": "የእርስዎ መልስ"
       },
       "showAnswer": "መልስ አሳይ",
+      "streak": "ተከታታይ",
       "textNotFound": "የንባብ ጽሑፉ አልተገኘም።",
-      "typeHere": "ትርጉም ይጻፉ..."
+      "typeHere": "ትርጉም ይጻፉ...",
+      "word": "ቃል"
     },
     "srs": {
       "maturity": {
@@ -1338,10 +1734,16 @@ export const interfaceTranslations = {
     }
   },
   "arabic": {
+    "achievementSections": {
+      "bridgeBuilder": "باني المفردات",
+      "deepScript": "الكتابة العميقة",
+      "letterRiver": "نهر الحروف"
+    },
     "app": {
       "languagePreview": "معاينة",
       "nav": {
-        "primary": "التنقل الرئيسي"
+        "primary": "التنقل الرئيسي",
+        "read": "القراءة"
       },
       "notFound": {
         "body": "الصفحة التي فتحتها ليست جزءًا من نهر الحروف. عُد إلى الرئيسية لمتابعة التعلّم.",
@@ -1353,6 +1755,62 @@ export const interfaceTranslations = {
         "conversation": {
           "description": "تدرّب على محادثات حقيقية واقرأ في السياق",
           "name": "المحادثة"
+        }
+      }
+    },
+    "badges": {
+      "bridgeArchitect": {
+        "name": "معماري المفردات",
+        "summary": "أكمل جلسات باني المفردات: {{goal}}",
+        "tiers": {
+          "1": "واضع الألواح",
+          "2": "باني المفردات",
+          "3": "المعماري الخبير"
+        }
+      },
+      "bridgePerfectionist": {
+        "name": "متقن المفردات",
+        "summary": "أكمل جلسات باني المفردات دون خسارة القلوب: {{goal}}",
+        "tiers": {
+          "1": "أساس متين",
+          "2": "بناء بلا عيوب",
+          "3": "مفردات لا تنكسر"
+        }
+      },
+      "dungeonDelver": {
+        "name": "مستكشف الزنزانة",
+        "summary": "انتصر في معارك الكتابة العميقة: {{goal}}",
+        "tiers": {
+          "1": "الناسخ المتدرّب",
+          "2": "مقاتل الرونات",
+          "3": "سيد الزنزانة"
+        }
+      },
+      "ironWill": {
+        "name": "إرادة حديدية",
+        "summary": "أكمل جولات منتصرة في الكتابة العميقة: {{goal}}",
+        "tiers": {
+          "1": "النصر الأول",
+          "2": "محارب متمرّس",
+          "3": "بطل أسطوري"
+        }
+      },
+      "runeVanquisher": {
+        "name": "قاهر الرونات",
+        "summary": "اهزم الزعماء الصغار في الكتابة العميقة: {{goal}}",
+        "tiers": {
+          "1": "قاتل الزعماء",
+          "2": "محطّم الرونات",
+          "3": "القاهر الأعظم"
+        }
+      },
+      "wordCollector": {
+        "name": "جامع الكلمات",
+        "summary": "أكمل كلمات في باني المفردات: {{goal}}",
+        "tiers": {
+          "1": "جامع مبتدئ",
+          "2": "عاشق الكلمات",
+          "3": "سيد المعجم"
         }
       }
     },
@@ -1387,26 +1845,56 @@ export const interfaceTranslations = {
         "exit": "خروج",
         "keepGoing": "واصل التدرّب!",
         "next": "متابعة",
-        "progress": "الخطوة {{current}} من {{total}}"
+        "progress": "الخطوة {{current}} من {{total}}",
+        "savePhrase": "احفظ العبارة في SRS",
+        "transcript": "نص المحادثة",
+        "transcriptTitle": "الخطوات السابقة"
       },
       "brief": {
         "back": "العودة إلى المواقف",
+        "difficulty": "الصعوبة",
+        "goal1": "التعرّف على العبارات العبرية الشائعة وفهمها",
+        "goal2": "التدرّب على النطق الصحيح",
+        "goal3": "تقوية التذكّر والطلاقة في الكتابة",
+        "goal4": "ربط الكلمات العبرية باستخدامها في الحياة الواقعية",
+        "goals": "أهداف التعلّم",
+        "modulesDescription": "ستتدرّب على كل عبارة باستخدام هذه التمارين:",
         "noRouteStops": "لا توجد محطات متاحة لهذه المحادثة بعد.",
         "phrases": "العبارات",
+        "practiceModules": "وحدات التدريب",
+        "start": "ابدأ التدريب",
+        "tip1": "استخدم زر الصوت لسماع نطق المتحدثين الأصليين",
+        "tip2": "احفظ العبارات التي تريد مراجعتها لاحقًا",
+        "tip3": "خذ وقتك، لا داعي للعجلة!",
+        "tips": "نصائح",
         "totalBeats": "إجمالي الخطوات"
+      },
+      "card": {
+        "description": "تدرّب على محادثات عبرية واقعية من خلال تمارين تفاعلية",
+        "feature1": "استمع",
+        "feature2": "تحدّث",
+        "feature3": "اكتب",
+        "feature4": "اختر",
+        "title": "تدريب المحادثة"
       },
       "list": {
         "back": "رجوع",
         "beats": "خطوات",
+        "continue": "واصل التدرّب",
         "difficulty": {
           "easy": "سهل",
           "hard": "صعب",
           "medium": "متوسط"
         },
         "empty": "لا توجد مواقف متاحة بعد",
+        "intro": {
+          "description": "يعلّمك كل موقف عبارات عملية من خلال تمارين الاستماع والتحدث والكتابة.",
+          "title": "تعلّم من خلال المحادثة"
+        },
         "phrases": "عبارات",
         "practiced": "تمّ التدرّب عليها",
         "progress": "التقدّم",
+        "start": "ابدأ التعلم",
         "subtitle": "تدرّب على محادثات عبرية من الحياة الواقعية",
         "subtitleDualRole": "تدرّب على طرفَي المحادثة",
         "title": "تدريب المحادثة",
@@ -1435,16 +1923,39 @@ export const interfaceTranslations = {
           "instruction": "اختر الردّ",
           "showTransliterations": "إظهار النطق"
         },
+        "correct": "صحيح!",
+        "guidedReplyChoice": {
+          "contextLabel": "تريد أن تقول:",
+          "description": "اختر العبارة العبرية الصحيحة من بين عدة خيارات",
+          "hideTransliterations": "إخفاء النقحرة",
+          "hint": "اختر الرد العبري الصحيح",
+          "instruction": "اختر العبارة العبرية",
+          "name": "اختر الرد بالعبرية",
+          "showTransliterations": "إظهار النقحرة"
+        },
+        "incorrect": "ليس تمامًا. إليك الإجابة الصحيحة:",
+        "listenMeaningChoice": {
+          "description": "استمع إلى العبرية واختر الترجمة الإنجليزية الصحيحة",
+          "hint": "شغّل الصوت واختر الترجمة الإنجليزية الصحيحة",
+          "instruction": "استمع واختر المعنى",
+          "name": "استمع واختر المعنى",
+          "playHint": "انقر لسماع العبارة العبرية"
+        },
+        "partial": "اقتربت! تحقّق من الإجابة الصحيحة أدناه.",
         "readAndMatch": {
           "hint": "اقرأ الجملة كاملة ثم اختر المطابق.",
           "instruction": "اقرأ وطابِق",
           "submitHint": "اضغط على الإجابة المحددة مرة أخرى لإرسالها"
         },
         "shadowRepeat": {
+          "description": "استمع إلى العبارة العبرية وردّدها بصوت عالٍ",
+          "encouragement": "الترديد خلف المتحدث يساعد على بناء ذاكرة عضلية للنطق",
+          "feedback": "أحسنت التدرّب!",
           "hebrewLabel": "العبرية",
           "hideText": "إخفاء النص",
           "hint": "استمع إلى العبارة وردّدها بصوت عالٍ",
           "instruction": "استمع وردّد",
+          "name": "ردّد خلف المتحدث",
           "playHint": "استمع قدر ما تحتاج",
           "pronunciationLabel": "النطق",
           "showText": "إظهار النص للمساعدة",
@@ -1475,19 +1986,28 @@ export const interfaceTranslations = {
         "submit": "إرسال",
         "typeInput": {
           "contextLabel": "تريد أن تقول:",
+          "correctAnswer": "الإجابة الصحيحة:",
+          "description": "اكتب العبارة بالعبرية أو بالنقحرة",
+          "hebrew": "العبرية",
+          "hint": "نصيحة: استمع إلى الصوت للمساعدة في النطق",
           "hintHebrew": "اكتب العبارة بالعبرية",
           "hintTranslit": "اكتب الكتابة الصوتية (النطق)",
           "instruction": "اكتب الإجابة",
+          "name": "اكتب الإجابة",
           "placeholderHebrew": "اكتب بالعبرية...",
           "placeholderTranslit": "اكتب الكتابة الصوتية...",
           "switchToEnglish": "إظهار الإنجليزية",
-          "switchToHebrew": "التبديل إلى العبرية"
+          "switchToHebrew": "التبديل إلى العبرية",
+          "switchToTranslit": "التبديل إلى النقحرة",
+          "transliteration": "النقحرة"
         }
       },
       "recap": {
         "accuracy": "الدقة",
         "beatsCompleted": "الخطوات المكتملة",
+        "breakdown": "تفاصيل الأداء",
         "completed": "اكتملت الجلسة",
+        "correct": "صحيح",
         "excellent": "ممتاز!",
         "excellentMsg": "أنت تتقن هذه العبارات!",
         "finish": "إنهاء",
@@ -1495,19 +2015,81 @@ export const interfaceTranslations = {
         "goodMsg": "واصل التدرّب وستتحسّن!",
         "great": "أحسنت!",
         "greatMsg": "أنت تحرز تقدمًا ملموسًا!",
+        "incorrect": "خطأ",
         "keepGoing": "استمر!",
         "keepGoingMsg": "التعلّم يحتاج إلى وقت - أنت على الطريق الصحيح!",
+        "partial": "جزئي",
         "phrasesPracticed": "العبارات المتدرَّب عليها",
         "practiceAgain": "تدرّب مجددًا",
         "reviewSaved": "راجع المحفوظات",
         "savedCount": "عدد العبارات المحفوظة للمراجعة: {{count}}",
+        "savedPhrases": "العبارات المحفوظة",
         "reviewShort": "مراجعة"
+      },
+      "scenarios": {
+        "at-home": {
+          "subtitle": "تحدّث عن البيت والعائلة",
+          "title": "في البيت"
+        },
+        "food-eating": {
+          "subtitle": "اطلب الطعام وتحدّث عن الوجبات",
+          "title": "الطعام والأكل"
+        },
+        "greetings-introductions": {
+          "subtitle": "تعارف وتبادل التحية بالعبرية",
+          "title": "التحيات والتعارف"
+        },
+        "numbers-time": {
+          "subtitle": "التعبير عن الوقت والكميات",
+          "title": "الأرقام والوقت"
+        }
+      }
+    },
+    "daily": {
+      "tasks": {
+        "bridgePerfect": {
+          "description": "أكمل جلسة في باني المفردات دون خسارة أي قلب.",
+          "title": "مفردات بإتقان"
+        },
+        "bridgeSession": {
+          "description": "أكمل جلسة في باني المفردات.",
+          "title": "عبور المفردات"
+        },
+        "bridgeWords": {
+          "description": "أكمل 5 كلمات في باني المفردات.",
+          "title": "باني الكلمات"
+        },
+        "deepScriptCombat": {
+          "description": "انتصر في 3 معارك في الكتابة العميقة.",
+          "title": "محارب الزنزانة"
+        },
+        "deepScriptRun": {
+          "description": "أكمل جولة منتصرة في الكتابة العميقة.",
+          "title": "قاهر الزنزانة"
+        }
       }
     },
     "game": {
       "labels": {
         "bestStreak": "أفضل سلسلة",
         "bestWave": "أفضل موجة"
+      },
+      "modes": {
+        "consonants-basic": {
+          "description": "تدرّب على א–ת دون نيقود أو أشكال نهائية.",
+          "label": "الحروف الساكنة",
+          "noun": "حرف"
+        },
+        "final-forms": {
+          "description": "تدرّب على الأشكال النهائية للحروف: ך, ם, ן, ף, ץ",
+          "label": "الأشكال النهائية",
+          "noun": "حرف"
+        },
+        "niqqud": {
+          "description": "تدرّب على علامات الحركات على حرف حامل.",
+          "label": "الحركات (النيقود)",
+          "noun": "حركة"
+        }
       },
       "setup": {
         "letterPreview": "معاينة: تُعلّم هذه الدورة حتى الآن {{taught}} من أصل {{total}} حرفًا.",
@@ -1700,6 +2282,9 @@ export const interfaceTranslations = {
       "title": "اكتملت الجلسة!"
     },
     "read": {
+      "cafeTalk": "حديث المقهى",
+      "cafeTalkDesc": "مفردات أساسية للمحادثة والتواصل اليومي.",
+      "comingSoon": "عُد قريبًا للمزيد من محتوى التدريب!",
       "contextualPack": {
         "eyebrow": "من رحلة المفردات",
         "heading": "اقرأ في السياق: {{pack}}",
@@ -1708,6 +2293,7 @@ export const interfaceTranslations = {
         "unavailable": "القراءة في السياق لهذه الحزمة غير متاحة بعد باللغة المحددة."
       },
       "dictionary": {
+        "button": "القاموس",
         "meaning": "المعنى",
         "noResults": "لا توجد كلمات تطابق بحثك.",
         "noWords": "لا توجد كلمات في هذا القسم.",
@@ -1722,6 +2308,11 @@ export const interfaceTranslations = {
         "title": "سجل النهر",
         "todayRoutes": "مسارات اليوم"
       },
+      "mode": {
+        "sentences": "الجمل",
+        "vocab": "تدريب المفردات"
+      },
+      "noTexts": "لا توجد نصوص قراءة متاحة لهذه اللغة بعد.",
       "route": {
         "begin": "ابدأ المسار",
         "chooseStop": "اختر محطة في المسار",
@@ -1730,6 +2321,10 @@ export const interfaceTranslations = {
         "stopLabel": "المحطة {{number}}"
       },
       "sentence": {
+        "card": {
+          "callToAction": "افتح تدريب الجمل",
+          "progress": "تمّ التدرّب"
+        },
         "dictionary": "مدخل القاموس",
         "dictionaryTab": "القاموس",
         "difficulty": "الفئة {{level}}",
@@ -1741,13 +2336,19 @@ export const interfaceTranslations = {
         },
         "gradeAction": "قيّم",
         "gradeHint": "اكتب ترجمتك ثم اضغط «قيّم»",
+        "grammarBase": "الأصل",
         "grammarBaseMissing": "لم يُعثر على الصيغة الأساسية بعد",
+        "grammarComingSoon": "ملاحظات نحوية مفصّلة قريبًا.",
         "grammarConfidence": "درجة الثقة",
         "grammarFallback": "لا توجد تلميحات صرفية بعد.",
         "grammarMeaning": "المعنى المركّب",
         "grammarMeaningFallback": "تلميحات المعنى قريبًا",
+        "grammarNotes": "ملاحظات",
         "grammarOriginal": "الأصل",
+        "grammarPlaceholder": "التحليل النحوي",
+        "grammarPrefixes": "السوابق",
         "grammarSegments": "المقاطع",
+        "grammarSuffixes": "اللواحق",
         "grammarTab": "القواعد",
         "guidedPlaceholder": "ابنِ ترجمتك...",
         "lastResult": "آخر نتيجة: {{result}}",
@@ -1767,14 +2368,203 @@ export const interfaceTranslations = {
         "yourAnswerLabel": "إجابتك"
       },
       "sentenceReadingTitle": "قراءة الجمل",
-      "sentencesIntro": "تدرّب على جمل كاملة بالضغط على الكلمات للمساعدة، ثم حاول ترجمتها."
+      "sentencesIntro": "تدرّب على جمل كاملة بالضغط على الكلمات للمساعدة، ثم حاول ترجمتها.",
+      "starter": "للمبتدئين",
+      "starterDesc": "مثالي للمبتدئين. نصوص قصيرة وبسيطة لبناء أساسك."
     },
     "reading": {
       "accepted": "مقبول",
       "answer": "الإجابة",
       "back": "رجوع",
+      "cafeTalk": {
+        "conversationGlue": {
+          "subtitle": "أدوات الربط وعبارات الحوار الأساسية",
+          "title": "روابط الحديث"
+        },
+        "coreStoryVerbs": {
+          "subtitle": "أفعال أساسية لرواية القصص",
+          "title": "أفعال السرد الأساسية"
+        },
+        "everydayTopics": {
+          "subtitle": "موضوعات وأشياء شائعة في الحديث",
+          "title": "مواضيع يومية"
+        },
+        "lifeLogistics": {
+          "subtitle": "الحياة اليومية وكلمات عملية",
+          "title": "شؤون الحياة"
+        },
+        "peopleWords": {
+          "subtitle": "الضمائر والإشارة إلى الأشخاص",
+          "title": "كلمات عن الناس"
+        },
+        "reactionsFeelings": {
+          "subtitle": "التعبير عن المشاعر والأوصاف",
+          "title": "ردود الفعل والمشاعر"
+        },
+        "timeSequencing": {
+          "subtitle": "كلمات للتعبير عن وقت حدوث الأشياء",
+          "title": "الوقت والتسلسل"
+        }
+      },
       "hideAnswer": "إخفاء الإجابة",
+      "instruction": "اكتب ثم اضغط على مفتاح المسافة",
+      "meaning": {
+        "actually": "في الواقع",
+        "after": "بعد",
+        "almost": "تقريباً",
+        "already": "بالفعل",
+        "also": "أيضاً",
+        "always": "دائماً",
+        "angry": "غاضب",
+        "answer": "إجابة",
+        "anyway": "على أي حال",
+        "arrive": "وصل",
+        "ask": "سأل",
+        "bad": "سيئ",
+        "basically": "في الأساس",
+        "beautiful": "جميل",
+        "before": "قبل",
+        "besides": "بالإضافة إلى",
+        "boker": "صباح",
+        "book": "كتاب",
+        "bored": "ضجر",
+        "but": "لكن",
+        "buy": "اشترى",
+        "car": "سيارة",
+        "child": "طفل",
+        "city": "مدينة",
+        "coffee": "قهوة",
+        "come": "جاء",
+        "confused": "مرتبك",
+        "country": "بلد",
+        "day": "يوم",
+        "drink": "شرب",
+        "during": "أثناء",
+        "early": "مبكر",
+        "eat": "أكل",
+        "either": "إما",
+        "emet": "الحقيقة",
+        "erev": "مساء",
+        "even": "حتى",
+        "everyone": "الجميع",
+        "everything": "كل شيء",
+        "excited": "متحمس",
+        "family": "عائلة",
+        "find": "وجد",
+        "fine": "بخير",
+        "finish": "أنهى",
+        "food": "طعام",
+        "friend": "صديق",
+        "get": "حصل على",
+        "give": "أعطى",
+        "goodbye": "وداعًا؛ مع السلامة",
+        "great": "رائع",
+        "happy": "سعيد",
+        "hate": "كره",
+        "hear": "سمع",
+        "hello": "مرحبًا؛ أهلًا",
+        "help": "ساعد",
+        "home": "بيت",
+        "house": "منزل",
+        "however": "ومع ذلك",
+        "idea": "فكرة",
+        "instead": "بدلاً من ذلك",
+        "just": "فقط",
+        "ken": "نعم",
+        "know": "عرف",
+        "language": "لغة",
+        "late": "متأخر",
+        "later": "لاحقاً",
+        "leave": "غادر",
+        "lehitraot": "وداعًا؛ إلى اللقاء",
+        "like": "أعجبه",
+        "lose": "خسر",
+        "love": "أحب",
+        "make": "صنع",
+        "maybe": "ربما",
+        "meanwhile": "في الوقت نفسه",
+        "money": "نقود",
+        "need": "احتاج",
+        "neighbor": "جار",
+        "neither": "لا هذا ولا ذاك",
+        "never": "أبداً",
+        "nice": "لطيف",
+        "nobody": "لا أحد",
+        "nothing": "لا شيء",
+        "now": "الآن",
+        "often": "غالباً",
+        "okay": "حسناً",
+        "otherwise": "وإلا",
+        "parent": "والد",
+        "pay": "دفع",
+        "people": "ناس",
+        "person": "شخص",
+        "phone": "هاتف",
+        "place": "مكان",
+        "please": "من فضلك",
+        "probably": "على الأرجح",
+        "problem": "مشكلة",
+        "question": "سؤال",
+        "quite": "تماماً",
+        "sad": "حزين",
+        "say": "قال",
+        "scared": "خائف",
+        "see": "رأى",
+        "shalom": "مرحبًا؛ سلام؛ وداعًا",
+        "she": "هي",
+        "since": "منذ",
+        "sleep": "نام",
+        "someone": "شخص ما",
+        "something": "شيء ما",
+        "sometimes": "أحياناً",
+        "soon": "قريباً",
+        "sorry": "آسف؛ عذرًا",
+        "start": "بدأ",
+        "still": "لا يزال",
+        "stop": "توقف",
+        "strange": "غريب",
+        "stranger": "غريب",
+        "street": "شارع",
+        "study": "درس",
+        "surprised": "متفاجئ",
+        "take": "أخذ",
+        "tell": "أخبر",
+        "terrible": "فظيع",
+        "then": "ثم",
+        "therefore": "لذلك",
+        "they": "هم",
+        "thing": "شيء",
+        "think": "فكّر",
+        "time": "وقت",
+        "tired": "متعب",
+        "todah": "شكرًا",
+        "today": "اليوم",
+        "tomorrow": "غداً",
+        "too": "أيضاً",
+        "torah": "التوراة؛ الشريعة اليهودية",
+        "tov": "جيد",
+        "try": "جرّب",
+        "ugly": "قبيح",
+        "until": "حتى",
+        "wait": "انتظر",
+        "want": "أراد",
+        "water": "ماء",
+        "weather": "طقس",
+        "well": "حسناً",
+        "when": "متى",
+        "while": "بينما",
+        "who": "من",
+        "wonderful": "مدهش",
+        "word": "كلمة",
+        "work": "عمل",
+        "worried": "قلق",
+        "yes": "نعم",
+        "yesterday": "أمس",
+        "yet": "بعدُ",
+        "you": "أنت"
+      },
       "meaningNotPronunciation": "هذا هو المعنى. اكتب الآن كيف تُنطق الكلمة.",
+      "mobileInstruction": "اكتب الترجمة واضغط «التالي» للمتابعة",
       "next": "التالي",
       "results": {
         "back": "رجوع",
@@ -1786,8 +2576,10 @@ export const interfaceTranslations = {
         "yourAnswer": "إجابتك"
       },
       "showAnswer": "إظهار الإجابة",
+      "streak": "السلسلة",
       "textNotFound": "لم يُعثر على نص القراءة.",
-      "typeHere": "اكتب الترجمة..."
+      "typeHere": "اكتب الترجمة...",
+      "word": "الكلمة"
     },
     "srs": {
       "maturity": {
@@ -2670,13 +3462,19 @@ export const interfaceTranslations = {
     }
   },
   "bengali": {
+    "achievementSections": {
+      "bridgeBuilder": "ভোক্যাব বিল্ডার",
+      "deepScript": "Deep Script",
+      "letterRiver": "চিঠি নদী"
+    },
     "app": {
       "brand": {
         "name": "লেটার রিভার"
       },
       "languagePreview": "প্রিভিউ",
       "nav": {
-        "primary": "প্রধান নেভিগেশন"
+        "primary": "প্রধান নেভিগেশন",
+        "read": "পড়ুন"
       },
       "notFound": {
         "body": "আপনি যে পেজটি খুলেছেন সেটি Letter River-এর অংশ নয়। শেখা চালিয়ে যেতে হোমে ফিরে যান।",
@@ -2702,6 +3500,62 @@ export const interfaceTranslations = {
         "vocabBuilder": {
           "description": "শব্দ শিখতে ও অনুশীলন করতে গেম খেলুন",
           "name": "ভোক্যাব বিল্ডার"
+        }
+      }
+    },
+    "badges": {
+      "bridgeArchitect": {
+        "name": "শব্দ স্থপতি",
+        "summary": "ভোক্যাব বিল্ডারের {{goal}}টি সেশন সম্পূর্ণ করুন।",
+        "tiers": {
+          "1": "তক্তা পাতিয়ে",
+          "2": "শব্দ নির্মাতা",
+          "3": "মহান স্থপতি"
+        }
+      },
+      "bridgePerfectionist": {
+        "name": "শব্দে নিখুঁত",
+        "summary": "কোনো হার্ট না হারিয়ে ভোক্যাব বিল্ডারের {{goal}}টি সেশন সম্পূর্ণ করুন।",
+        "tiers": {
+          "1": "মজবুত ভিত",
+          "2": "নিখুঁত নির্মাণ",
+          "3": "অটুট শব্দভান্ডার"
+        }
+      },
+      "dungeonDelver": {
+        "name": "ডানজন অভিযাত্রী",
+        "summary": "Deep Script-এ {{goal}}টি লড়াই জিতুন।",
+        "tiers": {
+          "1": "শিক্ষানবিশ লিপিকার",
+          "2": "রুন যোদ্ধা",
+          "3": "ডানজন মাস্টার"
+        }
+      },
+      "ironWill": {
+        "name": "লৌহ সংকল্প",
+        "summary": "Deep Script-এর {{goal}}টি রান জয়সহ সম্পূর্ণ করুন।",
+        "tiers": {
+          "1": "প্রথম বিজয়",
+          "2": "অভিজ্ঞ যোদ্ধা",
+          "3": "কিংবদন্তি চ্যাম্পিয়ন"
+        }
+      },
+      "runeVanquisher": {
+        "name": "রুন বিজয়ী",
+        "summary": "Deep Script-এ {{goal}}টি মিনিবস হারান।",
+        "tiers": {
+          "1": "বস সংহারক",
+          "2": "রুন ভঙ্গকারী",
+          "3": "সর্বোচ্চ বিজয়ী"
+        }
+      },
+      "wordCollector": {
+        "name": "শব্দ সংগ্রাহক",
+        "summary": "ভোক্যাব বিল্ডারে {{goal}}টি শব্দ সম্পূর্ণ করুন।",
+        "tiers": {
+          "1": "নবীন সংগ্রাহক",
+          "2": "শব্দপ্রেমী",
+          "3": "অভিধান ওস্তাদ"
         }
       }
     },
@@ -2765,26 +3619,56 @@ export const interfaceTranslations = {
         "exit": "বেরিয়ে যান",
         "keepGoing": "অনুশীলন চালিয়ে যান!",
         "next": "এগিয়ে যান",
-        "progress": "পর্ব {{current}}/{{total}}"
+        "progress": "পর্ব {{current}}/{{total}}",
+        "savePhrase": "বাক্যাংশ SRS-এ সেভ করুন",
+        "transcript": "ট্রান্সক্রিপ্ট",
+        "transcriptTitle": "আগের পর্ব"
       },
       "brief": {
         "back": "পরিস্থিতির তালিকায় ফিরুন",
+        "difficulty": "কঠিনতা",
+        "goal1": "প্রচলিত হিব্রু বাক্যাংশ চিনুন ও বুঝুন",
+        "goal2": "সঠিক উচ্চারণ অনুশীলন করুন",
+        "goal3": "মনে রাখা ও টাইপ করার সাবলীলতা বাড়ান",
+        "goal4": "হিব্রু শব্দকে বাস্তব ব্যবহারের সঙ্গে মেলান",
+        "goals": "শেখার লক্ষ্য",
+        "modulesDescription": "আপনি প্রতিটি বাক্যাংশ এই অনুশীলনগুলো দিয়ে চর্চা করবেন:",
         "noRouteStops": "এই কথোপকথনের জন্য এখনও কোনো রুট স্টপ নেই।",
         "phrases": "বাক্যাংশ",
+        "practiceModules": "অনুশীলন মডিউল",
+        "start": "অনুশীলন শুরু করুন",
+        "tip1": "নেটিভ উচ্চারণ শুনতে অডিও বোতাম চাপুন",
+        "tip2": "পরে আবার দেখতে চান এমন বাক্যাংশ সেভ করুন",
+        "tip3": "সময় নিন - কোনো তাড়া নেই!",
+        "tips": "টিপস",
         "totalBeats": "মোট পর্ব"
+      },
+      "card": {
+        "description": "ইন্টারেক্টিভ অনুশীলনে বাস্তব জীবনের হিব্রু কথোপকথন চর্চা করুন",
+        "feature1": "শুনুন",
+        "feature2": "বলুন",
+        "feature3": "টাইপ করুন",
+        "feature4": "বেছে নিন",
+        "title": "কথোপকথন অনুশীলন"
       },
       "list": {
         "back": "ফিরে যান",
         "beats": "পর্ব",
+        "continue": "অনুশীলন চালিয়ে যান",
         "difficulty": {
           "easy": "সহজ",
           "hard": "কঠিন",
           "medium": "মাঝারি"
         },
         "empty": "এখনও কোনো পরিস্থিতি নেই",
+        "intro": {
+          "description": "প্রতিটি পরিস্থিতি শোনা, বলা ও টাইপ করার অনুশীলনে আপনাকে কাজের বাক্যাংশ শেখায়।",
+          "title": "কথোপকথনের মাধ্যমে শিখুন"
+        },
         "phrases": "বাক্যাংশ",
         "practiced": "অনুশীলন করা",
         "progress": "অগ্রগতি",
+        "start": "শেখা শুরু করুন",
         "subtitle": "বাস্তব জীবনের হিব্রু কথোপকথন অনুশীলন করুন",
         "subtitleDualRole": "কথোপকথনের দুই পক্ষই অনুশীলন করুন",
         "title": "কথোপকথন অনুশীলন",
@@ -2813,16 +3697,39 @@ export const interfaceTranslations = {
           "instruction": "উত্তর বেছে নিন",
           "showTransliterations": "উচ্চারণ দেখুন"
         },
+        "correct": "সঠিক!",
+        "guidedReplyChoice": {
+          "contextLabel": "আপনি বলতে চান:",
+          "description": "কয়েকটি বিকল্প থেকে সঠিক হিব্রু বাক্যাংশ বেছে নিন",
+          "hideTransliterations": "প্রতিবর্ণীকরণ লুকান",
+          "hint": "সঠিক হিব্রু উত্তর বেছে নিন",
+          "instruction": "হিব্রু বাক্যাংশটি বেছে নিন",
+          "name": "হিব্রু উত্তর বাছুন",
+          "showTransliterations": "প্রতিবর্ণীকরণ দেখান"
+        },
+        "incorrect": "ঠিক হয়নি। সঠিক উত্তরটি হলো:",
+        "listenMeaningChoice": {
+          "description": "হিব্রু শুনে সঠিক ইংরেজি অনুবাদ বেছে নিন",
+          "hint": "অডিও চালিয়ে সঠিক ইংরেজি অনুবাদ বেছে নিন",
+          "instruction": "শুনুন এবং অর্থ বেছে নিন",
+          "name": "শুনে অর্থ বাছুন",
+          "playHint": "হিব্রু বাক্যাংশটি শুনতে ক্লিক করুন"
+        },
+        "partial": "প্রায় ঠিক! নিচে সঠিক উত্তর দেখুন।",
         "readAndMatch": {
           "hint": "পুরো লাইনটি পড়ুন, তারপর সঠিক মিলটি বেছে নিন।",
           "instruction": "পড়ুন ও মেলান",
           "submitHint": "জমা দিতে বেছে নেওয়া উত্তরে আবার ট্যাপ করুন"
         },
         "shadowRepeat": {
+          "description": "হিব্রু বাক্যাংশটি শুনে জোরে বলুন",
+          "encouragement": "শুনে সঙ্গে সঙ্গে বললে উচ্চারণের অভ্যাস পাকা হয়",
+          "feedback": "দারুণ অনুশীলন!",
           "hebrewLabel": "হিব্রু",
           "hideText": "লেখা লুকান",
           "hint": "বাক্যাংশটি শুনুন এবং জোরে বলুন",
           "instruction": "সাথে সাথে বলুন",
+          "name": "সঙ্গে সঙ্গে বলুন",
           "playHint": "যতবার দরকার শুনুন",
           "pronunciationLabel": "উচ্চারণ",
           "showText": "সাহায্যের জন্য লেখা দেখুন",
@@ -2853,19 +3760,28 @@ export const interfaceTranslations = {
         "submit": "জমা দিন",
         "typeInput": {
           "contextLabel": "আপনি বলতে চান:",
+          "correctAnswer": "সঠিক উত্তর:",
+          "description": "হিব্রু বাক্যাংশ বা তার প্রতিবর্ণীকরণ টাইপ করুন",
+          "hebrew": "হিব্রু",
+          "hint": "টিপস: উচ্চারণে সাহায্যের জন্য অডিও শুনুন",
           "hintHebrew": "হিব্রু বাক্যাংশটি টাইপ করুন",
           "hintTranslit": "প্রতিবর্ণীকরণ (উচ্চারণ) টাইপ করুন",
           "instruction": "উত্তর টাইপ করুন",
+          "name": "উত্তর টাইপ করুন",
           "placeholderHebrew": "হিব্রুতে টাইপ করুন...",
           "placeholderTranslit": "উচ্চারণ টাইপ করুন...",
           "switchToEnglish": "ইংরেজি দেখুন",
-          "switchToHebrew": "হিব্রুতে যান"
+          "switchToHebrew": "হিব্রুতে যান",
+          "switchToTranslit": "প্রতিবর্ণীকরণে যান",
+          "transliteration": "প্রতিবর্ণীকরণ"
         }
       },
       "recap": {
         "accuracy": "নির্ভুলতা",
         "beatsCompleted": "সম্পন্ন পর্ব",
+        "breakdown": "ফলাফলের বিশ্লেষণ",
         "completed": "সেশন সম্পূর্ণ",
+        "correct": "সঠিক",
         "excellent": "চমৎকার!",
         "excellentMsg": "আপনি এই বাক্যাংশগুলো দারুণ আয়ত্ত করছেন!",
         "finish": "শেষ করুন",
@@ -2873,13 +3789,58 @@ export const interfaceTranslations = {
         "goodMsg": "অনুশীলন চালিয়ে যান, আরও ভালো হবে!",
         "great": "দারুণ কাজ!",
         "greatMsg": "আপনি ভালোই এগোচ্ছেন!",
+        "incorrect": "ভুল",
         "keepGoing": "চালিয়ে যান!",
         "keepGoingMsg": "শিখতে সময় লাগে - আপনি ঠিক পথেই আছেন!",
+        "partial": "আংশিক",
         "phrasesPracticed": "অনুশীলন করা বাক্যাংশ",
         "practiceAgain": "আবার অনুশীলন করুন",
         "reviewSaved": "সেভ করাগুলো আবার দেখুন",
         "savedCount": "আপনি আবার দেখার জন্য {{count}}টি বাক্যাংশ সেভ করেছেন",
+        "savedPhrases": "সেভ করা বাক্যাংশ",
         "reviewShort": "রিভিউ"
+      },
+      "scenarios": {
+        "at-home": {
+          "subtitle": "বাড়ি ও পরিবার নিয়ে কথা বলুন",
+          "title": "বাড়িতে"
+        },
+        "food-eating": {
+          "subtitle": "খাবার অর্ডার করুন ও খাওয়া নিয়ে কথা বলুন",
+          "title": "খাবার ও খাওয়াদাওয়া"
+        },
+        "greetings-introductions": {
+          "subtitle": "হিব্রুতে দেখা-সাক্ষাৎ ও সম্ভাষণ",
+          "title": "সম্ভাষণ ও পরিচয়"
+        },
+        "numbers-time": {
+          "subtitle": "সময় ও পরিমাণ প্রকাশ করুন",
+          "title": "সংখ্যা ও সময়"
+        }
+      }
+    },
+    "daily": {
+      "tasks": {
+        "bridgePerfect": {
+          "description": "কোনো হার্ট না হারিয়ে ভোক্যাব বিল্ডারের একটি সেশন সম্পূর্ণ করুন।",
+          "title": "নিখুঁত শব্দ"
+        },
+        "bridgeSession": {
+          "description": "ভোক্যাব বিল্ডারের একটি সেশন সম্পূর্ণ করুন।",
+          "title": "শব্দ সেতু পার"
+        },
+        "bridgeWords": {
+          "description": "ভোক্যাব বিল্ডারে 5টি শব্দ সম্পূর্ণ করুন।",
+          "title": "শব্দ নির্মাতা"
+        },
+        "deepScriptCombat": {
+          "description": "Deep Script-এ 3টি লড়াই জিতুন।",
+          "title": "ডানজন যোদ্ধা"
+        },
+        "deepScriptRun": {
+          "description": "Deep Script-এর একটি রান জয়সহ সম্পূর্ণ করুন।",
+          "title": "ডানজন বিজয়ী"
+        }
       }
     },
     "dailyReview": {
@@ -2892,6 +3853,23 @@ export const interfaceTranslations = {
       "labels": {
         "bestStreak": "সেরা ধারাবাহিকতা",
         "bestWave": "সেরা ওয়েভ"
+      },
+      "modes": {
+        "consonants-basic": {
+          "description": "নিক্কুদ ও শেষ রূপ ছাড়া א–ת অনুশীলন করুন।",
+          "label": "ব্যঞ্জনবর্ণ",
+          "noun": "অক্ষর"
+        },
+        "final-forms": {
+          "description": "অক্ষরের শেষ রূপ অনুশীলন করুন: ך, ם, ן, ף, ץ",
+          "label": "শেষ রূপ",
+          "noun": "অক্ষর"
+        },
+        "niqqud": {
+          "description": "বাহক অক্ষরের ওপর স্বর চিহ্ন অনুশীলন করুন।",
+          "label": "স্বরচিহ্ন (নিক্কুদ)",
+          "noun": "স্বর"
+        }
       },
       "setup": {
         "letterPreview": "প্রিভিউ: এই কোর্সে এখন পর্যন্ত {{total}}টির মধ্যে {{taught}}টি অক্ষর শেখানো হয়।",
@@ -3084,6 +4062,9 @@ export const interfaceTranslations = {
       "title": "সেশন সম্পূর্ণ!"
     },
     "read": {
+      "cafeTalk": "ক্যাফের আড্ডা",
+      "cafeTalkDesc": "দৈনন্দিন কথাবার্তার জন্য জরুরি শব্দ।",
+      "comingSoon": "আরও অনুশীলনের জন্য শিগগিরই আবার দেখুন!",
       "contextualPack": {
         "eyebrow": "শব্দের যাত্রা থেকে",
         "heading": "প্রসঙ্গে পড়ুন: {{pack}}",
@@ -3092,6 +4073,7 @@ export const interfaceTranslations = {
         "unavailable": "বেছে নেওয়া ভাষায় এই প্যাকের প্রসঙ্গভিত্তিক পড়া এখনও নেই।"
       },
       "dictionary": {
+        "button": "অভিধান",
         "meaning": "অর্থ",
         "noResults": "আপনার খোঁজে কোনো শব্দ মেলেনি।",
         "noWords": "এই সেকশনে কোনো শব্দ নেই।",
@@ -3106,6 +4088,11 @@ export const interfaceTranslations = {
         "title": "নদীর লগবুক",
         "todayRoutes": "আজকের রুট"
       },
+      "mode": {
+        "sentences": "বাক্য",
+        "vocab": "শব্দ অনুশীলন"
+      },
+      "noTexts": "এই ভাষার জন্য এখনও পড়ার কোনো লেখা নেই।",
       "route": {
         "begin": "রুট শুরু করুন",
         "chooseStop": "রুট স্টপ বেছে নিন",
@@ -3114,6 +4101,10 @@ export const interfaceTranslations = {
         "stopLabel": "স্টপ {{number}}"
       },
       "sentence": {
+        "card": {
+          "callToAction": "বাক্য অনুশীলন খুলুন",
+          "progress": "অনুশীলন করা"
+        },
         "dictionary": "অভিধানের ভুক্তি",
         "dictionaryTab": "অভিধান",
         "difficulty": "স্তর {{level}}",
@@ -3125,13 +4116,19 @@ export const interfaceTranslations = {
         },
         "gradeAction": "যাচাই করুন",
         "gradeHint": "অনুবাদ টাইপ করুন, তারপর যাচাই করুন-এ ট্যাপ করুন",
+        "grammarBase": "মূল শব্দ",
         "grammarBaseMissing": "মূল রূপ এখনও পাওয়া যায়নি",
+        "grammarComingSoon": "বিস্তারিত ব্যাকরণ নোট শিগগিরই আসছে।",
         "grammarConfidence": "নিশ্চয়তা",
         "grammarFallback": "এখনও শব্দের গঠন নিয়ে কোনো ইঙ্গিত নেই।",
         "grammarMeaning": "সম্মিলিত অর্থ",
         "grammarMeaningFallback": "অর্থের ইঙ্গিত শিগগিরই আসছে",
+        "grammarNotes": "নোট",
         "grammarOriginal": "মূল",
+        "grammarPlaceholder": "ব্যাকরণ বিশ্লেষণ",
+        "grammarPrefixes": "উপসর্গ",
         "grammarSegments": "অংশ",
+        "grammarSuffixes": "প্রত্যয়",
         "grammarTab": "ব্যাকরণ",
         "guidedPlaceholder": "আপনার অনুবাদ সাজান...",
         "lastResult": "আগেরবার: {{result}}",
@@ -3151,14 +4148,203 @@ export const interfaceTranslations = {
         "yourAnswerLabel": "আপনার উত্তর"
       },
       "sentenceReadingTitle": "বাক্য পড়া",
-      "sentencesIntro": "সাহায্যের জন্য শব্দে ট্যাপ করে পুরো বাক্য অনুশীলন করুন, তারপর অনুবাদের চেষ্টা করুন।"
+      "sentencesIntro": "সাহায্যের জন্য শব্দে ট্যাপ করে পুরো বাক্য অনুশীলন করুন, তারপর অনুবাদের চেষ্টা করুন।",
+      "starter": "প্রাথমিক",
+      "starterDesc": "নতুনদের জন্য দারুণ। ভিত গড়তে ছোট, সহজ লেখা।"
     },
     "reading": {
       "accepted": "এগুলোও চলবে",
       "answer": "উত্তর",
       "back": "ফিরে যান",
+      "cafeTalk": {
+        "conversationGlue": {
+          "subtitle": "জরুরি সংযোজক ও কথার শব্দ",
+          "title": "কথা জোড়ার শব্দ"
+        },
+        "coreStoryVerbs": {
+          "subtitle": "গল্প বলার জরুরি ক্রিয়াপদ",
+          "title": "গল্পের মূল ক্রিয়াপদ"
+        },
+        "everydayTopics": {
+          "subtitle": "কথাবার্তার সাধারণ বিষয় ও জিনিস",
+          "title": "দৈনন্দিন বিষয়"
+        },
+        "lifeLogistics": {
+          "subtitle": "দৈনন্দিন জীবনের কাজের শব্দ",
+          "title": "রোজকার কাজকর্ম"
+        },
+        "peopleWords": {
+          "subtitle": "সর্বনাম ও মানুষকে বোঝানোর শব্দ",
+          "title": "মানুষ-সম্পর্কিত শব্দ"
+        },
+        "reactionsFeelings": {
+          "subtitle": "আবেগের প্রকাশ ও বর্ণনা",
+          "title": "প্রতিক্রিয়া ও অনুভূতি"
+        },
+        "timeSequencing": {
+          "subtitle": "কোন ঘটনা কখন ঘটে তা বলার শব্দ",
+          "title": "সময় ও ক্রম"
+        }
+      },
       "hideAnswer": "উত্তর লুকান",
+      "instruction": "টাইপ করে Space চাপুন",
+      "meaning": {
+        "actually": "আসলে",
+        "after": "পরে",
+        "almost": "প্রায়",
+        "already": "ইতিমধ্যে",
+        "also": "এছাড়াও",
+        "always": "সবসময়",
+        "angry": "রাগান্বিত",
+        "answer": "উত্তর",
+        "anyway": "যাই হোক",
+        "arrive": "পৌঁছানো",
+        "ask": "জিজ্ঞাসা করা",
+        "bad": "খারাপ",
+        "basically": "মূলত",
+        "beautiful": "সুন্দর",
+        "before": "আগে",
+        "besides": "তাছাড়া",
+        "boker": "সকাল",
+        "book": "বই",
+        "bored": "বিরক্ত",
+        "but": "কিন্তু",
+        "buy": "কেনা",
+        "car": "গাড়ি",
+        "child": "শিশু",
+        "city": "শহর",
+        "coffee": "কফি",
+        "come": "আসা",
+        "confused": "বিভ্রান্ত",
+        "country": "দেশ",
+        "day": "দিন",
+        "drink": "পান করা",
+        "during": "চলাকালীন",
+        "early": "সকাল সকাল",
+        "eat": "খাওয়া",
+        "either": "দুটির যেকোনো একটি",
+        "emet": "সত্য",
+        "erev": "সন্ধ্যা",
+        "even": "এমনকি",
+        "everyone": "সবাই",
+        "everything": "সবকিছু",
+        "excited": "উচ্ছ্বসিত",
+        "family": "পরিবার",
+        "find": "খুঁজে পাওয়া",
+        "fine": "ভালোই",
+        "finish": "শেষ করা",
+        "food": "খাবার",
+        "friend": "বন্ধু",
+        "get": "পাওয়া",
+        "give": "দেওয়া",
+        "goodbye": "বিদায়; বাই",
+        "great": "দারুণ",
+        "happy": "খুশি",
+        "hate": "ঘৃণা করা",
+        "hear": "শোনা",
+        "hello": "হ্যালো; হাই",
+        "help": "সাহায্য করা",
+        "home": "বাড়ি",
+        "house": "ঘর",
+        "however": "তবে",
+        "idea": "ধারণা",
+        "instead": "তার বদলে",
+        "just": "শুধু",
+        "ken": "হ্যাঁ",
+        "know": "জানা",
+        "language": "ভাষা",
+        "late": "দেরি",
+        "later": "পরে",
+        "leave": "চলে যাওয়া",
+        "lehitraot": "বিদায়; আবার দেখা হবে",
+        "like": "পছন্দ করা",
+        "lose": "হারানো",
+        "love": "ভালোবাসা",
+        "make": "বানানো",
+        "maybe": "হয়তো",
+        "meanwhile": "এর মধ্যে",
+        "money": "টাকা",
+        "need": "দরকার হওয়া",
+        "neighbor": "প্রতিবেশী",
+        "neither": "দুটির কোনোটিই নয়",
+        "never": "কখনও না",
+        "nice": "সুন্দর, ভালো",
+        "nobody": "কেউ না",
+        "nothing": "কিছুই না",
+        "now": "এখন",
+        "often": "প্রায়ই",
+        "okay": "ঠিক আছে",
+        "otherwise": "নইলে",
+        "parent": "বাবা বা মা",
+        "pay": "টাকা দেওয়া",
+        "people": "মানুষজন",
+        "person": "ব্যক্তি",
+        "phone": "ফোন",
+        "place": "জায়গা",
+        "please": "অনুগ্রহ করে",
+        "probably": "সম্ভবত",
+        "problem": "সমস্যা",
+        "question": "প্রশ্ন",
+        "quite": "বেশ",
+        "sad": "দুঃখিত",
+        "say": "বলা",
+        "scared": "ভীত",
+        "see": "দেখা",
+        "shalom": "নমস্কার; শান্তি; বিদায়",
+        "she": "সে (মেয়ে)",
+        "since": "থেকে",
+        "sleep": "ঘুমানো",
+        "someone": "কেউ একজন",
+        "something": "কিছু একটা",
+        "sometimes": "মাঝে মাঝে",
+        "soon": "শিগগিরই",
+        "sorry": "দুঃখিত; মাফ করবেন",
+        "start": "শুরু করা",
+        "still": "তবুও",
+        "stop": "থামা",
+        "strange": "অদ্ভুত",
+        "stranger": "অচেনা লোক",
+        "street": "রাস্তা",
+        "study": "পড়াশোনা করা",
+        "surprised": "অবাক",
+        "take": "নেওয়া",
+        "tell": "জানানো",
+        "terrible": "ভয়ানক",
+        "then": "তখন",
+        "therefore": "তাই",
+        "they": "তারা",
+        "thing": "জিনিস",
+        "think": "ভাবা",
+        "time": "সময়",
+        "tired": "ক্লান্ত",
+        "todah": "ধন্যবাদ; অনেক ধন্যবাদ",
+        "today": "আজ",
+        "tomorrow": "আগামীকাল",
+        "too": "-ও (এছাড়াও)",
+        "torah": "তোরাহ; ইহুদি ধর্মবিধান",
+        "tov": "ভালো",
+        "try": "চেষ্টা করা",
+        "ugly": "কুৎসিত",
+        "until": "পর্যন্ত",
+        "wait": "অপেক্ষা করা",
+        "want": "চাওয়া",
+        "water": "জল",
+        "weather": "আবহাওয়া",
+        "well": "আচ্ছা",
+        "when": "কখন",
+        "while": "যখন",
+        "who": "কে",
+        "wonderful": "চমৎকার",
+        "word": "শব্দ",
+        "work": "কাজ করা",
+        "worried": "চিন্তিত",
+        "yes": "হ্যাঁ",
+        "yesterday": "গতকাল",
+        "yet": "এখনও",
+        "you": "আপনি"
+      },
       "meaningNotPronunciation": "এটা তো অর্থ। এবার শব্দটির উচ্চারণ লিখুন।",
+      "mobileInstruction": "অনুবাদ টাইপ করুন, তারপর এগোতে 'পরবর্তী' ট্যাপ করুন",
       "next": "পরবর্তী",
       "results": {
         "back": "ফিরে যান",
@@ -3170,8 +4356,10 @@ export const interfaceTranslations = {
         "yourAnswer": "আপনার উত্তর"
       },
       "showAnswer": "উত্তর দেখুন",
+      "streak": "ধারা",
       "textNotFound": "পড়ার লেখাটি পাওয়া যায়নি।",
-      "typeHere": "অনুবাদ টাইপ করুন..."
+      "typeHere": "অনুবাদ টাইপ করুন...",
+      "word": "শব্দ"
     },
     "srs": {
       "maturity": {
@@ -4065,10 +5253,16 @@ export const interfaceTranslations = {
     }
   },
   "french": {
+    "achievementSections": {
+      "bridgeBuilder": "Constructeur de vocabulaire",
+      "deepScript": "Deep Script",
+      "letterRiver": "Rivière des Lettres"
+    },
     "app": {
       "languagePreview": "Aperçu",
       "nav": {
-        "primary": "Navigation principale"
+        "primary": "Navigation principale",
+        "read": "Lire"
       },
       "notFound": {
         "body": "La page que vous avez ouverte ne fait pas partie de la Rivière des Lettres. Revenez à l’accueil pour continuer à apprendre.",
@@ -4080,6 +5274,88 @@ export const interfaceTranslations = {
         "conversation": {
           "description": "Pratique de vraies conversations et lis en contexte",
           "name": "Conversation"
+        }
+      }
+    },
+    "badges": {
+      "alphabetAce": {
+        "tiers": {
+          "1": "2 alphabets",
+          "2": "4 alphabets",
+          "3": "6 alphabets"
+        }
+      },
+      "bridgeArchitect": {
+        "name": "Architecte du vocabulaire",
+        "summary": "Termine {{goal}} sessions du Constructeur de vocabulaire.",
+        "tiers": {
+          "1": "Poseur de planches",
+          "2": "Bâtisseur de mots",
+          "3": "Maître architecte"
+        }
+      },
+      "bridgePerfectionist": {
+        "name": "Perfectionniste des mots",
+        "summary": "Termine {{goal}} sessions du Constructeur de vocabulaire sans perdre de cœurs.",
+        "tiers": {
+          "1": "Fondations solides",
+          "2": "Construction sans faille",
+          "3": "Vocabulaire inébranlable"
+        }
+      },
+      "dungeonDelver": {
+        "name": "Explorateur de donjons",
+        "summary": "Gagne {{goal}} combats dans Deep Script.",
+        "tiers": {
+          "1": "Apprenti scribe",
+          "2": "Combattant des runes",
+          "3": "Maître du donjon"
+        }
+      },
+      "ironWill": {
+        "name": "Volonté de fer",
+        "summary": "Termine victorieusement {{goal}} expéditions Deep Script.",
+        "tiers": {
+          "1": "Première conquête",
+          "2": "Guerrier aguerri",
+          "3": "Champion légendaire"
+        }
+      },
+      "pointHunter": {
+        "tiers": {
+          "1": "500 points",
+          "2": "1000 points",
+          "3": "2000 points"
+        }
+      },
+      "runeVanquisher": {
+        "name": "Vainqueur des runes",
+        "summary": "Vaincs {{goal}} mini-boss dans Deep Script.",
+        "tiers": {
+          "1": "Tueur de boss",
+          "2": "Briseur de runes",
+          "3": "Vainqueur suprême"
+        }
+      },
+      "unstoppable": {
+        "tiers": {
+          "1": "5 sessions",
+          "2": "15 sessions",
+          "3": "30 sessions"
+        }
+      },
+      "waveRider": {
+        "tiers": {
+          "3": "Tsunami"
+        }
+      },
+      "wordCollector": {
+        "name": "Collectionneur de mots",
+        "summary": "Complète {{goal}} mots dans le Constructeur de vocabulaire.",
+        "tiers": {
+          "1": "Collectionneur novice",
+          "2": "Passionné de mots",
+          "3": "Maître du lexique"
         }
       }
     },
@@ -4114,26 +5390,56 @@ export const interfaceTranslations = {
         "exit": "Quitter",
         "keepGoing": "Continue à pratiquer !",
         "next": "Continuer",
-        "progress": "Réplique {{current}} sur {{total}}"
+        "progress": "Réplique {{current}} sur {{total}}",
+        "savePhrase": "Ajouter la phrase aux révisions (SRS)",
+        "transcript": "Transcription",
+        "transcriptTitle": "Répliques précédentes"
       },
       "brief": {
         "back": "Retour aux scénarios",
+        "difficulty": "Difficulté",
+        "goal1": "Reconnaître et comprendre des phrases courantes en hébreu",
+        "goal2": "Travailler la bonne prononciation",
+        "goal3": "Gagner en mémorisation et en aisance à l'écrit",
+        "goal4": "Relier les mots hébreux à un usage réel",
+        "goals": "Objectifs d'apprentissage",
+        "modulesDescription": "Tu pratiqueras chaque phrase avec ces exercices :",
         "noRouteStops": "Aucune étape d’itinéraire n’est encore disponible pour cette conversation.",
         "phrases": "Phrases",
+        "practiceModules": "Modules de pratique",
+        "start": "Commencer",
+        "tip1": "Utilise le bouton audio pour entendre la prononciation native",
+        "tip2": "Enregistre les phrases que tu veux réviser plus tard",
+        "tip3": "Prends ton temps, rien ne presse !",
+        "tips": "Conseils",
         "totalBeats": "Total des répliques"
+      },
+      "card": {
+        "description": "Pratique des conversations réelles en hébreu avec des exercices interactifs",
+        "feature1": "Écouter",
+        "feature2": "Parler",
+        "feature3": "Écrire",
+        "feature4": "Choisir",
+        "title": "Pratique de conversation"
       },
       "list": {
         "back": "Retour",
         "beats": "répliques",
+        "continue": "Continuer à pratiquer",
         "difficulty": {
           "easy": "Facile",
           "hard": "Difficile",
           "medium": "Moyen"
         },
         "empty": "Aucun scénario disponible pour le moment",
+        "intro": {
+          "description": "Chaque scénario t'apprend des phrases utiles grâce à des exercices d'écoute, d'oral et d'écriture.",
+          "title": "Apprends par la conversation"
+        },
         "phrases": "phrases",
         "practiced": "pratiquées",
         "progress": "Progression",
+        "start": "Commencer à apprendre",
         "subtitle": "Pratique des conversations en hébreu du quotidien",
         "subtitleDualRole": "Pratique les deux rôles d’une conversation",
         "title": "Pratique de conversation",
@@ -4162,16 +5468,39 @@ export const interfaceTranslations = {
           "instruction": "Choisis la réponse",
           "showTransliterations": "Afficher la prononciation"
         },
+        "correct": "Correct !",
+        "guidedReplyChoice": {
+          "contextLabel": "Tu veux dire :",
+          "description": "Choisis la bonne phrase en hébreu parmi plusieurs options",
+          "hideTransliterations": "Masquer la translittération",
+          "hint": "Choisis la bonne réponse en hébreu",
+          "instruction": "Choisis la phrase en hébreu",
+          "name": "Choisir la réponse en hébreu",
+          "showTransliterations": "Afficher la translittération"
+        },
+        "incorrect": "Pas tout à fait. Voici la bonne réponse :",
+        "listenMeaningChoice": {
+          "description": "Écoute l'hébreu et choisis la bonne traduction en anglais",
+          "hint": "Lance l'audio et choisis la bonne traduction en anglais",
+          "instruction": "Écoute et choisis le sens",
+          "name": "Écoute et sens",
+          "playHint": "Clique pour entendre la phrase en hébreu"
+        },
+        "partial": "Presque ! Regarde la bonne réponse ci-dessous.",
         "readAndMatch": {
           "hint": "Lis la phrase entière, puis choisis la correspondance.",
           "instruction": "Lire et associer",
           "submitHint": "Touche à nouveau la réponse choisie pour valider"
         },
         "shadowRepeat": {
+          "description": "Écoute et répète la phrase en hébreu à voix haute",
+          "encouragement": "Répéter en écho ancre la prononciation dans la mémoire musculaire",
+          "feedback": "Beau travail !",
           "hebrewLabel": "Hébreu",
           "hideText": "Masquer le texte",
           "hint": "Écoute la phrase et répète-la à voix haute",
           "instruction": "Écoute et répète",
+          "name": "Écoute et répète",
           "playHint": "Écoute autant de fois que nécessaire",
           "pronunciationLabel": "Prononciation",
           "showText": "Afficher le texte pour t’aider",
@@ -4202,19 +5531,28 @@ export const interfaceTranslations = {
         "submit": "Valider",
         "typeInput": {
           "contextLabel": "Tu veux dire :",
+          "correctAnswer": "Bonne réponse :",
+          "description": "Écris la phrase en hébreu ou sa translittération",
+          "hebrew": "Hébreu",
+          "hint": "Astuce : écoute l'audio pour t'aider avec la prononciation",
           "hintHebrew": "Écris la phrase en hébreu",
           "hintTranslit": "Écris la translittération (prononciation)",
           "instruction": "Écris la réponse",
+          "name": "Écris la réponse",
           "placeholderHebrew": "Écris en hébreu...",
           "placeholderTranslit": "Écris la translittération...",
           "switchToEnglish": "Afficher l’anglais",
-          "switchToHebrew": "Passer à l’hébreu"
+          "switchToHebrew": "Passer à l’hébreu",
+          "switchToTranslit": "Passer à la translittération",
+          "transliteration": "Translittération"
         }
       },
       "recap": {
         "accuracy": "Précision",
         "beatsCompleted": "Répliques terminées",
+        "breakdown": "Détail des résultats",
         "completed": "Session terminée",
+        "correct": "Correct",
         "excellent": "Excellent !",
         "excellentMsg": "Tu maîtrises ces phrases !",
         "finish": "Terminer",
@@ -4222,13 +5560,64 @@ export const interfaceTranslations = {
         "goodMsg": "Continue à pratiquer et tu progresseras !",
         "great": "Très bon travail !",
         "greatMsg": "Tu fais de solides progrès !",
+        "incorrect": "Incorrect",
         "keepGoing": "Continue comme ça !",
         "keepGoingMsg": "Apprendre prend du temps : tu es sur la bonne voie !",
+        "partial": "Partiel",
         "phrasesPracticed": "Phrases pratiquées",
         "practiceAgain": "Pratiquer à nouveau",
         "reviewSaved": "Revoir la sélection",
         "savedCount": "Tu as enregistré {{count}} phrases à réviser",
+        "savedPhrases": "Phrases enregistrées",
         "reviewShort": "Réviser"
+      },
+      "scenarios": {
+        "at-home": {
+          "subtitle": "Parler de la maison et de la famille",
+          "title": "À la maison"
+        },
+        "food-eating": {
+          "subtitle": "Commander à manger et parler des repas",
+          "title": "Repas et nourriture"
+        },
+        "greetings-introductions": {
+          "subtitle": "Saluer et faire connaissance en hébreu",
+          "title": "Salutations et présentations"
+        },
+        "numbers-time": {
+          "subtitle": "Exprimer l'heure et les quantités",
+          "title": "Nombres et heure"
+        }
+      }
+    },
+    "daily": {
+      "tasks": {
+        "bridgePerfect": {
+          "description": "Termine une session du Constructeur de vocabulaire sans perdre de cœurs.",
+          "title": "Vocabulaire parfait"
+        },
+        "bridgeSession": {
+          "description": "Termine une session du Constructeur de vocabulaire.",
+          "title": "Traversée des mots"
+        },
+        "bridgeWords": {
+          "description": "Complète 5 mots dans le Constructeur de vocabulaire.",
+          "title": "Bâtisseur de mots"
+        },
+        "deepScriptCombat": {
+          "description": "Gagne 3 combats dans Deep Script.",
+          "title": "Guerrier du donjon"
+        },
+        "deepScriptRun": {
+          "description": "Termine victorieusement une expédition Deep Script.",
+          "title": "Conquérant du donjon"
+        },
+        "doubleSession": {
+          "title": "Double session"
+        },
+        "focus": {
+          "title": "Concentration"
+        }
       }
     },
     "game": {
@@ -4237,6 +5626,47 @@ export const interfaceTranslations = {
         "bestWave": "Meilleure vague",
         "score": "Score"
       },
+      "modes": {
+        "accents": {
+          "noun": "accent"
+        },
+        "consonants-basic": {
+          "description": "Pratique א–ת sans niqqud ni formes finales.",
+          "label": "Consonnes",
+          "noun": "lettre"
+        },
+        "cursive": {
+          "label": "Cursive"
+        },
+        "final-forms": {
+          "description": "Pratique les formes finales des lettres : ך, ם, ן, ף, ץ",
+          "label": "Formes finales",
+          "noun": "lettre"
+        },
+        "hiragana": {
+          "label": "Hiragana"
+        },
+        "katakana": {
+          "label": "Katakana"
+        },
+        "liaison": {
+          "label": "Liaison"
+        },
+        "niqqud": {
+          "description": "Pratique les signes vocaliques sur une lettre support.",
+          "label": "Voyelles (Niqqud)",
+          "noun": "voyelle"
+        },
+        "pinyin": {
+          "label": "Pinyin"
+        },
+        "radicals": {
+          "noun": "radical"
+        },
+        "romaji": {
+          "label": "Romaji"
+        }
+      },
       "setup": {
         "letterPreview": "Aperçu : ce cours enseigne pour l’instant {{taught}} lettres sur {{total}}.",
         "letterPreviewOpen": "Aperçu : ce cours enseigne pour l’instant {{taught}} caractères de départ.",
@@ -4244,6 +5674,9 @@ export const interfaceTranslations = {
       }
     },
     "home": {
+      "progress": {
+        "totalStars": "{{count}} ⭐ au total"
+      },
       "scenic": {
         "aboutStage": "Qu’est-ce que j’apprends ici ?",
         "appLanguage": "App",
@@ -4367,6 +5800,10 @@ export const interfaceTranslations = {
         }
       }
     },
+    "languageNames": {
+      "bengali": "Bengali",
+      "hindi": "Hindi"
+    },
     "packScene": {
       "brief": {
         "back": "Retour",
@@ -4434,6 +5871,9 @@ export const interfaceTranslations = {
       "title": "Session terminée !"
     },
     "read": {
+      "cafeTalk": "Conversation de café",
+      "cafeTalkDesc": "Le vocabulaire de conversation essentiel pour la communication de tous les jours.",
+      "comingSoon": "Reviens bientôt pour de nouveaux contenus !",
       "contextualPack": {
         "eyebrow": "Du parcours de vocabulaire",
         "heading": "Lire en contexte : {{pack}}",
@@ -4442,6 +5882,7 @@ export const interfaceTranslations = {
         "unavailable": "La lecture en contexte de ce pack n’est pas encore disponible dans la langue sélectionnée."
       },
       "dictionary": {
+        "button": "Dictionnaire",
         "meaning": "Sens",
         "noResults": "Aucun mot ne correspond à ta recherche.",
         "noWords": "Aucun mot disponible dans cette section.",
@@ -4456,6 +5897,11 @@ export const interfaceTranslations = {
         "title": "Carnet de bord",
         "todayRoutes": "Itinéraires du jour"
       },
+      "mode": {
+        "sentences": "Phrases",
+        "vocab": "Vocabulaire"
+      },
+      "noTexts": "Aucun texte à lire n'est encore disponible pour cette langue.",
       "route": {
         "begin": "Commencer l’itinéraire",
         "chooseStop": "Choisis une étape de l’itinéraire",
@@ -4464,6 +5910,10 @@ export const interfaceTranslations = {
         "stopLabel": "Arrêt {{number}}"
       },
       "sentence": {
+        "card": {
+          "callToAction": "Pratiquer les phrases",
+          "progress": "pratiquées"
+        },
         "dictionary": "Entrée du dictionnaire",
         "dictionaryTab": "Dictionnaire",
         "difficulty": "Niveau {{level}}",
@@ -4475,13 +5925,19 @@ export const interfaceTranslations = {
         },
         "gradeAction": "Évaluer",
         "gradeHint": "Écris ta traduction, puis touche Évaluer",
+        "grammarBase": "Base",
         "grammarBaseMissing": "Forme de base introuvable pour l’instant",
+        "grammarComingSoon": "Des notes de grammaire détaillées arrivent bientôt.",
         "grammarConfidence": "Fiabilité",
         "grammarFallback": "Pas encore d’indices morphologiques.",
         "grammarMeaning": "Sens combiné",
         "grammarMeaningFallback": "Indices de sens bientôt disponibles",
+        "grammarNotes": "Notes",
         "grammarOriginal": "Original",
+        "grammarPlaceholder": "Analyse grammaticale",
+        "grammarPrefixes": "Préfixes",
         "grammarSegments": "Segments",
+        "grammarSuffixes": "Suffixes",
         "grammarTab": "Grammaire",
         "guidedPlaceholder": "Construis ta traduction...",
         "lastResult": "Dernier : {{result}}",
@@ -4501,14 +5957,203 @@ export const interfaceTranslations = {
         "yourAnswerLabel": "Ta réponse"
       },
       "sentenceReadingTitle": "Lecture de phrases",
-      "sentencesIntro": "Pratique des phrases complètes en touchant les mots pour obtenir de l’aide, puis essaie de traduire."
+      "sentencesIntro": "Pratique des phrases complètes en touchant les mots pour obtenir de l’aide, puis essaie de traduire.",
+      "starter": "Débutant",
+      "starterDesc": "Parfait pour débuter. Des textes courts et simples pour poser tes bases."
     },
     "reading": {
       "accepted": "accepté",
       "answer": "Réponse",
       "back": "Retour",
+      "cafeTalk": {
+        "conversationGlue": {
+          "subtitle": "Marqueurs du discours et connecteurs essentiels",
+          "title": "Liants de conversation"
+        },
+        "coreStoryVerbs": {
+          "subtitle": "Les verbes d'action essentiels pour raconter",
+          "title": "Verbes clés du récit"
+        },
+        "everydayTopics": {
+          "subtitle": "Sujets et choses dont on parle souvent",
+          "title": "Sujets du quotidien"
+        },
+        "lifeLogistics": {
+          "subtitle": "Mots pratiques du quotidien",
+          "title": "Vie pratique"
+        },
+        "peopleWords": {
+          "subtitle": "Pronoms et façons de désigner les gens",
+          "title": "Les personnes"
+        },
+        "reactionsFeelings": {
+          "subtitle": "Réactions émotionnelles et descriptions",
+          "title": "Réactions et émotions"
+        },
+        "timeSequencing": {
+          "subtitle": "Des mots pour dire quand les choses arrivent",
+          "title": "Temps et enchaînement"
+        }
+      },
       "hideAnswer": "Masquer la réponse",
+      "instruction": "Écris, puis appuie sur Espace",
+      "meaning": {
+        "actually": "en fait",
+        "after": "après",
+        "almost": "presque",
+        "already": "déjà",
+        "also": "aussi",
+        "always": "toujours (tout le temps)",
+        "angry": "en colère",
+        "answer": "réponse",
+        "anyway": "de toute façon",
+        "arrive": "arriver",
+        "ask": "demander",
+        "bad": "mauvais",
+        "basically": "en gros",
+        "beautiful": "beau",
+        "before": "avant",
+        "besides": "d'ailleurs",
+        "boker": "matin",
+        "book": "livre",
+        "bored": "ennuyé",
+        "but": "mais",
+        "buy": "acheter",
+        "car": "voiture",
+        "child": "enfant",
+        "city": "ville",
+        "coffee": "café",
+        "come": "venir",
+        "confused": "confus",
+        "country": "pays",
+        "day": "jour",
+        "drink": "boire",
+        "during": "pendant",
+        "early": "tôt",
+        "eat": "manger",
+        "either": "non plus",
+        "emet": "vérité",
+        "erev": "soir",
+        "even": "même",
+        "everyone": "tout le monde",
+        "everything": "tout",
+        "excited": "enthousiaste",
+        "family": "famille",
+        "find": "trouver",
+        "fine": "ça va",
+        "finish": "finir",
+        "food": "nourriture",
+        "friend": "ami",
+        "get": "obtenir",
+        "give": "donner",
+        "goodbye": "au revoir ; salut",
+        "great": "super",
+        "happy": "heureux",
+        "hate": "détester",
+        "hear": "entendre",
+        "hello": "bonjour ; salut",
+        "help": "aider",
+        "home": "chez-soi",
+        "house": "maison",
+        "however": "cependant",
+        "idea": "idée",
+        "instead": "à la place",
+        "just": "juste",
+        "ken": "oui",
+        "know": "savoir",
+        "language": "langue",
+        "late": "tard",
+        "later": "plus tard",
+        "leave": "partir",
+        "lehitraot": "au revoir ; à bientôt",
+        "like": "aimer bien",
+        "lose": "perdre",
+        "love": "aimer (d'amour)",
+        "make": "faire",
+        "maybe": "peut-être",
+        "meanwhile": "pendant ce temps",
+        "money": "argent",
+        "need": "avoir besoin",
+        "neighbor": "voisin",
+        "neither": "ni l'un ni l'autre",
+        "never": "jamais",
+        "nice": "sympa",
+        "nobody": "personne (aucune)",
+        "nothing": "rien",
+        "now": "maintenant",
+        "often": "souvent",
+        "okay": "d'accord",
+        "otherwise": "sinon",
+        "parent": "parent",
+        "pay": "payer",
+        "people": "gens",
+        "person": "personne",
+        "phone": "téléphone",
+        "place": "endroit",
+        "please": "s'il te plaît",
+        "probably": "probablement",
+        "problem": "problème",
+        "question": "question",
+        "quite": "assez",
+        "sad": "triste",
+        "say": "dire",
+        "scared": "effrayé",
+        "see": "voir",
+        "shalom": "bonjour ; paix ; au revoir",
+        "she": "elle",
+        "since": "depuis",
+        "sleep": "dormir",
+        "someone": "quelqu'un",
+        "something": "quelque chose",
+        "sometimes": "parfois",
+        "soon": "bientôt",
+        "sorry": "désolé ; pardon",
+        "start": "commencer",
+        "still": "toujours",
+        "stop": "arrêter",
+        "strange": "étrange",
+        "stranger": "inconnu",
+        "street": "rue",
+        "study": "étudier",
+        "surprised": "surpris",
+        "take": "prendre",
+        "tell": "raconter",
+        "terrible": "terrible",
+        "then": "ensuite",
+        "therefore": "donc",
+        "they": "ils ; elles",
+        "thing": "chose",
+        "think": "penser",
+        "time": "temps",
+        "tired": "fatigué",
+        "todah": "merci",
+        "today": "aujourd'hui",
+        "tomorrow": "demain",
+        "too": "aussi (en plus)",
+        "torah": "Torah ; loi juive",
+        "tov": "bon",
+        "try": "essayer",
+        "ugly": "laid",
+        "until": "jusqu'à",
+        "wait": "attendre",
+        "want": "vouloir",
+        "water": "eau",
+        "weather": "météo",
+        "well": "eh bien",
+        "when": "quand",
+        "while": "pendant que",
+        "who": "qui",
+        "wonderful": "merveilleux",
+        "word": "mot",
+        "work": "travailler",
+        "worried": "inquiet",
+        "yes": "oui",
+        "yesterday": "hier",
+        "yet": "pas encore",
+        "you": "tu ; vous"
+      },
       "meaningNotPronunciation": "Ça, c’est le sens. Écris maintenant comment le mot se prononce.",
+      "mobileInstruction": "Écris la traduction et touche Suivant pour continuer",
       "next": "Suivant",
       "results": {
         "back": "Retour",
@@ -4520,14 +6165,23 @@ export const interfaceTranslations = {
         "yourAnswer": "Ta réponse"
       },
       "showAnswer": "Afficher la réponse",
+      "streak": "Série",
       "textNotFound": "Texte de lecture introuvable.",
-      "typeHere": "Écris la traduction..."
+      "typeHere": "Écris la traduction...",
+      "word": "Mot"
     },
     "srs": {
       "maturity": {
         "learning": "En apprentissage",
         "mature": "Mature",
         "young": "Jeune"
+      }
+    },
+    "tutorials": {
+      "firstTime": {
+        "navigation": {
+          "title": "Navigation"
+        }
       }
     },
     "ui": {
@@ -5407,7 +7061,8 @@ export const interfaceTranslations = {
     "app": {
       "languagePreview": "תצוגה מקדימה",
       "nav": {
-        "primary": "ניווט ראשי"
+        "primary": "ניווט ראשי",
+        "read": "קריאה"
       },
       "notFound": {
         "body": "הדף שפתחת אינו חלק מנהר האותיות. חזור לדף הבית כדי להמשיך ללמוד.",
@@ -5419,6 +7074,15 @@ export const interfaceTranslations = {
         "conversation": {
           "description": "תרגל שיחות אמיתיות וקרא בהקשר",
           "name": "שיחה"
+        }
+      }
+    },
+    "badges": {
+      "levelingLegend": {
+        "tiers": {
+          "1": "שלב 10",
+          "2": "שלב 15",
+          "3": "שלב 20"
         }
       }
     },
@@ -5453,26 +7117,56 @@ export const interfaceTranslations = {
         "exit": "יציאה",
         "keepGoing": "המשך לתרגל!",
         "next": "המשך",
-        "progress": "צעד {{current}} מתוך {{total}}"
+        "progress": "צעד {{current}} מתוך {{total}}",
+        "savePhrase": "שמור ביטוי לחזרה (SRS)",
+        "transcript": "תמליל",
+        "transcriptTitle": "צעדים קודמים"
       },
       "brief": {
         "back": "חזרה לתרחישים",
+        "difficulty": "רמת קושי",
+        "goal1": "לזהות ולהבין ביטויים נפוצים בעברית",
+        "goal2": "לתרגל הגייה נכונה",
+        "goal3": "לחזק את הזיכרון ואת שטף ההקלדה",
+        "goal4": "לקשר מילים בעברית לשימוש בחיים האמיתיים",
+        "goals": "מטרות הלמידה",
+        "modulesDescription": "תתרגל כל ביטוי בעזרת התרגילים האלה:",
         "noRouteStops": "אין עדיין תחנות במסלול לשיחה הזו.",
         "phrases": "ביטויים",
+        "practiceModules": "תרגילים",
+        "start": "התחל תרגול",
+        "tip1": "לחץ על כפתור השמע כדי לשמוע הגייה של דוברים ילידיים",
+        "tip2": "שמור ביטויים שתרצה לחזור עליהם אחר כך",
+        "tip3": "קח את הזמן - אין צורך למהר!",
+        "tips": "טיפים",
         "totalBeats": "סך הצעדים"
+      },
+      "card": {
+        "description": "תרגל שיחות בעברית מהחיים האמיתיים בעזרת תרגילים אינטראקטיביים",
+        "feature1": "הקשבה",
+        "feature2": "דיבור",
+        "feature3": "הקלדה",
+        "feature4": "בחירה",
+        "title": "תרגול שיחה"
       },
       "list": {
         "back": "חזרה",
         "beats": "צעדים",
+        "continue": "המשך לתרגל",
         "difficulty": {
           "easy": "קל",
           "hard": "קשה",
           "medium": "בינוני"
         },
         "empty": "אין עדיין תרחישים זמינים",
+        "intro": {
+          "description": "כל תרחיש מלמד ביטויים שימושיים באמצעות תרגילי הקשבה, דיבור והקלדה.",
+          "title": "ללמוד דרך שיחה"
+        },
         "phrases": "ביטויים",
         "practiced": "תורגלו",
         "progress": "התקדמות",
+        "start": "התחל ללמוד",
         "subtitle": "תרגל שיחות בעברית מהחיים האמיתיים",
         "subtitleDualRole": "תרגל את שני הצדדים בשיחה",
         "title": "תרגול שיחה",
@@ -5501,16 +7195,39 @@ export const interfaceTranslations = {
           "instruction": "בחר את התשובה",
           "showTransliterations": "הצג הגייה"
         },
+        "correct": "נכון!",
+        "guidedReplyChoice": {
+          "contextLabel": "אתה רוצה לומר:",
+          "description": "בחר את הביטוי הנכון בעברית מבין כמה אפשרויות",
+          "hideTransliterations": "הסתר תעתיק",
+          "hint": "בחר את התשובה הנכונה בעברית",
+          "instruction": "בחר את הביטוי בעברית",
+          "name": "בחר תשובה בעברית",
+          "showTransliterations": "הצג תעתיק"
+        },
+        "incorrect": "לא בדיוק. הנה התשובה הנכונה:",
+        "listenMeaningChoice": {
+          "description": "הקשב לעברית ובחר את התרגום הנכון לאנגלית",
+          "hint": "הפעל את השמע ובחר את התרגום הנכון לאנגלית",
+          "instruction": "הקשב ובחר את המשמעות",
+          "name": "הקשב ובחר משמעות",
+          "playHint": "לחץ כדי לשמוע את הביטוי בעברית"
+        },
+        "partial": "קרוב! בדוק את התשובה הנכונה למטה.",
         "readAndMatch": {
           "hint": "קרא את השורה המלאה ובחר את ההתאמה.",
           "instruction": "קרא והתאם",
           "submitHint": "הקש שוב על התשובה שנבחרה כדי לשלוח"
         },
         "shadowRepeat": {
+          "description": "הקשב לביטוי בעברית וחזור עליו בקול",
+          "encouragement": "חזרה אחרי הדובר עוזרת לבנות זיכרון שרירי להגייה",
+          "feedback": "תרגול מעולה!",
           "hebrewLabel": "עברית",
           "hideText": "הסתר טקסט",
           "hint": "הקשב לביטוי וחזור עליו בקול",
           "instruction": "הקשב וחזור",
+          "name": "הקשב וחזור",
           "playHint": "הקשב כמה פעמים שצריך",
           "pronunciationLabel": "הגייה",
           "showText": "הצג טקסט לעזרה",
@@ -5541,19 +7258,28 @@ export const interfaceTranslations = {
         "submit": "שלח",
         "typeInput": {
           "contextLabel": "אתה רוצה לומר:",
+          "correctAnswer": "התשובה הנכונה:",
+          "description": "הקלד את הביטוי בעברית או בתעתיק",
+          "hebrew": "עברית",
+          "hint": "טיפ: הקשב לשמע כדי לקבל עזרה בהגייה",
           "hintHebrew": "הקלד את הביטוי בעברית",
           "hintTranslit": "הקלד את התעתיק (ההגייה)",
           "instruction": "הקלד את התשובה",
+          "name": "הקלד את התשובה",
           "placeholderHebrew": "הקלד בעברית...",
           "placeholderTranslit": "הקלד את התעתיק...",
           "switchToEnglish": "הצג אנגלית",
-          "switchToHebrew": "עבור לעברית"
+          "switchToHebrew": "עבור לעברית",
+          "switchToTranslit": "עבור לתעתיק",
+          "transliteration": "תעתיק"
         }
       },
       "recap": {
         "accuracy": "דיוק",
         "beatsCompleted": "צעדים שהושלמו",
+        "breakdown": "פירוט הביצועים",
         "completed": "המפגש הושלם",
+        "correct": "נכון",
         "excellent": "מצוין!",
         "excellentMsg": "אתה משתלט על הביטויים האלה!",
         "finish": "סיום",
@@ -5561,13 +7287,34 @@ export const interfaceTranslations = {
         "goodMsg": "המשך לתרגל ותשתפר!",
         "great": "עבודה נהדרת!",
         "greatMsg": "אתה מתקדם יפה!",
+        "incorrect": "שגוי",
         "keepGoing": "המשך כך!",
         "keepGoingMsg": "למידה לוקחת זמן - אתה בדרך הנכונה!",
+        "partial": "חלקי",
         "phrasesPracticed": "ביטויים שתורגלו",
         "practiceAgain": "תרגל שוב",
         "reviewSaved": "חזור על השמורים",
         "savedCount": "שמרת {{count}} ביטויים לחזרה",
+        "savedPhrases": "ביטויים שמורים",
         "reviewShort": "חזרה"
+      },
+      "scenarios": {
+        "at-home": {
+          "subtitle": "לדבר על הבית והמשפחה",
+          "title": "בבית"
+        },
+        "food-eating": {
+          "subtitle": "להזמין אוכל ולדבר על ארוחות",
+          "title": "אוכל וארוחות"
+        },
+        "greetings-introductions": {
+          "subtitle": "להכיר ולברך בעברית",
+          "title": "ברכות והיכרות"
+        },
+        "numbers-time": {
+          "subtitle": "לבטא זמן וכמויות",
+          "title": "מספרים וזמן"
+        }
       }
     },
     "game": {
@@ -5768,6 +7515,8 @@ export const interfaceTranslations = {
       "title": "המפגש הושלם!"
     },
     "read": {
+      "cafeTalk": "שיחת בית קפה",
+      "cafeTalkDesc": "אוצר מילים חיוני לתקשורת יומיומית.",
       "contextualPack": {
         "eyebrow": "מתוך מסע אוצר מילים",
         "heading": "קריאה בהקשר: {{pack}}",
@@ -5780,6 +7529,10 @@ export const interfaceTranslations = {
         "title": "יומן הנהר",
         "todayRoutes": "המסלולים של היום"
       },
+      "mode": {
+        "sentences": "משפטים",
+        "vocab": "תרגול מילים"
+      },
       "route": {
         "begin": "התחל מסלול",
         "chooseStop": "בחר תחנה במסלול",
@@ -5788,6 +7541,10 @@ export const interfaceTranslations = {
         "stopLabel": "תחנה {{number}}"
       },
       "sentence": {
+        "card": {
+          "callToAction": "פתח תרגול משפטים",
+          "progress": "תורגלו"
+        },
         "dictionary": "ערך מילוני",
         "dictionaryTab": "מילון",
         "difficulty": "דרג {{level}}",
@@ -5799,13 +7556,19 @@ export const interfaceTranslations = {
         },
         "gradeAction": "בדוק",
         "gradeHint": "הקלד את התרגום ואז הקש על \"בדוק\"",
+        "grammarBase": "בסיס",
         "grammarBaseMissing": "צורת הבסיס עדיין לא נמצאה",
+        "grammarComingSoon": "הערות דקדוק מפורטות בקרוב.",
         "grammarConfidence": "רמת ודאות",
         "grammarFallback": "אין עדיין רמזים על מבנה המילה.",
         "grammarMeaning": "משמעות משולבת",
         "grammarMeaningFallback": "רמזי משמעות יגיעו בקרוב",
+        "grammarNotes": "הערות",
         "grammarOriginal": "מקור",
+        "grammarPlaceholder": "פירוק דקדוקי",
+        "grammarPrefixes": "תחיליות",
         "grammarSegments": "חלקים",
+        "grammarSuffixes": "סיומות",
         "grammarTab": "דקדוק",
         "guidedPlaceholder": "בנה את התרגום שלך...",
         "lastResult": "אחרון: {{result}}",
@@ -5825,9 +7588,41 @@ export const interfaceTranslations = {
         "yourAnswerLabel": "התשובה שלך"
       },
       "sentenceReadingTitle": "קריאת משפטים",
-      "sentencesIntro": "תרגל משפטים שלמים: הקש על מילים לקבלת עזרה, ואז נסה לתרגם."
+      "sentencesIntro": "תרגל משפטים שלמים: הקש על מילים לקבלת עזרה, ואז נסה לתרגם.",
+      "starter": "למתחילים",
+      "starterDesc": "מושלם למתחילים. טקסטים קצרים ופשוטים לבניית הבסיס."
     },
     "reading": {
+      "cafeTalk": {
+        "conversationGlue": {
+          "subtitle": "סמני שיח ומילות קישור חיוניים",
+          "title": "דבק לשיחה"
+        },
+        "coreStoryVerbs": {
+          "subtitle": "פעלי פעולה חיוניים לסיפור סיפורים",
+          "title": "פעלים לסיפור"
+        },
+        "everydayTopics": {
+          "subtitle": "נושאי שיחה ודברים נפוצים",
+          "title": "נושאים יומיומיים"
+        },
+        "lifeLogistics": {
+          "subtitle": "חיי יומיום ומילים שימושיות",
+          "title": "ענייני היומיום"
+        },
+        "peopleWords": {
+          "subtitle": "כינויי גוף והתייחסויות לאנשים",
+          "title": "מילים על אנשים"
+        },
+        "reactionsFeelings": {
+          "subtitle": "תגובות רגשיות ותיאורים",
+          "title": "תגובות ורגשות"
+        },
+        "timeSequencing": {
+          "subtitle": "מילים לתיאור מתי דברים קורים",
+          "title": "זמן ורצף"
+        }
+      },
       "meaningNotPronunciation": "זו המשמעות. עכשיו הקלד איך המילה נהגית.",
       "results": {
         "back": "חזרה",
@@ -6720,13 +8515,19 @@ export const interfaceTranslations = {
     }
   },
   "hindi": {
+    "achievementSections": {
+      "bridgeBuilder": "वोकैब बिल्डर",
+      "deepScript": "Deep Script",
+      "letterRiver": "पत्र नदी"
+    },
     "app": {
       "brand": {
         "name": "लेटर रिवर"
       },
       "languagePreview": "प्रीव्यू",
       "nav": {
-        "primary": "मुख्य नेविगेशन"
+        "primary": "मुख्य नेविगेशन",
+        "read": "पढ़ें"
       },
       "notFound": {
         "body": "आपने जो पेज खोला है वह Letter River का हिस्सा नहीं है। सीखना जारी रखने के लिए होम पर लौटें।",
@@ -6752,6 +8553,62 @@ export const interfaceTranslations = {
         "vocabBuilder": {
           "description": "शब्द सीखने और उनका अभ्यास करने के लिए गेम खेलें",
           "name": "वोकैब बिल्डर"
+        }
+      }
+    },
+    "badges": {
+      "bridgeArchitect": {
+        "name": "शब्द वास्तुकार",
+        "summary": "वोकैब बिल्डर के {{goal}} सत्र पूरे करें।",
+        "tiers": {
+          "1": "तख्ता बिछाने वाला",
+          "2": "शब्द निर्माता",
+          "3": "महान वास्तुकार"
+        }
+      },
+      "bridgePerfectionist": {
+        "name": "शब्द पूर्णतावादी",
+        "summary": "दिल गँवाए बिना वोकैब बिल्डर के {{goal}} सत्र पूरे करें।",
+        "tiers": {
+          "1": "मज़बूत नींव",
+          "2": "बेदाग निर्माण",
+          "3": "अटूट शब्द-भंडार"
+        }
+      },
+      "dungeonDelver": {
+        "name": "डंजन खोजी",
+        "summary": "Deep Script में {{goal}} लड़ाइयाँ जीतें।",
+        "tiers": {
+          "1": "प्रशिक्षु लिपिकार",
+          "2": "रून योद्धा",
+          "3": "डंजन मास्टर"
+        }
+      },
+      "ironWill": {
+        "name": "लौह संकल्प",
+        "summary": "Deep Script के {{goal}} रन जीत के साथ पूरे करें।",
+        "tiers": {
+          "1": "पहली विजय",
+          "2": "अनुभवी योद्धा",
+          "3": "महान चैंपियन"
+        }
+      },
+      "runeVanquisher": {
+        "name": "रून विजेता",
+        "summary": "Deep Script में {{goal}} मिनीबॉस हराएँ।",
+        "tiers": {
+          "1": "बॉस संहारक",
+          "2": "रून भंजक",
+          "3": "सर्वोच्च विजेता"
+        }
+      },
+      "wordCollector": {
+        "name": "शब्द संग्राहक",
+        "summary": "वोकैब बिल्डर में {{goal}} शब्द पूरे करें।",
+        "tiers": {
+          "1": "नौसिखिया संग्राहक",
+          "2": "शब्द प्रेमी",
+          "3": "शब्दकोश उस्ताद"
         }
       }
     },
@@ -6815,26 +8672,56 @@ export const interfaceTranslations = {
         "exit": "बाहर निकलें",
         "keepGoing": "अभ्यास करते रहें!",
         "next": "आगे बढ़ें",
-        "progress": "भाग {{current}}/{{total}}"
+        "progress": "भाग {{current}}/{{total}}",
+        "savePhrase": "वाक्यांश SRS में सेव करें",
+        "transcript": "ट्रांसक्रिप्ट",
+        "transcriptTitle": "पिछले भाग"
       },
       "brief": {
         "back": "सिचुएशन सूची पर वापस",
+        "difficulty": "कठिनाई",
+        "goal1": "आम हिब्रू वाक्यांश पहचानें और समझें",
+        "goal2": "सही उच्चारण का अभ्यास करें",
+        "goal3": "याद करने और टाइप करने की रफ़्तार बढ़ाएँ",
+        "goal4": "हिब्रू शब्दों को असल ज़िंदगी के इस्तेमाल से जोड़ें",
+        "goals": "सीखने के लक्ष्य",
+        "modulesDescription": "आप हर वाक्यांश का अभ्यास इन तरीकों से करेंगे:",
         "noRouteStops": "इस बातचीत के लिए अभी कोई रूट स्टॉप उपलब्ध नहीं है।",
         "phrases": "फ़्रेज़",
+        "practiceModules": "अभ्यास मॉड्यूल",
+        "start": "अभ्यास शुरू करें",
+        "tip1": "मूल वक्ता का उच्चारण सुनने के लिए ऑडियो बटन दबाएँ",
+        "tip2": "जिन वाक्यांशों को बाद में दोहराना हो, उन्हें सेव करें",
+        "tip3": "आराम से करें - कोई जल्दी नहीं!",
+        "tips": "सुझाव",
         "totalBeats": "कुल भाग"
+      },
+      "card": {
+        "description": "इंटरैक्टिव अभ्यासों से असल ज़िंदगी की हिब्रू बातचीत का अभ्यास करें",
+        "feature1": "सुनें",
+        "feature2": "बोलें",
+        "feature3": "टाइप करें",
+        "feature4": "चुनें",
+        "title": "बातचीत अभ्यास"
       },
       "list": {
         "back": "वापस",
         "beats": "भाग",
+        "continue": "अभ्यास जारी रखें",
         "difficulty": {
           "easy": "आसान",
           "hard": "कठिन",
           "medium": "मध्यम"
         },
         "empty": "अभी कोई सिचुएशन उपलब्ध नहीं है",
+        "intro": {
+          "description": "हर सिचुएशन सुनने, बोलने और टाइप करने के अभ्यासों से आपको काम के वाक्यांश सिखाती है।",
+          "title": "बातचीत से सीखें"
+        },
         "phrases": "फ़्रेज़",
         "practiced": "अभ्यास किया",
         "progress": "प्रगति",
+        "start": "सीखना शुरू करें",
         "subtitle": "असल ज़िंदगी की हिब्रू बातचीत का अभ्यास करें",
         "subtitleDualRole": "बातचीत के दोनों पक्षों का अभ्यास करें",
         "title": "बातचीत अभ्यास",
@@ -6863,16 +8750,39 @@ export const interfaceTranslations = {
           "instruction": "जवाब चुनें",
           "showTransliterations": "उच्चारण दिखाएँ"
         },
+        "correct": "सही!",
+        "guidedReplyChoice": {
+          "contextLabel": "आप कहना चाहते हैं:",
+          "description": "कई विकल्पों में से सही हिब्रू वाक्यांश चुनें",
+          "hideTransliterations": "लिप्यंतरण छिपाएँ",
+          "hint": "सही हिब्रू जवाब चुनें",
+          "instruction": "हिब्रू वाक्यांश चुनें",
+          "name": "हिब्रू जवाब चुनें",
+          "showTransliterations": "लिप्यंतरण दिखाएँ"
+        },
+        "incorrect": "पूरी तरह सही नहीं। सही जवाब यह है:",
+        "listenMeaningChoice": {
+          "description": "हिब्रू सुनें और सही अंग्रेज़ी अनुवाद चुनें",
+          "hint": "ऑडियो चलाएँ और सही अंग्रेज़ी अनुवाद चुनें",
+          "instruction": "सुनें और अर्थ चुनें",
+          "name": "सुनें और अर्थ चुनें",
+          "playHint": "हिब्रू वाक्यांश सुनने के लिए क्लिक करें"
+        },
+        "partial": "लगभग सही! नीचे सही जवाब देखें।",
         "readAndMatch": {
           "hint": "पूरी लाइन पढ़ें, फिर सही मिलान चुनें।",
           "instruction": "पढ़ें और मिलाएँ",
           "submitHint": "जमा करने के लिए चुने हुए जवाब पर दोबारा टैप करें"
         },
         "shadowRepeat": {
+          "description": "हिब्रू वाक्यांश सुनें और ज़ोर से दोहराएँ",
+          "encouragement": "साथ-साथ दोहराने से उच्चारण की आदत पक्की होती है",
+          "feedback": "बढ़िया अभ्यास!",
           "hebrewLabel": "हिब्रू",
           "hideText": "टेक्स्ट छिपाएँ",
           "hint": "वाक्यांश सुनें और ज़ोर से दोहराएँ",
           "instruction": "साथ-साथ बोलें और दोहराएँ",
+          "name": "साथ-साथ दोहराएँ",
           "playHint": "जितनी बार चाहें सुनें",
           "pronunciationLabel": "उच्चारण",
           "showText": "मदद के लिए टेक्स्ट दिखाएँ",
@@ -6903,19 +8813,28 @@ export const interfaceTranslations = {
         "submit": "जमा करें",
         "typeInput": {
           "contextLabel": "आप कहना चाहते हैं:",
+          "correctAnswer": "सही जवाब:",
+          "description": "हिब्रू वाक्यांश या उसका लिप्यंतरण टाइप करें",
+          "hebrew": "हिब्रू",
+          "hint": "सुझाव: उच्चारण में मदद के लिए ऑडियो सुनें",
           "hintHebrew": "हिब्रू वाक्यांश टाइप करें",
           "hintTranslit": "लिप्यंतरण (उच्चारण) टाइप करें",
           "instruction": "जवाब टाइप करें",
+          "name": "जवाब टाइप करें",
           "placeholderHebrew": "हिब्रू में टाइप करें...",
           "placeholderTranslit": "उच्चारण टाइप करें...",
           "switchToEnglish": "अंग्रेज़ी दिखाएँ",
-          "switchToHebrew": "हिब्रू पर जाएँ"
+          "switchToHebrew": "हिब्रू पर जाएँ",
+          "switchToTranslit": "लिप्यंतरण पर जाएँ",
+          "transliteration": "लिप्यंतरण"
         }
       },
       "recap": {
         "accuracy": "सटीकता",
         "beatsCompleted": "पूरे किए भाग",
+        "breakdown": "प्रदर्शन का ब्योरा",
         "completed": "सेशन पूरा हुआ",
+        "correct": "सही",
         "excellent": "शानदार!",
         "excellentMsg": "आप इन वाक्यांशों में माहिर हो रहे हैं!",
         "finish": "समाप्त करें",
@@ -6923,13 +8842,58 @@ export const interfaceTranslations = {
         "goodMsg": "अभ्यास करते रहें, आप और बेहतर होंगे!",
         "great": "बहुत बढ़िया!",
         "greatMsg": "आप अच्छी प्रगति कर रहे हैं!",
+        "incorrect": "गलत",
         "keepGoing": "जारी रखें!",
         "keepGoingMsg": "सीखने में समय लगता है - आप सही रास्ते पर हैं!",
+        "partial": "आंशिक",
         "phrasesPracticed": "अभ्यास किए वाक्यांश",
         "practiceAgain": "फिर अभ्यास करें",
         "reviewSaved": "सेव किए हुए दोहराएँ",
         "savedCount": "आपने दोहराने के लिए {{count}} वाक्यांश सेव किए",
+        "savedPhrases": "सेव किए वाक्यांश",
         "reviewShort": "दोहराएँ"
+      },
+      "scenarios": {
+        "at-home": {
+          "subtitle": "घर और परिवार की बातें करें",
+          "title": "घर पर"
+        },
+        "food-eating": {
+          "subtitle": "खाना ऑर्डर करें और भोजन की बातें करें",
+          "title": "खाना-पीना"
+        },
+        "greetings-introductions": {
+          "subtitle": "हिब्रू में मिलें और अभिवादन करें",
+          "title": "अभिवादन और परिचय"
+        },
+        "numbers-time": {
+          "subtitle": "समय और मात्रा बताएँ",
+          "title": "संख्याएँ और समय"
+        }
+      }
+    },
+    "daily": {
+      "tasks": {
+        "bridgePerfect": {
+          "description": "कोई दिल गँवाए बिना वोकैब बिल्डर का एक सत्र पूरा करें।",
+          "title": "बेदाग शब्द"
+        },
+        "bridgeSession": {
+          "description": "वोकैब बिल्डर का एक सत्र पूरा करें।",
+          "title": "शब्द पुल पार"
+        },
+        "bridgeWords": {
+          "description": "वोकैब बिल्डर में 5 शब्द पूरे करें।",
+          "title": "शब्द निर्माता"
+        },
+        "deepScriptCombat": {
+          "description": "Deep Script में 3 लड़ाइयाँ जीतें।",
+          "title": "डंजन योद्धा"
+        },
+        "deepScriptRun": {
+          "description": "Deep Script का एक रन जीत के साथ पूरा करें।",
+          "title": "डंजन विजेता"
+        }
       }
     },
     "dailyReview": {
@@ -6942,6 +8906,23 @@ export const interfaceTranslations = {
       "labels": {
         "bestStreak": "सबसे लंबी स्ट्रीक",
         "bestWave": "सबसे अच्छी वेव"
+      },
+      "modes": {
+        "consonants-basic": {
+          "description": "निक्कुद और अंतिम रूपों के बिना א–ת का अभ्यास करें।",
+          "label": "व्यंजन",
+          "noun": "अक्षर"
+        },
+        "final-forms": {
+          "description": "अक्षरों के अंतिम रूपों का अभ्यास करें: ך, ם, ן, ף, ץ",
+          "label": "अंतिम रूप",
+          "noun": "अक्षर"
+        },
+        "niqqud": {
+          "description": "वाहक अक्षर पर स्वर चिह्नों का अभ्यास करें।",
+          "label": "स्वर (निक्कुद)",
+          "noun": "स्वर"
+        }
       },
       "setup": {
         "letterPreview": "प्रीव्यू: यह कोर्स अभी {{total}} में से {{taught}} अक्षर सिखाता है।",
@@ -7135,6 +9116,9 @@ export const interfaceTranslations = {
       "title": "सेशन पूरा!"
     },
     "read": {
+      "cafeTalk": "कैफ़े की बातें",
+      "cafeTalkDesc": "रोज़मर्रा की बातचीत के लिए ज़रूरी शब्द।",
+      "comingSoon": "और अभ्यास सामग्री के लिए जल्द ही दोबारा देखें!",
       "contextualPack": {
         "eyebrow": "शब्दों की यात्रा से",
         "heading": "संदर्भ में पढ़ें: {{pack}}",
@@ -7143,6 +9127,7 @@ export const interfaceTranslations = {
         "unavailable": "चुनी गई भाषा में इस पैक की संदर्भ वाली पढ़ाई अभी उपलब्ध नहीं है।"
       },
       "dictionary": {
+        "button": "शब्दकोश",
         "meaning": "अर्थ",
         "noResults": "आपकी खोज से कोई शब्द नहीं मिला।",
         "noWords": "इस सेक्शन में कोई शब्द उपलब्ध नहीं है।",
@@ -7157,6 +9142,11 @@ export const interfaceTranslations = {
         "title": "नदी की लॉगबुक",
         "todayRoutes": "आज के रूट"
       },
+      "mode": {
+        "sentences": "वाक्य",
+        "vocab": "शब्द अभ्यास"
+      },
+      "noTexts": "इस भाषा के लिए अभी पढ़ने के टेक्स्ट उपलब्ध नहीं हैं।",
       "route": {
         "begin": "रूट शुरू करें",
         "chooseStop": "रूट स्टॉप चुनें",
@@ -7165,6 +9155,10 @@ export const interfaceTranslations = {
         "stopLabel": "स्टॉप {{number}}"
       },
       "sentence": {
+        "card": {
+          "callToAction": "वाक्य अभ्यास खोलें",
+          "progress": "अभ्यास किया"
+        },
         "dictionary": "शब्दकोश प्रविष्टि",
         "dictionaryTab": "शब्दकोश",
         "difficulty": "टियर {{level}}",
@@ -7176,13 +9170,19 @@ export const interfaceTranslations = {
         },
         "gradeAction": "जाँचें",
         "gradeHint": "अपना अनुवाद टाइप करें, फिर जाँचें पर टैप करें",
+        "grammarBase": "मूल शब्द",
         "grammarBaseMissing": "मूल रूप अभी नहीं मिला",
+        "grammarComingSoon": "विस्तृत व्याकरण नोट्स जल्द आ रहे हैं।",
         "grammarConfidence": "भरोसा",
         "grammarFallback": "अभी रूप-रचना के संकेत नहीं हैं।",
         "grammarMeaning": "मिला-जुला अर्थ",
         "grammarMeaningFallback": "अर्थ के संकेत जल्द आ रहे हैं",
+        "grammarNotes": "नोट्स",
         "grammarOriginal": "मूल",
+        "grammarPlaceholder": "व्याकरण विश्लेषण",
+        "grammarPrefixes": "उपसर्ग",
         "grammarSegments": "हिस्से",
+        "grammarSuffixes": "प्रत्यय",
         "grammarTab": "व्याकरण",
         "guidedPlaceholder": "अपना अनुवाद बनाएँ...",
         "lastResult": "पिछला: {{result}}",
@@ -7202,14 +9202,203 @@ export const interfaceTranslations = {
         "yourAnswerLabel": "आपका जवाब"
       },
       "sentenceReadingTitle": "वाक्य पढ़ना",
-      "sentencesIntro": "मदद के लिए शब्दों पर टैप करते हुए पूरे वाक्यों का अभ्यास करें, फिर अनुवाद करके देखें।"
+      "sentencesIntro": "मदद के लिए शब्दों पर टैप करते हुए पूरे वाक्यों का अभ्यास करें, फिर अनुवाद करके देखें।",
+      "starter": "शुरुआती",
+      "starterDesc": "नए सीखने वालों के लिए बढ़िया। नींव मज़बूत करने के लिए छोटे, आसान टेक्स्ट।"
     },
     "reading": {
       "accepted": "ये भी सही",
       "answer": "जवाब",
       "back": "वापस",
+      "cafeTalk": {
+        "conversationGlue": {
+          "subtitle": "ज़रूरी संयोजक और बातचीत के शब्द",
+          "title": "बातचीत जोड़ने वाले शब्द"
+        },
+        "coreStoryVerbs": {
+          "subtitle": "कहानी सुनाने के लिए ज़रूरी क्रियाएँ",
+          "title": "कहानी की मुख्य क्रियाएँ"
+        },
+        "everydayTopics": {
+          "subtitle": "बातचीत के आम विषय और चीज़ें",
+          "title": "रोज़मर्रा के विषय"
+        },
+        "lifeLogistics": {
+          "subtitle": "दैनिक जीवन के काम के शब्द",
+          "title": "रोज़ के काम-काज"
+        },
+        "peopleWords": {
+          "subtitle": "सर्वनाम और लोगों का ज़िक्र करने वाले शब्द",
+          "title": "लोगों से जुड़े शब्द"
+        },
+        "reactionsFeelings": {
+          "subtitle": "भावनात्मक प्रतिक्रियाएँ और वर्णन",
+          "title": "प्रतिक्रियाएँ और भावनाएँ"
+        },
+        "timeSequencing": {
+          "subtitle": "घटनाओं का समय बताने वाले शब्द",
+          "title": "समय और क्रम"
+        }
+      },
       "hideAnswer": "जवाब छिपाएँ",
+      "instruction": "टाइप करें, फिर Space दबाएँ",
+      "meaning": {
+        "actually": "असल में",
+        "after": "बाद में",
+        "almost": "लगभग",
+        "already": "पहले ही",
+        "also": "भी",
+        "always": "हमेशा",
+        "angry": "गुस्सा",
+        "answer": "जवाब",
+        "anyway": "खैर, जो भी हो",
+        "arrive": "पहुँचना",
+        "ask": "पूछना",
+        "bad": "बुरा",
+        "basically": "मूल रूप से",
+        "beautiful": "सुंदर",
+        "before": "पहले",
+        "besides": "इसके अलावा",
+        "boker": "सुबह",
+        "book": "किताब",
+        "bored": "ऊबा हुआ",
+        "but": "लेकिन",
+        "buy": "खरीदना",
+        "car": "कार",
+        "child": "बच्चा",
+        "city": "शहर",
+        "coffee": "कॉफ़ी",
+        "come": "आना",
+        "confused": "उलझन में",
+        "country": "देश",
+        "day": "दिन",
+        "drink": "पीना",
+        "during": "के दौरान",
+        "early": "जल्दी",
+        "eat": "खाना",
+        "either": "दोनों में से कोई एक",
+        "emet": "सच",
+        "erev": "शाम",
+        "even": "यहाँ तक कि",
+        "everyone": "हर कोई",
+        "everything": "सब कुछ",
+        "excited": "उत्साहित",
+        "family": "परिवार",
+        "find": "ढूँढ लेना",
+        "fine": "ठीक-ठाक",
+        "finish": "खत्म करना",
+        "food": "खाना",
+        "friend": "दोस्त",
+        "get": "पाना",
+        "give": "देना",
+        "goodbye": "अलविदा; बाय",
+        "great": "बढ़िया",
+        "happy": "खुश",
+        "hate": "नफ़रत करना",
+        "hear": "सुनना",
+        "hello": "नमस्ते; हाय",
+        "help": "मदद करना",
+        "home": "घर",
+        "house": "मकान",
+        "however": "हालाँकि",
+        "idea": "विचार",
+        "instead": "इसके बजाय",
+        "just": "बस",
+        "ken": "हाँ",
+        "know": "जानना",
+        "language": "भाषा",
+        "late": "देर",
+        "later": "बाद में",
+        "leave": "निकलना",
+        "lehitraot": "अलविदा; फिर मिलेंगे",
+        "like": "पसंद करना",
+        "lose": "खोना",
+        "love": "प्यार करना",
+        "make": "बनाना",
+        "maybe": "शायद",
+        "meanwhile": "इस बीच",
+        "money": "पैसा",
+        "need": "ज़रूरत होना",
+        "neighbor": "पड़ोसी",
+        "neither": "दोनों में से कोई नहीं",
+        "never": "कभी नहीं",
+        "nice": "अच्छा",
+        "nobody": "कोई नहीं",
+        "nothing": "कुछ नहीं",
+        "now": "अब",
+        "often": "अक्सर",
+        "okay": "ठीक है",
+        "otherwise": "वरना",
+        "parent": "माता-पिता",
+        "pay": "भुगतान करना",
+        "people": "लोग",
+        "person": "व्यक्ति",
+        "phone": "फ़ोन",
+        "place": "जगह",
+        "please": "कृपया",
+        "probably": "संभवतः",
+        "problem": "समस्या",
+        "question": "सवाल",
+        "quite": "काफ़ी",
+        "sad": "उदास",
+        "say": "कहना",
+        "scared": "डरा हुआ",
+        "see": "देखना",
+        "shalom": "नमस्ते; शांति; अलविदा",
+        "she": "वह (महिला)",
+        "since": "से",
+        "sleep": "सोना",
+        "someone": "कोई",
+        "something": "कुछ",
+        "sometimes": "कभी-कभी",
+        "soon": "जल्द",
+        "sorry": "माफ़ कीजिए; सुनिए",
+        "start": "शुरू करना",
+        "still": "फिर भी",
+        "stop": "रुकना",
+        "strange": "अजीब",
+        "stranger": "अजनबी",
+        "street": "सड़क",
+        "study": "पढ़ाई करना",
+        "surprised": "हैरान",
+        "take": "लेना",
+        "tell": "बताना",
+        "terrible": "बहुत बुरा",
+        "then": "तब",
+        "therefore": "इसलिए",
+        "they": "वे",
+        "thing": "चीज़",
+        "think": "सोचना",
+        "time": "समय",
+        "tired": "थका हुआ",
+        "todah": "धन्यवाद; शुक्रिया",
+        "today": "आज",
+        "tomorrow": "आने वाला कल",
+        "too": "भी (साथ ही)",
+        "torah": "तोराह; यहूदी धर्म-विधान",
+        "tov": "अच्छा",
+        "try": "कोशिश करना",
+        "ugly": "बदसूरत",
+        "until": "जब तक",
+        "wait": "इंतज़ार करना",
+        "want": "चाहना",
+        "water": "पानी",
+        "weather": "मौसम",
+        "well": "खैर",
+        "when": "कब",
+        "while": "जबकि",
+        "who": "कौन",
+        "wonderful": "शानदार",
+        "word": "शब्द",
+        "work": "काम करना",
+        "worried": "चिंतित",
+        "yes": "हाँ",
+        "yesterday": "बीता कल",
+        "yet": "अभी तक",
+        "you": "आप"
+      },
       "meaningNotPronunciation": "यह तो अर्थ है। अब लिखें कि शब्द का उच्चारण कैसे होता है।",
+      "mobileInstruction": "अनुवाद टाइप करें और आगे बढ़ने के लिए 'आगे' पर टैप करें",
       "next": "अगला",
       "results": {
         "back": "वापस",
@@ -7221,8 +9410,10 @@ export const interfaceTranslations = {
         "yourAnswer": "आपका जवाब"
       },
       "showAnswer": "जवाब दिखाएँ",
+      "streak": "स्ट्रीक",
       "textNotFound": "पढ़ने का टेक्स्ट नहीं मिला।",
-      "typeHere": "अनुवाद टाइप करें..."
+      "typeHere": "अनुवाद टाइप करें...",
+      "word": "शब्द"
     },
     "srs": {
       "maturity": {
@@ -8116,10 +10307,16 @@ export const interfaceTranslations = {
     }
   },
   "japanese": {
+    "achievementSections": {
+      "bridgeBuilder": "語彙ビルダー",
+      "deepScript": "ディープスクリプト",
+      "letterRiver": "文字の川"
+    },
     "app": {
       "languagePreview": "プレビュー",
       "nav": {
-        "primary": "メインナビゲーション"
+        "primary": "メインナビゲーション",
+        "read": "読む"
       },
       "notFound": {
         "body": "開いたページは文字の川にはありません。ホームに戻って学習を続けましょう。",
@@ -8131,6 +10328,62 @@ export const interfaceTranslations = {
         "conversation": {
           "description": "実際の会話を練習し、文脈の中で読みましょう",
           "name": "会話"
+        }
+      }
+    },
+    "badges": {
+      "bridgeArchitect": {
+        "name": "語彙の建築家",
+        "summary": "語彙ビルダーのセッションを{{goal}}回完了しよう。",
+        "tiers": {
+          "1": "板張り職人",
+          "2": "語彙ビルダー",
+          "3": "マスター建築家"
+        }
+      },
+      "bridgePerfectionist": {
+        "name": "語彙の完璧主義者",
+        "summary": "ハートを失わずに語彙ビルダーのセッションを{{goal}}回完了しよう。",
+        "tiers": {
+          "1": "堅固な土台",
+          "2": "完璧な建築",
+          "3": "不屈の語彙"
+        }
+      },
+      "dungeonDelver": {
+        "name": "ダンジョン探索者",
+        "summary": "ディープスクリプトの戦闘で{{goal}}回勝利しよう。",
+        "tiers": {
+          "1": "見習い書記",
+          "2": "ルーン戦士",
+          "3": "ダンジョンマスター"
+        }
+      },
+      "ironWill": {
+        "name": "鉄の意志",
+        "summary": "ディープスクリプトの挑戦を{{goal}}回勝利で終えよう。",
+        "tiers": {
+          "1": "初めての制覇",
+          "2": "歴戦の戦士",
+          "3": "伝説の王者"
+        }
+      },
+      "runeVanquisher": {
+        "name": "ルーンの征服者",
+        "summary": "ディープスクリプトでミニボスを{{goal}}体倒そう。",
+        "tiers": {
+          "1": "ボスキラー",
+          "2": "ルーンブレイカー",
+          "3": "至高の征服者"
+        }
+      },
+      "wordCollector": {
+        "name": "単語コレクター",
+        "summary": "語彙ビルダーで{{goal}}語を完成させよう。",
+        "tiers": {
+          "1": "新米コレクター",
+          "2": "単語愛好家",
+          "3": "語彙の達人"
         }
       }
     },
@@ -8165,26 +10418,56 @@ export const interfaceTranslations = {
         "exit": "終了",
         "keepGoing": "練習を続けましょう！",
         "next": "続ける",
-        "progress": "ステップ {{current}} / {{total}}"
+        "progress": "ステップ {{current}} / {{total}}",
+        "savePhrase": "フレーズを SRS に保存",
+        "transcript": "会話の記録",
+        "transcriptTitle": "これまでのビート"
       },
       "brief": {
         "back": "シナリオ一覧に戻る",
+        "difficulty": "難易度",
+        "goal1": "よく使うヘブライ語フレーズを聞き取り、理解する",
+        "goal2": "正しい発音を練習する",
+        "goal3": "思い出す力と入力の流暢さを高める",
+        "goal4": "ヘブライ語の単語を実際の使い方に結びつける",
+        "goals": "学習目標",
+        "modulesDescription": "各フレーズを次の練習で学びます:",
         "noRouteStops": "この会話にはまだ利用できるルートの停留所がありません。",
         "phrases": "フレーズ",
+        "practiceModules": "練習モジュール",
+        "start": "練習を始める",
+        "tip1": "音声ボタンでネイティブの発音を聞きましょう",
+        "tip2": "あとで復習したいフレーズは保存しましょう",
+        "tip3": "あわてずに、ゆっくりどうぞ！",
+        "tips": "ヒント",
         "totalBeats": "総ステップ数"
+      },
+      "card": {
+        "description": "インタラクティブな練習で実生活のヘブライ語会話を身につけよう",
+        "feature1": "聞く",
+        "feature2": "話す",
+        "feature3": "入力",
+        "feature4": "選ぶ",
+        "title": "会話練習"
       },
       "list": {
         "back": "戻る",
         "beats": "ステップ",
+        "continue": "練習を続ける",
         "difficulty": {
           "easy": "かんたん",
           "hard": "むずかしい",
           "medium": "ふつう"
         },
         "empty": "利用できるシナリオはまだありません",
+        "intro": {
+          "description": "各シナリオで、聞く・話す・入力する練習を通して実用フレーズを学びます。",
+          "title": "会話で学ぶ"
+        },
         "phrases": "フレーズ",
         "practiced": "練習済み",
         "progress": "進捗",
+        "start": "学習を始める",
         "subtitle": "実生活で使えるヘブライ語会話を練習",
         "subtitleDualRole": "会話の両方の役を練習",
         "title": "会話練習",
@@ -8213,16 +10496,39 @@ export const interfaceTranslations = {
           "instruction": "返事を選ぶ",
           "showTransliterations": "発音を表示"
         },
+        "correct": "正解！",
+        "guidedReplyChoice": {
+          "contextLabel": "言いたいこと:",
+          "description": "複数の選択肢から正しいヘブライ語フレーズを選びます",
+          "hideTransliterations": "翻字を非表示",
+          "hint": "正しいヘブライ語の返答を選んでください",
+          "instruction": "ヘブライ語のフレーズを選んでください",
+          "name": "ヘブライ語の返答を選ぶ",
+          "showTransliterations": "翻字を表示"
+        },
+        "incorrect": "残念。正しい答えはこちら:",
+        "listenMeaningChoice": {
+          "description": "ヘブライ語を聞いて、正しい英語訳を選びます",
+          "hint": "音声を再生して、正しい英語訳を選んでください",
+          "instruction": "聞いて意味を選んでください",
+          "name": "聞いて意味を選ぶ",
+          "playHint": "クリックしてヘブライ語のフレーズを聞く"
+        },
+        "partial": "惜しい！下の正しい答えを確認しましょう。",
         "readAndMatch": {
           "hint": "文全体を読んでから、合うものを選んでください。",
           "instruction": "読んで選ぶ",
           "submitHint": "選んだ答えをもう一度タップして送信"
         },
         "shadowRepeat": {
+          "description": "ヘブライ語のフレーズを聞いて声に出して繰り返します",
+          "encouragement": "シャドーイングは発音を体で覚えるのに役立ちます",
+          "feedback": "よくがんばりました！",
           "hebrewLabel": "ヘブライ語",
           "hideText": "テキストを隠す",
           "hint": "フレーズを聞いて、声に出して繰り返しましょう",
           "instruction": "シャドーイング",
+          "name": "シャドーイング",
           "playHint": "何度でも聞けます",
           "pronunciationLabel": "発音",
           "showText": "ヒントにテキストを表示",
@@ -8253,19 +10559,28 @@ export const interfaceTranslations = {
         "submit": "送信",
         "typeInput": {
           "contextLabel": "言いたいこと：",
+          "correctAnswer": "正しい答え:",
+          "description": "ヘブライ語のフレーズか翻字を入力します",
+          "hebrew": "ヘブライ語",
+          "hint": "ヒント: 音声を聞くと発音の参考になります",
           "hintHebrew": "ヘブライ語のフレーズを入力してください",
           "hintTranslit": "翻字（発音）を入力してください",
           "instruction": "答えを入力",
+          "name": "答えを入力",
           "placeholderHebrew": "ヘブライ語で入力...",
           "placeholderTranslit": "翻字を入力...",
           "switchToEnglish": "英語を表示",
-          "switchToHebrew": "ヘブライ語に切替"
+          "switchToHebrew": "ヘブライ語に切替",
+          "switchToTranslit": "翻字に切り替え",
+          "transliteration": "翻字"
         }
       },
       "recap": {
         "accuracy": "精度",
         "beatsCompleted": "完了ステップ",
+        "breakdown": "成績の内訳",
         "completed": "セッション完了",
+        "correct": "正解",
         "excellent": "素晴らしい！",
         "excellentMsg": "これらのフレーズをものにしています！",
         "finish": "終了",
@@ -8273,19 +10588,81 @@ export const interfaceTranslations = {
         "goodMsg": "練習を続ければ上達します！",
         "great": "よくできました！",
         "greatMsg": "着実に上達しています！",
+        "incorrect": "不正解",
         "keepGoing": "その調子で！",
         "keepGoingMsg": "学習には時間がかかります。順調に進んでいますよ！",
+        "partial": "部分正解",
         "phrasesPracticed": "練習したフレーズ",
         "practiceAgain": "もう一度練習",
         "reviewSaved": "保存した項目を復習",
         "savedCount": "復習用に{{count}}個のフレーズを保存しました",
+        "savedPhrases": "保存したフレーズ",
         "reviewShort": "復習"
+      },
+      "scenarios": {
+        "at-home": {
+          "subtitle": "家や家族について話す",
+          "title": "家で"
+        },
+        "food-eating": {
+          "subtitle": "料理を注文して食事の話をする",
+          "title": "食べ物と食事"
+        },
+        "greetings-introductions": {
+          "subtitle": "ヘブライ語であいさつして知り合う",
+          "title": "あいさつと自己紹介"
+        },
+        "numbers-time": {
+          "subtitle": "時間や数量を表現する",
+          "title": "数字と時間"
+        }
+      }
+    },
+    "daily": {
+      "tasks": {
+        "bridgePerfect": {
+          "description": "ハートを失わずに語彙ビルダーのセッションを完了する。",
+          "title": "完璧な語彙"
+        },
+        "bridgeSession": {
+          "description": "語彙ビルダーのセッションを1回完了する。",
+          "title": "語彙の橋渡り"
+        },
+        "bridgeWords": {
+          "description": "語彙ビルダーで5語を完成させる。",
+          "title": "単語づくり"
+        },
+        "deepScriptCombat": {
+          "description": "ディープスクリプトの戦闘で3回勝利する。",
+          "title": "ダンジョンの戦士"
+        },
+        "deepScriptRun": {
+          "description": "ディープスクリプトの挑戦を勝利で終える。",
+          "title": "ダンジョン制覇者"
+        }
       }
     },
     "game": {
       "labels": {
         "bestStreak": "最長連続記録",
         "bestWave": "最高ウェーブ"
+      },
+      "modes": {
+        "consonants-basic": {
+          "description": "ニクダーと語末形なしで א–ת を練習します。",
+          "label": "子音",
+          "noun": "文字"
+        },
+        "final-forms": {
+          "description": "文字の語末形を練習します: ך, ם, ן, ף, ץ",
+          "label": "語末形",
+          "noun": "文字"
+        },
+        "niqqud": {
+          "description": "台になる文字に付けた母音記号を練習します。",
+          "label": "母音（ニクダー）",
+          "noun": "母音"
+        }
       },
       "setup": {
         "letterPreview": "プレビュー: このコースで現在学べる文字は{{total}}文字中{{taught}}文字です。",
@@ -8478,6 +10855,9 @@ export const interfaceTranslations = {
       "title": "セッション完了！"
     },
     "read": {
+      "cafeTalk": "カフェトーク",
+      "cafeTalkDesc": "日常のコミュニケーションに欠かせない会話の語彙。",
+      "comingSoon": "新しい練習コンテンツを準備中です。またチェックしてください！",
       "contextualPack": {
         "eyebrow": "語彙の旅から",
         "heading": "文脈で読む: {{pack}}",
@@ -8486,6 +10866,7 @@ export const interfaceTranslations = {
         "unavailable": "このパックの文脈読解は、選択した言語ではまだ利用できません。"
       },
       "dictionary": {
+        "button": "辞書",
         "meaning": "意味",
         "noResults": "検索に一致する単語はありません。",
         "noWords": "このセクションには単語がありません。",
@@ -8500,6 +10881,11 @@ export const interfaceTranslations = {
         "title": "川の航海日誌",
         "todayRoutes": "今日のルート"
       },
+      "mode": {
+        "sentences": "文章",
+        "vocab": "語彙を練習"
+      },
+      "noTexts": "この言語の読み物はまだありません。",
       "route": {
         "begin": "ルートを開始",
         "chooseStop": "ルートの停留所を選ぶ",
@@ -8508,6 +10894,10 @@ export const interfaceTranslations = {
         "stopLabel": "停留所 {{number}}"
       },
       "sentence": {
+        "card": {
+          "callToAction": "文の練習を開く",
+          "progress": "練習済み"
+        },
         "dictionary": "辞書の項目",
         "dictionaryTab": "辞書",
         "difficulty": "ティア {{level}}",
@@ -8519,13 +10909,19 @@ export const interfaceTranslations = {
         },
         "gradeAction": "採点",
         "gradeHint": "翻訳を入力してから「採点」をタップ",
+        "grammarBase": "語幹",
         "grammarBaseMissing": "基本形はまだ見つかりません",
+        "grammarComingSoon": "詳しい文法解説は近日公開です。",
         "grammarConfidence": "信頼度",
         "grammarFallback": "形態のヒントはまだありません。",
         "grammarMeaning": "組み合わせた意味",
         "grammarMeaningFallback": "意味のヒントは近日公開",
+        "grammarNotes": "メモ",
         "grammarOriginal": "元の形",
+        "grammarPlaceholder": "文法の解説",
+        "grammarPrefixes": "接頭辞",
         "grammarSegments": "構成要素",
+        "grammarSuffixes": "接尾辞",
         "grammarTab": "文法",
         "guidedPlaceholder": "翻訳を組み立てる...",
         "lastResult": "前回: {{result}}",
@@ -8545,14 +10941,203 @@ export const interfaceTranslations = {
         "yourAnswerLabel": "あなたの答え"
       },
       "sentenceReadingTitle": "文の読解",
-      "sentencesIntro": "単語をタップしてヒントを見ながら文を練習し、翻訳してみましょう。"
+      "sentencesIntro": "単語をタップしてヒントを見ながら文を練習し、翻訳してみましょう。",
+      "starter": "入門",
+      "starterDesc": "初心者にぴったり。短くてやさしい文章で基礎を固めましょう。"
     },
     "reading": {
       "accepted": "許容される答え",
       "answer": "答え",
       "back": "戻る",
+      "cafeTalk": {
+        "conversationGlue": {
+          "subtitle": "欠かせない談話標識と接続表現",
+          "title": "会話のつなぎ言葉"
+        },
+        "coreStoryVerbs": {
+          "subtitle": "物語を語るのに欠かせない動作の動詞",
+          "title": "物語の基本動詞"
+        },
+        "everydayTopics": {
+          "subtitle": "よくある会話の話題や物事",
+          "title": "身近な話題"
+        },
+        "lifeLogistics": {
+          "subtitle": "日常生活と実用的な単語",
+          "title": "暮らしの言葉"
+        },
+        "peopleWords": {
+          "subtitle": "代名詞と人の呼び方",
+          "title": "人を表す言葉"
+        },
+        "reactionsFeelings": {
+          "subtitle": "感情的な反応と描写",
+          "title": "反応と気持ち"
+        },
+        "timeSequencing": {
+          "subtitle": "出来事がいつ起こるかを表す言葉",
+          "title": "時間と順序"
+        }
+      },
       "hideAnswer": "答えを隠す",
+      "instruction": "入力してスペースキーを押してください",
+      "meaning": {
+        "actually": "実は",
+        "after": "後で",
+        "almost": "ほとんど",
+        "already": "もう",
+        "also": "また",
+        "always": "いつも",
+        "angry": "怒っている",
+        "answer": "答え",
+        "anyway": "とにかく",
+        "arrive": "着く",
+        "ask": "尋ねる",
+        "bad": "悪い",
+        "basically": "基本的に",
+        "beautiful": "美しい",
+        "before": "前に",
+        "besides": "それに",
+        "boker": "朝",
+        "book": "本",
+        "bored": "退屈な",
+        "but": "でも",
+        "buy": "買う",
+        "car": "車",
+        "child": "子ども",
+        "city": "都市",
+        "coffee": "コーヒー",
+        "come": "来る",
+        "confused": "混乱した",
+        "country": "国",
+        "day": "日",
+        "drink": "飲む",
+        "during": "〜の間",
+        "early": "早く",
+        "eat": "食べる",
+        "either": "どちらか",
+        "emet": "真実",
+        "erev": "夕方",
+        "even": "〜さえ",
+        "everyone": "みんな",
+        "everything": "すべて",
+        "excited": "わくわくする",
+        "family": "家族",
+        "find": "見つける",
+        "fine": "大丈夫",
+        "finish": "終える",
+        "food": "食べ物",
+        "friend": "友達",
+        "get": "手に入れる",
+        "give": "あげる",
+        "goodbye": "さようなら; バイバイ",
+        "great": "最高",
+        "happy": "嬉しい",
+        "hate": "嫌う",
+        "hear": "聞く",
+        "hello": "こんにちは; やあ",
+        "help": "助ける",
+        "home": "我が家",
+        "house": "家",
+        "however": "しかし",
+        "idea": "アイデア",
+        "instead": "代わりに",
+        "just": "ただ",
+        "ken": "はい",
+        "know": "知る",
+        "language": "言語",
+        "late": "遅く",
+        "later": "あとで",
+        "leave": "去る",
+        "lehitraot": "さようなら; またね",
+        "like": "好む",
+        "lose": "失う",
+        "love": "愛する",
+        "make": "作る",
+        "maybe": "もしかして",
+        "meanwhile": "その間に",
+        "money": "お金",
+        "need": "必要とする",
+        "neighbor": "隣人",
+        "neither": "どちらも〜ない",
+        "never": "決して〜ない",
+        "nice": "すてき",
+        "nobody": "誰も〜ない",
+        "nothing": "何も〜ない",
+        "now": "今",
+        "often": "よく",
+        "okay": "オーケー",
+        "otherwise": "さもないと",
+        "parent": "親",
+        "pay": "払う",
+        "people": "人々",
+        "person": "人",
+        "phone": "電話",
+        "place": "場所",
+        "please": "お願いします",
+        "probably": "たぶん",
+        "problem": "問題",
+        "question": "質問",
+        "quite": "かなり",
+        "sad": "悲しい",
+        "say": "言う",
+        "scared": "怖い",
+        "see": "見る",
+        "shalom": "こんにちは; 平和; さようなら",
+        "she": "彼女",
+        "since": "〜以来",
+        "sleep": "寝る",
+        "someone": "誰か",
+        "something": "何か",
+        "sometimes": "時々",
+        "soon": "もうすぐ",
+        "sorry": "ごめんなさい; すみません",
+        "start": "始める",
+        "still": "それでも",
+        "stop": "止まる",
+        "strange": "変な",
+        "stranger": "知らない人",
+        "street": "通り",
+        "study": "勉強する",
+        "surprised": "驚いた",
+        "take": "取る",
+        "tell": "伝える",
+        "terrible": "ひどい",
+        "then": "それから",
+        "therefore": "だから",
+        "they": "彼ら",
+        "thing": "もの",
+        "think": "考える",
+        "time": "時間",
+        "tired": "疲れた",
+        "todah": "ありがとう; どうも",
+        "today": "今日",
+        "tomorrow": "明日",
+        "too": "も (また)",
+        "torah": "トーラー; ユダヤ律法",
+        "tov": "良い",
+        "try": "試す",
+        "ugly": "醜い",
+        "until": "〜まで",
+        "wait": "待つ",
+        "want": "欲しい",
+        "water": "水",
+        "weather": "天気",
+        "well": "えっと",
+        "when": "いつ",
+        "while": "〜ながら",
+        "who": "誰",
+        "wonderful": "すばらしい",
+        "word": "単語",
+        "work": "働く",
+        "worried": "心配な",
+        "yes": "はい",
+        "yesterday": "昨日",
+        "yet": "まだ",
+        "you": "あなた"
+      },
       "meaningNotPronunciation": "それは意味です。今度は単語の発音を入力してください。",
+      "mobileInstruction": "訳を入力して「次へ」をタップしてください",
       "next": "次へ",
       "results": {
         "back": "戻る",
@@ -8564,8 +11149,10 @@ export const interfaceTranslations = {
         "yourAnswer": "あなたの答え"
       },
       "showAnswer": "答えを表示",
+      "streak": "ストリーク",
       "textNotFound": "読解テキストが見つかりません。",
-      "typeHere": "翻訳を入力..."
+      "typeHere": "翻訳を入力...",
+      "word": "単語"
     },
     "srs": {
       "maturity": {
@@ -9448,10 +12035,16 @@ export const interfaceTranslations = {
     }
   },
   "mandarin": {
+    "achievementSections": {
+      "bridgeBuilder": "词汇构建器",
+      "deepScript": "深层文字",
+      "letterRiver": "字母河"
+    },
     "app": {
       "languagePreview": "预览",
       "nav": {
-        "primary": "主导航"
+        "primary": "主导航",
+        "read": "阅读"
       },
       "notFound": {
         "body": "你打开的页面不属于字母河。返回首页继续学习吧。",
@@ -9463,6 +12056,62 @@ export const interfaceTranslations = {
         "conversation": {
           "description": "练习真实对话，在语境中阅读",
           "name": "对话"
+        }
+      }
+    },
+    "badges": {
+      "bridgeArchitect": {
+        "name": "词汇建筑师",
+        "summary": "完成{{goal}}局词汇构建器。",
+        "tiers": {
+          "1": "铺板工",
+          "2": "词汇构建器",
+          "3": "建筑大师"
+        }
+      },
+      "bridgePerfectionist": {
+        "name": "词汇完美主义者",
+        "summary": "不损失爱心完成{{goal}}局词汇构建器。",
+        "tiers": {
+          "1": "坚实根基",
+          "2": "无瑕建造",
+          "3": "牢不可破的词汇"
+        }
+      },
+      "dungeonDelver": {
+        "name": "地牢探险者",
+        "summary": "在深层文字中赢得{{goal}}场战斗。",
+        "tiers": {
+          "1": "见习抄写员",
+          "2": "符文斗士",
+          "3": "地牢主宰"
+        }
+      },
+      "ironWill": {
+        "name": "钢铁意志",
+        "summary": "在深层文字中胜利通关{{goal}}次。",
+        "tiers": {
+          "1": "首次征服",
+          "2": "百战勇士",
+          "3": "传奇冠军"
+        }
+      },
+      "runeVanquisher": {
+        "name": "符文征服者",
+        "summary": "在深层文字中击败{{goal}}个小头目。",
+        "tiers": {
+          "1": "首领杀手",
+          "2": "破符者",
+          "3": "至尊征服者"
+        }
+      },
+      "wordCollector": {
+        "name": "单词收藏家",
+        "summary": "在词汇构建器中完成{{goal}}个单词。",
+        "tiers": {
+          "1": "新手收藏家",
+          "2": "单词爱好者",
+          "3": "词汇大师"
         }
       }
     },
@@ -9497,26 +12146,56 @@ export const interfaceTranslations = {
         "exit": "退出",
         "keepGoing": "继续练习！",
         "next": "继续",
-        "progress": "第 {{current}} / {{total}} 回合"
+        "progress": "第 {{current}} / {{total}} 回合",
+        "savePhrase": "将短语保存到 SRS",
+        "transcript": "对话记录",
+        "transcriptTitle": "之前的对话节拍"
       },
       "brief": {
         "back": "返回场景列表",
+        "difficulty": "难度",
+        "goal1": "识别并理解常用希伯来语短语",
+        "goal2": "练习正确发音",
+        "goal3": "提升回忆能力和输入流畅度",
+        "goal4": "将希伯来语单词与实际用法联系起来",
+        "goals": "学习目标",
+        "modulesDescription": "你将通过以下练习来练习每个短语：",
         "noRouteStops": "此对话暂时没有可用的路线站点。",
         "phrases": "短语",
+        "practiceModules": "练习模块",
+        "start": "开始练习",
+        "tip1": "使用音频按钮听母语者发音",
+        "tip2": "保存想以后复习的短语",
+        "tip3": "慢慢来，不用着急！",
+        "tips": "小贴士",
         "totalBeats": "总回合数"
+      },
+      "card": {
+        "description": "通过互动练习掌握实用的希伯来语对话",
+        "feature1": "听",
+        "feature2": "说",
+        "feature3": "输入",
+        "feature4": "选择",
+        "title": "对话练习"
       },
       "list": {
         "back": "返回",
         "beats": "个回合",
+        "continue": "继续练习",
         "difficulty": {
           "easy": "简单",
           "hard": "困难",
           "medium": "中等"
         },
         "empty": "暂时没有可用的场景",
+        "intro": {
+          "description": "每个场景通过听、说和输入练习教你实用短语。",
+          "title": "在对话中学习"
+        },
         "phrases": "个短语",
         "practiced": "已练习",
         "progress": "进度",
+        "start": "开始学习",
         "subtitle": "练习实用的希伯来语对话",
         "subtitleDualRole": "练习对话中的两个角色",
         "title": "对话练习",
@@ -9545,16 +12224,39 @@ export const interfaceTranslations = {
           "instruction": "选择回复",
           "showTransliterations": "显示发音"
         },
+        "correct": "正确！",
+        "guidedReplyChoice": {
+          "contextLabel": "你想说：",
+          "description": "从多个选项中选出正确的希伯来语短语",
+          "hideTransliterations": "隐藏转写",
+          "hint": "选出正确的希伯来语回应",
+          "instruction": "选择希伯来语短语",
+          "name": "选择希伯来语回应",
+          "showTransliterations": "显示转写"
+        },
+        "incorrect": "不太对。正确答案是：",
+        "listenMeaningChoice": {
+          "description": "听希伯来语，选出正确的英文翻译",
+          "hint": "播放音频，选择正确的英文翻译",
+          "instruction": "听一听，选出意思",
+          "name": "听音选义",
+          "playHint": "点击收听希伯来语短语"
+        },
+        "partial": "很接近了！请查看下方的正确答案。",
         "readAndMatch": {
           "hint": "读完整句，然后选出匹配项。",
           "instruction": "阅读匹配",
           "submitHint": "再次点按所选答案即可提交"
         },
         "shadowRepeat": {
+          "description": "听希伯来语短语并大声跟读",
+          "encouragement": "跟读有助于形成发音的肌肉记忆",
+          "feedback": "练得很棒！",
           "hebrewLabel": "希伯来语",
           "hideText": "隐藏文本",
           "hint": "听短语并大声跟读",
           "instruction": "影子跟读",
+          "name": "跟读模仿",
           "playHint": "可以反复多听几遍",
           "pronunciationLabel": "发音",
           "showText": "显示文本辅助",
@@ -9585,19 +12287,28 @@ export const interfaceTranslations = {
         "submit": "提交",
         "typeInput": {
           "contextLabel": "你想说：",
+          "correctAnswer": "正确答案：",
+          "description": "输入希伯来语短语或转写",
+          "hebrew": "希伯来语",
+          "hint": "提示：听音频可帮助掌握发音",
           "hintHebrew": "输入希伯来语短语",
           "hintTranslit": "输入转写（发音）",
           "instruction": "输入答案",
+          "name": "输入答案",
           "placeholderHebrew": "用希伯来语输入...",
           "placeholderTranslit": "输入音译...",
           "switchToEnglish": "显示英语",
-          "switchToHebrew": "切换到希伯来语"
+          "switchToHebrew": "切换到希伯来语",
+          "switchToTranslit": "切换到转写",
+          "transliteration": "转写"
         }
       },
       "recap": {
         "accuracy": "准确率",
         "beatsCompleted": "完成回合",
+        "breakdown": "表现明细",
         "completed": "本次练习完成",
+        "correct": "正确",
         "excellent": "太棒了！",
         "excellentMsg": "你正在熟练掌握这些短语！",
         "finish": "完成",
@@ -9605,19 +12316,81 @@ export const interfaceTranslations = {
         "goodMsg": "坚持练习，你会进步的！",
         "great": "做得好！",
         "greatMsg": "你进步得很扎实！",
+        "incorrect": "错误",
         "keepGoing": "继续加油！",
         "keepGoingMsg": "学习需要时间，你的方向是对的！",
+        "partial": "部分正确",
         "phrasesPracticed": "练习过的短语",
         "practiceAgain": "再练一次",
         "reviewSaved": "复习已保存内容",
         "savedCount": "你保存了 {{count}} 个短语待复习",
+        "savedPhrases": "已保存的短语",
         "reviewShort": "复习"
+      },
+      "scenarios": {
+        "at-home": {
+          "subtitle": "聊聊家和家人",
+          "title": "在家里"
+        },
+        "food-eating": {
+          "subtitle": "点餐并聊聊三餐",
+          "title": "饮食"
+        },
+        "greetings-introductions": {
+          "subtitle": "用希伯来语打招呼、认识新朋友",
+          "title": "问候与介绍"
+        },
+        "numbers-time": {
+          "subtitle": "表达时间和数量",
+          "title": "数字与时间"
+        }
+      }
+    },
+    "daily": {
+      "tasks": {
+        "bridgePerfect": {
+          "description": "不损失任何爱心完成一局词汇构建器。",
+          "title": "完美词汇"
+        },
+        "bridgeSession": {
+          "description": "完成一局词汇构建器。",
+          "title": "词汇渡河"
+        },
+        "bridgeWords": {
+          "description": "在词汇构建器中完成5个单词。",
+          "title": "造词能手"
+        },
+        "deepScriptCombat": {
+          "description": "在深层文字中赢得3场战斗。",
+          "title": "地牢战士"
+        },
+        "deepScriptRun": {
+          "description": "在深层文字中胜利通关一次。",
+          "title": "地牢征服者"
+        }
       }
     },
     "game": {
       "labels": {
         "bestStreak": "最佳连续记录",
         "bestWave": "最佳波次"
+      },
+      "modes": {
+        "consonants-basic": {
+          "description": "练习 א–ת（不含元音点和词尾形）。",
+          "label": "辅音",
+          "noun": "字母"
+        },
+        "final-forms": {
+          "description": "练习字母的词尾形：ך, ם, ן, ף, ץ",
+          "label": "词尾形",
+          "noun": "字母"
+        },
+        "niqqud": {
+          "description": "在承载字母上练习元音符号。",
+          "label": "元音（元音点）",
+          "noun": "元音"
+        }
       },
       "setup": {
         "letterPreview": "预览：本课程目前教授 {{total}} 个字母中的 {{taught}} 个。",
@@ -9810,6 +12583,9 @@ export const interfaceTranslations = {
       "title": "本次练习完成！"
     },
     "read": {
+      "cafeTalk": "咖啡馆闲聊",
+      "cafeTalkDesc": "日常交流必备的口语词汇。",
+      "comingSoon": "更多练习内容即将上线，敬请再来看看！",
       "contextualPack": {
         "eyebrow": "来自词汇旅程",
         "heading": "在语境中阅读：{{pack}}",
@@ -9818,6 +12594,7 @@ export const interfaceTranslations = {
         "unavailable": "此词包的语境阅读尚不支持所选语言。"
       },
       "dictionary": {
+        "button": "词典",
         "meaning": "含义",
         "noResults": "没有匹配的单词。",
         "noWords": "本单元暂无单词。",
@@ -9832,6 +12609,11 @@ export const interfaceTranslations = {
         "title": "河流航行日志",
         "todayRoutes": "今日路线"
       },
+      "mode": {
+        "sentences": "句子",
+        "vocab": "练习词汇"
+      },
+      "noTexts": "此语言暂无阅读内容。",
       "route": {
         "begin": "开始路线",
         "chooseStop": "选择路线站点",
@@ -9840,6 +12622,10 @@ export const interfaceTranslations = {
         "stopLabel": "第 {{number}} 站"
       },
       "sentence": {
+        "card": {
+          "callToAction": "打开句子练习",
+          "progress": "已练习"
+        },
         "dictionary": "词典条目",
         "dictionaryTab": "词典",
         "difficulty": "等级 {{level}}",
@@ -9851,13 +12637,19 @@ export const interfaceTranslations = {
         },
         "gradeAction": "评分",
         "gradeHint": "输入翻译后点按“评分”",
+        "grammarBase": "词干",
         "grammarBaseMissing": "尚未找到原形",
+        "grammarComingSoon": "详细语法说明即将推出。",
         "grammarConfidence": "置信度",
         "grammarFallback": "暂无词形提示。",
         "grammarMeaning": "组合含义",
         "grammarMeaningFallback": "含义提示即将推出",
+        "grammarNotes": "备注",
         "grammarOriginal": "原词",
+        "grammarPlaceholder": "语法解析",
+        "grammarPrefixes": "前缀",
         "grammarSegments": "构成部分",
+        "grammarSuffixes": "后缀",
         "grammarTab": "语法",
         "guidedPlaceholder": "组合你的翻译...",
         "lastResult": "上次：{{result}}",
@@ -9877,14 +12669,203 @@ export const interfaceTranslations = {
         "yourAnswerLabel": "你的答案"
       },
       "sentenceReadingTitle": "句子阅读",
-      "sentencesIntro": "点按单词获取帮助来练习整句，然后试着翻译。"
+      "sentencesIntro": "点按单词获取帮助来练习整句，然后试着翻译。",
+      "starter": "入门",
+      "starterDesc": "非常适合初学者。用简短易懂的文章打好基础。"
     },
     "reading": {
       "accepted": "也接受",
       "answer": "答案",
       "back": "返回",
+      "cafeTalk": {
+        "conversationGlue": {
+          "subtitle": "必备的话语标记和连接词",
+          "title": "对话衔接词"
+        },
+        "coreStoryVerbs": {
+          "subtitle": "讲故事必备的动作动词",
+          "title": "叙事核心动词"
+        },
+        "everydayTopics": {
+          "subtitle": "常见的聊天话题和事物",
+          "title": "日常话题"
+        },
+        "lifeLogistics": {
+          "subtitle": "日常生活实用词",
+          "title": "生活事务"
+        },
+        "peopleWords": {
+          "subtitle": "代词和对人的称呼",
+          "title": "人称词"
+        },
+        "reactionsFeelings": {
+          "subtitle": "情绪反应与描述",
+          "title": "反应与感受"
+        },
+        "timeSequencing": {
+          "subtitle": "表达事情发生时间的词",
+          "title": "时间与顺序"
+        }
+      },
       "hideAnswer": "隐藏答案",
+      "instruction": "输入后按空格键",
+      "meaning": {
+        "actually": "其实",
+        "after": "之后",
+        "almost": "几乎",
+        "already": "已经",
+        "also": "也",
+        "always": "总是",
+        "angry": "生气",
+        "answer": "答案",
+        "anyway": "反正",
+        "arrive": "到达",
+        "ask": "问",
+        "bad": "糟糕",
+        "basically": "基本上",
+        "beautiful": "美丽",
+        "before": "之前",
+        "besides": "此外",
+        "boker": "早晨",
+        "book": "书",
+        "bored": "无聊",
+        "but": "但是",
+        "buy": "买",
+        "car": "汽车",
+        "child": "孩子",
+        "city": "城市",
+        "coffee": "咖啡",
+        "come": "来",
+        "confused": "困惑",
+        "country": "国家",
+        "day": "天",
+        "drink": "喝",
+        "during": "期间",
+        "early": "早",
+        "eat": "吃",
+        "either": "任一",
+        "emet": "真理",
+        "erev": "晚上",
+        "even": "甚至",
+        "everyone": "大家",
+        "everything": "一切",
+        "excited": "兴奋",
+        "family": "家人",
+        "find": "找到",
+        "fine": "还好",
+        "finish": "完成",
+        "food": "食物",
+        "friend": "朋友",
+        "get": "得到",
+        "give": "给",
+        "goodbye": "再见; 拜拜",
+        "great": "很棒",
+        "happy": "开心",
+        "hate": "讨厌",
+        "hear": "听见",
+        "hello": "你好; 嗨",
+        "help": "帮助",
+        "home": "家",
+        "house": "房子",
+        "however": "然而",
+        "idea": "主意",
+        "instead": "反而",
+        "just": "只是",
+        "ken": "是",
+        "know": "知道",
+        "language": "语言",
+        "late": "晚",
+        "later": "稍后",
+        "leave": "离开",
+        "lehitraot": "再见; 回头见",
+        "like": "喜欢",
+        "lose": "丢失",
+        "love": "爱",
+        "make": "做",
+        "maybe": "也许",
+        "meanwhile": "与此同时",
+        "money": "钱",
+        "need": "需要",
+        "neighbor": "邻居",
+        "neither": "两者都不",
+        "never": "从不",
+        "nice": "不错",
+        "nobody": "没有人",
+        "nothing": "什么都没有",
+        "now": "现在",
+        "often": "经常",
+        "okay": "好的",
+        "otherwise": "否则",
+        "parent": "父母",
+        "pay": "付钱",
+        "people": "人们",
+        "person": "人",
+        "phone": "手机",
+        "place": "地方",
+        "please": "请",
+        "probably": "大概",
+        "problem": "问题",
+        "question": "疑问",
+        "quite": "相当",
+        "sad": "难过",
+        "say": "说",
+        "scared": "害怕",
+        "see": "看见",
+        "shalom": "你好; 和平; 再见",
+        "she": "她",
+        "since": "自从",
+        "sleep": "睡觉",
+        "someone": "某人",
+        "something": "某事",
+        "sometimes": "有时",
+        "soon": "很快",
+        "sorry": "对不起; 不好意思",
+        "start": "开始",
+        "still": "仍然",
+        "stop": "停止",
+        "strange": "奇怪",
+        "stranger": "陌生人",
+        "street": "街道",
+        "study": "学习",
+        "surprised": "惊讶",
+        "take": "拿",
+        "tell": "告诉",
+        "terrible": "糟透了",
+        "then": "然后",
+        "therefore": "因此",
+        "they": "他们",
+        "thing": "东西",
+        "think": "想",
+        "time": "时间",
+        "tired": "累",
+        "todah": "谢谢; 多谢",
+        "today": "今天",
+        "tomorrow": "明天",
+        "too": "也 (同样)",
+        "torah": "妥拉; 犹太律法",
+        "tov": "好",
+        "try": "尝试",
+        "ugly": "丑",
+        "until": "直到",
+        "wait": "等",
+        "want": "想要",
+        "water": "水",
+        "weather": "天气",
+        "well": "嗯",
+        "when": "什么时候",
+        "while": "当…时",
+        "who": "谁",
+        "wonderful": "美妙",
+        "word": "词",
+        "work": "工作",
+        "worried": "担心",
+        "yes": "是",
+        "yesterday": "昨天",
+        "yet": "尚未",
+        "you": "你"
+      },
       "meaningNotPronunciation": "那是它的意思。现在请输入这个词的读音。",
+      "mobileInstruction": "输入翻译，然后点按“下一步”继续",
       "next": "下一个",
       "results": {
         "back": "返回",
@@ -9896,8 +12877,10 @@ export const interfaceTranslations = {
         "yourAnswer": "你的答案"
       },
       "showAnswer": "显示答案",
+      "streak": "连胜",
       "textNotFound": "未找到阅读文本。",
-      "typeHere": "输入翻译..."
+      "typeHere": "输入翻译...",
+      "word": "单词"
     },
     "srs": {
       "maturity": {
@@ -10780,10 +13763,16 @@ export const interfaceTranslations = {
     }
   },
   "portuguese": {
+    "achievementSections": {
+      "bridgeBuilder": "Construtor de Vocabulário",
+      "deepScript": "Deep Script",
+      "letterRiver": "Rio de Letras"
+    },
     "app": {
       "languagePreview": "Prévia",
       "nav": {
-        "primary": "Navegação principal"
+        "primary": "Navegação principal",
+        "read": "Ler"
       },
       "notFound": {
         "body": "A página que você abriu não faz parte do Rio de Letras. Volte ao início para continuar aprendendo.",
@@ -10795,6 +13784,72 @@ export const interfaceTranslations = {
         "conversation": {
           "description": "Pratique conversas reais e leia em contexto",
           "name": "Conversação"
+        }
+      }
+    },
+    "badges": {
+      "bridgeArchitect": {
+        "name": "Arquiteto do Vocabulário",
+        "summary": "Conclua {{goal}} sessões no Construtor de Vocabulário.",
+        "tiers": {
+          "1": "Assentador de Tábuas",
+          "2": "Construtor de Vocabulário",
+          "3": "Mestre Arquiteto"
+        }
+      },
+      "bridgePerfectionist": {
+        "name": "Perfeccionista do Vocabulário",
+        "summary": "Conclua {{goal}} sessões no Construtor de Vocabulário sem perder corações.",
+        "tiers": {
+          "1": "Base Sólida",
+          "2": "Construção Impecável",
+          "3": "Vocabulário Inabalável"
+        }
+      },
+      "dungeonDelver": {
+        "name": "Explorador de Masmorras",
+        "summary": "Vença {{goal}} combates no Deep Script.",
+        "tiers": {
+          "1": "Aprendiz de Escriba",
+          "2": "Lutador Rúnico",
+          "3": "Mestre da Masmorra"
+        }
+      },
+      "flameKeeper": {
+        "tiers": {
+          "3": "Inferno de Chamas"
+        }
+      },
+      "ironWill": {
+        "name": "Vontade de Ferro",
+        "summary": "Conclua {{goal}} expedições do Deep Script com vitória.",
+        "tiers": {
+          "1": "Primeira Conquista",
+          "2": "Guerreiro Experiente",
+          "3": "Campeão Lendário"
+        }
+      },
+      "runeVanquisher": {
+        "name": "Conquistador de Runas",
+        "summary": "Derrote {{goal}} minichefes no Deep Script.",
+        "tiers": {
+          "1": "Matador de Chefes",
+          "2": "Quebrador de Runas",
+          "3": "Conquistador Supremo"
+        }
+      },
+      "waveRider": {
+        "tiers": {
+          "3": "Tsunami"
+        }
+      },
+      "wordCollector": {
+        "name": "Colecionador de Palavras",
+        "summary": "Complete {{goal}} palavras no Construtor de Vocabulário.",
+        "tiers": {
+          "1": "Colecionador Novato",
+          "2": "Entusiasta das Palavras",
+          "3": "Mestre do Léxico"
         }
       }
     },
@@ -10829,26 +13884,56 @@ export const interfaceTranslations = {
         "exit": "Sair",
         "keepGoing": "Continue praticando!",
         "next": "Continuar",
-        "progress": "Etapa {{current}} de {{total}}"
+        "progress": "Etapa {{current}} de {{total}}",
+        "savePhrase": "Salvar frase nas revisões (SRS)",
+        "transcript": "Transcrição",
+        "transcriptTitle": "Etapas anteriores"
       },
       "brief": {
         "back": "Voltar aos cenários",
+        "difficulty": "Dificuldade",
+        "goal1": "Reconhecer e entender frases comuns em hebraico",
+        "goal2": "Praticar a pronúncia correta",
+        "goal3": "Melhorar a memorização e a fluência na digitação",
+        "goal4": "Conectar palavras em hebraico ao uso no mundo real",
+        "goals": "Objetivos de aprendizagem",
+        "modulesDescription": "Você vai praticar cada frase com estes exercícios:",
         "noRouteStops": "Ainda não há paradas de rota disponíveis para esta conversa.",
         "phrases": "Frases",
+        "practiceModules": "Módulos de prática",
+        "start": "Começar prática",
+        "tip1": "Use o botão de áudio para ouvir a pronúncia nativa",
+        "tip2": "Salve as frases que quiser revisar depois",
+        "tip3": "Vá no seu tempo, sem pressa!",
+        "tips": "Dicas",
         "totalBeats": "Total de etapas"
+      },
+      "card": {
+        "description": "Pratique conversas reais em hebraico com exercícios interativos",
+        "feature1": "Ouvir",
+        "feature2": "Falar",
+        "feature3": "Digitar",
+        "feature4": "Escolher",
+        "title": "Prática de conversação"
       },
       "list": {
         "back": "Voltar",
         "beats": "etapas",
+        "continue": "Continuar praticando",
         "difficulty": {
           "easy": "Fácil",
           "hard": "Difícil",
           "medium": "Médio"
         },
         "empty": "Ainda não há cenários disponíveis",
+        "intro": {
+          "description": "Cada cenário ensina frases práticas com exercícios de escuta, fala e digitação.",
+          "title": "Aprenda conversando"
+        },
         "phrases": "frases",
         "practiced": "praticadas",
         "progress": "Progresso",
+        "start": "Começar a aprender",
         "subtitle": "Pratique conversas reais em hebraico",
         "subtitleDualRole": "Pratique os dois lados de uma conversa",
         "title": "Prática de conversação",
@@ -10877,16 +13962,39 @@ export const interfaceTranslations = {
           "instruction": "Escolha a resposta",
           "showTransliterations": "Mostrar pronúncia"
         },
+        "correct": "Correto!",
+        "guidedReplyChoice": {
+          "contextLabel": "Você quer dizer:",
+          "description": "Escolha a frase correta em hebraico entre várias opções",
+          "hideTransliterations": "Ocultar transliterações",
+          "hint": "Escolha a resposta correta em hebraico",
+          "instruction": "Escolha a frase em hebraico",
+          "name": "Escolha a resposta em hebraico",
+          "showTransliterations": "Mostrar transliterações"
+        },
+        "incorrect": "Não exatamente. A resposta correta é:",
+        "listenMeaningChoice": {
+          "description": "Ouça o hebraico e escolha a tradução correta em inglês",
+          "hint": "Toque o áudio e escolha a tradução correta em inglês",
+          "instruction": "Ouça e escolha o significado",
+          "name": "Ouça e escolha o sentido",
+          "playHint": "Clique para ouvir a frase em hebraico"
+        },
+        "partial": "Quase! Veja a resposta correta abaixo.",
         "readAndMatch": {
           "hint": "Leia a frase inteira e escolha a correspondente.",
           "instruction": "Leia e associe",
           "submitHint": "Toque novamente na resposta escolhida para enviar"
         },
         "shadowRepeat": {
+          "description": "Ouça e repita a frase em hebraico em voz alta",
+          "encouragement": "Repetir junto ajuda a fixar a pronúncia na memória muscular",
+          "feedback": "Ótima prática!",
           "hebrewLabel": "Hebraico",
           "hideText": "Ocultar texto",
           "hint": "Ouça a frase e repita em voz alta",
           "instruction": "Ouça e repita",
+          "name": "Ouça e repita",
           "playHint": "Ouça quantas vezes precisar",
           "pronunciationLabel": "Pronúncia",
           "showText": "Mostrar texto para ajudar",
@@ -10917,19 +14025,28 @@ export const interfaceTranslations = {
         "submit": "Enviar",
         "typeInput": {
           "contextLabel": "Você quer dizer:",
+          "correctAnswer": "Resposta correta:",
+          "description": "Digite a frase em hebraico ou a transliteração",
+          "hebrew": "Hebraico",
+          "hint": "Dica: ouça o áudio para ajudar na pronúncia",
           "hintHebrew": "Digite a frase em hebraico",
           "hintTranslit": "Digite a transliteração (pronúncia)",
           "instruction": "Digite a resposta",
+          "name": "Digite a resposta",
           "placeholderHebrew": "Digite em hebraico...",
           "placeholderTranslit": "Digite a transliteração...",
           "switchToEnglish": "Mostrar em inglês",
-          "switchToHebrew": "Mudar para hebraico"
+          "switchToHebrew": "Mudar para hebraico",
+          "switchToTranslit": "Mudar para transliteração",
+          "transliteration": "Transliteração"
         }
       },
       "recap": {
         "accuracy": "Precisão",
         "beatsCompleted": "Etapas concluídas",
+        "breakdown": "Detalhes do desempenho",
         "completed": "Sessão concluída",
+        "correct": "Corretas",
         "excellent": "Excelente!",
         "excellentMsg": "Você está dominando essas frases!",
         "finish": "Finalizar",
@@ -10937,13 +14054,58 @@ export const interfaceTranslations = {
         "goodMsg": "Continue praticando e você vai melhorar!",
         "great": "Ótimo trabalho!",
         "greatMsg": "Você está progredindo muito bem!",
+        "incorrect": "Incorretas",
         "keepGoing": "Continue assim!",
         "keepGoingMsg": "Aprender leva tempo - você está no caminho certo!",
+        "partial": "Parciais",
         "phrasesPracticed": "Frases praticadas",
         "practiceAgain": "Praticar de novo",
         "reviewSaved": "Revisar salvas",
         "savedCount": "Você salvou {{count}} frases para revisar",
+        "savedPhrases": "Frases salvas",
         "reviewShort": "Revisar"
+      },
+      "scenarios": {
+        "at-home": {
+          "subtitle": "Fale sobre a casa e a família",
+          "title": "Em casa"
+        },
+        "food-eating": {
+          "subtitle": "Peça comida e fale sobre refeições",
+          "title": "Comida e refeições"
+        },
+        "greetings-introductions": {
+          "subtitle": "Conheça e cumprimente em hebraico",
+          "title": "Saudações e apresentações"
+        },
+        "numbers-time": {
+          "subtitle": "Expresse horas e quantidades",
+          "title": "Números e horas"
+        }
+      }
+    },
+    "daily": {
+      "tasks": {
+        "bridgePerfect": {
+          "description": "Conclua uma sessão no Construtor de Vocabulário sem perder corações.",
+          "title": "Vocabulário Perfeito"
+        },
+        "bridgeSession": {
+          "description": "Conclua uma sessão no Construtor de Vocabulário.",
+          "title": "Travessia de Palavras"
+        },
+        "bridgeWords": {
+          "description": "Complete 5 palavras no Construtor de Vocabulário.",
+          "title": "Construtor de Palavras"
+        },
+        "deepScriptCombat": {
+          "description": "Vença 3 combates no Deep Script.",
+          "title": "Guerreiro da Masmorra"
+        },
+        "deepScriptRun": {
+          "description": "Conclua uma expedição do Deep Script com vitória.",
+          "title": "Conquistador da Masmorra"
+        }
       }
     },
     "game": {
@@ -10953,6 +14115,47 @@ export const interfaceTranslations = {
       "labels": {
         "bestStreak": "Melhor sequência",
         "bestWave": "Melhor onda"
+      },
+      "modes": {
+        "consonants-basic": {
+          "description": "Pratique א–ת sem niqqud nem formas finais.",
+          "label": "Consoantes",
+          "noun": "letra"
+        },
+        "expert": {
+          "noun": "item"
+        },
+        "final-forms": {
+          "description": "Pratique as formas finais das letras: ך, ם, ן, ף, ץ",
+          "label": "Formas finais",
+          "noun": "letra"
+        },
+        "hiragana": {
+          "label": "Hiragana"
+        },
+        "katakana": {
+          "label": "Katakana"
+        },
+        "niqqud": {
+          "description": "Pratique os sinais vocálicos em uma letra de apoio.",
+          "label": "Vogais (Niqqud)",
+          "noun": "vogal"
+        },
+        "pinyin": {
+          "label": "Pinyin"
+        },
+        "radicals": {
+          "noun": "radical"
+        },
+        "romaji": {
+          "label": "Romaji"
+        },
+        "vowels1": {
+          "noun": "item"
+        },
+        "vowels2": {
+          "noun": "item"
+        }
       },
       "setup": {
         "letterPreview": "Prévia: este curso ensina até agora {{taught}} de {{total}} letras.",
@@ -10964,6 +14167,9 @@ export const interfaceTranslations = {
       }
     },
     "home": {
+      "progress": {
+        "totalStars": "{{count}} ⭐ no total"
+      },
       "scenic": {
         "aboutStage": "O que aprendo aqui?",
         "appLanguage": "App",
@@ -11084,6 +14290,10 @@ export const interfaceTranslations = {
         }
       }
     },
+    "languageNames": {
+      "bengali": "Bengali",
+      "hindi": "Híndi"
+    },
     "packScene": {
       "brief": {
         "back": "Voltar",
@@ -11151,6 +14361,9 @@ export const interfaceTranslations = {
       "title": "Sessão concluída!"
     },
     "read": {
+      "cafeTalk": "Conversa de café",
+      "cafeTalkDesc": "Vocabulário de conversa essencial para a comunicação do dia a dia.",
+      "comingSoon": "Volte em breve para mais conteúdo de prática!",
       "contextualPack": {
         "eyebrow": "Da Jornada de vocabulário",
         "heading": "Ler em contexto: {{pack}}",
@@ -11159,6 +14372,7 @@ export const interfaceTranslations = {
         "unavailable": "A leitura em contexto deste pacote ainda não está disponível no idioma selecionado."
       },
       "dictionary": {
+        "button": "Dicionário",
         "meaning": "Significado",
         "noResults": "Nenhuma palavra corresponde à sua busca.",
         "noWords": "Nenhuma palavra disponível nesta seção.",
@@ -11173,6 +14387,11 @@ export const interfaceTranslations = {
         "title": "Diário de bordo do rio",
         "todayRoutes": "Rotas de hoje"
       },
+      "mode": {
+        "sentences": "Frases",
+        "vocab": "Vocabulário"
+      },
+      "noTexts": "Ainda não há textos de leitura disponíveis para este idioma.",
       "route": {
         "begin": "Iniciar rota",
         "chooseStop": "Escolha uma parada da rota",
@@ -11181,6 +14400,10 @@ export const interfaceTranslations = {
         "stopLabel": "Parada {{number}}"
       },
       "sentence": {
+        "card": {
+          "callToAction": "Praticar frases",
+          "progress": "praticadas"
+        },
         "dictionary": "Verbete do dicionário",
         "dictionaryTab": "Dicionário",
         "difficulty": "Nível {{level}}",
@@ -11192,13 +14415,19 @@ export const interfaceTranslations = {
         },
         "gradeAction": "Avaliar",
         "gradeHint": "Digite sua tradução e toque em Avaliar",
+        "grammarBase": "Base",
         "grammarBaseMissing": "Forma base ainda não encontrada",
+        "grammarComingSoon": "Notas gramaticais detalhadas em breve.",
         "grammarConfidence": "Confiança",
         "grammarFallback": "Ainda não há dicas morfológicas.",
         "grammarMeaning": "Significado combinado",
         "grammarMeaningFallback": "Dicas de significado em breve",
+        "grammarNotes": "Notas",
         "grammarOriginal": "Original",
+        "grammarPlaceholder": "Análise gramatical",
+        "grammarPrefixes": "Prefixos",
         "grammarSegments": "Segmentos",
+        "grammarSuffixes": "Sufixos",
         "grammarTab": "Gramática",
         "guidedPlaceholder": "Monte sua tradução...",
         "lastResult": "Último: {{result}}",
@@ -11218,14 +14447,203 @@ export const interfaceTranslations = {
         "yourAnswerLabel": "Sua resposta"
       },
       "sentenceReadingTitle": "Leitura de frases",
-      "sentencesIntro": "Pratique frases completas tocando nas palavras para obter ajuda e depois tente traduzir."
+      "sentencesIntro": "Pratique frases completas tocando nas palavras para obter ajuda e depois tente traduzir.",
+      "starter": "Iniciante",
+      "starterDesc": "Perfeito para iniciantes. Textos curtos e simples para construir sua base."
     },
     "reading": {
       "accepted": "aceito",
       "answer": "Resposta",
       "back": "Voltar",
+      "cafeTalk": {
+        "conversationGlue": {
+          "subtitle": "Marcadores de discurso e conectivos essenciais",
+          "title": "Conectores da conversa"
+        },
+        "coreStoryVerbs": {
+          "subtitle": "Verbos de ação essenciais para contar histórias",
+          "title": "Verbos essenciais de histórias"
+        },
+        "everydayTopics": {
+          "subtitle": "Temas e coisas comuns nas conversas",
+          "title": "Assuntos do cotidiano"
+        },
+        "lifeLogistics": {
+          "subtitle": "Palavras práticas do dia a dia",
+          "title": "Vida prática"
+        },
+        "peopleWords": {
+          "subtitle": "Pronomes e referências a pessoas",
+          "title": "Pessoas"
+        },
+        "reactionsFeelings": {
+          "subtitle": "Respostas emocionais e descrições",
+          "title": "Reações e sentimentos"
+        },
+        "timeSequencing": {
+          "subtitle": "Palavras para dizer quando as coisas acontecem",
+          "title": "Tempo e sequência"
+        }
+      },
       "hideAnswer": "Ocultar resposta",
+      "instruction": "Digite e pressione Espaço",
+      "meaning": {
+        "actually": "na verdade",
+        "after": "depois",
+        "almost": "quase",
+        "already": "já",
+        "also": "também",
+        "always": "sempre",
+        "angry": "com raiva",
+        "answer": "resposta",
+        "anyway": "enfim",
+        "arrive": "chegar",
+        "ask": "perguntar",
+        "bad": "ruim",
+        "basically": "basicamente",
+        "beautiful": "bonito",
+        "before": "antes",
+        "besides": "além disso",
+        "boker": "manhã",
+        "book": "livro",
+        "bored": "entediado",
+        "but": "mas",
+        "buy": "comprar",
+        "car": "carro",
+        "child": "criança",
+        "city": "cidade",
+        "coffee": "café",
+        "come": "vir",
+        "confused": "confuso",
+        "country": "país",
+        "day": "dia",
+        "drink": "beber",
+        "during": "durante",
+        "early": "cedo",
+        "eat": "comer",
+        "either": "tampouco",
+        "emet": "verdade",
+        "erev": "noite",
+        "even": "até mesmo",
+        "everyone": "todos",
+        "everything": "tudo",
+        "excited": "empolgado",
+        "family": "família",
+        "find": "encontrar",
+        "fine": "tudo bem",
+        "finish": "terminar",
+        "food": "comida",
+        "friend": "amigo",
+        "get": "obter",
+        "give": "dar",
+        "goodbye": "adeus; tchau",
+        "great": "ótimo",
+        "happy": "feliz",
+        "hate": "odiar",
+        "hear": "ouvir",
+        "hello": "olá; oi",
+        "help": "ajudar",
+        "home": "lar",
+        "house": "casa",
+        "however": "porém",
+        "idea": "ideia",
+        "instead": "em vez disso",
+        "just": "apenas",
+        "ken": "sim",
+        "know": "saber",
+        "language": "idioma",
+        "late": "tarde",
+        "later": "mais tarde",
+        "leave": "sair",
+        "lehitraot": "tchau; até logo",
+        "like": "gostar",
+        "lose": "perder",
+        "love": "amar",
+        "make": "fazer",
+        "maybe": "talvez",
+        "meanwhile": "enquanto isso",
+        "money": "dinheiro",
+        "need": "precisar",
+        "neighbor": "vizinho",
+        "neither": "nenhum dos dois",
+        "never": "nunca",
+        "nice": "legal",
+        "nobody": "ninguém",
+        "nothing": "nada",
+        "now": "agora",
+        "often": "muitas vezes",
+        "okay": "ok",
+        "otherwise": "caso contrário",
+        "parent": "pai ou mãe",
+        "pay": "pagar",
+        "people": "pessoas",
+        "person": "pessoa",
+        "phone": "telefone",
+        "place": "lugar",
+        "please": "por favor",
+        "probably": "provavelmente",
+        "problem": "problema",
+        "question": "pergunta",
+        "quite": "bastante",
+        "sad": "triste",
+        "say": "dizer",
+        "scared": "assustado",
+        "see": "ver",
+        "shalom": "olá; paz; tchau",
+        "she": "ela",
+        "since": "desde",
+        "sleep": "dormir",
+        "someone": "alguém",
+        "something": "algo",
+        "sometimes": "às vezes",
+        "soon": "em breve",
+        "sorry": "desculpe; com licença",
+        "start": "começar",
+        "still": "ainda",
+        "stop": "parar",
+        "strange": "estranho",
+        "stranger": "estranho",
+        "street": "rua",
+        "study": "estudar",
+        "surprised": "surpreso",
+        "take": "pegar",
+        "tell": "contar",
+        "terrible": "terrível",
+        "then": "então",
+        "therefore": "portanto",
+        "they": "eles ; elas",
+        "thing": "coisa",
+        "think": "pensar",
+        "time": "tempo",
+        "tired": "cansado",
+        "todah": "obrigado; valeu",
+        "today": "hoje",
+        "tomorrow": "amanhã",
+        "too": "também (além disso)",
+        "torah": "Torá; lei judaica",
+        "tov": "bom",
+        "try": "tentar",
+        "ugly": "feio",
+        "until": "até",
+        "wait": "esperar",
+        "want": "querer",
+        "water": "água",
+        "weather": "clima",
+        "well": "bem",
+        "when": "quando",
+        "while": "enquanto",
+        "who": "quem",
+        "wonderful": "maravilhoso",
+        "word": "palavra",
+        "work": "trabalhar",
+        "worried": "preocupado",
+        "yes": "sim",
+        "yesterday": "ontem",
+        "yet": "ainda não",
+        "you": "você"
+      },
       "meaningNotPronunciation": "Esse é o significado. Agora digite como a palavra é pronunciada.",
+      "mobileInstruction": "Digite a tradução e toque em Próximo para continuar",
       "next": "Próximo",
       "results": {
         "back": "Voltar",
@@ -11237,8 +14655,10 @@ export const interfaceTranslations = {
         "yourAnswer": "Sua resposta"
       },
       "showAnswer": "Mostrar resposta",
+      "streak": "Sequência",
       "textNotFound": "Texto de leitura não encontrado.",
-      "typeHere": "Digite a tradução..."
+      "typeHere": "Digite a tradução...",
+      "word": "Palavra"
     },
     "srs": {
       "maturity": {
@@ -12121,10 +15541,16 @@ export const interfaceTranslations = {
     }
   },
   "russian": {
+    "achievementSections": {
+      "bridgeBuilder": "Конструктор словаря",
+      "deepScript": "Глубокое письмо",
+      "letterRiver": "Река букв"
+    },
     "app": {
       "languagePreview": "Превью",
       "nav": {
-        "primary": "Основная навигация"
+        "primary": "Основная навигация",
+        "read": "Чтение"
       },
       "notFound": {
         "body": "Открытая вами страница не относится к Реке букв. Вернитесь на главную, чтобы продолжить обучение.",
@@ -12136,6 +15562,62 @@ export const interfaceTranslations = {
         "conversation": {
           "description": "Практикуй живые разговоры и читай в контексте",
           "name": "Разговор"
+        }
+      }
+    },
+    "badges": {
+      "bridgeArchitect": {
+        "name": "Архитектор словаря",
+        "summary": "Завершите сессии в «Конструкторе словаря»: {{goal}}.",
+        "tiers": {
+          "1": "Укладчик досок",
+          "2": "Строитель словаря",
+          "3": "Главный архитектор"
+        }
+      },
+      "bridgePerfectionist": {
+        "name": "Словарный перфекционист",
+        "summary": "Завершите сессии в «Конструкторе словаря», не теряя сердец: {{goal}}.",
+        "tiers": {
+          "1": "Прочный фундамент",
+          "2": "Безупречная постройка",
+          "3": "Несокрушимый словарь"
+        }
+      },
+      "dungeonDelver": {
+        "name": "Исследователь подземелий",
+        "summary": "Победите в боях в «Глубоком письме»: {{goal}}.",
+        "tiers": {
+          "1": "Ученик писца",
+          "2": "Боец рун",
+          "3": "Хозяин подземелья"
+        }
+      },
+      "ironWill": {
+        "name": "Железная воля",
+        "summary": "Завершите победой забеги в «Глубоком письме»: {{goal}}.",
+        "tiers": {
+          "1": "Первое завоевание",
+          "2": "Бывалый воин",
+          "3": "Легендарный чемпион"
+        }
+      },
+      "runeVanquisher": {
+        "name": "Покоритель рун",
+        "summary": "Одолейте мини-боссов в «Глубоком письме»: {{goal}}.",
+        "tiers": {
+          "1": "Гроза боссов",
+          "2": "Крушитель рун",
+          "3": "Верховный покоритель"
+        }
+      },
+      "wordCollector": {
+        "name": "Собиратель слов",
+        "summary": "Пройдите слова в «Конструкторе словаря»: {{goal}}.",
+        "tiers": {
+          "1": "Начинающий собиратель",
+          "2": "Любитель слов",
+          "3": "Знаток лексикона"
         }
       }
     },
@@ -12170,26 +15652,56 @@ export const interfaceTranslations = {
         "exit": "Выйти",
         "keepGoing": "Продолжай практиковаться!",
         "next": "Продолжить",
-        "progress": "Шаг {{current}} из {{total}}"
+        "progress": "Шаг {{current}} из {{total}}",
+        "savePhrase": "Сохранить фразу для повторения",
+        "transcript": "Расшифровка",
+        "transcriptTitle": "Предыдущие шаги"
       },
       "brief": {
         "back": "К сценариям",
+        "difficulty": "Сложность",
+        "goal1": "Узнавать и понимать частые фразы на иврите",
+        "goal2": "Тренировать правильное произношение",
+        "goal3": "Укрепить память и беглость набора",
+        "goal4": "Связывать слова на иврите с реальным употреблением",
+        "goals": "Цели обучения",
+        "modulesDescription": "Каждую фразу ты отработаешь в этих упражнениях:",
         "noRouteStops": "Для этого разговора пока нет остановок маршрута.",
         "phrases": "Фразы",
+        "practiceModules": "Модули практики",
+        "start": "Начать практику",
+        "tip1": "Нажми кнопку аудио, чтобы услышать произношение носителя",
+        "tip2": "Сохраняй фразы, которые хочешь повторить позже",
+        "tip3": "Не торопись — спешить некуда!",
+        "tips": "Советы",
         "totalBeats": "Всего шагов"
+      },
+      "card": {
+        "description": "Практикуй настоящие разговоры на иврите с интерактивными упражнениями",
+        "feature1": "Слушай",
+        "feature2": "Говори",
+        "feature3": "Печатай",
+        "feature4": "Выбирай",
+        "title": "Разговорная практика"
       },
       "list": {
         "back": "Назад",
         "beats": "шагов",
+        "continue": "Продолжить практику",
         "difficulty": {
           "easy": "Легко",
           "hard": "Сложно",
           "medium": "Средне"
         },
         "empty": "Пока нет доступных сценариев",
+        "intro": {
+          "description": "В каждом сценарии ты осваиваешь полезные фразы, слушая, говоря и печатая.",
+          "title": "Учись в разговоре"
+        },
         "phrases": "фраз",
         "practiced": "отработано",
         "progress": "Прогресс",
+        "start": "Начать учиться",
         "subtitle": "Практикуй разговоры на иврите из реальной жизни",
         "subtitleDualRole": "Практикуй обе стороны разговора",
         "title": "Разговорная практика",
@@ -12218,16 +15730,39 @@ export const interfaceTranslations = {
           "instruction": "Выбери ответ",
           "showTransliterations": "Показать произношение"
         },
+        "correct": "Верно!",
+        "guidedReplyChoice": {
+          "contextLabel": "Ты хочешь сказать:",
+          "description": "Выбери правильную фразу на иврите из нескольких вариантов",
+          "hideTransliterations": "Скрыть транслитерацию",
+          "hint": "Выбери правильный ответ на иврите",
+          "instruction": "Выбери фразу на иврите",
+          "name": "Выбери ответ на иврите",
+          "showTransliterations": "Показать транслитерацию"
+        },
+        "incorrect": "Не совсем. Вот правильный ответ:",
+        "listenMeaningChoice": {
+          "description": "Послушай фразу на иврите и выбери правильный перевод на английский",
+          "hint": "Включи аудио и выбери правильный перевод на английский",
+          "instruction": "Послушай и выбери значение",
+          "name": "Слушай и выбирай значение",
+          "playHint": "Нажми, чтобы услышать фразу на иврите"
+        },
+        "partial": "Почти! Сверься с правильным ответом ниже.",
         "readAndMatch": {
           "hint": "Прочитай всю фразу, затем выбери соответствие.",
           "instruction": "Прочитай и сопоставь",
           "submitHint": "Нажми на выбранный ответ ещё раз, чтобы отправить"
         },
         "shadowRepeat": {
+          "description": "Послушай и повтори фразу на иврите вслух",
+          "encouragement": "Повторение за диктором развивает мышечную память произношения",
+          "feedback": "Отличная тренировка!",
           "hebrewLabel": "Иврит",
           "hideText": "Скрыть текст",
           "hint": "Прослушай фразу и повтори её вслух",
           "instruction": "Слушай и повторяй",
+          "name": "Повторяй за диктором",
           "playHint": "Слушай столько раз, сколько нужно",
           "pronunciationLabel": "Произношение",
           "showText": "Показать текст-подсказку",
@@ -12258,19 +15793,28 @@ export const interfaceTranslations = {
         "submit": "Отправить",
         "typeInput": {
           "contextLabel": "Ты хочешь сказать:",
+          "correctAnswer": "Правильный ответ:",
+          "description": "Напиши фразу на иврите или транслитерацию",
+          "hebrew": "Иврит",
+          "hint": "Подсказка: послушай аудио, чтобы разобраться с произношением",
           "hintHebrew": "Напиши фразу на иврите",
           "hintTranslit": "Напиши транслитерацию (произношение)",
           "instruction": "Напиши ответ",
+          "name": "Напиши ответ",
           "placeholderHebrew": "Пиши на иврите...",
           "placeholderTranslit": "Введи транслитерацию...",
           "switchToEnglish": "Показать английский",
-          "switchToHebrew": "Перейти на иврит"
+          "switchToHebrew": "Перейти на иврит",
+          "switchToTranslit": "Перейти на транслитерацию",
+          "transliteration": "Транслитерация"
         }
       },
       "recap": {
         "accuracy": "Точность",
         "beatsCompleted": "Пройдено шагов",
+        "breakdown": "Разбор результатов",
         "completed": "Занятие завершено",
+        "correct": "Верно",
         "excellent": "Превосходно!",
         "excellentMsg": "Ты отлично осваиваешь эти фразы!",
         "finish": "Завершить",
@@ -12278,19 +15822,81 @@ export const interfaceTranslations = {
         "goodMsg": "Продолжай практиковаться, и всё будет получаться лучше!",
         "great": "Отлично!",
         "greatMsg": "У тебя уверенный прогресс!",
+        "incorrect": "Неверно",
         "keepGoing": "Не останавливайся!",
         "keepGoingMsg": "Учёба требует времени — ты на верном пути!",
+        "partial": "Частично",
         "phrasesPracticed": "Отработано фраз",
         "practiceAgain": "Повторить практику",
         "reviewSaved": "Повторить сохранённые",
         "savedCount": "Сохранено фраз для повторения: {{count}}",
+        "savedPhrases": "Сохранённые фразы",
         "reviewShort": "Повторить"
+      },
+      "scenarios": {
+        "at-home": {
+          "subtitle": "Говори о доме и семье",
+          "title": "Дома"
+        },
+        "food-eating": {
+          "subtitle": "Заказывай еду и говори о блюдах",
+          "title": "Еда"
+        },
+        "greetings-introductions": {
+          "subtitle": "Здоровайся и знакомься на иврите",
+          "title": "Приветствия и знакомство"
+        },
+        "numbers-time": {
+          "subtitle": "Называй время и количество",
+          "title": "Числа и время"
+        }
+      }
+    },
+    "daily": {
+      "tasks": {
+        "bridgePerfect": {
+          "description": "Завершите сессию в «Конструкторе словаря», не потеряв ни одного сердца.",
+          "title": "Идеальный словарь"
+        },
+        "bridgeSession": {
+          "description": "Завершите сессию в «Конструкторе словаря».",
+          "title": "Словарная переправа"
+        },
+        "bridgeWords": {
+          "description": "Пройдите 5 слов в «Конструкторе словаря».",
+          "title": "Строитель слов"
+        },
+        "deepScriptCombat": {
+          "description": "Победите в 3 боях в «Глубоком письме».",
+          "title": "Воин подземелий"
+        },
+        "deepScriptRun": {
+          "description": "Завершите победой забег в «Глубоком письме».",
+          "title": "Покоритель подземелий"
+        }
       }
     },
     "game": {
       "labels": {
         "bestStreak": "Лучшая серия",
         "bestWave": "Лучшая волна"
+      },
+      "modes": {
+        "consonants-basic": {
+          "description": "Практикуйте א–ת без огласовок и конечных форм.",
+          "label": "Согласные",
+          "noun": "буква"
+        },
+        "final-forms": {
+          "description": "Практикуйте конечные формы букв: ך, ם, ן, ף, ץ",
+          "label": "Конечные формы",
+          "noun": "буква"
+        },
+        "niqqud": {
+          "description": "Практикуйте огласовки на букве-носителе.",
+          "label": "Гласные (огласовки)",
+          "noun": "гласный"
+        }
       },
       "setup": {
         "letterPreview": "Превью: пока этот курс учит {{taught}} из {{total}} букв.",
@@ -12483,6 +16089,9 @@ export const interfaceTranslations = {
       "title": "Занятие завершено!"
     },
     "read": {
+      "cafeTalk": "Разговоры в кафе",
+      "cafeTalkDesc": "Основная разговорная лексика для повседневного общения.",
+      "comingSoon": "Скоро здесь появятся новые материалы для практики!",
       "contextualPack": {
         "eyebrow": "Из Пути словаря",
         "heading": "Чтение в контексте: {{pack}}",
@@ -12491,6 +16100,7 @@ export const interfaceTranslations = {
         "unavailable": "Чтение в контексте для этого набора пока недоступно на выбранном языке."
       },
       "dictionary": {
+        "button": "Словарь",
         "meaning": "Значение",
         "noResults": "По запросу слов не найдено.",
         "noWords": "В этом разделе нет слов.",
@@ -12505,6 +16115,11 @@ export const interfaceTranslations = {
         "title": "Речной бортовой журнал",
         "todayRoutes": "Маршруты на сегодня"
       },
+      "mode": {
+        "sentences": "Предложения",
+        "vocab": "Учить слова"
+      },
+      "noTexts": "Для этого языка пока нет текстов для чтения.",
       "route": {
         "begin": "Начать маршрут",
         "chooseStop": "Выбери остановку маршрута",
@@ -12513,6 +16128,10 @@ export const interfaceTranslations = {
         "stopLabel": "Остановка {{number}}"
       },
       "sentence": {
+        "card": {
+          "callToAction": "Практиковать предложения",
+          "progress": "пройдено"
+        },
         "dictionary": "Словарная статья",
         "dictionaryTab": "Словарь",
         "difficulty": "Уровень {{level}}",
@@ -12524,13 +16143,19 @@ export const interfaceTranslations = {
         },
         "gradeAction": "Оценить",
         "gradeHint": "Введи перевод и нажми «Оценить»",
+        "grammarBase": "Основа",
         "grammarBaseMissing": "Начальная форма пока не найдена",
+        "grammarComingSoon": "Подробные заметки по грамматике скоро появятся.",
         "grammarConfidence": "Уверенность",
         "grammarFallback": "Морфологических подсказок пока нет.",
         "grammarMeaning": "Общее значение",
         "grammarMeaningFallback": "Подсказки по значению скоро появятся",
+        "grammarNotes": "Заметки",
         "grammarOriginal": "Оригинал",
+        "grammarPlaceholder": "Грамматический разбор",
+        "grammarPrefixes": "Приставки",
         "grammarSegments": "Части слова",
+        "grammarSuffixes": "Суффиксы",
         "grammarTab": "Грамматика",
         "guidedPlaceholder": "Составь перевод...",
         "lastResult": "Прошлый раз: {{result}}",
@@ -12550,14 +16175,203 @@ export const interfaceTranslations = {
         "yourAnswerLabel": "Твой ответ"
       },
       "sentenceReadingTitle": "Чтение предложений",
-      "sentencesIntro": "Практикуй целые предложения: нажимай на слова для подсказки, а затем попробуй перевести."
+      "sentencesIntro": "Практикуй целые предложения: нажимай на слова для подсказки, а затем попробуй перевести.",
+      "starter": "Для начинающих",
+      "starterDesc": "Идеально для новичков. Короткие простые тексты, чтобы заложить основу."
     },
     "reading": {
       "accepted": "принимается",
       "answer": "Ответ",
       "back": "Назад",
+      "cafeTalk": {
+        "conversationGlue": {
+          "subtitle": "Основные вводные слова и связки",
+          "title": "Связки речи"
+        },
+        "coreStoryVerbs": {
+          "subtitle": "Главные глаголы действия для историй",
+          "title": "Глаголы для рассказа"
+        },
+        "everydayTopics": {
+          "subtitle": "Обычные темы разговора и предметы",
+          "title": "Повседневные темы"
+        },
+        "lifeLogistics": {
+          "subtitle": "Повседневная жизнь и практичные слова",
+          "title": "Бытовые дела"
+        },
+        "peopleWords": {
+          "subtitle": "Местоимения и обозначения людей",
+          "title": "Слова о людях"
+        },
+        "reactionsFeelings": {
+          "subtitle": "Эмоциональные реакции и описания",
+          "title": "Реакции и чувства"
+        },
+        "timeSequencing": {
+          "subtitle": "Слова о том, когда что происходит",
+          "title": "Время и порядок"
+        }
+      },
       "hideAnswer": "Скрыть ответ",
+      "instruction": "Напиши и нажми «Пробел»",
+      "meaning": {
+        "actually": "вообще-то; на самом деле",
+        "after": "после",
+        "almost": "почти",
+        "already": "уже",
+        "also": "также; ещё",
+        "always": "всегда",
+        "angry": "злой; сердитый",
+        "answer": "ответ",
+        "anyway": "в любом случае; короче",
+        "arrive": "прибывать; приходить",
+        "ask": "спрашивать",
+        "bad": "плохой",
+        "basically": "в общем; по сути",
+        "beautiful": "красивый",
+        "before": "раньше; до",
+        "besides": "кроме того; помимо",
+        "boker": "утро",
+        "book": "книга",
+        "bored": "скучающий",
+        "but": "но",
+        "buy": "покупать",
+        "car": "машина",
+        "child": "ребёнок",
+        "city": "город",
+        "coffee": "кофе",
+        "come": "приходить",
+        "confused": "растерянный",
+        "country": "страна",
+        "day": "день",
+        "drink": "пить",
+        "during": "во время",
+        "early": "рано",
+        "eat": "есть",
+        "either": "тоже (не); любой из двух",
+        "emet": "правда",
+        "erev": "вечер",
+        "even": "даже",
+        "everyone": "все; каждый",
+        "everything": "всё",
+        "excited": "взволнованный; в восторге",
+        "family": "семья",
+        "find": "находить",
+        "fine": "нормально; хорошо",
+        "finish": "заканчивать",
+        "food": "еда",
+        "friend": "друг; подруга",
+        "get": "получать",
+        "give": "давать",
+        "goodbye": "до свидания; пока",
+        "great": "отлично; великий",
+        "happy": "счастливый",
+        "hate": "ненавидеть",
+        "hear": "слышать",
+        "hello": "здравствуйте; привет",
+        "help": "помогать; помощь",
+        "home": "дом; домой",
+        "house": "дом",
+        "however": "однако",
+        "idea": "идея",
+        "instead": "вместо этого; вместо",
+        "just": "просто; только что",
+        "ken": "да",
+        "know": "знать",
+        "language": "язык",
+        "late": "поздно",
+        "later": "позже",
+        "leave": "уходить; уезжать",
+        "lehitraot": "до свидания; увидимся",
+        "like": "нравиться",
+        "lose": "терять",
+        "love": "любить",
+        "make": "делать",
+        "maybe": "может быть",
+        "meanwhile": "тем временем",
+        "money": "деньги",
+        "need": "нуждаться; быть нужным",
+        "neighbor": "сосед",
+        "neither": "ни тот ни другой; тоже не",
+        "never": "никогда",
+        "nice": "приятный; милый",
+        "nobody": "никто",
+        "nothing": "ничего",
+        "now": "сейчас",
+        "often": "часто",
+        "okay": "ладно; хорошо",
+        "otherwise": "иначе",
+        "parent": "родитель",
+        "pay": "платить",
+        "people": "люди; народ",
+        "person": "человек",
+        "phone": "телефон",
+        "place": "место",
+        "please": "пожалуйста",
+        "probably": "наверное",
+        "problem": "проблема",
+        "question": "вопрос",
+        "quite": "довольно",
+        "sad": "грустный",
+        "say": "говорить; сказать",
+        "scared": "испуганный",
+        "see": "видеть",
+        "shalom": "привет; мир; пока",
+        "she": "она",
+        "since": "с; с тех пор как; так как",
+        "sleep": "спать",
+        "someone": "кто-то",
+        "something": "что-то",
+        "sometimes": "иногда",
+        "soon": "скоро",
+        "sorry": "извини; простите",
+        "start": "начинать",
+        "still": "всё ещё",
+        "stop": "останавливать(ся)",
+        "strange": "странный",
+        "stranger": "незнакомец",
+        "street": "улица",
+        "study": "учиться",
+        "surprised": "удивлённый",
+        "take": "брать",
+        "tell": "рассказывать",
+        "terrible": "ужасный",
+        "then": "тогда; потом",
+        "therefore": "поэтому",
+        "they": "они",
+        "thing": "вещь",
+        "think": "думать",
+        "time": "время; раз",
+        "tired": "уставший",
+        "todah": "спасибо",
+        "today": "сегодня",
+        "tomorrow": "завтра",
+        "too": "тоже",
+        "torah": "Тора; еврейский закон",
+        "tov": "хороший",
+        "try": "пытаться; пробовать",
+        "ugly": "уродливый",
+        "until": "до; пока не",
+        "wait": "ждать",
+        "want": "хотеть",
+        "water": "вода",
+        "weather": "погода",
+        "well": "ну; хорошо",
+        "when": "когда",
+        "while": "пока; в то время как",
+        "who": "кто",
+        "wonderful": "замечательный",
+        "word": "слово",
+        "work": "работать; работа",
+        "worried": "обеспокоенный",
+        "yes": "да",
+        "yesterday": "вчера",
+        "yet": "ещё (не); пока",
+        "you": "ты; вы"
+      },
       "meaningNotPronunciation": "Это значение. Теперь напиши, как произносится слово.",
+      "mobileInstruction": "Напиши перевод и нажми «Далее», чтобы продолжить",
       "next": "Далее",
       "results": {
         "back": "Назад",
@@ -12569,8 +16383,10 @@ export const interfaceTranslations = {
         "yourAnswer": "Твой ответ"
       },
       "showAnswer": "Показать ответ",
+      "streak": "Серия",
       "textNotFound": "Текст для чтения не найден.",
-      "typeHere": "Введи перевод..."
+      "typeHere": "Введи перевод...",
+      "word": "Слово"
     },
     "srs": {
       "maturity": {
@@ -13453,10 +17269,16 @@ export const interfaceTranslations = {
     }
   },
   "spanish": {
+    "achievementSections": {
+      "bridgeBuilder": "Vocab Builder",
+      "deepScript": "Deep Script",
+      "letterRiver": "Río de letras"
+    },
     "app": {
       "languagePreview": "Vista previa",
       "nav": {
-        "primary": "Navegación principal"
+        "primary": "Navegación principal",
+        "read": "Leer"
       },
       "notFound": {
         "body": "La página que abriste no forma parte de Río de letras. Vuelve al inicio para seguir aprendiendo.",
@@ -13468,6 +17290,67 @@ export const interfaceTranslations = {
         "conversation": {
           "description": "Practica conversaciones reales y lee en contexto",
           "name": "Conversación"
+        }
+      }
+    },
+    "badges": {
+      "bridgeArchitect": {
+        "name": "Arquitecto de vocabulario",
+        "summary": "Completa {{goal}} sesiones de Vocab Builder.",
+        "tiers": {
+          "1": "Colocador de tablas",
+          "2": "Constructor de vocabulario",
+          "3": "Arquitecto maestro"
+        }
+      },
+      "bridgePerfectionist": {
+        "name": "Perfeccionista del vocabulario",
+        "summary": "Completa {{goal}} sesiones de Vocab Builder sin perder corazones.",
+        "tiers": {
+          "1": "Base sólida",
+          "2": "Construcción impecable",
+          "3": "Vocabulario inquebrantable"
+        }
+      },
+      "dungeonDelver": {
+        "name": "Explorador de mazmorras",
+        "summary": "Gana {{goal}} combates en Deep Script.",
+        "tiers": {
+          "1": "Aprendiz de escriba",
+          "2": "Luchador rúnico",
+          "3": "Señor de la mazmorra"
+        }
+      },
+      "ironWill": {
+        "name": "Voluntad de hierro",
+        "summary": "Completa con victoria {{goal}} partidas de Deep Script.",
+        "tiers": {
+          "1": "Primera conquista",
+          "2": "Guerrero curtido",
+          "3": "Campeón legendario"
+        }
+      },
+      "runeVanquisher": {
+        "name": "Vencedor de runas",
+        "summary": "Derrota a {{goal}} minijefes en Deep Script.",
+        "tiers": {
+          "1": "Cazajefes",
+          "2": "Rompedor de runas",
+          "3": "Vencedor supremo"
+        }
+      },
+      "waveRider": {
+        "tiers": {
+          "3": "Tsunami"
+        }
+      },
+      "wordCollector": {
+        "name": "Coleccionista de palabras",
+        "summary": "Completa {{goal}} palabras en Vocab Builder.",
+        "tiers": {
+          "1": "Coleccionista novato",
+          "2": "Entusiasta de las palabras",
+          "3": "Maestro del léxico"
         }
       }
     },
@@ -13502,26 +17385,56 @@ export const interfaceTranslations = {
         "exit": "Salir",
         "keepGoing": "¡Sigue practicando!",
         "next": "Continuar",
-        "progress": "Paso {{current}} de {{total}}"
+        "progress": "Paso {{current}} de {{total}}",
+        "savePhrase": "Guardar frase para repasar",
+        "transcript": "Transcripción",
+        "transcriptTitle": "Pasos anteriores"
       },
       "brief": {
         "back": "Volver a los escenarios",
+        "difficulty": "Dificultad",
+        "goal1": "Reconocer y entender frases comunes en hebreo",
+        "goal2": "Practicar la pronunciación correcta",
+        "goal3": "Mejorar la memoria y la fluidez al escribir",
+        "goal4": "Relacionar las palabras hebreas con su uso real",
+        "goals": "Objetivos de aprendizaje",
+        "modulesDescription": "Practicarás cada frase con estos ejercicios:",
         "noRouteStops": "Todavía no hay paradas de ruta para esta conversación.",
         "phrases": "Frases",
+        "practiceModules": "Módulos de práctica",
+        "start": "Empezar a practicar",
+        "tip1": "Usa el botón de audio para oír la pronunciación nativa",
+        "tip2": "Guarda las frases que quieras repasar más tarde",
+        "tip3": "Tómate tu tiempo, ¡no hay prisa!",
+        "tips": "Consejos",
         "totalBeats": "Pasos en total"
+      },
+      "card": {
+        "description": "Practica conversaciones reales en hebreo con ejercicios interactivos",
+        "feature1": "Escucha",
+        "feature2": "Habla",
+        "feature3": "Escribe",
+        "feature4": "Elige",
+        "title": "Práctica de conversación"
       },
       "list": {
         "back": "Atrás",
         "beats": "pasos",
+        "continue": "Seguir practicando",
         "difficulty": {
           "easy": "Fácil",
           "hard": "Difícil",
           "medium": "Media"
         },
         "empty": "Todavía no hay escenarios disponibles",
+        "intro": {
+          "description": "Cada escenario te enseña frases útiles con ejercicios de escucha, habla y escritura.",
+          "title": "Aprende conversando"
+        },
         "phrases": "frases",
         "practiced": "practicadas",
         "progress": "Progreso",
+        "start": "Empezar a aprender",
         "subtitle": "Practica conversaciones en hebreo de la vida real",
         "subtitleDualRole": "Practica ambos lados de una conversación",
         "title": "Práctica de conversación",
@@ -13550,16 +17463,39 @@ export const interfaceTranslations = {
           "instruction": "Elige la respuesta",
           "showTransliterations": "Mostrar pronunciación"
         },
+        "correct": "¡Correcto!",
+        "guidedReplyChoice": {
+          "contextLabel": "Quieres decir:",
+          "description": "Escoge la frase correcta en hebreo entre varias opciones",
+          "hideTransliterations": "Ocultar transliteraciones",
+          "hint": "Escoge la respuesta correcta en hebreo",
+          "instruction": "Elige la frase en hebreo",
+          "name": "Elige la respuesta en hebreo",
+          "showTransliterations": "Mostrar transliteraciones"
+        },
+        "incorrect": "No exactamente. Esta es la respuesta correcta:",
+        "listenMeaningChoice": {
+          "description": "Escucha el hebreo y elige la traducción correcta al inglés",
+          "hint": "Reproduce el audio y elige la traducción correcta al inglés",
+          "instruction": "Escucha y elige el significado",
+          "name": "Escucha y elige el significado",
+          "playHint": "Haz clic para oír la frase en hebreo"
+        },
+        "partial": "¡Casi! Mira la respuesta correcta abajo.",
         "readAndMatch": {
           "hint": "Lee la frase completa y elige la correspondencia.",
           "instruction": "Lee y relaciona",
           "submitHint": "Toca de nuevo la respuesta elegida para enviarla"
         },
         "shadowRepeat": {
+          "description": "Escucha y repite la frase en hebreo en voz alta",
+          "encouragement": "Repetir a la vez que escuchas crea memoria muscular para pronunciar",
+          "feedback": "¡Muy buena práctica!",
           "hebrewLabel": "Hebreo",
           "hideText": "Ocultar texto",
           "hint": "Escucha la frase y repítela en voz alta",
           "instruction": "Escucha y repite",
+          "name": "Escucha y repite",
           "playHint": "Escucha todas las veces que necesites",
           "pronunciationLabel": "Pronunciación",
           "showText": "Mostrar el texto como ayuda",
@@ -13590,19 +17526,28 @@ export const interfaceTranslations = {
         "submit": "Enviar",
         "typeInput": {
           "contextLabel": "Quieres decir:",
+          "correctAnswer": "Respuesta correcta:",
+          "description": "Escribe la frase en hebreo o su transliteración",
+          "hebrew": "Hebreo",
+          "hint": "Consejo: escucha el audio para ayudarte con la pronunciación",
           "hintHebrew": "Escribe la frase en hebreo",
           "hintTranslit": "Escribe la transliteración (pronunciación)",
           "instruction": "Escribe la respuesta",
+          "name": "Escribe la respuesta",
           "placeholderHebrew": "Escribe en hebreo...",
           "placeholderTranslit": "Escribe la transliteración...",
           "switchToEnglish": "Mostrar inglés",
-          "switchToHebrew": "Cambiar a hebreo"
+          "switchToHebrew": "Cambiar a hebreo",
+          "switchToTranslit": "Cambiar a transliteración",
+          "transliteration": "Transliteración"
         }
       },
       "recap": {
         "accuracy": "Precisión",
         "beatsCompleted": "Pasos completados",
+        "breakdown": "Desglose de resultados",
         "completed": "Sesión completada",
+        "correct": "Correctas",
         "excellent": "¡Excelente!",
         "excellentMsg": "¡Estás dominando estas frases!",
         "finish": "Finalizar",
@@ -13610,13 +17555,58 @@ export const interfaceTranslations = {
         "goodMsg": "¡Sigue practicando y mejorarás!",
         "great": "¡Muy bien!",
         "greatMsg": "¡Estás progresando mucho!",
+        "incorrect": "Incorrectas",
         "keepGoing": "¡Sigue adelante!",
         "keepGoingMsg": "Aprender lleva tiempo: ¡vas por buen camino!",
+        "partial": "Parciales",
         "phrasesPracticed": "Frases practicadas",
         "practiceAgain": "Practicar de nuevo",
         "reviewSaved": "Repasar guardadas",
         "savedCount": "Guardaste {{count}} frases para repasar",
+        "savedPhrases": "Frases guardadas",
         "reviewShort": "Repasar"
+      },
+      "scenarios": {
+        "at-home": {
+          "subtitle": "Habla de tu casa y tu familia",
+          "title": "En casa"
+        },
+        "food-eating": {
+          "subtitle": "Pide comida y habla de las comidas",
+          "title": "Comida"
+        },
+        "greetings-introductions": {
+          "subtitle": "Saluda y preséntate en hebreo",
+          "title": "Saludos y presentaciones"
+        },
+        "numbers-time": {
+          "subtitle": "Expresa la hora y las cantidades",
+          "title": "Números y hora"
+        }
+      }
+    },
+    "daily": {
+      "tasks": {
+        "bridgePerfect": {
+          "description": "Completa una sesión de Vocab Builder sin perder ningún corazón.",
+          "title": "Vocabulario perfecto"
+        },
+        "bridgeSession": {
+          "description": "Completa una sesión de Vocab Builder.",
+          "title": "Cruce de vocabulario"
+        },
+        "bridgeWords": {
+          "description": "Completa 5 palabras en Vocab Builder.",
+          "title": "Constructor de palabras"
+        },
+        "deepScriptCombat": {
+          "description": "Gana 3 combates en Deep Script.",
+          "title": "Guerrero de la mazmorra"
+        },
+        "deepScriptRun": {
+          "description": "Completa con victoria una partida de Deep Script.",
+          "title": "Conquistador de la mazmorra"
+        }
       }
     },
     "game": {
@@ -13627,6 +17617,35 @@ export const interfaceTranslations = {
         "bestStreak": "Mejor racha",
         "bestWave": "Mejor oleada"
       },
+      "modes": {
+        "consonants-basic": {
+          "description": "Practica de la א a la ת sin nikud ni formas finales.",
+          "label": "Consonantes",
+          "noun": "letra"
+        },
+        "final-forms": {
+          "description": "Practica las formas finales de las letras: ך, ם, ן, ף, ץ",
+          "label": "Formas finales",
+          "noun": "letra"
+        },
+        "katakana": {
+          "label": "Katakana"
+        },
+        "niqqud": {
+          "description": "Practica las marcas vocálicas sobre una letra de apoyo.",
+          "label": "Vocales (nikud)",
+          "noun": "vocal"
+        },
+        "pinyin": {
+          "label": "Pinyin"
+        },
+        "radicals": {
+          "noun": "radical"
+        },
+        "romaji": {
+          "label": "Romaji"
+        }
+      },
       "setup": {
         "letterPreview": "Vista previa: por ahora este curso enseña {{taught}} de {{total}} letras.",
         "letterPreviewOpen": "Vista previa: por ahora este curso enseña {{taught}} caracteres iniciales.",
@@ -13634,6 +17653,9 @@ export const interfaceTranslations = {
       }
     },
     "home": {
+      "progress": {
+        "totalStars": "{{count}} ⭐ en total"
+      },
       "scenic": {
         "aboutStage": "¿Qué aprendo aquí?",
         "appLanguage": "App",
@@ -13754,6 +17776,9 @@ export const interfaceTranslations = {
         }
       }
     },
+    "languageNames": {
+      "hindi": "Hindi"
+    },
     "packScene": {
       "brief": {
         "back": "Atrás",
@@ -13821,6 +17846,9 @@ export const interfaceTranslations = {
       "title": "¡Sesión completada!"
     },
     "read": {
+      "cafeTalk": "Charla de café",
+      "cafeTalkDesc": "Vocabulario esencial de conversación para el día a día.",
+      "comingSoon": "¡Vuelve pronto para encontrar más contenido de práctica!",
       "contextualPack": {
         "eyebrow": "Del viaje de vocabulario",
         "heading": "Leer en contexto: {{pack}}",
@@ -13833,6 +17861,11 @@ export const interfaceTranslations = {
         "title": "Bitácora del río",
         "todayRoutes": "Rutas de hoy"
       },
+      "mode": {
+        "sentences": "Oraciones",
+        "vocab": "Practicar vocabulario"
+      },
+      "noTexts": "Todavía no hay textos de lectura para este idioma.",
       "route": {
         "begin": "Comenzar ruta",
         "chooseStop": "Elige una parada de la ruta",
@@ -13841,6 +17874,10 @@ export const interfaceTranslations = {
         "stopLabel": "Parada {{number}}"
       },
       "sentence": {
+        "card": {
+          "callToAction": "Practicar oraciones",
+          "progress": "practicadas"
+        },
         "dictionary": "Entrada del diccionario",
         "dictionaryTab": "Diccionario",
         "difficulty": "Nivel {{level}}",
@@ -13852,13 +17889,19 @@ export const interfaceTranslations = {
         },
         "gradeAction": "Evaluar",
         "gradeHint": "Escribe tu traducción y toca Evaluar",
+        "grammarBase": "Base",
         "grammarBaseMissing": "Forma base aún no encontrada",
+        "grammarComingSoon": "Pronto habrá notas de gramática detalladas.",
         "grammarConfidence": "Confianza",
         "grammarFallback": "Todavía no hay pistas morfológicas.",
         "grammarMeaning": "Significado combinado",
         "grammarMeaningFallback": "Pistas de significado próximamente",
+        "grammarNotes": "Notas",
         "grammarOriginal": "Original",
+        "grammarPlaceholder": "Análisis gramatical",
+        "grammarPrefixes": "Prefijos",
         "grammarSegments": "Segmentos",
+        "grammarSuffixes": "Sufijos",
         "grammarTab": "Gramática",
         "guidedPlaceholder": "Forma tu traducción...",
         "lastResult": "Último: {{result}}",
@@ -13878,14 +17921,51 @@ export const interfaceTranslations = {
         "yourAnswerLabel": "Tu respuesta"
       },
       "sentenceReadingTitle": "Lectura de oraciones",
-      "sentencesIntro": "Practica oraciones completas: toca las palabras para obtener ayuda y luego intenta traducir."
+      "sentencesIntro": "Practica oraciones completas: toca las palabras para obtener ayuda y luego intenta traducir.",
+      "starter": "Inicial",
+      "starterDesc": "Perfecto para principiantes. Textos cortos y sencillos para construir tu base."
     },
     "reading": {
       "accepted": "también válidas",
       "answer": "Respuesta",
       "back": "Atrás",
+      "cafeTalk": {
+        "conversationGlue": {
+          "subtitle": "Marcadores del discurso y conectores esenciales",
+          "title": "Muletillas y conectores"
+        },
+        "coreStoryVerbs": {
+          "subtitle": "Verbos de acción esenciales para narrar",
+          "title": "Verbos para contar historias"
+        },
+        "everydayTopics": {
+          "subtitle": "Temas de conversación y cosas habituales",
+          "title": "Temas cotidianos"
+        },
+        "lifeLogistics": {
+          "subtitle": "Vida diaria y palabras prácticas",
+          "title": "La vida práctica"
+        },
+        "peopleWords": {
+          "subtitle": "Pronombres y referencias a personas",
+          "title": "Personas"
+        },
+        "reactionsFeelings": {
+          "subtitle": "Respuestas emocionales y descripciones",
+          "title": "Reacciones y sentimientos"
+        },
+        "timeSequencing": {
+          "subtitle": "Palabras para expresar cuándo pasan las cosas",
+          "title": "Tiempo y secuencia"
+        }
+      },
       "hideAnswer": "Ocultar respuesta",
+      "instruction": "Escribe y pulsa Espacio",
+      "meaning": {
+        "idea": "idea"
+      },
       "meaningNotPronunciation": "Ese es el significado. Ahora escribe cómo se pronuncia la palabra.",
+      "mobileInstruction": "Escribe la traducción y toca Siguiente para continuar",
       "next": "Siguiente",
       "results": {
         "back": "Atrás",
@@ -13897,8 +17977,10 @@ export const interfaceTranslations = {
         "yourAnswer": "Tu respuesta"
       },
       "showAnswer": "Mostrar respuesta",
+      "streak": "Racha",
       "textNotFound": "No se encontró el texto de lectura.",
-      "typeHere": "Escribe la traducción..."
+      "typeHere": "Escribe la traducción...",
+      "word": "Palabra"
     },
     "srs": {
       "maturity": {
