@@ -844,9 +844,9 @@ const crossPackSentences = [
   },
   {
     id: 'xp-7',
-    translation: 'Mom is happy at home',
+    translation: 'Dad is happy at home',
     words: [
-      { word: 'אמא', source: 'pack' },
+      { word: 'אבא', source: 'pack' },
       { word: 'שמח', source: 'pack' },
       { word: 'ב', source: 'connector' },
       { word: 'בית', source: 'pack' },

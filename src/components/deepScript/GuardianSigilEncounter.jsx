@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState, useCallback } from 'react';
 import { getNativeScript, getTextDirection } from '../../lib/vocabLanguageAdapter.js';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 const ACTIVE_COUNT = 3;
 const BELT_SIZE = 3;
@@ -116,6 +117,7 @@ function tokenLabel(token, wordById) {
 }
 
 export default function GuardianSigilEncounter({ words, onDamage, onVictory, getGameFontClass, getNativeScriptFontClass, paused = false }) {
+  const { t } = useLocalization();
   const initial = useMemo(() => {
     const seed = words.slice(0, ACTIVE_COUNT).map((word, idx) => makeAttacker(word, START_TIME + (idx * 1.2)));
     const reserve = words.slice(ACTIVE_COUNT);
@@ -337,7 +339,7 @@ export default function GuardianSigilEncounter({ words, onDamage, onVictory, get
       {/* ═══ BATTLE ARENA — enemy formation ═══ */}
       <div className="ds-battle-arena">
         <div className="ds-battle-status">
-          <span className="ds-battle-label">Guardian Sigil</span>
+          <span className="ds-battle-label">{t('ui.guardianSigilEncounter.title', 'Guardian Sigil')}</span>
           <span className="ds-battle-count">{defeated}/{totalEnemies}</span>
         </div>
 
@@ -378,8 +380,8 @@ export default function GuardianSigilEncounter({ words, onDamage, onVictory, get
                   </div>
 
                   <div className="ds-battle-seals">
-                    <span className={`ds-battle-seal ${attacker.solved.meaning ? 'is-done' : ''}`} title="Meaning" />
-                    <span className={`ds-battle-seal ${attacker.solved.transliteration ? 'is-done' : ''}`} title="Transliteration" />
+                    <span className={`ds-battle-seal ${attacker.solved.meaning ? 'is-done' : ''}`} title={t('ui.guardianSigilEncounter.meaning', 'Meaning')} />
+                    <span className={`ds-battle-seal ${attacker.solved.transliteration ? 'is-done' : ''}`} title={t('ui.guardianSigilEncounter.transliteration', 'Transliteration')} />
                   </div>
 
                 </div>
@@ -405,7 +407,7 @@ export default function GuardianSigilEncounter({ words, onDamage, onVictory, get
       </div>
 
       {/* ═══ ACTION BAR — token selection ═══ */}
-      <div className="ds-battle-actionbar" role="group" aria-label="Guardian answer pool">
+      <div className="ds-battle-actionbar" role="group" aria-label={t('ui.guardianSigilEncounter.answerPool', 'Guardian answer pool')}>
         {belt.map((token) => {
           const tid = tokenId(token);
           const active = selected && tokenId(selected) === tid;

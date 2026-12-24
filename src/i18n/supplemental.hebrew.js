@@ -8,19 +8,19 @@ export const hebrewSupplementalDictionary = {
   app: {
     brand: { name: 'נהר האותיות' },
     playMode: {
-      title: 'בחר מצב',
-      close: 'סגור',
+      title: 'בחרו מצב',
+      close: 'סגרו',
       letterRiver: {
         name: 'נהר האותיות',
-        description: 'תפוס אותיות כשהן זורמות במורד הנהר'
+        description: 'תפסו אותיות כשהן זורמות במורד הנהר'
       },
       vocabBuilder: {
         name: 'בונה אוצר מילים',
-        description: 'שחק כדי ללמוד ולתרגל אוצר מילים'
+        description: 'שחקו כדי ללמוד ולתרגל אוצר מילים'
       },
       deepScript: {
         name: 'כתב עמוק',
-        description: 'חקור מבוך אינסופי בעזרת מילים מאוצר המילים'
+        description: 'חקרו מבוך אינסופי בעזרת מילים מאוצר המילים'
       }
     }
   },
@@ -56,16 +56,16 @@ export const hebrewSupplementalDictionary = {
   dailyReview: {
     title: 'חזרה יומית',
     allCaughtUp: 'הכול מעודכן!',
-    checkBackTomorrow: 'עבודה מצוינת. חזור מחר.',
+    checkBackTomorrow: 'עבודה מצוינת. חזרו מחר.',
     lettersDue_one: 'אות אחת לחזרה',
     lettersDue_other: '{{count}} אותיות לחזרה',
     wordsDue_one: 'מילה אחת לתרגול',
     wordsDue_other: '{{count}} מילים לתרגול',
-    focusOn: 'התמקד ב־{{symbol}} ({{name}})'
+    focusOn: 'התמקדו ב־{{symbol}} ({{name}})'
   },
   streak: {
-    startJourney: 'התחל את המסע שלך!',
-    greatStart: 'התחלה מצוינת! המשך כך',
+    startJourney: 'התחילו את המסע שלכם!',
+    greatStart: 'התחלה מצוינת! המשיכו כך',
     buildingMomentum: 'אתה צובר תנופה!',
     onFire: 'אתה על הגל!',
     incredibleDedication: 'התמדה מדהימה!',
@@ -74,8 +74,8 @@ export const hebrewSupplementalDictionary = {
     todayNotYet: 'היום: עדיין לא',
     daysUntilMilestone_one: 'עוד יום אחד עד {{label}}!',
     daysUntilMilestone_other: 'עוד {{count}} ימים עד {{label}}!',
-    repair: 'תקן רצף (20 כוכבים)',
-    restoreTo: 'שחזר ל־{{count}} ימים',
+    repair: 'תקנו רצף (20 כוכבים)',
+    restoreTo: 'שחזרו ל־{{count}} ימים',
     personalBest: 'השיא האישי: {{count}} ימים',
     freezeAvailable_one: 'מגן רצף אחד זמין',
     freezeAvailable_other: '{{count}} מגני רצף זמינים'
@@ -90,22 +90,22 @@ export const hebrewSupplementalDictionary = {
     },
     vocabJourney: {
       title: 'מסע אוצר מילים',
-      startPath: 'התחל את מסלול הלמידה שלך',
+      startPath: 'התחילו את מסלול הלמידה שלכם',
       noPacks: 'אין עדיין חבילות זמינות.',
       allPacks: 'כל החבילות',
       currentPack: 'החבילה הנוכחית',
-      currentGoal: 'לחץ לפרטים נוספים',
-      learnEverydayWords: 'למד {{count}} מילים יומיומיות',
-      tapForPackDetails: 'הקש כדי לראות פרטי חבילה',
-      openDetailsFor: 'פתח פרטים עבור {{title}}',
+      currentGoal: 'לחצו לפרטים נוספים',
+      learnEverydayWords: 'למדו {{count}} מילים יומיומיות',
+      tapForPackDetails: 'הקישו כדי לראות פרטי חבילה',
+      openDetailsFor: 'פתחו פרטים עבור {{title}}',
       packDetails: 'פרטי חבילה',
-      closePackDetails: 'סגור פרטי חבילה',
-      savePack: 'שמור חבילה',
-      continueLearningWords: 'המשך ללמוד מילים חדשות.',
+      closePackDetails: 'סגרו פרטי חבילה',
+      savePack: 'שמרו חבילה',
+      continueLearningWords: 'המשיכו ללמוד מילים חדשות.',
       recommendedNext: 'השלב הבא המומלץ',
       moreWaysToLearn: 'עוד דרכים ללמוד',
       optionLoosePlanksTitle: 'חיזוק — קורות משוחררות',
-      optionLoosePlanksSubtitle: 'חזק בעזרת תרגול ממוקד.',
+      optionLoosePlanksSubtitle: 'חזקו בעזרת תרגול ממוקד.',
       optionReviewTitle: 'חזרה — החזרה של היום',
       optionReviewSubtitle: 'חזור על מילים כדי לזכור אותן.',
       optionDeepScriptTitle: 'אתגר — כתב עמוק',

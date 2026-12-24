@@ -1,4 +1,5 @@
 import React from 'react';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 /**
  * ShareCard (SHARE-01)
@@ -60,37 +61,40 @@ function StatBubble({ icon, label, value }) {
 }
 
 function LetterRiverContent({ score, accuracy, details, streakCount }) {
+  const { t } = useLocalization();
   return (
     <div className="flex flex-wrap justify-center gap-3">
-      <StatBubble icon="⭐" label="Score" value={score ?? 0} />
-      <StatBubble icon="🎯" label="Accuracy" value={`${accuracy ?? 0}%`} />
+      <StatBubble icon="⭐" label={t('ui.shareCard.score', 'Score')} value={score ?? 0} />
+      <StatBubble icon="🎯" label={t('ui.shareCard.accuracy', 'Accuracy')} value={`${accuracy ?? 0}%`} />
       <StatBubble
         icon="📝"
-        label="Letters"
+        label={t('ui.shareCard.letters', 'Letters')}
         value={details?.lettersLearned ?? details?.totalLetters ?? 0}
       />
-      {streakCount > 0 && <StatBubble icon="🔥" label="Streak" value={streakCount} />}
+      {streakCount > 0 && <StatBubble icon="🔥" label={t('ui.shareCard.streak', 'Streak')} value={streakCount} />}
     </div>
   );
 }
 
 function BridgeBuilderContent({ details, streakCount }) {
+  const { t } = useLocalization();
   return (
     <div className="flex flex-wrap justify-center gap-3">
-      <StatBubble icon="🧩" label="Words" value={details?.wordsCompleted ?? 0} />
-      {details?.packName && <StatBubble icon="📦" label="Pack" value={details.packName} />}
-      {streakCount > 0 && <StatBubble icon="🔥" label="Streak" value={streakCount} />}
+      <StatBubble icon="🧩" label={t('ui.shareCard.words', 'Words')} value={details?.wordsCompleted ?? 0} />
+      {details?.packName && <StatBubble icon="📦" label={t('ui.shareCard.pack', 'Pack')} value={details.packName} />}
+      {streakCount > 0 && <StatBubble icon="🔥" label={t('ui.shareCard.streak', 'Streak')} value={streakCount} />}
     </div>
   );
 }
 
 function DeepScriptContent({ details, streakCount }) {
+  const { t } = useLocalization();
   return (
     <div className="flex flex-wrap justify-center gap-3">
-      <StatBubble icon="🏰" label="Floors" value={details?.floorsCleared ?? 0} />
-      <StatBubble icon="📖" label="Words" value={details?.wordsEncountered ?? 0} />
-      {details?.runResult && <StatBubble icon="🏆" label="Result" value={details.runResult} />}
-      {streakCount > 0 && <StatBubble icon="🔥" label="Streak" value={streakCount} />}
+      <StatBubble icon="🏰" label={t('ui.shareCard.floors', 'Floors')} value={details?.floorsCleared ?? 0} />
+      <StatBubble icon="📖" label={t('ui.shareCard.words', 'Words')} value={details?.wordsEncountered ?? 0} />
+      {details?.runResult && <StatBubble icon="🏆" label={t('ui.shareCard.result', 'Result')} value={details.runResult} />}
+      {streakCount > 0 && <StatBubble icon="🔥" label={t('ui.shareCard.streak', 'Streak')} value={streakCount} />}
     </div>
   );
 }
@@ -105,14 +109,18 @@ export default function ShareCard({
   languageId,
   streakCount,
 }) {
+  const { t } = useLocalization();
   const flag = LANGUAGE_FLAGS[languageId] || '🌐';
-  const langName = LANGUAGE_NAMES[languageId] || languageId || '';
+  const langName = LANGUAGE_NAMES[languageId]
+    ? t(`ui.shareCard.languages.${languageId}`, LANGUAGE_NAMES[languageId])
+    : languageId || '';
   const modeLabel = MODE_LABELS[mode] || 'Letter River';
   const gradient = MODE_GRADIENTS[mode] || MODE_GRADIENTS.letter_river;
 
   const isLetterRiver = modeLabel === 'Letter River';
   const isBridgeBuilder = modeLabel === 'Bridge Builder';
   const isDeepScript = modeLabel === 'Deep Script';
+  const modeKey = isBridgeBuilder ? 'bridgeBuilder' : isDeepScript ? 'deepScript' : 'letterRiver';
 
   return (
     <div
@@ -139,9 +147,9 @@ export default function ShareCard({
         <div className="flex items-start justify-between">
           <div>
             <h2 className="text-2xl font-extrabold tracking-tight text-white" style={{ fontFamily: '"Baloo 2", system-ui, sans-serif' }}>
-              {modeLabel}
+              {t(`ui.shareCard.modes.${modeKey}`, modeLabel)}
             </h2>
-            <p className="mt-0.5 text-xs font-bold text-white/60">Letter River</p>
+            <p className="mt-0.5 text-xs font-bold text-white/60">{t('ui.shareCard.brand', 'Letter River')}</p>
           </div>
           <div className="flex items-center gap-2 rounded-full px-3 py-1.5" style={{ background: 'rgba(255,255,255,0.12)' }}>
             <span className="text-lg">{flag}</span>
@@ -171,7 +179,7 @@ export default function ShareCard({
             >
               {playerLevel ?? 1}
             </div>
-            <span className="text-sm font-bold text-white/80">{playerName || 'Player'}</span>
+            <span className="text-sm font-bold text-white/80">{playerName || t('ui.shareCard.player', 'Player')}</span>
           </div>
           <p className="text-[10px] font-bold text-white/40">letterriver.app</p>
         </div>

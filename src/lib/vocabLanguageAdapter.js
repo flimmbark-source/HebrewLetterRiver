@@ -1,3 +1,4 @@
+import { hebrewPointedById } from '../data/hebrewPointed.js';
 /**
  * vocabLanguageAdapter.js
  *
@@ -20,6 +21,33 @@ import { getLanguageDefinition } from '../data/languages/index.js';
  */
 export function getNativeScript(word) {
   return word?.nativeScript ?? word?.hebrew ?? '';
+}
+
+/**
+ * Text to show a learner for a word: the vowel-pointed form when one exists
+ * (Hebrew vocabulary), otherwise the native script. Use only for display;
+ * lookups, spelling and letter games keep using getNativeScript.
+ */
+export function getDisplayScript(word) {
+  const pointed = word?.id && showVowelPoints() ? hebrewPointedById[word.id] : null;
+  return pointed || getNativeScript(word);
+}
+
+let vowelPointsCache = null;
+if (typeof window !== 'undefined') {
+  window.addEventListener('gameSettingsChanged', () => { vowelPointsCache = null; });
+}
+
+/** The "Hebrew Vowel Points" setting (on unless the learner turned it off). */
+export function showVowelPoints() {
+  if (vowelPointsCache !== null) return vowelPointsCache;
+  try {
+    const raw = typeof localStorage !== 'undefined' ? localStorage.getItem('gameSettings') : null;
+    vowelPointsCache = raw ? JSON.parse(raw).showVowelPoints !== false : true;
+  } catch {
+    vowelPointsCache = true;
+  }
+  return vowelPointsCache;
 }
 
 /**

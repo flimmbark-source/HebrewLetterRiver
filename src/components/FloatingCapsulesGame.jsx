@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { useFontSettings } from '../hooks/useFontSettings.js';
-import { getTextDirection } from '../lib/vocabLanguageAdapter.js';
+import { getTextDirection, getDisplayScript } from '../lib/vocabLanguageAdapter.js';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 /**
  * FloatingCapsulesGame - A word-matching mini-game with floating capsules
@@ -28,6 +29,7 @@ function getResponsiveConstants(width) {
 }
 
 export default function FloatingCapsulesGame({ wordPairs, onComplete, bubbleMode = false }) {
+  const { t } = useLocalization();
   const { getGameFontClass, getNativeScriptFontClass } = useFontSettings();
   const wordLanguageId = wordPairs?.[0]?.languageId || 'hebrew';
   const nativeScriptDir = getTextDirection(wordLanguageId);
@@ -293,7 +295,7 @@ export default function FloatingCapsulesGame({ wordPairs, onComplete, bubbleMode
 
     // Create ALL native script capsules in left column (grid positions, randomized order)
     uniquePairs.forEach((pair, pairIndex) => {
-      const nativeText = pair.nativeScript || pair.hebrew;
+      const nativeText = getDisplayScript(pair);
       const radius = getCapsuleRadius(nativeText, true);
       const positionIndex = hebrewOrder[pairIndex];
       const y = gridYPositions[positionIndex];
@@ -732,17 +734,17 @@ export default function FloatingCapsulesGame({ wordPairs, onComplete, bubbleMode
       <div className={`flex flex-col items-center justify-center h-full gap-6 p-8 ${bubbleMode ? 'ds-bubbles-complete' : ''}`}>
         <div className="text-center space-y-4">
           <div className="text-5xl">✓</div>
-          <h2 className="text-2xl font-bold text-white">Completed!</h2>
+          <h2 className="text-2xl font-bold text-white">{t('ui.floatingCapsules.completed', 'Completed!')}</h2>
           <div className="text-slate-300 space-y-2">
-            <p>Time: {(completionTime / 1000).toFixed(1)}s</p>
-            <p>Mismatches: {mismatchCount}</p>
+            <p>{t('ui.floatingCapsules.time', 'Time: {{seconds}}s', { seconds: (completionTime / 1000).toFixed(1) })}</p>
+            <p>{t('ui.floatingCapsules.mismatches', 'Mismatches: {{count}}', { count: mismatchCount })}</p>
           </div>
 
           {/* Recap of pairs */}
           <div className="mt-6 space-y-2 text-sm">
-            <p className="text-slate-400">Words learned:</p>
+            <p className="text-slate-400">{t('ui.floatingCapsules.wordsLearned', 'Words learned:')}</p>
             {wordPairs.map((pair, i) => {
-              const native = pair.nativeScript || pair.hebrew;
+              const native = getDisplayScript(pair);
               return (
                 <div key={i} className="flex gap-3 justify-center items-center">
                   <span className={`text-white ${getNativeScriptFontClass(`${native}-${i}-h`, wordLanguageId)}`} dir={nativeScriptDir}>{native}</span>
@@ -759,7 +761,7 @@ export default function FloatingCapsulesGame({ wordPairs, onComplete, bubbleMode
           onClick={() => onComplete({ completionTime, mismatchCount })}
           className="px-6 py-3 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg font-semibold transition-all"
         >
-          Continue
+          {t('ui.floatingCapsules.continue', 'Continue')}
         </button>
       </div>
     );
@@ -924,7 +926,7 @@ export default function FloatingCapsulesGame({ wordPairs, onComplete, bubbleMode
           }}
           className="absolute bottom-4 left-1/2 -translate-x-1/2 px-4 py-2 bg-slate-700 hover:bg-slate-600 text-white rounded-lg text-sm transition-all"
         >
-          Show Hint
+          {t('ui.floatingCapsules.showHint', 'Show Hint')}
         </button>
       )}
 

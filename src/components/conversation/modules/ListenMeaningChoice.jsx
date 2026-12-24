@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import SpeakButton from '../../SpeakButton.jsx';
 import { useLocalization } from '../../../context/LocalizationContext.jsx';
+import { getDisplaySentence } from '../../../lib/hebrewSentenceDisplay.js';
 
 export default function ListenMeaningChoice({ line, distractorLines = [], onResult }) {
   const { t } = useLocalization();
@@ -80,7 +81,7 @@ export default function ListenMeaningChoice({ line, distractorLines = [], onResu
 
       <div className="rounded-[1.35rem] border border-[#d8cdb7] bg-[#fff8e8]/90 p-4 text-center shadow-sm">
         <div className="text-3xl font-bold tracking-wide text-[#183d2e] sm:text-4xl" dir="rtl">
-          {line.he}
+          {getDisplaySentence(line.he)}
         </div>
         <div className="mt-3 flex justify-center">
           <SpeakButton

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { getSeenPacks } from '../../lib/packProgression.js';
 import Icon from '../Icon.jsx';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 /**
  * KitSelectScreen — pre-run screen for standalone (non-guided) Deep Script runs.
@@ -22,6 +23,7 @@ export default function KitSelectScreen({
   selectedPackId = null,
   onSelectedPackIdChange = () => {},
 }) {
+  const { t } = useLocalization();
   const [step, setStep] = useState('mode'); // 'mode' | 'source'
 
   const handleModeSelect = (mode) => {
@@ -43,13 +45,13 @@ export default function KitSelectScreen({
           <button className="ds-back-btn" onClick={onBack} type="button">
             <Icon name="arrow_back" style={{ fontSize: 20 }} />
           </button>
-          <h1 className="ds-screen-title">Deep Script</h1>
+          <h1 className="ds-screen-title">{t('ui.kitSelectScreen.title', 'Deep Script')}</h1>
         </div>
 
         {/* Hero Section */}
         <div className="ds-kit-hero">
-          <h2 className="ds-kit-hero-title">Begin Expedition</h2>
-          <p className="ds-kit-subtitle">Choose your expedition type</p>
+          <h2 className="ds-kit-hero-title">{t('ui.kitSelectScreen.beginExpedition', 'Begin Expedition')}</h2>
+          <p className="ds-kit-subtitle">{t('ui.kitSelectScreen.chooseType', 'Choose your expedition type')}</p>
         </div>
 
         {/* Mode Selection */}
@@ -68,8 +70,8 @@ export default function KitSelectScreen({
               <Icon name="spellcheck" style={{ fontSize: 28 }} />
             </div>
             <div className="ds-kit-info">
-              <div className="ds-kit-name">Words</div>
-              <div className="ds-kit-desc">Spell words letter by letter</div>
+              <div className="ds-kit-name">{t('ui.kitSelectScreen.words', 'Words')}</div>
+              <div className="ds-kit-desc">{t('ui.kitSelectScreen.wordsDesc', 'Spell words letter by letter')}</div>
             </div>
           </button>
 
@@ -88,11 +90,11 @@ export default function KitSelectScreen({
               <Icon name={sentenceModeAvailable ? 'format_align_left' : 'lock'} style={{ fontSize: 28 }} />
             </div>
             <div className="ds-kit-info">
-              <div className="ds-kit-name">Sentences</div>
+              <div className="ds-kit-name">{t('ui.kitSelectScreen.sentences', 'Sentences')}</div>
               <div className="ds-kit-desc">
                 {sentenceModeAvailable
-                  ? 'Build sentences from word blocks'
-                  : 'Complete a vocab pack to unlock'}
+                  ? t('ui.kitSelectScreen.sentencesDesc', 'Build sentences from word blocks')
+                  : t('ui.kitSelectScreen.sentencesLocked', 'Complete a vocab pack to unlock')}
               </div>
             </div>
           </button>
@@ -112,18 +114,16 @@ export default function KitSelectScreen({
         <button className="ds-back-btn" onClick={handleBackToMode} type="button">
           <Icon name="arrow_back" style={{ fontSize: 20 }} />
         </button>
-        <h1 className="ds-screen-title">Deep Script</h1>
+        <h1 className="ds-screen-title">{t('ui.kitSelectScreen.title', 'Deep Script')}</h1>
       </div>
 
       {/* Hero Section */}
       <div className="ds-kit-hero">
         <h2 className="ds-kit-hero-title">
-          {expeditionMode === 'words' ? 'Word Expedition' : 'Sentence Expedition'}
+          {expeditionMode === 'words' ? t('ui.kitSelectScreen.wordExpedition', 'Word Expedition') : t('ui.kitSelectScreen.sentenceExpedition', 'Sentence Expedition')}
         </h2>
         <p className="ds-kit-subtitle">
-          {expeditionMode === 'words'
-            ? 'Choose your word source'
-            : 'Choose your word source'}
+          {t('ui.kitSelectScreen.chooseSource', 'Choose your word source')}
         </p>
       </div>
 
@@ -145,11 +145,11 @@ export default function KitSelectScreen({
               <Icon name="inventory_2" style={{ fontSize: 28 }} />
             </div>
             <div className="ds-kit-info">
-              <div className="ds-kit-name">Word Pack</div>
+              <div className="ds-kit-name">{t('ui.kitSelectScreen.wordPack', 'Word Pack')}</div>
               <div className="ds-kit-desc">
                 {expeditionMode === 'words'
-                  ? 'Draw words from a curated pack'
-                  : 'Use words from a learned pack'}
+                  ? t('ui.kitSelectScreen.packWordsDesc', 'Draw words from a curated pack')
+                  : t('ui.kitSelectScreen.packSentencesDesc', 'Use words from a learned pack')}
               </div>
             </div>
           </button>
@@ -157,14 +157,14 @@ export default function KitSelectScreen({
           {wordSourceMode === 'pack' && (
             <div className="ds-pack-dropdown-wrap">
               {seenPacks.length === 0 ? (
-                <p className="ds-pack-dropdown-empty">Play a pack in Vocab Builder first to unlock it here.</p>
+                <p className="ds-pack-dropdown-empty">{t('ui.kitSelectScreen.noSeenPacks', 'Play a pack in Vocab Builder first to unlock it here.')}</p>
               ) : (
                 <select
                   className="ds-pack-dropdown"
                   value={selectedPackId ?? ''}
                   onChange={(e) => onSelectedPackIdChange(e.target.value || null)}
                 >
-                  <option value="">Random seen pack</option>
+                  <option value="">{t('ui.kitSelectScreen.randomSeenPack', 'Random seen pack')}</option>
                   {seenPacks.map((pack) => (
                     <option key={pack.id} value={pack.id}>{pack.title}</option>
                   ))}
@@ -188,11 +188,11 @@ export default function KitSelectScreen({
             <Icon name="shuffle" style={{ fontSize: 28 }} />
           </div>
           <div className="ds-kit-info">
-            <div className="ds-kit-name">Random</div>
+            <div className="ds-kit-name">{t('ui.kitSelectScreen.random', 'Random')}</div>
             <div className="ds-kit-desc">
               {expeditionMode === 'words'
-                ? 'Draw from the full word pool'
-                : 'Draw from all learned words'}
+                ? t('ui.kitSelectScreen.randomWordsDesc', 'Draw from the full word pool')
+                : t('ui.kitSelectScreen.randomSentencesDesc', 'Draw from all learned words')}
             </div>
           </div>
         </button>
@@ -205,7 +205,7 @@ export default function KitSelectScreen({
           className="ds-primary-btn ds-primary-btn--active"
           onClick={() => onSelect()}
         >
-          Begin Expedition
+          {t('ui.kitSelectScreen.beginExpedition', 'Begin Expedition')}
           <Icon name="east" style={{ fontSize: 20 }} />
         </button>
       </div>

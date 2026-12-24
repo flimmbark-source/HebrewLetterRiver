@@ -17,7 +17,7 @@ export const module1Vocab1Text = createReadingText({
   },
   subtitle: {
     en: 'Essential words for introductions',
-    he: 'מילים חיוניות להצגות'
+    he: 'מילים חיוניות להיכרות'
   },
   practiceLanguage: 'hebrew',
   sectionId: 'modules',
@@ -44,9 +44,9 @@ export const module1Vocab1Text = createReadingText({
   translations: {
     en: {
       shalom: { canonical: 'shalom', variants: ['shalom', 'hello', 'peace'] },
-      todah: { canonical: 'todah', variants: ['todah', 'toda', 'thanks'] },
+      todah: { canonical: 'toda', variants: ['todah', 'toda', 'thanks'] },
       I: { canonical: 'ani', variants: ['ani'] },
-      'you-m': { canonical: 'atah', variants: ['atah', 'ata'] },
+      'you-m': { canonical: 'ata', variants: ['atah', 'ata'] },
       'you-f': { canonical: 'at', variants: ['at'] },
       we: { canonical: 'anachnu', variants: ['anachnu', 'anakhnu'] },
       happy: { canonical: 'sameach', variants: ['sameach', 'same\'ach'] }
@@ -101,10 +101,10 @@ export const module1Vocab2Text = createReadingText({
   },
   translations: {
     en: {
-      'new-f': { canonical: 'chadashah', variants: ['chadashah', 'hadasha'] },
-      language: { canonical: 'safah', variants: ['safah', 'safa'] },
-      question: { canonical: 'she\'elah', variants: ['she\'elah', 'sheelah', 'shayla'] },
-      answer: { canonical: 'teshuvah', variants: ['teshuvah', 'teshuva'] },
+      'new-f': { canonical: 'chadasha', variants: ['chadasha', 'chadashah', 'hadasha'] },
+      language: { canonical: 'safa', variants: ['safah', 'safa'] },
+      question: { canonical: "she'ela", variants: ["she'ela", 'she\'elah', 'sheelah', 'shayla'] },
+      answer: { canonical: 'teshuva', variants: ['teshuvah', 'teshuva'] },
       idea: { canonical: 'ra\'ayon', variants: ['ra\'ayon', 'rayon'] },
       today: { canonical: 'hayom', variants: ['hayom', 'ha-yom'] },
       here: { canonical: 'kan', variants: ['kan'] }
@@ -158,7 +158,7 @@ export const module1Vocab3Text = createReadingText({
   translations: {
     en: {
       together: { canonical: 'yachad', variants: ['yachad', 'ya\'had'] },
-      want: { canonical: 'rotseh', variants: ['rotseh', 'rotzeh'] },
+      want: { canonical: 'rotzeh', variants: ['rotze', 'rotseh', 'rotzeh'] },
       study: { canonical: 'lomdim', variants: ['lomdim', 'lom\'dim'] },
       ask: { canonical: 'lish\'ol', variants: ['lish\'ol', 'lishol'] },
       help: { canonical: 'ozer', variants: ['ozer', '\'ozer'] },
@@ -243,7 +243,7 @@ export const module2VocabText = createReadingText({
   translations: {
     en: {
       home: { canonical: 'bayit', variants: ['bayit', 'bait', 'ba\'it'] },
-      family: { canonical: 'mishpachah', variants: ['mishpachah', 'mishpacha'] },
+      family: { canonical: 'mishpacha', variants: ['mishpachah', 'mishpacha'] },
       friend: { canonical: 'chaver', variants: ['chaver', 'haver'] },
       friends: { canonical: 'chaverim', variants: ['chaverim', 'haverim'] },
       neighbor: { canonical: 'shachen', variants: ['shachen', 'shakhen'] },
@@ -353,7 +353,7 @@ export const module3VocabText = createReadingText({
     en: {
       food: { canonical: 'ochel', variants: ['ochel', '\'ochel'] },
       bread: { canonical: 'lechem', variants: ['lechem'] },
-      restaurant: { canonical: 'mis\'adah', variants: ['mis\'adah', 'misada'] },
+      restaurant: { canonical: "mis'ada", variants: ["mis'ada", 'mis\'adah', 'misada'] },
       'meal-of': { canonical: 'aruchat', variants: ['aruchat', '\'aruchat'] },
       warm: { canonical: 'cham', variants: ['cham', 'ham'] },
       'cold-pl': { canonical: 'karim', variants: ['karim'] },
@@ -458,12 +458,12 @@ export const module4VocabText = createReadingText({
       sometimes: { canonical: 'lif\'amim', variants: ['lif\'amim', 'lifamim'] },
       tov: { canonical: 'tov', variants: ['tov'] },
       city: { canonical: 'ir', variants: ['ir', '\'ir'] },
-      meeting: { canonical: 'p\'gishah', variants: ['p\'gishah', 'pgishah'] },
-      hour: { canonical: 'sha\'ah', variants: ['sha\'ah', 'shaah'] },
+      meeting: { canonical: 'pegisha', variants: ['pegisha', 'p\'gishah', 'pgishah'] },
+      hour: { canonical: "sha'a", variants: ["sha'a", 'sha\'ah', 'shaah'] },
       minutes: { canonical: 'dakot', variants: ['dakot'] },
       come: { canonical: 'ba\'im', variants: ['ba\'im', 'baim'] },
       arrive: { canonical: 'magi\'im', variants: ['magi\'im', 'magiim'] },
-      wait: { canonical: 'mechakeh', variants: ['mechakeh', 'mekhakeh'] },
+      wait: { canonical: 'mechakeh', variants: ['mechake', 'mechakeh', 'mekhakeh'] },
       go: { canonical: 'holech', variants: ['holech', 'hole\'h'] },
       finish: { canonical: 'mesayemim', variants: ['mesayemim', 'mesaymim'] },
       rest: { canonical: 'lanuach', variants: ['lanuach', 'la-nuach'] }

@@ -30,6 +30,8 @@ const normalizationRules = {
       .replace(/\s+/g, ' ') // Normalize multiple spaces to single space
       .replace(/ch/g, 'kh') // Hebrew ch -> kh
       .replace(/tz/g, 'ts') // Hebrew tz -> ts
+      .replace(/([aeiou])h\b/g, '$1') // silent final h: todah = toda, rotzeh = rotze
+      .replace(/([aeiou])y\b/g, '$1i') // final glide: ulay = ulai, matay = matai
       // Note: Double vowels (aa, ee, etc.) are NOT collapsed
       // They represent syllable breaks in Hebrew (ayin/aleph letters)
       .trim();

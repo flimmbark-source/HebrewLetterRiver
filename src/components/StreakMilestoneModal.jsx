@@ -3,8 +3,10 @@ import { useProgress, STREAK_MILESTONES } from '../context/ProgressContext.jsx';
 import { on } from '../lib/eventBus.js';
 import Modal from './ui/Modal.jsx';
 import Icon from './Icon.jsx';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 export default function StreakMilestoneModal() {
+  const { t } = useLocalization();
   const { streak, claimStreakMilestone } = useProgress();
   const [pendingMilestone, setPendingMilestone] = useState(null);
   const [isClaimed, setIsClaimed] = useState(false);
@@ -72,11 +74,11 @@ export default function StreakMilestoneModal() {
             className="text-2xl font-black"
             style={{ color: 'var(--app-on-surface)' }}
           >
-            {pendingMilestone?.label}
+            {pendingMilestone ? t(`ui.progressContext.milestone${pendingMilestone.days}`, pendingMilestone.label) : null}
           </h2>
 
           <p className="mt-2 text-sm font-semibold" style={{ color: 'var(--app-muted)' }}>
-            {pendingMilestone?.days}-day streak achieved!
+            {t('ui.streakMilestoneModal.streakAchieved', '{{days}}-day streak achieved!', { days: pendingMilestone?.days })}
           </p>
 
           <div
@@ -88,7 +90,7 @@ export default function StreakMilestoneModal() {
           >
             <span className="text-2xl">&#11088;</span>
             <span className="text-xl font-black" style={{ color: '#f59e0b' }}>
-              +{pendingMilestone?.stars} stars
+              {t('ui.streakMilestoneModal.bonusStars', '+{{stars}} stars', { stars: pendingMilestone?.stars })}
             </span>
           </div>
 
@@ -102,13 +104,13 @@ export default function StreakMilestoneModal() {
                 color: '#fff'
               }}
             >
-              Claim Reward
+              {t('ui.streakMilestoneModal.claimReward', 'Claim Reward')}
             </button>
           ) : (
             <div className="mt-6 flex items-center justify-center gap-2 py-4">
               <Icon name="check_circle" className="text-xl" filled style={{ color: 'var(--app-primary)' }} />
               <span className="text-base font-bold" style={{ color: 'var(--app-primary)' }}>
-                Claimed!
+                {t('ui.streakMilestoneModal.claimed', 'Claimed!')}
               </span>
             </div>
           )}
@@ -120,7 +122,7 @@ export default function StreakMilestoneModal() {
               className="mt-3 text-sm font-medium transition-colors"
               style={{ color: 'var(--app-muted)' }}
             >
-              Claim later
+              {t('ui.streakMilestoneModal.claimLater', 'Claim later')}
             </button>
           )}
         </div>

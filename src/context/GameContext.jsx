@@ -14,6 +14,7 @@ import { useTutorial } from './TutorialContext.jsx';
 import { ErrorBoundary } from '../ErrorBoundary.jsx';
 import { on } from '../lib/eventBus.js';
 import PostGameReview from '../components/PostGameReview.jsx';
+import { getLetterPreview } from '../data/languages/index.js';
 
 const GameContext = createContext({ openGame: () => {}, closeGame: () => {}, showPlayModal: false, setShowPlayModal: () => {} });
 
@@ -302,7 +303,8 @@ export function GameProvider({ children }) {
 }
 
 function GameCanvas({ fontClass, loadedSettings }) {
-  const { t } = useLocalization();
+  const { t, languagePack } = useLocalization();
+  const letterPreview = getLetterPreview(languagePack?.id);
   const { closeGame } = useContext(GameContext);
 
   // Info popup state (mirrors SettingsView behaviour)
@@ -317,47 +319,47 @@ function GameCanvas({ fontClass, loadedSettings }) {
     showIntroductions: {
       title: t('game.accessibility.showIntroductions'),
       description:
-        'Shows an introduction screen for each new letter before it appears in the game, helping you learn the letter before playing.',
+        t('ui.gameContext.showIntroductionsDescription', 'Shows an introduction screen for each new letter before it appears in the game, helping you learn the letter before playing.'),
     },
     darkMode: {
-      title: 'Dark Mode',
+      title: t('ui.gameContext.darkModeTitle', 'Dark Mode'),
       description:
-        'Switch to a dark color scheme that is easier on the eyes in low-light environments.',
+        t('ui.gameContext.darkModeDescription', 'Switch to a dark color scheme that is easier on the eyes in low-light environments.'),
     },
     randomLetters: {
       title: t('game.accessibility.randomLetters'),
       description:
-        'Letters appear in random order instead of the standard alphabetical sequence, providing varied practice.',
+        t('ui.gameContext.randomLettersDescription', 'Letters appear in random order instead of the standard alphabetical sequence, providing varied practice.'),
     },
     reducedMotion: {
       title: t('game.accessibility.reducedMotion'),
       description:
-        'Simplifies animations by removing rotation and complex movement patterns, making letters move in straight lines for easier tracking.',
+        t('ui.gameContext.reducedMotionDescription', 'Simplifies animations by removing rotation and complex movement patterns, making letters move in straight lines for easier tracking.'),
     },
     gameSpeed: {
       title: t('game.accessibility.speed'),
       description:
-        'Controls how quickly letters move across the screen. Slower speeds give you more time to recognize and drag letters.',
+        t('ui.gameContext.gameSpeedDescription', 'Controls how quickly letters move across the screen. Slower speeds give you more time to recognize and drag letters.'),
     },
     gameFont: {
-      title: 'Game Font',
+      title: t('ui.gameContext.gameFontTitle', 'Game Font'),
       description:
-        'Choose from different fonts including dyslexia-friendly options. Some fonts are specially designed to make letters easier to distinguish.',
+        t('ui.gameContext.gameFontDescription', 'Choose from different fonts including dyslexia-friendly options. Some fonts are specially designed to make letters easier to distinguish.'),
     },
     slowRiver: {
-      title: 'Slow River Mode',
+      title: t('ui.gameContext.slowRiverTitle', 'Slow River Mode'),
       description:
-        'Letters move to the center of the screen and stay there instead of flowing off the edge. This gives you unlimited time to identify and place each letter.',
+        t('ui.gameContext.slowRiverDescription', 'Letters move to the center of the screen and stay there instead of flowing off the edge. This gives you unlimited time to identify and place each letter.'),
     },
     clickMode: {
-      title: 'Click Mode',
+      title: t('ui.gameContext.clickModeTitle', 'Click Mode'),
       description:
-        'Click on a letter to select it, then click on a bucket to place it, instead of dragging. This makes the game easier to play if you have difficulty with dragging.',
+        t('ui.gameContext.clickModeDescription', 'Click on a letter to select it, then click on a bucket to place it, instead of dragging. This makes the game easier to play if you have difficulty with dragging.'),
     },
     associationMode: {
-      title: 'Association Mode',
+      title: t('ui.gameContext.associationModeTitle', 'Association Mode'),
       description:
-        'Buckets display images, drag to the image which starts with the letter sound.',
+        t('ui.gameContext.associationModeDescription', 'Buckets display images, drag to the image which starts with the letter sound.'),
     },
   };
 
@@ -424,7 +426,7 @@ function GameCanvas({ fontClass, loadedSettings }) {
                 background: 'var(--app-primary-container)',
                 border: '1px solid var(--app-card-border)'
               }}
-              aria-label="Pause game"
+              aria-label={t('ui.gameContext.pauseGame', 'Pause game')}
             >
               ⏸️
             </button>
@@ -579,7 +581,7 @@ function GameCanvas({ fontClass, loadedSettings }) {
                 boxShadow: '0 2px 0 rgba(214, 140, 64, 1)',
               }}
             >
-              Close
+              {t('ui.gameContext.close', 'Close')}
             </button>
           </div>
         </div>
@@ -638,10 +640,21 @@ function GameCanvas({ fontClass, loadedSettings }) {
                   >
                     {t('game.setup.subtitleFallback')}
                   </p>
+                  {letterPreview && (
+                    <p
+                      id="letter-preview-note"
+                      className="text-xs font-semibold rounded-md px-2 py-1"
+                      style={{ background: 'var(--app-primary-container)', color: 'var(--app-on-surface)' }}
+                    >
+                      {letterPreview.total
+                        ? t('game.setup.letterPreview', 'Preview: this course teaches {{taught}} of {{total}} letters so far.', letterPreview)
+                        : t('game.setup.letterPreviewOpen', 'Preview: this course teaches {{taught}} starter characters so far.', letterPreview)}
+                    </p>
+                  )}
                 </div>
               </div>
               <div className="setup-body px-4">
-                <aside className="goal-column goal-selector" aria-label="Goal settings">
+                <aside className="goal-column goal-selector" aria-label={t('ui.gameContext.goalSettings', 'Goal settings')}>
                   <div
                     className="goal-column__label text-xs font-bold uppercase tracking-wider"
                     style={{ color: 'var(--app-on-surface)' }}
@@ -653,7 +666,7 @@ function GameCanvas({ fontClass, loadedSettings }) {
                     <button
                       className="goal-badge__info-icon"
                       id="goalInfoIcon"
-                      aria-label="Goal information"
+                      aria-label={t('ui.gameContext.goalInformation', 'Goal information')}
                       aria-controls="goalTooltip"
                       aria-expanded="false"
                       type="button"
@@ -685,19 +698,19 @@ function GameCanvas({ fontClass, loadedSettings }) {
                     </div>
                   </div>
 
-                  <div className="goal-column__controls" aria-label="Adjust goal">
+                  <div className="goal-column__controls" aria-label={t('ui.gameContext.adjustGoal', 'Adjust goal')}>
                     <button
                       className="goal-icon-button"
                       type="button"
                       id="goalIncrease"
-                      aria-label="Increase goal"
+                      aria-label={t('ui.gameContext.increaseGoal', 'Increase goal')}
                     >
                       +
                     </button>
 
                     <div
                       className="goal-progress-bar"
-                      aria-label="Goal progress"
+                      aria-label={t('ui.gameContext.goalProgress', 'Goal progress')}
                     >
                       <div className="goal-progress-bar__inner">
                         <div
@@ -723,7 +736,7 @@ function GameCanvas({ fontClass, loadedSettings }) {
                       className="goal-icon-button"
                       type="button"
                       id="goalDecrease"
-                      aria-label="Decrease goal"
+                      aria-label={t('ui.gameContext.decreaseGoal', 'Decrease goal')}
                     >
                       –
                     </button>
@@ -930,11 +943,11 @@ function GameCanvas({ fontClass, loadedSettings }) {
                     onMouseEnter={(e) => showInfo('gameFont', e)}
                     onMouseLeave={() => setShowInfoPopup(false)}
                   >
-                    Game Font
+                    {t('ui.gameContext.gameFontLabel', 'Game Font')}
                   </span>
                 </label>
                 <label className="flex items-center gap-2 text-xs" style={{ color: 'var(--app-on-surface)' }}>
-                  <span>Shuffle</span>
+                  <span>{t('ui.gameContext.shuffle', 'Shuffle')}</span>
                   <input
                     id="font-shuffle-toggle"
                     type="checkbox"
@@ -954,8 +967,8 @@ function GameCanvas({ fontClass, loadedSettings }) {
                   color: 'var(--app-on-surface)',
                 }}
               >
-                <option value="default">Default</option>
-                <option value="lexend">Lexend / Noto Sans (dyslexia-friendly)</option>
+                <option value="default">{t('ui.gameContext.fontDefault', 'Default')}</option>
+                <option value="lexend">{t('ui.gameContext.fontLexendDyslexia', 'Lexend / Noto Sans (dyslexia-friendly)')}</option>
                 <option value="comic-sans">Comic Sans</option>
                 <option value="arial">Arial</option>
                 <option value="verdana">Verdana</option>
@@ -987,7 +1000,7 @@ function GameCanvas({ fontClass, loadedSettings }) {
                 onMouseEnter={(e) => showInfo('darkMode', e)}
                 onMouseLeave={() => setShowInfoPopup(false)}
               >
-                Dark Mode
+                {t('ui.gameContext.darkModeLabel', 'Dark Mode')}
               </span>
               <input
                 id="high-contrast-toggle"
@@ -1041,7 +1054,7 @@ function GameCanvas({ fontClass, loadedSettings }) {
                 onMouseEnter={(e) => showInfo('slowRiver', e)}
                 onMouseLeave={() => setShowInfoPopup(false)}
               >
-                Slow River Mode
+                {t('ui.gameContext.slowRiverLabel', 'Slow River Mode')}
               </span>
               <input
                 id="slow-river-toggle"
@@ -1059,7 +1072,7 @@ function GameCanvas({ fontClass, loadedSettings }) {
                 onMouseEnter={(e) => showInfo('clickMode', e)}
                 onMouseLeave={() => setShowInfoPopup(false)}
               >
-                Click Mode
+                {t('ui.gameContext.clickModeLabel', 'Click Mode')}
               </span>
               <input
                 id="click-mode-toggle"
@@ -1077,7 +1090,7 @@ function GameCanvas({ fontClass, loadedSettings }) {
                 onMouseEnter={(e) => showInfo('associationMode', e)}
                 onMouseLeave={() => setShowInfoPopup(false)}
               >
-                Association Mode
+                {t('ui.gameContext.associationModeLabel', 'Association Mode')}
               </span>
               <input
                 id="association-mode-toggle"

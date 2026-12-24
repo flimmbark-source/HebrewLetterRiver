@@ -18,6 +18,7 @@ import {
   VOWEL_COLORS
 } from '../../lib/vowelLayoutDerivation.js';
 import { setLearnedLayout } from '../../lib/vowelLayoutProgress.js';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 export function VowelLayoutTeachingModal({
   isVisible,
@@ -29,6 +30,7 @@ export function VowelLayoutTeachingModal({
   practiceFontClass = '',
   appFontClass = ''
 }) {
+  const { t } = useLocalization();
   if (!isVisible) {
     return null;
   }
@@ -88,12 +90,12 @@ export function VowelLayoutTeachingModal({
           />
 
           <h2 className={`${appFontClass} text-2xl font-bold text-white`}>
-            {teachingContent.title}
+            {t('ui.vowelLayoutTeaching.title', '{{sequence}} Pattern', { sequence: vowelSequence })}
           </h2>
 
           {/* Vowel sequence with colored dots */}
           <div className="mt-3 flex items-center gap-2">
-            <span className={`${appFontClass} text-sm text-slate-400`}>Vowel sequence:</span>
+            <span className={`${appFontClass} text-sm text-slate-400`}>{t('ui.vowelLayoutTeaching.sequenceLabel', 'Vowel sequence:')}</span>
             <div className="flex items-center gap-2">
               {vowelTokens.map((token, idx) => (
                 <React.Fragment key={idx}>
@@ -102,7 +104,7 @@ export function VowelLayoutTeachingModal({
                     <div
                       className="h-4 w-4 rounded-full ring-2 ring-slate-600"
                       style={{ backgroundColor: VOWEL_COLORS[token] }}
-                      title={`${token} vowel`}
+                      title={t('ui.vowelLayoutTeaching.tokenVowel', '{{token}} vowel', { token })}
                     />
                     <span className={`${appFontClass} text-xs font-bold text-white`}>
                       {token}
@@ -117,7 +119,7 @@ export function VowelLayoutTeachingModal({
         {/* Rules Section */}
         <div className="mb-6">
           <h3 className={`${appFontClass} mb-3 text-lg font-semibold text-white`}>
-            Vowel sounds:
+            {t('ui.vowelLayoutTeaching.soundsHeading', 'Vowel sounds:')}
           </h3>
           <ul className="space-y-1">
             {teachingContent.rules.map((rule, idx) => (
@@ -125,7 +127,7 @@ export function VowelLayoutTeachingModal({
                 key={idx}
                 className={`${appFontClass} text-base text-slate-200`}
               >
-                {rule}
+                {`${idx + 1}. ${t(`ui.vowelLayoutTeaching.sounds.${vowelTokens[idx]}`, rule.replace(/^\d+\. /, ''))}`}
               </li>
             ))}
           </ul>
@@ -137,13 +139,13 @@ export function VowelLayoutTeachingModal({
             onClick={handleGotIt}
             className={`${appFontClass} rounded-full bg-blue-600 px-8 py-3 font-semibold text-white transition-colors hover:bg-blue-500`}
           >
-            Got it! ✓
+            {t('ui.vowelLayoutTeaching.gotIt', 'Got it! ✓')}
           </button>
           <button
             onClick={onClose}
             className={`${appFontClass} rounded-full border border-slate-600 bg-slate-800 px-8 py-3 font-semibold text-white transition-colors hover:bg-slate-700`}
           >
-            Close
+            {t('ui.vowelLayoutTeaching.close', 'Close')}
           </button>
         </div>
       </div>

@@ -16,6 +16,7 @@ import CombatScreen from './CombatScreen.jsx';
 import SentenceCombatScreen from './SentenceCombatScreen.jsx';
 import RunEndScreen from './RunEndScreen.jsx';
 import './DeepScript.css';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 /**
  * DeepScriptMode — top-level orchestrator for the Deep Script game mode.
@@ -59,6 +60,7 @@ function getGuidedCombatCount(packSize) {
 }
 
 export default function DeepScriptMode({ onBack, packWords, onRunComplete, isGuidedPackRun = false, languageId = 'hebrew' }) {
+  const { t } = useLocalization();
   const hasCustomWordPool = !!(packWords && packWords.length > 0);
   const isHebrew = languageId === 'hebrew';
   const previousFloorWordIdsRef = useRef(new Set());
@@ -723,11 +725,11 @@ export default function DeepScriptMode({ onBack, packWords, onRunComplete, isGui
           encounterProgress={`${sentenceEncounterIndex + 1}/${sentenceEncounters.length}`}
         />
         {isPauseMenuOpen && (
-          <div className="ds-pause-overlay" role="dialog" aria-modal="true" aria-label="Game menu">
+          <div className="ds-pause-overlay" role="dialog" aria-modal="true" aria-label={t('ui.deepScriptMode.gameMenu', 'Game menu')}>
             <div className="ds-pause-menu">
-              <button type="button" className="ds-pause-btn" onClick={handleResumeGame}>Resume</button>
-              <button type="button" className="ds-pause-btn" onClick={handleReturnToMenu}>Menu</button>
-              <button type="button" className="ds-pause-btn" onClick={handleOpenSettings}>Settings</button>
+              <button type="button" className="ds-pause-btn" onClick={handleResumeGame}>{t('ui.deepScriptMode.resume', 'Resume')}</button>
+              <button type="button" className="ds-pause-btn" onClick={handleReturnToMenu}>{t('ui.deepScriptMode.menu', 'Menu')}</button>
+              <button type="button" className="ds-pause-btn" onClick={handleOpenSettings}>{t('ui.deepScriptMode.settings', 'Settings')}</button>
             </div>
           </div>
         )}
@@ -788,11 +790,11 @@ export default function DeepScriptMode({ onBack, packWords, onRunComplete, isGui
           isPaused={isPauseMenuOpen}
         />
         {isPauseMenuOpen && (
-          <div className="ds-pause-overlay" role="dialog" aria-modal="true" aria-label="Game menu">
+          <div className="ds-pause-overlay" role="dialog" aria-modal="true" aria-label={t('ui.deepScriptMode.gameMenu', 'Game menu')}>
             <div className="ds-pause-menu">
-              <button type="button" className="ds-pause-btn" onClick={handleResumeGame}>Resume</button>
-              <button type="button" className="ds-pause-btn" onClick={handleReturnToMenu}>Menu</button>
-              <button type="button" className="ds-pause-btn" onClick={handleOpenSettings}>Settings</button>
+              <button type="button" className="ds-pause-btn" onClick={handleResumeGame}>{t('ui.deepScriptMode.resume', 'Resume')}</button>
+              <button type="button" className="ds-pause-btn" onClick={handleReturnToMenu}>{t('ui.deepScriptMode.menu', 'Menu')}</button>
+              <button type="button" className="ds-pause-btn" onClick={handleOpenSettings}>{t('ui.deepScriptMode.settings', 'Settings')}</button>
             </div>
           </div>
         )}
@@ -823,11 +825,11 @@ export default function DeepScriptMode({ onBack, packWords, onRunComplete, isGui
         memoryGateWordsRemaining={memoryGateWordsRemaining}
       />
       {isPauseMenuOpen && (
-        <div className="ds-pause-overlay" role="dialog" aria-modal="true" aria-label="Game menu">
+        <div className="ds-pause-overlay" role="dialog" aria-modal="true" aria-label={t('ui.deepScriptMode.gameMenu', 'Game menu')}>
           <div className="ds-pause-menu">
-            <button type="button" className="ds-pause-btn" onClick={handleResumeGame}>Resume</button>
-            <button type="button" className="ds-pause-btn" onClick={handleReturnToMenu}>Menu</button>
-            <button type="button" className="ds-pause-btn" onClick={handleOpenSettings}>Settings</button>
+            <button type="button" className="ds-pause-btn" onClick={handleResumeGame}>{t('ui.deepScriptMode.resume', 'Resume')}</button>
+            <button type="button" className="ds-pause-btn" onClick={handleReturnToMenu}>{t('ui.deepScriptMode.menu', 'Menu')}</button>
+            <button type="button" className="ds-pause-btn" onClick={handleOpenSettings}>{t('ui.deepScriptMode.settings', 'Settings')}</button>
           </div>
         </div>
       )}

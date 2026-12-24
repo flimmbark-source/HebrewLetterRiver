@@ -1,5 +1,22 @@
 import React from 'react';
 import PropTypes from 'prop-types';
+import { useLocalization } from '../context/LocalizationContext.jsx';
+
+function LoadErrorMessage({ featureName }) {
+  const { t } = useLocalization();
+  return featureName
+    ? t('ui.featureErrorBoundary.unableToLoad', 'Unable to load {{feature}}', { feature: featureName })
+    : t('ui.featureErrorBoundary.unableToLoadFeature', 'Unable to load this feature');
+}
+
+function RetryLabel() {
+  const { t } = useLocalization();
+  return t('ui.featureErrorBoundary.tryAgain', 'Try again');
+}
+
+LoadErrorMessage.propTypes = {
+  featureName: PropTypes.string
+};
 
 /**
  * Feature-level Error Boundary
@@ -33,14 +50,14 @@ class FeatureErrorBoundary extends React.Component {
       return (
         <div className="p-4 bg-slate-800/50 rounded-lg border border-slate-700">
           <p className="text-sm text-slate-400 text-center">
-            {this.props.message || `Unable to load ${this.props.featureName || 'this feature'}`}
+            {this.props.message || <LoadErrorMessage featureName={this.props.featureName} />}
           </p>
           {this.props.showRetry && (
             <button
               onClick={() => this.setState({ hasError: false, error: null })}
               className="mt-2 w-full text-xs text-cyan-400 hover:text-cyan-300"
             >
-              Try again
+              <RetryLabel />
             </button>
           )}
         </div>

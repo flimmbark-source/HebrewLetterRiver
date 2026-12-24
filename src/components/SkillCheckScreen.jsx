@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { useLocalization } from '../context/LocalizationContext.jsx';
-import { getNativeScript, getMeaning } from '../lib/vocabLanguageAdapter.js';
+import { getNativeScript, getDisplayScript, getMeaning } from '../lib/vocabLanguageAdapter.js';
+import { getDisplaySentence } from '../lib/hebrewSentenceDisplay.js';
 
 function shuffleArray(arr) {
   const copy = [...arr];
@@ -11,8 +12,15 @@ function shuffleArray(arr) {
   return copy;
 }
 
-function getItemLabel(item) {
-  return item.name || item.sound || item.id;
+export function getItemLabel(item) {
+  // A "name" that is just the glyph again (common for kana, Devanagari,
+  // Bengali) would make the answer identical to the prompt, so fall back to
+  // the romanization instead.
+  // Latin-script packs repeat the letter as its romanization, so compare
+  // case-insensitively and fall through to the sound (e.g. "bee").
+  const glyph = String(item.symbol ?? '').toLowerCase();
+  const candidates = [item.name, item.transliteration, item.sound, item.pronunciation];
+  return candidates.find((c) => c && String(c).toLowerCase() !== glyph) || item.name || item.id;
 }
 
 function getItemSymbol(item) {
@@ -73,7 +81,7 @@ function buildVocabQuestions(words, count = 3) {
     const correctMeaning = correctWord.translation || correctWord.meaning || correctWord.id;
     return {
       type: 'vocab',
-      display: getNativeScript(correctWord) || correctWord.id,
+      display: getDisplayScript(correctWord) || correctWord.id,
       prompt: 'What does this word mean?',
       correctId: correctWord.id,
       choices: choices.map((c) => ({
@@ -108,7 +116,7 @@ function buildSentenceQuestions(sentences, count = 2) {
     const choices = shuffleArray([correctSentence, ...distractors]);
     return {
       type: 'sentence',
-      display: correctSentence.nativeScript ?? correctSentence.hebrew,
+      display: getDisplaySentence(correctSentence.nativeScript ?? correctSentence.hebrew),
       prompt: 'What does this sentence mean?',
       correctId: correctSentence.id,
       choices: choices.map((s) => ({
@@ -190,7 +198,7 @@ function getTypeLabel(type) {
  *   sentences: object[] — sentence objects (needed for 'sentence' type)
  */
 export default function SkillCheckScreen({ onComplete, onSkip, questionTypes = ['letter'], vocabWords = [], sentences = [], questionCounts = null }) {
-  const { languagePack } = useLocalization();
+  const { languagePack, t } = useLocalization();
   const textDirection = languagePack?.metadata?.textDirection ?? 'ltr';
   const questions = useMemo(
     () => buildAllQuestions(languagePack, vocabWords, sentences, questionTypes, questionCounts),
@@ -305,7 +313,7 @@ export default function SkillCheckScreen({ onComplete, onSkip, questionTypes = [
             className="text-lg font-bold sm:text-xl"
             style={{ fontFamily: '"Baloo 2", system-ui, sans-serif', color: 'var(--app-on-surface)' }}
           >
-            Quick Skill Check
+            {t('ui.skillCheck.title', 'Quick Skill Check')}
           </h2>
           <button
             type="button"
@@ -313,7 +321,7 @@ export default function SkillCheckScreen({ onComplete, onSkip, questionTypes = [
             className="rounded-full px-4 py-1.5 text-sm font-semibold transition-colors"
             style={{ color: 'var(--app-muted)', background: 'var(--app-surface, transparent)' }}
           >
-            Skip
+            {t('ui.skillCheck.skip', 'Skip')}
           </button>
         </div>
 
@@ -346,14 +354,14 @@ export default function SkillCheckScreen({ onComplete, onSkip, questionTypes = [
               color: 'var(--app-primary)'
             }}
           >
-            {getTypeLabel(question.type)}
+            {t(`ui.skillCheck.types.${question.type}`, getTypeLabel(question.type))}
           </span>
         </div>
 
         {/* Display area */}
         <div className="mt-6 mb-6">
           <p className="mb-3 text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--app-muted)' }}>
-            {question.prompt}
+            {t(`ui.skillCheck.prompts.${question.type}`, question.prompt)}
           </p>
           {isCompactScriptDisplay ? (
             <div
@@ -434,7 +442,7 @@ export default function SkillCheckScreen({ onComplete, onSkip, questionTypes = [
         </div>
 
         <p className="mt-5 text-xs" style={{ color: 'var(--app-muted)' }}>
-          {currentIndex + 1} of {totalQuestions}
+          {t('ui.skillCheck.progress', '{{current}} of {{total}}', { current: currentIndex + 1, total: totalQuestions })}
         </p>
       </div>
     </div>

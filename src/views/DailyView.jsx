@@ -20,18 +20,21 @@ const TASK_COLORS = {
 };
 
 function TaskCard({ task, onClaim, claiming }) {
+  const { t } = useLocalization();
   const percentage = Math.min((task.progress ?? 0) / task.goal, 1) * 100;
   const rewardValue = Number.isFinite(task.rewardStars) ? Math.max(0, task.rewardStars) : 0;
   const formattedReward = rewardValue.toLocaleString();
-  const modeLabel = MODE_LABELS[task.mode] ?? null;
+  const modeLabel = MODE_LABELS[task.mode]
+    ? t(`ui.dailyView.modes.${task.mode}`, MODE_LABELS[task.mode])
+    : null;
   const claimable = Boolean(task.rewardClaimable) && !task.rewardClaimed;
   const statusLabel = task.rewardClaimed
-    ? 'Reward collected'
+    ? t('ui.dailyView.rewardCollected', 'Reward collected')
     : claimable
-    ? `Claim +${formattedReward}`
+    ? t('ui.dailyView.claimReward', 'Claim +{{reward}}', { reward: formattedReward })
     : task.completed
-    ? 'Quest complete'
-    : 'In progress…';
+    ? t('ui.dailyView.questComplete', 'Quest complete')
+    : t('ui.dailyView.inProgressEllipsis', 'In progress…');
   const tc = TASK_COLORS[task.id] ?? TASK_COLORS.default;
   return (
     <div
@@ -68,7 +71,7 @@ function TaskCard({ task, onClaim, claiming }) {
             : { background: 'var(--app-secondary-container)', color: 'var(--app-secondary)' }
           }
         >
-          {task.completed ? 'Complete' : 'In Progress'}
+          {task.completed ? t('ui.dailyView.complete', 'Complete') : t('ui.dailyView.inProgress', 'In Progress')}
         </span>
       </div>
       <div className="mt-4 h-2.5 w-full overflow-hidden rounded-full" style={{ background: 'rgba(0,0,0,0.06)' }}>
@@ -83,13 +86,13 @@ function TaskCard({ task, onClaim, claiming }) {
       {rewardValue > 0 && (
         <div className="mt-4 space-y-3 rounded-xl p-4" style={{ background: tc.bg, border: `1px solid ${tc.accent}22` }}>
           <div className="flex items-center justify-between">
-            <span className="text-xs font-bold" style={{ color: tc.accent }}>Quest reward</span>
+            <span className="text-xs font-bold" style={{ color: tc.accent }}>{t('ui.dailyView.questReward', 'Quest reward')}</span>
             <span className="flex items-center gap-1 text-xs font-bold" style={{ color: tc.accent }}>
               +{formattedReward} <Icon name="star" className="text-sm" filled />
             </span>
           </div>
           {task.rewardClaimed ? (
-            <p className="text-xs font-semibold" style={{ color: 'var(--app-muted)' }}>Reward collected</p>
+            <p className="text-xs font-semibold" style={{ color: 'var(--app-muted)' }}>{t('ui.dailyView.rewardCollected', 'Reward collected')}</p>
           ) : (
             <button
               type="button"
@@ -98,7 +101,7 @@ function TaskCard({ task, onClaim, claiming }) {
               className="btn-press w-full rounded-xl px-4 py-2.5 text-sm font-bold shadow-sm transition-all disabled:cursor-not-allowed disabled:opacity-60"
               style={{ background: tc.accent, color: '#fff' }}
             >
-              {claiming ? 'Claiming…' : `Claim +${formattedReward}`}
+              {claiming ? t('ui.dailyView.claiming', 'Claiming…') : t('ui.dailyView.claimReward', 'Claim +{{reward}}', { reward: formattedReward })}
             </button>
           )}
         </div>
@@ -184,10 +187,13 @@ export default function DailyView() {
 
   const claimedDate = daily?.claimedAt ? new Date(daily.claimedAt).toLocaleDateString() : null;
 
+  // {{letter}} is left unfilled so the styled letter can be placed where the translation puts it.
+  const [focusTipBefore, focusTipAfter = ''] = t('ui.dailyView.tipFocus', 'Focus tracks perfect catches featuring {{letter}} — drop with precision.').split('{{letter}}');
+
   if (!daily) {
     return (
       <div className="rounded-2xl p-8 text-center" style={{ background: 'var(--app-surface)', border: '1px solid var(--app-card-border)', color: 'var(--app-muted)' }}>
-        Loading daily quests…
+        {t('ui.dailyView.loading', 'Loading daily quests…')}
       </div>
     );
   }
@@ -224,11 +230,15 @@ export default function DailyView() {
               className="shrink-0 rounded-full px-5 py-2.5 text-sm font-bold shadow-lg disabled:cursor-not-allowed disabled:opacity-60"
               style={{ background: 'var(--app-secondary)', color: '#fff', boxShadow: '0 2px 0 rgba(0,0,0,0.15), 0 4px 12px rgba(176, 120, 48, 0.3)' }}
             >
-              {claiming ? 'Claiming…' : `Claim all +${formatNumber(rewardStars)}`}
+              {claiming ? t('ui.dailyView.claiming', 'Claiming…') : t('ui.dailyView.claimAll', 'Claim all +{{stars}}', { stars: formatNumber(rewardStars) })}
             </button>
           ) : (
             <span className="shrink-0 rounded-full px-4 py-2 text-xs font-semibold" style={{ border: '1px solid rgba(255,255,255,0.2)', color: 'rgba(255,255,255,0.7)' }}>
-              {rewardClaimed ? `Claimed ${claimedDate ?? 'today'}` : 'Keep going!'}
+              {rewardClaimed
+                ? claimedDate
+                  ? t('ui.dailyView.claimedOn', 'Claimed {{date}}', { date: claimedDate })
+                  : t('ui.dailyView.claimedToday', 'Claimed today')
+                : t('ui.dailyView.keepGoing', 'Keep going!')}
             </span>
           )}
         </div>
@@ -246,13 +256,13 @@ export default function DailyView() {
       </section>
 
       <section className="card-elevated rounded-2xl p-6">
-        <h2 className="text-lg font-bold" style={{ color: 'var(--app-on-surface)', fontFamily: '"Baloo 2", system-ui, sans-serif' }}>Tips for today&apos;s run</h2>
+        <h2 className="text-lg font-bold" style={{ color: 'var(--app-on-surface)', fontFamily: '"Baloo 2", system-ui, sans-serif' }}>{t('ui.dailyView.tipsTitle', "Tips for today's run")}</h2>
         <ul className="mt-3 space-y-2 text-sm" style={{ color: 'var(--app-muted)' }}>
-          <li>• Warm-Up completes when you finish two full game sessions.</li>
+          <li>• {t('ui.dailyView.tipWarmup', 'Warm-Up completes when you finish two full game sessions.')}</li>
           <li>
-            • Focus tracks perfect catches featuring <span className={`${fontClass} text-2xl`} style={{ color: 'var(--app-primary)' }}>{focusLetter}</span> — drop with precision.
+            • {focusTipBefore}<span className={`${fontClass} text-2xl`} style={{ color: 'var(--app-primary)' }}>{focusLetter}</span>{focusTipAfter}
           </li>
-          <li>• Spice checks your constraint — toggle the setting before you press start and finish a session to clear it.</li>
+          <li>• {t('ui.dailyView.tipSpice', 'Spice checks your constraint — toggle the setting before you press start and finish a session to clear it.')}</li>
         </ul>
       </section>
     </div>

@@ -4,6 +4,7 @@ import { useLocalization } from '../../../context/LocalizationContext.jsx';
 import { evaluateWithVariants } from '../../../lib/translationEvaluator.ts';
 import { useLanguage } from '../../../context/LanguageContext.jsx';
 import { getLanguageName } from '../../../lib/vocabLanguageAdapter.js';
+import { getDisplaySentence } from '../../../lib/hebrewSentenceDisplay.js';
 
 /**
  * TypeInput Module
@@ -126,7 +127,7 @@ export default function TypeInput({ line, onResult, mode = 'auto' }) {
           className="text-center text-2xl font-semibold text-slate-100 leading-relaxed"
           dir={displayMode === 'hebrew' ? 'rtl' : 'ltr'}
         >
-          {displayMode === 'english' ? line.en : line.he}
+          {displayMode === 'english' ? line.en : getDisplaySentence(line.he)}
         </div>
 
         {/* Audio hint */}

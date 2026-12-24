@@ -1,8 +1,10 @@
 import React, { useState, useMemo } from 'react';
 import { getRandomUpgrades } from '../../data/deepScript/upgrades.js';
 import RunStatusBar from './RunStatusBar.jsx';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 export default function ShrineScreen({ runState, onComplete }) {
+  const { t } = useLocalization();
   const [selectedId, setSelectedId] = useState(null);
   const [confirmed, setConfirmed] = useState(false);
   const options = useMemo(
@@ -22,8 +24,8 @@ export default function ShrineScreen({ runState, onComplete }) {
 
       <div className="ds-shrine-content">
         <div className="ds-shrine-icon">🏛️</div>
-        <h2 className="ds-shrine-title">Ancient Shrine</h2>
-        <p className="ds-shrine-desc">Choose a blessing to carry forward</p>
+        <h2 className="ds-shrine-title">{t('ui.shrineScreen.title', 'Ancient Shrine')}</h2>
+        <p className="ds-shrine-desc">{t('ui.shrineScreen.subtitle', 'Choose a blessing to carry forward')}</p>
 
         <div className="ds-shrine-options">
           {options.map(upgrade => (
@@ -49,7 +51,7 @@ export default function ShrineScreen({ runState, onComplete }) {
           onClick={handleConfirm}
           disabled={!selectedId || confirmed}
         >
-          {confirmed ? 'Blessed' : 'Accept Blessing'}
+          {confirmed ? t('ui.shrineScreen.blessed', 'Blessed') : t('ui.shrineScreen.accept', 'Accept Blessing')}
         </button>
       </div>
     </div>

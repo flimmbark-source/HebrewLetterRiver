@@ -10,6 +10,7 @@ import {
 import WordHelperModal from './WordHelperModal.jsx';
 import SentenceIntroPopup from './SentenceIntroPopup.jsx';
 import { useSentenceIntro } from '../hooks/useSentenceIntro.js';
+import { displaySlice } from '../lib/hebrewSentenceDisplay.js';
 
 function normalizeWord(word) {
   return word
@@ -87,7 +88,7 @@ function evaluateTranslation(correctSentence, response) {
   };
 }
 
-function SentenceWordSpan({ word, onClick }) {
+function SentenceWordSpan({ word, sentenceText, onClick }) {
   return (
     <button
       type="button"
@@ -95,7 +96,7 @@ function SentenceWordSpan({ word, onClick }) {
       className="px-1 py-0.5 text-lg font-semibold text-slate-800 underline decoration-dotted decoration-amber-500 whitespace-nowrap transition-all hover:scale-105 hover:text-amber-700"
       style={{ lineHeight: '1.75rem' }}
     >
-      {word.surface || word.hebrew}
+      {sentenceText ? displaySlice(sentenceText, word.start, word.end + 1) : (word.surface || word.hebrew)}
     </button>
   );
 }
@@ -107,6 +108,7 @@ SentenceWordSpan.propTypes = {
     start: PropTypes.number.isRequired,
     end: PropTypes.number.isRequired
   }).isRequired,
+  sentenceText: PropTypes.string,
   onClick: PropTypes.func.isRequired
 };
 
@@ -116,7 +118,7 @@ function buildSentenceNodes(sentence, onWordClick) {
 
   sentence.words.forEach((word, idx) => {
     if (word.start > cursor) {
-      const between = sentence.hebrew.slice(cursor, word.start);
+      const between = displaySlice(sentence.hebrew, cursor, word.start);
       nodes.push(
         <span key={`gap-${idx}`} className="text-lg text-slate-800 whitespace-nowrap">
           {between}
@@ -125,7 +127,7 @@ function buildSentenceNodes(sentence, onWordClick) {
     }
 
     nodes.push(
-      <SentenceWordSpan key={`word-${idx}`} word={word} onClick={onWordClick} />
+      <SentenceWordSpan key={`word-${idx}`} word={word} sentenceText={sentence.hebrew} onClick={onWordClick} />
     );
     cursor = word.end + 1;
   });
@@ -133,7 +135,7 @@ function buildSentenceNodes(sentence, onWordClick) {
   if (cursor < sentence.hebrew.length) {
     nodes.push(
       <span key="tail" className="text-lg text-slate-800 whitespace-nowrap">
-        {sentence.hebrew.slice(cursor)}
+        {displaySlice(sentence.hebrew, cursor, sentence.hebrew.length)}
       </span>
     );
   }

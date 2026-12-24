@@ -12,7 +12,12 @@
  * - Designed to run in GitHub Codespaces with secrets configured
  * 
  * USAGE:
- *   node scripts/generateCafeTalkLexiconsWithDeepL.mjs
+ *   node scripts/generateCafeTalkLexiconsWithDeepL.mjs              (fill placeholders only)
+ *   node scripts/generateCafeTalkLexiconsWithDeepL.mjs --overwrite  (retranslate everything;
+ *     this discards hand corrections, so review the diff before committing)
+ *
+ * Every machine translation still needs human review: single words are
+ * ambiguous even with part-of-speech context.
  * 
  * Then run tests/build to ensure validation passes.
  */
@@ -27,6 +32,7 @@ const __dirname = path.dirname(__filename);
 
 // Validate DeepL API key is available
 const DEEPL_AUTH_KEY = process.env.DEEPL_AUTH_KEY;
+const OVERWRITE = process.argv.includes('--overwrite');
 if (!DEEPL_AUTH_KEY) {
   console.error('ERROR: DEEPL_AUTH_KEY environment variable is not set.');
   console.error('In GitHub Codespaces, add it as a secret and restart.');
@@ -82,11 +88,13 @@ try {
  * @param {string} targetLang - DeepL target language code
  * @returns {Promise<string[]>} Translated texts
  */
-async function translateWithDeepL(texts, targetLang) {
+async function translateWithDeepL(texts, targetLang, context) {
   return new Promise((resolve, reject) => {
     const postData = new URLSearchParams();
     texts.forEach(text => postData.append('text', text));
     postData.append('target_lang', targetLang);
+    postData.append('source_lang', 'EN');
+    if (context) postData.append('context', context);
     postData.append('auth_key', DEEPL_AUTH_KEY);
 
     const options = {
@@ -130,55 +138,52 @@ async function translateWithDeepL(texts, targetLang) {
   });
 }
 
+// Part of speech for every canonical word. Lone English words are ambiguous
+// ("finish", "drink", "like"); without this DeepL picked nouns, imperatives
+// and even UI-label translations ("go" -> "go to website").
+const VERBS = 'go come see hear say tell ask think know want need like love hate make do get give take find lose try eat drink sleep work study buy pay help wait leave arrive start finish stop'.split(' ');
+const ADJECTIVES = 'happy sad angry scared surprised tired excited bored worried confused okay fine great bad terrible wonderful nice beautiful ugly strange early late'.split(' ');
+const PRONOUNS = 'I you he she we they who someone everyone nobody something nothing everything'.split(' ');
+const NOUNS = 'friend family person people child parent neighbor stranger home house place time day money food water coffee weather book phone car street city country language word thing problem question answer idea'.split(' ');
+
+function partOfSpeech(wordId) {
+  if (VERBS.includes(wordId)) return 'verb';
+  if (ADJECTIVES.includes(wordId)) return 'adjective';
+  if (PRONOUNS.includes(wordId)) return 'pronoun';
+  if (NOUNS.includes(wordId)) return 'noun';
+  return 'adverb or conjunction';
+}
+
 /**
- * Prepare contextual strings for better translation quality
- * @param {string} word - The word to translate
- * @param {string} wordId - The word ID
- * @returns {string} Contextualized string
+ * DeepL "context" text (not translated, only guides the translation)
+ * @param {string} wordId
+ * @returns {string}
  */
-function prepareForTranslation(word, wordId) {
-  // For discourse markers, add punctuation for context
-  const discourseMarkers = ['so', 'but', 'well', 'actually', 'maybe', 'probably', 'basically', 'anyway'];
-  if (discourseMarkers.includes(wordId)) {
-    return `${word.charAt(0).toUpperCase()}${word.slice(1)},`;
-  }
-  
-  // For question words, keep as-is or add context
-  if (['who', 'when', 'what', 'where', 'why', 'how'].includes(wordId)) {
-    return `${word.charAt(0).toUpperCase()}${word.slice(1)}?`;
-  }
-  
-  // Default: capitalize first letter for proper noun handling
-  return word.charAt(0).toUpperCase() + word.slice(1);
+function contextFor(wordId) {
+  const pos = partOfSpeech(wordId);
+  const form = pos === 'verb'
+    ? 'the dictionary (infinitive) form, not an imperative'
+    : pos === 'adjective' ? 'the base masculine singular form' : 'the most common everyday word';
+  return `Vocabulary list for beginner language learners. Translate this single English ${pos} as one entry, using ${form}. Not a website or app label.`;
 }
 
 /**
  * Post-process translated text
  * @param {string} translated - Translated text
- * @param {string} originalWord - Original English word
  * @returns {string} Cleaned translation
  */
-function postProcessTranslation(translated, originalWord) {
-  // Remove added punctuation if it was just for context
-  let cleaned = translated.trim();
-  
-  // If we added a comma for context and it's still there, remove it
-  if (cleaned.endsWith(',')) {
-    cleaned = cleaned.slice(0, -1).trim();
-  }
-  
-  // If we added a question mark and it's preserved, keep it only if appropriate
-  // (In many languages, question words don't need the ? at word level)
-  if (cleaned.endsWith('?') && !originalWord.endsWith('?')) {
-    cleaned = cleaned.slice(0, -1).trim();
-  }
-  
-  // Lowercase unless it's a pronoun like "I"
-  if (originalWord !== 'I') {
-    cleaned = cleaned.toLowerCase();
-  }
-  
-  return cleaned;
+function postProcessTranslation(translated) {
+  return translated.trim().replace(/[.,:;!?¿¡、。，？！]+$/u, '').replace(/^[¿¡]/u, '').trim();
+}
+
+/**
+ * True when an entry still needs translating. An entry equal to the English
+ * word only counts when the whole file is still English placeholders, so
+ * genuine cognates (French "question", Spanish "idea") are left alone.
+ */
+function isPlaceholder(word, value, fileIsPlaceholder) {
+  if (value === undefined || value === '') return true;
+  return fileIsPlaceholder && value === word.en;
 }
 
 /**
@@ -202,87 +207,66 @@ async function generateLexicon(languageId, deeplLang) {
       lexicon[word.id] = word.en;
     });
     console.log(`✓ English lexicon created (${Object.keys(lexicon).length} words)`);
-    return lexicon;
+    return { lexicon, transliterations: null, changed: [] };
   }
   
-  // Prepare texts for translation
-  const textsToTranslate = CAFE_TALK_WORDS.map(word => 
-    prepareForTranslation(word.en, word.id)
-  );
-  
-  // Translate in batches (DeepL allows up to 50 texts per request)
-  const BATCH_SIZE = 50;
-  const allTranslations = [];
-  
-  for (let i = 0; i < textsToTranslate.length; i += BATCH_SIZE) {
-    const batch = textsToTranslate.slice(i, i + BATCH_SIZE);
-    console.log(`  Translating batch ${Math.floor(i / BATCH_SIZE) + 1}/${Math.ceil(textsToTranslate.length / BATCH_SIZE)}...`);
-    
-    try {
-      const translations = await translateWithDeepL(batch, deeplLang);
-      allTranslations.push(...translations);
-      
-      // Rate limiting: wait 1 second between batches
-      if (i + BATCH_SIZE < textsToTranslate.length) {
-        await new Promise(resolve => setTimeout(resolve, 1000));
-      }
-    } catch (error) {
-      console.error(`  ✗ Batch translation failed: ${error.message}`);
-      throw error;
-    }
+  const existing = await loadExisting(languageId);
+  const lexicon = { ...existing.lexicon };
+  const englishCount = CAFE_TALK_WORDS.filter(word => existing.lexicon[word.id] === word.en).length;
+  const fileIsPlaceholder = englishCount > CAFE_TALK_WORDS.length / 2;
+  const todo = CAFE_TALK_WORDS.filter(word => OVERWRITE || isPlaceholder(word, existing.lexicon[word.id], fileIsPlaceholder));
+  console.log(`  ${todo.length} of ${CAFE_TALK_WORDS.length} entries need translation${OVERWRITE ? ' (--overwrite)' : ''}`);
+
+  // One request per part of speech so each batch gets matching context
+  const groups = {};
+  for (const word of todo) (groups[partOfSpeech(word.id)] ??= []).push(word);
+  for (const words of Object.values(groups)) {
+    const translations = await translateWithDeepL(words.map(w => w.en), deeplLang, contextFor(words[0].id));
+    words.forEach((word, i) => { lexicon[word.id] = postProcessTranslation(translations[i]); });
+    await new Promise(resolve => setTimeout(resolve, 1000));
   }
-  
-  // Post-process and build lexicon
-  const lexicon = {};
-  CAFE_TALK_WORDS.forEach((word, index) => {
-    lexicon[word.id] = postProcessTranslation(allTranslations[index], word.en);
-  });
-  
-  console.log(`✓ ${languageId} lexicon created (${Object.keys(lexicon).length} words)`);
-  return lexicon;
+
+  return { lexicon, transliterations: existing.transliterations, changed: todo.map(w => w.id) };
+}
+
+async function loadExisting(languageId) {
+  const file = path.join(__dirname, `../src/data/readingTexts/cafeTalk/lexicon/${languageId}.js`);
+  if (!fs.existsSync(file)) return { lexicon: {}, transliterations: {} };
+  const mod = await import(`file://${file}?t=${Date.now()}`);
+  return { lexicon: mod.cafeTalkLexicon ?? {}, transliterations: mod.cafeTalkTransliterations ?? null };
 }
 
 /**
- * Write lexicon to file
+ * Write lexicon (and the existing transliterations, untouched) to file
  * @param {string} languageId - Language ID
- * @param {Object} lexicon - Lexicon object
+ * @param {{lexicon: Object, transliterations: Object|null, changed: string[]}} result
  */
-function writeLexicon(languageId, lexicon) {
-  const outputDir = path.join(__dirname, '../src/data/readingTexts/cafeTalk/lexicon');
-  if (!fs.existsSync(outputDir)) {
-    fs.mkdirSync(outputDir, { recursive: true });
-  }
-  
-  const outputPath = path.join(outputDir, `${languageId}.js`);
-  
-  // Format as a JS module with stable key ordering
-  const sortedKeys = Object.keys(lexicon).sort();
+function writeLexicon(languageId, { lexicon, transliterations, changed }) {
+  const outputPath = path.join(__dirname, `../src/data/readingTexts/cafeTalk/lexicon/${languageId}.js`);
+  const ordered = CAFE_TALK_WORDS.map(w => w.id).filter(id => id in lexicon);
+  const entry = (obj, id) => `  ${JSON.stringify(id)}: ${JSON.stringify(obj[id])},`;
   const lines = [
     '/**',
     ` * Cafe Talk Lexicon - ${languageId.charAt(0).toUpperCase() + languageId.slice(1)}`,
-    ' * Generated by scripts/generateCafeTalkLexiconsWithDeepL.mjs',
-    ' * DO NOT EDIT MANUALLY',
+    ' * Entries were machine-translated with scripts/generateCafeTalkLexiconsWithDeepL.mjs',
+    ' * and then reviewed by hand. Edits are welcome; the script only fills',
+    ' * placeholders unless run with --overwrite.',
     ' */',
     '',
-    'export const cafeTalkLexicon = {'
+    'export const cafeTalkLexicon = {',
+    ...ordered.map(id => entry(lexicon, id)),
+    '};',
+    ''
   ];
-  
-  sortedKeys.forEach(key => {
-    const value = lexicon[key].replace(/'/g, "\\'"); // Escape single quotes
-    lines.push(`  '${key}': '${value}',`);
-  });
-  
-  // Remove trailing comma from last entry
-  if (lines.length > 7) {
-    const lastLine = lines[lines.length - 1];
-    lines[lines.length - 1] = lastLine.slice(0, -1);
+  if (transliterations) {
+    lines.push('export const cafeTalkTransliterations = {', ...ordered.filter(id => id in transliterations).map(id => entry(transliterations, id)), '};', '');
   }
-  
-  lines.push('};');
-  lines.push('');
-  
   fs.writeFileSync(outputPath, lines.join('\n'), 'utf8');
   console.log(`  Written to ${outputPath}`);
+  const missing = transliterations ? changed.filter(id => id !== 'I') : [];
+  if (missing.length) {
+    console.warn(`  ⚠ Update cafeTalkTransliterations by hand for: ${missing.join(', ')}`);
+  }
 }
 
 /**
@@ -305,10 +289,10 @@ async function main() {
     const deeplLang = DEEPL_LANGUAGE_MAP[languageId];
     
     try {
-      const lexicon = await generateLexicon(languageId, deeplLang);
+      const result = await generateLexicon(languageId, deeplLang);
       
-      if (lexicon) {
-        writeLexicon(languageId, lexicon);
+      if (result && (result.changed.length || OVERWRITE)) {
+        writeLexicon(languageId, result);
         results.success.push(languageId);
       } else {
         results.skipped.push(languageId);

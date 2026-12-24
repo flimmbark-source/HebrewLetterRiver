@@ -9,7 +9,7 @@ import { useToast } from '../context/ToastContext.jsx';
 import { useJourney } from '../hooks/useJourney.js';
 import { TEST_OUT_PASS_RATIO } from '../lib/learningJourney.js';
 import { applyQuizMastery } from '../lib/quizMastery.js';
-import { getFormattedLanguageName } from '../lib/languageUtils.js';
+import { getFormattedLanguageName, getPracticeLanguageLabel } from '../lib/languageUtils.js';
 import { bridgeBuilderWords } from '../data/bridgeBuilderWords.js';
 import { allSentences } from '../data/sentences/index.ts';
 import ProfileEditorModal from '../components/ProfileEditorModal.jsx';
@@ -74,7 +74,7 @@ export default function HomeView() {
   }, [currentStage, languageId]);
 
   const displayLanguageOptions = useMemo(
-    () => languageOptions.map((option) => ({ ...option, name: getFormattedLanguageName(option, t) })),
+    () => languageOptions.map((option) => ({ ...option, name: getPracticeLanguageLabel(option, t) })),
     [languageOptions, t]
   );
 

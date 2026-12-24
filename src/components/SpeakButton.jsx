@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import ttsService from '../lib/ttsService';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 /**
  * SpeakButton Component
@@ -27,6 +28,7 @@ export default function SpeakButton({
   className = '',
   disabled = false,
 }) {
+  const { t } = useLocalization();
   const [isSpeaking, setIsSpeaking] = useState(false);
   const lastPointerDownAt = useRef(0);
 
@@ -108,8 +110,8 @@ export default function SpeakButton({
         minWidth: '40px',
         minHeight: '40px',
       }}
-      aria-label={variant === 'icon' ? 'Speak text' : undefined}
-      title="Speak word"
+      aria-label={variant === 'icon' ? t('ui.speakButton.speakText', 'Speak text') : undefined}
+      title={t('ui.speakButton.speakWord', 'Speak word')}
     >
       {/* Speaker Icon */}
       <span className={`text-lg ${isSpeaking ? 'animate-pulse' : ''}`}>
@@ -118,7 +120,7 @@ export default function SpeakButton({
 
       {/* Label (only for iconWithLabel variant) */}
       {variant === 'iconWithLabel' && (
-        <span>{isSpeaking ? 'Speaking...' : 'Speak'}</span>
+        <span>{isSpeaking ? t('ui.speakButton.speaking', 'Speaking...') : t('ui.speakButton.speak', 'Speak')}</span>
       )}
     </button>
   );

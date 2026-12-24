@@ -1,10 +1,12 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { nanoid } from 'nanoid/non-secure';
+import { useLocalization } from './LocalizationContext.jsx';
 
 const ToastContext = createContext({ addToast: () => {}, removeToast: () => {} });
 
 function Toast({ toast, onRemove }) {
   const [isExiting, setIsExiting] = useState(false);
+  const { t } = useLocalization();
 
   useEffect(() => {
     // Start fade out after 3 seconds
@@ -40,7 +42,7 @@ function Toast({ toast, onRemove }) {
         <button
           className="text-slate-500 hover:text-white transition-colors"
           onClick={() => onRemove(toast.id)}
-          aria-label="Dismiss notification"
+          aria-label={t('ui.toastContext.dismissNotification', 'Dismiss notification')}
         >
           ×
         </button>

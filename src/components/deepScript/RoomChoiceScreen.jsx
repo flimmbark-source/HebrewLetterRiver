@@ -3,8 +3,10 @@ import { getRoomDisplayInfo } from '../../data/deepScript/roomGenerator.js';
 import { getWordById } from '../../data/deepScript/words.js';
 import { ARCHIVE_REWARDS } from '../../data/deepScript/roomGenerator.js';
 import { getMeaning } from '../../lib/vocabLanguageAdapter.js';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 export default function RoomChoiceScreen({ node, runState, onSelect, onBack }) {
+  const { t } = useLocalization();
   if (!node) return null;
 
   const isMiniboss = node.choices.length === 1 && node.choices[0].type === 'miniboss';
@@ -33,17 +35,17 @@ export default function RoomChoiceScreen({ node, runState, onSelect, onBack }) {
           ))}
         </div>
         <div className="ds-rc-depth">
-          Room {runState.roomIndex + 1} / {runState.runMap.length}
+          {t('ui.roomChoiceScreen.roomProgress', 'Room {{current}} / {{total}}', { current: runState.roomIndex + 1, total: runState.runMap.length })}
         </div>
         <div className="ds-hud-progress">
-          <span className="ds-hud-progress-text">{runState.combatsWon} won</span>
+          <span className="ds-hud-progress-text">{t('ui.roomChoiceScreen.won', '{{count}} won', { count: runState.combatsWon })}</span>
         </div>
       </div>
 
       {/* Title */}
       <div className="ds-room-choice-header">
         <h2 className="ds-room-choice-title">
-          {isMiniboss ? 'The Guardian Awaits' : 'Choose Your Path'}
+          {isMiniboss ? t('ui.roomChoiceScreen.guardianAwaits', 'The Guardian Awaits') : t('ui.roomChoiceScreen.choosePath', 'Choose Your Path')}
         </h2>
       </div>
 
@@ -83,7 +85,7 @@ export default function RoomChoiceScreen({ node, runState, onSelect, onBack }) {
 
       {runState.roomIndex === 0 && (
         <button type="button" className="ds-retreat-btn" onClick={onBack}>
-          Retreat
+          {t('ui.roomChoiceScreen.retreat', 'Retreat')}
         </button>
       )}
     </div>

@@ -1,7 +1,8 @@
 import React, { useMemo, useState } from 'react';
 import { deepScriptWords } from '../../data/deepScript/words.js';
 import { useFontSettings } from '../../hooks/useFontSettings.js';
-import { getNativeScript, getMeaning, getTextDirection } from '../../lib/vocabLanguageAdapter.js';
+import { getNativeScript, getDisplayScript, getMeaning, getTextDirection } from '../../lib/vocabLanguageAdapter.js';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 function shuffle(items) {
   const copy = [...items];
@@ -63,6 +64,7 @@ export default function PillarMiniGame({
   wordPool = deepScriptWords,
   selectedWords = null,
 }) {
+  const { t } = useLocalization();
   const { getGameFontClass, getNativeScriptFontClass } = useFontSettings();
   const [rows, setRows] = useState(() => buildPillarRows(wordPool, selectedWords));
   const [spinningRowId, setSpinningRowId] = useState(null);
@@ -137,8 +139,8 @@ export default function PillarMiniGame({
       <div className="ds-pillar-core" aria-hidden="true" />
       {rows.map((row) => (
         <React.Fragment key={row.id}>
-          <div className="ds-pillar-slat ds-pillar-slat--fixed" dir={getTextDirection(row.languageId || 'hebrew')} aria-label={`Word ${row.nativeScript || row.hebrew}`}>
-            <span className={getNativeScriptFontClass(`${row.id}-hebrew`, row.languageId)}>{row.nativeScript || row.hebrew}</span>
+          <div className="ds-pillar-slat ds-pillar-slat--fixed" dir={getTextDirection(row.languageId || 'hebrew')} aria-label={t('ui.pillarMiniGame.wordLabel', 'Word {{word}}', { word: row.nativeScript || row.hebrew })}>
+            <span className={getNativeScriptFontClass(`${row.id}-hebrew`, row.languageId)}>{getDisplayScript(row)}</span>
           </div>
           <button
             type="button"
@@ -157,7 +159,7 @@ export default function PillarMiniGame({
         </React.Fragment>
       ))}
 
-      {solved && !showProceed && !isCompleting && <div className="ds-pillar-solved">Pillar aligned</div>}
+      {solved && !showProceed && !isCompleting && <div className="ds-pillar-solved">{t('ui.pillarMiniGame.aligned', 'Pillar aligned')}</div>}
       {showProceed && (
         <button
           type="button"
@@ -165,7 +167,7 @@ export default function PillarMiniGame({
           onClick={handleProceed}
           onPointerUp={handleProceed}
         >
-          Proceed
+          {t('ui.pillarMiniGame.proceed', 'Proceed')}
         </button>
       )}
     </div>

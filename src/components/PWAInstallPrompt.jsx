@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 /**
  * PWA Install Prompt Component
  * Shows a prompt to install the app when the browser supports it
  */
 export default function PWAInstallPrompt() {
+  const { t } = useLocalization();
   const INSTALL_PROMPT_ENABLED = false;
 
   // Temporarily disable the install prompt on mobile while we refine the
@@ -83,23 +85,23 @@ export default function PWAInstallPrompt() {
           <div className="flex-shrink-0 text-3xl">📱</div>
           <div className="flex-1 min-w-0">
             <h3 className="font-bold text-white text-sm mb-1">
-              Install Letter River
+              {t('ui.pwaInstallPrompt.title', 'Install Letter River')}
             </h3>
             <p className="text-xs text-slate-300 mb-3">
-              Add to your home screen for quick access and offline play!
+              {t('ui.pwaInstallPrompt.description', 'Add to your home screen for quick access and offline play!')}
             </p>
             <div className="flex gap-2">
               <button
                 onClick={handleInstall}
                 className="flex-1 bg-cyan-600 hover:bg-cyan-700 text-white text-xs font-semibold py-2 px-3 rounded transition-colors"
               >
-                Install
+                {t('ui.pwaInstallPrompt.install', 'Install')}
               </button>
               <button
                 onClick={handleDismiss}
                 className="flex-1 bg-slate-700 hover:bg-slate-600 text-white text-xs font-semibold py-2 px-3 rounded transition-colors"
               >
-                Not now
+                {t('ui.pwaInstallPrompt.notNow', 'Not now')}
               </button>
             </div>
           </div>

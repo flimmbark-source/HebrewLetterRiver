@@ -69,12 +69,12 @@ const wordDictionary = {
 
   // Greetings & basic words
   'shalom': { meaning: 'hello, peace', transliteration: 'shalom', variants: ['shalom', 'hello'] },
-  'todah': { meaning: 'thank you', transliteration: 'todah', variants: ['todah', 'toda'] },
+  'todah': { meaning: 'thank you', transliteration: 'toda', variants: ['todah', 'toda'] },
 
   // Pronouns
   'I': { meaning: 'I', transliteration: 'ani', variants: ['ani'] },
-  'you': { meaning: 'you', transliteration: 'atah', variants: ['atah', 'ata', 'at'] },
-  'you-m': { meaning: 'you (m)', transliteration: 'atah', variants: ['atah', 'ata'] },
+  'you': { meaning: 'you', transliteration: 'ata', variants: ['atah', 'ata', 'at'] },
+  'you-m': { meaning: 'you (m)', transliteration: 'ata', variants: ['atah', 'ata'] },
   'you-f': { meaning: 'you (f)', transliteration: 'at', variants: ['at'] },
   'he': { meaning: 'he', transliteration: 'hu', variants: ['hu'] },
   'she': { meaning: 'she', transliteration: 'hi', variants: ['hi'] },
@@ -88,7 +88,7 @@ const wordDictionary = {
   'good': { meaning: 'good', transliteration: 'tov', variants: ['tov'] },
   'great': { meaning: 'great', transliteration: 'nehedar', variants: ['nehedar'] },
   'nice': { meaning: 'nice', transliteration: 'nechmed', variants: ['nechmed', 'nekhmed'] },
-  'beautiful': { meaning: 'beautiful', transliteration: 'yafe', variants: ['yafe', 'yafeh'] },
+  'beautiful': { meaning: 'beautiful', transliteration: 'yafeh', variants: ['yafe', 'yafeh'] },
 
   // Nouns
   'friend': { meaning: 'friend', transliteration: 'chaver', variants: ['chaver', 'haver'] },
@@ -98,9 +98,9 @@ const wordDictionary = {
   'language': { meaning: 'language', transliteration: 'safa', variants: ['safa', 'safah'] },
   'word': { meaning: 'word', transliteration: 'mila', variants: ['mila', 'milah'] },
   'home': { meaning: 'home', transliteration: 'bayit', variants: ['bayit', 'bait'] },
-  'idea': { meaning: 'idea', transliteration: 'rayon', variants: ['rayon', 'ra\'ayon'] },
+  'idea': { meaning: 'idea', transliteration: "ra'yon", variants: ["ra'yon", 'rayon', 'ra\'ayon'] },
   'question': { meaning: 'question', transliteration: 'she\'ela', variants: ['she\'ela', 'sheela'] },
-  'answer': { meaning: 'answer', transliteration: 'tshuva', variants: ['tshuva', 'teshuva'] },
+  'answer': { meaning: 'answer', transliteration: 'teshuva', variants: ['tshuva', 'teshuva'] },
   'book': { meaning: 'book', transliteration: 'sefer', variants: ['sefer'] },
   'food': { meaning: 'food', transliteration: 'ochel', variants: ['ochel'] },
   'water': { meaning: 'water', transliteration: 'mayim', variants: ['mayim'] },
@@ -117,17 +117,17 @@ const wordDictionary = {
   'boker': { meaning: 'morning', transliteration: 'boker', variants: ['boker'] },
   'erev': { meaning: 'evening', transliteration: 'erev', variants: ['erev'] },
   'early': { meaning: 'early', transliteration: 'mukdam', variants: ['mukdam'] },
-  'late': { meaning: 'late', transliteration: 'meuchar', variants: ['meuchar', 'me\'uchar'] },
+  'late': { meaning: 'late', transliteration: "me'uchar", variants: ['meuchar', 'me\'uchar'] },
   'always': { meaning: 'always', transliteration: 'tamid', variants: ['tamid'] },
-  'sometimes': { meaning: 'sometimes', transliteration: 'lifamim', variants: ['lifamim', 'lif\'amim'] },
+  'sometimes': { meaning: 'sometimes', transliteration: "lif'amim", variants: ["lif'amim", 'lifamim', 'lif\'amim'] },
 
   // Verbs
   'meet': { meaning: 'meet', transliteration: 'lehakir', variants: ['meet', 'to meet'] },
-  'want': { meaning: 'want', transliteration: 'rotze', variants: ['want'] },
+  'want': { meaning: 'want', transliteration: 'rotzeh', variants: ['rotzeh', 'want'] },
   'need': { meaning: 'need', transliteration: 'tzarich', variants: ['need'] },
   'come': { meaning: 'come', transliteration: 'ba', variants: ['come', 'came'] },
   'arrive': { meaning: 'arrive', transliteration: 'magi\'a', variants: ['arrive'] },
-  'wait': { meaning: 'wait', transliteration: 'mechake', variants: ['wait', 'waiting'] },
+  'wait': { meaning: 'wait', transliteration: 'mechakeh', variants: ['mechakeh', 'wait', 'waiting'] },
   'ask': { meaning: 'ask', transliteration: 'lish\'ol', variants: ['ask'] },
   'say': { meaning: 'say', transliteration: 'lomar', variants: ['say'] },
   'study': { meaning: 'study', transliteration: 'lilmod', variants: ['study', 'learn'] },
@@ -159,11 +159,11 @@ const wordDictionary = {
   'yours': { meaning: 'yours', transliteration: 'shelcha', variants: ['yours', 'your'] },
   'short': { meaning: 'short', transliteration: 'ktzara', variants: ['short'] },
   'about': { meaning: 'about', transliteration: 'al', variants: ['about', 'on'] },
-  'this': { meaning: 'this', transliteration: 'ze', variants: ['this'] },
+  'this': { meaning: 'this', transliteration: 'zeh', variants: ['zeh', 'this'] },
   'my-name': { meaning: 'my name', transliteration: 'shmi', variants: ['my name'] },
   'friends': { meaning: 'friends', transliteration: 'chaverim', variants: ['friends'] },
   'ours': { meaning: 'ours', transliteration: 'shelanu', variants: ['ours', 'our'] },
-  'full': { meaning: 'full', transliteration: 'male', variants: ['full'] },
+  'full': { meaning: 'full', transliteration: 'maleh', variants: ['maleh', 'full'] },
   'in-family': { meaning: 'in family', transliteration: 'be-mishpacha', variants: ['in family'] },
   'and-friends': { meaning: 'and friends', transliteration: 've-chaverim', variants: ['and friends'] },
   'like': { meaning: 'like', transliteration: 'ohavim', variants: ['like', 'love'] },
@@ -187,7 +187,7 @@ const wordDictionary = {
   'please': { meaning: 'please', transliteration: 'bevakasha', variants: ['please'] },
   'another': { meaning: 'another', transliteration: 'nosaf', variants: ['another'] },
   'meal-of': { meaning: 'meal', transliteration: 'aruchat', variants: ['meal'] },
-  'a-lot': { meaning: 'a lot', transliteration: 'harbe', variants: ['a lot', 'many', 'much'] },
+  'a-lot': { meaning: 'a lot', transliteration: 'harbeh', variants: ['harbeh', 'a lot', 'many', 'much'] },
   'at-station': { meaning: 'at station', transliteration: 'be-tachana', variants: ['at station', 'at the station'] },
   'in-order-to': { meaning: 'in order to', transliteration: 'kedei', variants: ['in order to', 'to'] },
   'meeting': { meaning: 'meeting', transliteration: 'pgisha', variants: ['meeting'] },
@@ -299,9 +299,27 @@ function convertSentenceToReadingText(sentence) {
 }
 
 /**
- * Cafe Talk texts by language
+ * Practice languages whose Cafe Talk lexicon is still an English placeholder
+ * (see cafeTalk/lexicon/<lang>.js). Their Cafe Talk texts are withheld from
+ * learners until a real translation lands; remove a language from this set
+ * once its lexicon is translated and reviewed.
  */
-const cafeTalkByLanguage = {
+export const CAFE_TALK_PENDING_TRANSLATION = new Set(['hindi', 'bengali', 'amharic']);
+
+/**
+ * @param {string} practiceLanguage - Language ID
+ * @returns {boolean} Whether Cafe Talk texts are offered for this language
+ */
+export function isCafeTalkAvailable(practiceLanguage) {
+  const normalized = normalizeLanguageId(practiceLanguage);
+  return Boolean(allCafeTalkByLanguage[normalized]) && !CAFE_TALK_PENDING_TRANSLATION.has(normalized);
+}
+
+/**
+ * Cafe Talk texts by language, including languages pending translation
+ * (used for structural validation only)
+ */
+const allCafeTalkByLanguage = {
   hebrew: hebrewCafeTalkTexts,
   arabic: arabicCafeTalkTexts,
   mandarin: mandarinCafeTalkTexts,
@@ -316,11 +334,18 @@ const cafeTalkByLanguage = {
   amharic: amharicCafeTalkTexts
 };
 
+/**
+ * Cafe Talk texts offered to learners
+ */
+const cafeTalkByLanguage = Object.fromEntries(
+  Object.entries(allCafeTalkByLanguage).filter(([language]) => !CAFE_TALK_PENDING_TRANSLATION.has(language))
+);
+
 // Validation: Run in development to ensure Cafe Talk texts are complete
 if (import.meta.env?.DEV || import.meta.env?.MODE === 'test') {
   import('./cafeTalk/validateCafeTalk.js').then(({ assertCafeTalkValid }) => {
     try {
-      assertCafeTalkValid(cafeTalkByLanguage);
+      assertCafeTalkValid(allCafeTalkByLanguage);
       console.log('✓ Cafe Talk validation passed');
     } catch (error) {
       console.error('✗ Cafe Talk validation failed:', error.message);

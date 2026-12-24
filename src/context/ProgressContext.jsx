@@ -718,8 +718,8 @@ export function ProgressProvider({ children }) {
       if (levelUp) {
         addToast({
           tone: 'success',
-          title: 'Level up!',
-          description: `You reached level ${levelValue}!`,
+          title: t('ui.progressContext.levelUpTitle', 'Level up!'),
+          description: t('ui.progressContext.levelUpDescription', 'You reached level {{level}}!', { level: levelValue }),
           icon: '🌟'
         });
       }
@@ -733,7 +733,7 @@ export function ProgressProvider({ children }) {
       });
       return { success: true, levelUp, level: levelValue };
     },
-    [addToast]
+    [addToast, t]
   );
 
   function updateStreakForSession(dateKey, playerSessionsCount) {
@@ -845,13 +845,13 @@ export function ProgressProvider({ children }) {
       }));
       addToast({
         tone: 'success',
-        title: 'Streak restored!',
-        description: `Your streak has been repaired for ${starCost} stars.`,
+        title: t('ui.progressContext.streakRestoredTitle', 'Streak restored!'),
+        description: t('ui.progressContext.streakRestoredDescription', 'Your streak has been repaired for {{count}} stars.', { count: starCost }),
         icon: '🔥'
       });
     }
     return { success: canRepair };
-  }, [addToast]);
+  }, [addToast, t]);
 
   const useStreakFreeze = useCallback((starCost = 15) => {
     let success = false;
@@ -888,15 +888,15 @@ export function ProgressProvider({ children }) {
       }
       addToast({
         tone: 'success',
-        title: 'Freeze activated!',
+        title: t('ui.progressContext.freezeTitle', 'Freeze activated!'),
         description: hadFreeFreeze
-          ? 'Used a free freeze. Your streak is protected for 1 missed day.'
-          : `Purchased a freeze for ${starCost} stars. Your streak is protected for 1 missed day.`,
+          ? t('ui.progressContext.freezeUsedFree', 'Used a free freeze. Your streak is protected for 1 missed day.')
+          : t('ui.progressContext.freezePurchased', 'Purchased a freeze for {{count}} stars. Your streak is protected for 1 missed day.', { count: starCost }),
         icon: '🧊'
       });
     }
     return { success };
-  }, [addToast, streak.freezesAvailable]);
+  }, [addToast, streak.freezesAvailable, t]);
 
   const claimStreakMilestone = useCallback((days) => {
     const milestone = STREAK_MILESTONES.find(m => m.days === days);
@@ -926,14 +926,14 @@ export function ProgressProvider({ children }) {
       celebrate({ particleCount: 120, spread: 80, originY: 0.55 });
       addToast({
         tone: 'success',
-        title: `${milestone.label}!`,
-        description: `+${milestone.stars} stars for your ${days}-day streak!`,
+        title: `${t(`ui.progressContext.milestone${milestone.days}`, milestone.label)}!`,
+        description: t('ui.progressContext.milestoneDescription', '+{{stars}} stars for your {{days}}-day streak!', { stars: milestone.stars, days }),
         icon: '🔥'
       });
     }
 
     return { success: true, stars: milestone.stars };
-  }, [applyStarsToPlayer, addToast]);
+  }, [applyStarsToPlayer, addToast, t]);
 
   const replaceCompletedBadge = useCallback((completedBadgeId) => {
     setActiveBadges((prev) => {
@@ -995,13 +995,13 @@ export function ProgressProvider({ children }) {
       const latestReward = earnedTiers[earnedTiers.length - 1];
       const tierSpec = badgeSpec.tiers.find((item) => item.tier === latestReward.tier) ?? latestReward;
       const badgeName = badgeSpec.nameKey ? t(badgeSpec.nameKey) : badgeSpec.name ?? badgeId;
-      const tierLabel = tierSpec.labelKey ? t(tierSpec.labelKey) : tierSpec.label ?? `Tier ${latestReward.tier}`;
+      const tierLabel = tierSpec.labelKey ? t(tierSpec.labelKey) : tierSpec.label ?? t('ui.progressContext.tierNumber', 'Tier {{tier}}', { tier: latestReward.tier });
       addToast({
         tone: 'info',
         title: `${badgeName} · ${tierLabel}`,
         description: completedAllTiers
-          ? `All tiers complete! +${latestReward.stars} ⭐ A new achievement is now available.`
-          : `Tier ${latestReward.tier} ready to claim! +${latestReward.stars} ⭐`,
+          ? t('ui.progressContext.allTiersComplete', 'All tiers complete! +{{stars}} ⭐ A new achievement is now available.', { stars: latestReward.stars })
+          : t('ui.progressContext.tierReady', 'Tier {{tier}} ready to claim! +{{stars}} ⭐', { tier: latestReward.tier, stars: latestReward.stars }),
         icon: completedAllTiers ? '🏆' : '⭐'
       });
     }
@@ -1054,11 +1054,11 @@ export function ProgressProvider({ children }) {
       const rewardValue = Math.max(0, Math.floor(task.rewardStars ?? 0));
       addToast({
         tone: 'info',
-        title: `${task.title} complete`,
+        title: t('ui.progressContext.questCompleteTitle', '{{title}} complete', { title: task.title }),
         description:
           rewardValue > 0
-            ? `Claim +${rewardValue} ⭐ from this quest!`
-            : 'Quest complete! Claim your reward.',
+            ? t('ui.progressContext.claimFromQuest', 'Claim +{{count}} ⭐ from this quest!', { count: rewardValue })
+            : t('ui.progressContext.questCompleteClaim', 'Quest complete! Claim your reward.'),
         icon: '⭐'
       });
     });
@@ -1138,8 +1138,10 @@ export function ProgressProvider({ children }) {
 
       const tierSpec = badgeSpec.tiers.find((item) => item.tier === reward.tier) ?? reward;
       const badgeName = badgeSpec.nameKey ? t(badgeSpec.nameKey) : badgeSpec.name ?? badgeId;
-      const tierLabel = tierSpec.labelKey ? t(tierSpec.labelKey) : tierSpec.label ?? `Tier ${reward.tier}`;
-      const summary = badgeSpec.summaryKey ? t(badgeSpec.summaryKey) : badgeSpec.summary ?? '';
+      const tierLabel = tierSpec.labelKey ? t(tierSpec.labelKey) : tierSpec.label ?? t('ui.progressContext.tierNumber', 'Tier {{tier}}', { tier: reward.tier });
+      const summary = badgeSpec.summaryKey
+        ? t(badgeSpec.summaryKey, { goal: tierSpec.goal ?? reward.goal, gameName: t('app.title') })
+        : badgeSpec.summary ?? '';
 
       console.log('claimBadgeReward: Awarding stars', {
         badgeId,
@@ -1173,8 +1175,8 @@ export function ProgressProvider({ children }) {
         });
         addToast({
           tone: 'error',
-          title: 'Error claiming reward',
-          description: 'Stars could not be added to your profile. Please try again.',
+          title: t('ui.progressContext.claimErrorTitle', 'Error claiming reward'),
+          description: t('ui.progressContext.claimErrorDescription', 'Stars could not be added to your profile. Please try again.'),
           icon: '⚠️'
         });
         return { success: false };
@@ -1184,8 +1186,8 @@ export function ProgressProvider({ children }) {
         tone: 'success',
         title: `${badgeName} · ${tierLabel}`,
         description: isMaxTier
-          ? `Mastered! +${starsToAward} ⭐ New achievement unlocked!`
-          : `Claimed +${starsToAward} ⭐`,
+          ? t('ui.progressContext.mastered', 'Mastered! +{{stars}} ⭐ New achievement unlocked!', { stars: starsToAward })
+          : t('ui.progressContext.claimedStars', 'Claimed +{{stars}} ⭐', { stars: starsToAward }),
         icon: isMaxTier ? '🏆' : '🏅'
       });
       celebrate({ particleCount: 140, spread: 75, originY: 0.55 });
@@ -1291,8 +1293,8 @@ export function ProgressProvider({ children }) {
         });
         addToast({
           tone: 'error',
-          title: 'Error claiming reward',
-          description: 'Stars could not be added to your profile. Please try again.',
+          title: t('ui.progressContext.claimErrorTitle', 'Error claiming reward'),
+          description: t('ui.progressContext.claimErrorDescription', 'Stars could not be added to your profile. Please try again.'),
           icon: '⚠️'
         });
         return { success: false };
@@ -1300,14 +1302,14 @@ export function ProgressProvider({ children }) {
 
       addToast({
         tone: 'success',
-        title: eligibleTaskIds.length > 1 ? 'Daily rewards claimed' : 'Daily reward claimed',
-        description: `+${starsToAward} ⭐ added to your profile`,
+        title: eligibleTaskIds.length > 1 ? t('ui.progressContext.dailyRewardsClaimed', 'Daily rewards claimed') : t('ui.progressContext.dailyRewardClaimed', 'Daily reward claimed'),
+        description: t('ui.progressContext.starsAdded', '+{{stars}} ⭐ added to your profile', { stars: starsToAward }),
         icon: '🎉'
       });
       celebrate({ particleCount: 120, spread: 80, originY: 0.6 });
       return { success: true, stars: starsToAward, tasks: eligibleTaskIds };
     },
-    [applyStarsToPlayer, addToast]
+    [applyStarsToPlayer, addToast, t]
   );
 
   useEffect(() => {

@@ -9,6 +9,7 @@
 
 import React from 'react';
 import { deriveLayoutFromTransliteration, VOWEL_COLORS } from '../../lib/vowelLayoutDerivation.js';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 /**
  * VowelLayoutIcon Component
@@ -31,6 +32,7 @@ export function VowelLayoutIcon({
   accessibilityLabel,
   className = ''
 }) {
+  const { t } = useLocalization();
   // Derive layout info
   let layoutInfo;
 
@@ -76,7 +78,7 @@ export function VowelLayoutIcon({
        style={{ width: size, height: size }}
        onClick={onClick}
        role={onClick ? 'button' : undefined}
-       aria-label={accessibilityLabel || `Vowel layout: ${layoutInfo.vowelTokens.join('-')}`}
+       aria-label={accessibilityLabel || t('ui.vowelLayoutIcon.ariaLabel', 'Vowel layout: {{vowels}}', { vowels: layoutInfo.vowelTokens.join('-') })}
        tabIndex={onClick ? 0 : undefined}
      >
        <svg
@@ -159,7 +161,7 @@ export function VowelLayoutIcon({
        {showNewDot && (
          <div
            className="absolute -right-1 -top-1 h-3 w-3 rounded-full bg-blue-500 ring-2 ring-white"
-           title="New layout"
+           title={t('ui.vowelLayoutIcon.newLayout', 'New layout')}
          />
        )}
      </div>

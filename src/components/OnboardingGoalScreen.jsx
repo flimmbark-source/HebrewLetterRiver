@@ -1,5 +1,6 @@
 import React from 'react';
 import Icon from './Icon.jsx';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 const goals = [
   {
@@ -23,6 +24,7 @@ const goals = [
 ];
 
 export default function OnboardingGoalScreen({ onSelect }) {
+  const { t } = useLocalization();
   return (
     <div
       className="fixed inset-0 z-50 flex items-center justify-center px-4 py-6 animate-fade-in"
@@ -40,10 +42,10 @@ export default function OnboardingGoalScreen({ onSelect }) {
           className="text-2xl font-bold sm:text-3xl"
           style={{ fontFamily: '"Baloo 2", system-ui, sans-serif', color: 'var(--app-on-surface)' }}
         >
-          What brings you here?
+          {t('ui.onboardingGoal.title', 'What brings you here?')}
         </h2>
         <p className="mt-3 text-sm sm:text-base" style={{ color: 'var(--app-muted)' }}>
-          This helps us tailor your first experience.
+          {t('ui.onboardingGoal.subtitle', 'This helps us tailor your first experience.')}
         </p>
 
         <div className="mt-6 space-y-3">
@@ -72,10 +74,10 @@ export default function OnboardingGoalScreen({ onSelect }) {
               </div>
               <div className="min-w-0 flex-1">
                 <p className="text-base font-bold" style={{ color: 'var(--app-on-surface)' }}>
-                  {goal.title}
+                  {t(`ui.onboardingGoal.goals.${goal.id}.title`, goal.title)}
                 </p>
                 <p className="mt-0.5 text-sm" style={{ color: 'var(--app-muted)' }}>
-                  {goal.description}
+                  {t(`ui.onboardingGoal.goals.${goal.id}.description`, goal.description)}
                 </p>
               </div>
               <Icon

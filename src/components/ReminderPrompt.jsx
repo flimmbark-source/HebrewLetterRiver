@@ -2,6 +2,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { loadState, saveState } from '../lib/storage.js';
 import { useProgress } from '../context/ProgressContext.jsx';
 import Icon from './Icon.jsx';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 const REMINDER_STORAGE_KEY = 'reminders';
 
@@ -15,6 +16,7 @@ export function setReminderEnabled(enabled) {
 }
 
 export default function ReminderPrompt() {
+  const { t } = useLocalization();
   const { player } = useProgress();
   const [visible, setVisible] = useState(false);
   const [dismissed, setDismissed] = useState(false);
@@ -78,15 +80,15 @@ export default function ReminderPrompt() {
             className="text-sm font-bold"
             style={{ color: 'var(--app-on-surface)' }}
           >
-            Want a daily reminder to keep your streak going?
+            {t('ui.reminderPrompt.question', 'Want a daily reminder to keep your streak going?')}
           </p>
           <p
             className="mt-1 text-xs"
             style={{ color: 'var(--app-muted)' }}
           >
             {'Notification' in (typeof window !== 'undefined' ? window : {})
-              ? "We'll send a gentle nudge each day."
-              : 'Set a personal reminder to practice each day.'}
+              ? t('ui.reminderPrompt.gentleNudge', "We'll send a gentle nudge each day.")
+              : t('ui.reminderPrompt.personalReminder', 'Set a personal reminder to practice each day.')}
           </p>
           <div className="mt-3 flex gap-3">
             <button
@@ -98,7 +100,7 @@ export default function ReminderPrompt() {
                 color: 'var(--app-on-primary)'
               }}
             >
-              Enable
+              {t('ui.reminderPrompt.enable', 'Enable')}
             </button>
             <button
               type="button"
@@ -106,7 +108,7 @@ export default function ReminderPrompt() {
               className="rounded-lg px-4 py-2 text-xs font-bold transition-colors"
               style={{ color: 'var(--app-muted)' }}
             >
-              Not now
+              {t('ui.reminderPrompt.notNow', 'Not now')}
             </button>
           </div>
         </div>

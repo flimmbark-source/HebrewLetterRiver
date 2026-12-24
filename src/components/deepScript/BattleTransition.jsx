@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { playBattleEncounter } from './dsSounds.js';
+import { useLocalization } from '../../context/LocalizationContext.jsx';
 
 /**
  * BattleTransition — RPG-style screen transition before combat.
@@ -10,6 +11,7 @@ import { playBattleEncounter } from './dsSounds.js';
  * Duration: ~1.6s total, then calls onComplete.
  */
 export default function BattleTransition({ onComplete, isMiniboss }) {
+  const { t } = useLocalization();
   const [phase, setPhase] = useState('flash'); // flash → slashes → shatter → done
 
   useEffect(() => {
@@ -52,7 +54,9 @@ export default function BattleTransition({ onComplete, isMiniboss }) {
 
       {/* Encounter text */}
       <div className="ds-bt-text">
-        {isMiniboss ? '⚔ BOSS ENCOUNTER ⚔' : '⚔ ENCOUNTER ⚔'}
+        {isMiniboss
+          ? `⚔ ${t('ui.battleTransition.bossEncounter', 'BOSS ENCOUNTER')} ⚔`
+          : `⚔ ${t('ui.battleTransition.encounter', 'ENCOUNTER')} ⚔`}
       </div>
     </div>
   );

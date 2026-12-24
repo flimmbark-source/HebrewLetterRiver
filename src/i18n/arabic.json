@@ -7,11 +7,13 @@
     "title": "نهر الحروف",
     "tagline": "تدفق، وتعلم، والاحتفال بكل صيد.",
     "nav": {
-      "home": "بيت",
-      "play": "يلعب",
+      "home": "الرئيسية",
+      "play": "العب",
       "achievements": "الإنجازات",
-      "learn": "يتعلم",
-      "settings": "الإعدادات"
+      "learn": "تعلّم",
+      "settings": "الإعدادات",
+      "primary": "التنقل الرئيسي",
+      "read": "القراءة"
     },
     "languagePicker": {
       "label": "لغة التطبيق",
@@ -26,6 +28,19 @@
     },
     "footer": {
       "resetNotice": "تتم إعادة الضبط يوميًا عند الساعة 00:00 بتوقيت آسيا/القدس."
+    },
+    "languagePreview": "معاينة",
+    "notFound": {
+      "body": "الصفحة التي فتحتها ليست جزءًا من نهر الحروف. عُد إلى الرئيسية لمتابعة التعلّم.",
+      "eyebrow": "الصفحة غير موجودة",
+      "home": "العودة للرئيسية",
+      "title": "هذا المنعطف من النهر غير موجود بعد"
+    },
+    "playMode": {
+      "conversation": {
+        "description": "تدرّب على محادثات حقيقية واقرأ في السياق",
+        "name": "المحادثة"
+      }
     }
   },
   "home": {
@@ -66,8 +81,8 @@
       "play": "يلعب"
     },
     "quest": {
-      "claim": "يدعي",
-      "claimed": "مطالب",
+      "claim": "استلم",
+      "claimed": "تم الاستلام",
       "locked": "قيد التقدم",
       "label": "المهمة {{current}} من {{total}}",
       "complete": "المهمة مكتملة",
@@ -79,12 +94,47 @@
     "dailyQuests": {
       "title": "المهام اليومية",
       "resetsAt": "إعادة التعيين في {{time}}"
+    },
+    "scenic": {
+      "aboutStage": "ماذا أتعلّم هنا؟",
+      "available": "متاح",
+      "common": {
+        "continue": "متابعة"
+      },
+      "deepScript": {
+        "reinforceSubtitle": "تقوية: الحروف والكلمات والجمل"
+      },
+      "lockedCta": "واصل في {{stage}}",
+      "lockedStatus": "مقفل",
+      "lockedSubtitle": "مقفل · {{requirement}}",
+      "plan": {
+        "core": "أساسي",
+        "questsSubtitle": "اكسب النجوم من مهام اليوم",
+        "questsTitle": "المهام اليومية",
+        "reinforce": "تقوية",
+        "reviewSubtitle": "{{count}} عناصر جاهزة للمراجعة",
+        "reviewTitle": "المراجعة اليومية",
+        "warmup": "إحماء"
+      },
+      "reading": {
+        "detail": "بناء الجملة والقراءة الموجّهة",
+        "planTitle": "الجمل والقراءة",
+        "subtitle": "اقرأ نصوصًا مبنية من كلمات تعرفها",
+        "title": "الجمل والقراءة"
+      },
+      "testOut": "تعرف هذا بالفعل؟ اختبر نفسك",
+      "words": {
+        "continuePack": "تابع {{pack}}",
+        "defaultPack": "حزمة كلماتك"
+      }
     }
   },
   "game": {
     "labels": {
       "level": "مستوى",
-      "score": "نتيجة"
+      "score": "نتيجة",
+      "bestStreak": "أفضل سلسلة",
+      "bestWave": "أفضل موجة"
     },
     "controls": {
       "leave": "ترك اللعبة",
@@ -94,18 +144,21 @@
       "playAgain": "العب مرة أخرى",
       "install": "تثبيت التطبيق",
       "accessibility": "خيارات إمكانية الوصول",
-      "close": "يغلق"
+      "close": "إغلاق"
     },
     "setup": {
       "title": "نهر الحروف",
-      "subtitleFallback": "اسحب {{noun}} المتحرك إلى المربع الصحيح!",
+      "subtitleFallback": "اسحب الحروف إلى المربعات الصحيحة!",
       "prompt": "اختر ما تريد ممارسته:",
       "installDescription": "تثبيت التطبيق",
       "defaultNoun": "حرف",
       "defaultModeLabel": "الممارسة الأساسية",
       "defaultModeDescription": "تدرب على المجموعة الرئيسية من الشخصيات.",
       "goal": "الهدف",
-      "goalTooltip": "اهزم هذا المستوى للفوز باللعبة!"
+      "goalTooltip": "اهزم هذا المستوى للفوز باللعبة!",
+      "letterPreview": "معاينة: تُعلّم هذه الدورة حتى الآن {{taught}} من أصل {{total}} حرفًا.",
+      "letterPreviewOpen": "معاينة: تُعلّم هذه الدورة حتى الآن {{taught}} من الرموز التمهيدية.",
+      "selectAtLeastOne": "يرجى اختيار خيار واحد على الأقل قبل بدء اللعبة."
     },
     "modes": {
       "letters": {
@@ -120,7 +173,7 @@
       },
       "vowels2": {
         "label": "\"E\" و \"أنا\" حروف العلة",
-        "description": "تدرب على نطق حروف العلة Segol وHirik.",
+        "description": "تدرب على علامتي الحركة سيغول وحيريق.",
         "noun": "غرض"
       },
       "expert": {
@@ -212,6 +265,21 @@
         "label": "الصوتيات",
         "description": "تدرب على أنماط الصوت والنطق.",
         "noun": "صوت"
+      },
+      "consonants-basic": {
+        "description": "تدرّب على א–ת دون نيقود أو أشكال نهائية.",
+        "label": "الحروف الساكنة",
+        "noun": "حرف"
+      },
+      "final-forms": {
+        "description": "تدرّب على الأشكال النهائية للحروف: ך, ם, ן, ף, ץ",
+        "label": "الأشكال النهائية",
+        "noun": "حرف"
+      },
+      "niqqud": {
+        "description": "تدرّب على علامات الحركات على حرف حامل.",
+        "label": "الحركات (النيقود)",
+        "noun": "حركة"
       }
     },
     "accessibility": {
@@ -257,7 +325,7 @@
     "status": {
       "bonusRound": "جولة المكافأة!",
       "bonusInstruction": "قبض على الأحجار الكريمة!",
-      "lives": "حياة",
+      "lives": "الأرواح",
       "levelUp": "المستوى الأعلى!"
     },
     "pause": {
@@ -307,8 +375,95 @@
     "title": "يتعلم",
     "intro": "انغمس في الدروس المنسقة لإتقان كل حرف. ستظهر وحدات تعليمية جديدة هنا قريبًا!",
     "body": "وحتى ذلك الحين، استمر في استكشاف النهر وراجع بانتظام جلسات التدريب الموجهة ونصائح النطق والرؤى الثقافية.",
-    "cafeTalk": "Cafe Talk",
-    "cafeTalkDesc": "Essential conversational vocabulary for everyday communication."
+    "cafeTalk": "حديث المقهى",
+    "cafeTalkDesc": "مفردات أساسية للمحادثة والتواصل اليومي.",
+    "comingSoon": "عُد قريبًا للمزيد من محتوى التدريب!",
+    "contextualPack": {
+      "eyebrow": "من رحلة المفردات",
+      "heading": "اقرأ في السياق: {{pack}}",
+      "start": "ابدأ القراءة في السياق",
+      "title": "اقرأ في السياق",
+      "unavailable": "القراءة في السياق لهذه الحزمة غير متاحة بعد باللغة المحددة."
+    },
+    "dictionary": {
+      "button": "القاموس",
+      "meaning": "المعنى",
+      "noResults": "لا توجد كلمات تطابق بحثك.",
+      "noWords": "لا توجد كلمات في هذا القسم.",
+      "practiceWord": "تدرّب على الكلمة",
+      "search": "ابحث عن كلمات...",
+      "title": "القاموس",
+      "translation": "الترجمة",
+      "words": "كلمات"
+    },
+    "logbook": {
+      "subtitle": "تدرّب على محادثات حقيقية أثناء رحلتك مع النهر.",
+      "title": "سجل النهر",
+      "todayRoutes": "مسارات اليوم"
+    },
+    "mode": {
+      "sentences": "الجمل",
+      "vocab": "تدريب المفردات"
+    },
+    "noTexts": "لا توجد نصوص قراءة متاحة لهذه اللغة بعد.",
+    "route": {
+      "begin": "ابدأ المسار",
+      "chooseStop": "اختر محطة في المسار",
+      "continue": "متابعة",
+      "start": "ابدأ المسار",
+      "stopLabel": "المحطة {{number}}"
+    },
+    "sentence": {
+      "card": {
+        "callToAction": "افتح تدريب الجمل",
+        "progress": "تمّ التدرّب"
+      },
+      "dictionary": "مدخل القاموس",
+      "dictionaryTab": "القاموس",
+      "difficulty": "الفئة {{level}}",
+      "freeResponsePlaceholder": "اكتب ترجمتك...",
+      "grade": {
+        "correct": "صحيح",
+        "incorrect": "خطأ",
+        "partial": "صحيح جزئيًا"
+      },
+      "gradeAction": "قيّم",
+      "gradeHint": "اكتب ترجمتك ثم اضغط «قيّم»",
+      "grammarBase": "الأصل",
+      "grammarBaseMissing": "لم يُعثر على الصيغة الأساسية بعد",
+      "grammarComingSoon": "ملاحظات نحوية مفصّلة قريبًا.",
+      "grammarConfidence": "درجة الثقة",
+      "grammarFallback": "لا توجد تلميحات صرفية بعد.",
+      "grammarMeaning": "المعنى المركّب",
+      "grammarMeaningFallback": "تلميحات المعنى قريبًا",
+      "grammarNotes": "ملاحظات",
+      "grammarOriginal": "الأصل",
+      "grammarPlaceholder": "التحليل النحوي",
+      "grammarPrefixes": "السوابق",
+      "grammarSegments": "المقاطع",
+      "grammarSuffixes": "اللواحق",
+      "grammarTab": "القواعد",
+      "guidedPlaceholder": "ابنِ ترجمتك...",
+      "lastResult": "آخر نتيجة: {{result}}",
+      "listeningMode": "الاستماع أولًا",
+      "listeningPending": "سيُشغَّل الصوت أولًا عند توفره. الآن، اضغط لإظهار النص.",
+      "next": "التالي",
+      "noDictionary": "لم يُعثر على مدخل في القاموس بعد.",
+      "noResponse": "لا إجابة",
+      "noSentence": "لا توجد جملة متاحة بعد.",
+      "restartCard": "إعادة البطاقة",
+      "resultsSummary": "أنهيت هذه البطاقة! إليك أداؤك.",
+      "resultsTitle": "نتائج التدرّب على الجمل",
+      "showText": "إظهار النص",
+      "translationPrompt": "ترجم هذه الجملة",
+      "useHint": "استخدم كتلميح",
+      "wordHelper": "مساعد الكلمات",
+      "yourAnswerLabel": "إجابتك"
+    },
+    "sentenceReadingTitle": "قراءة الجمل",
+    "sentencesIntro": "تدرّب على جمل كاملة بالضغط على الكلمات للمساعدة، ثم حاول ترجمتها.",
+    "starter": "للمبتدئين",
+    "starterDesc": "مثالي للمبتدئين. نصوص قصيرة وبسيطة لبناء أساسك."
   },
   "settings": {
     "title": "الإعدادات",
@@ -319,7 +474,7 @@
   "badges": {
     "firstFlow": {
       "name": "التدفق الأول",
-      "summary": "العب جولة كاملة من {{gameName}}.",
+      "summary": "أكمل ألعابًا بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "التيار البرونزي",
         "2": "الطفرة الفضية",
@@ -328,7 +483,7 @@
     },
     "steadyStreak": {
       "name": "حارس الخط",
-      "summary": "قم بتسجيل الدخول واللعب في أيام متتالية.",
+      "summary": "العب أيامًا متتالية بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "موجة نهاية الأسبوع",
         "2": "تشغيل ضوء القمر",
@@ -336,8 +491,8 @@
       }
     },
     "letterMaster": {
-      "name": "سيد الرسالة",
-      "summary": "التقاط العناصر دون فقدان.",
+      "name": "سيد الحروف",
+      "summary": "التقط أحرفًا متتالية دون تفويت أي منها، بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "سبلاش مركزة",
         "2": "التدفق الدقيق",
@@ -346,7 +501,7 @@
     },
     "gemChaser": {
       "name": "مطارد الجوهرة",
-      "summary": "اربح جولات إضافية واجمع جواهر النهر.",
+      "summary": "اربح جولات إضافية بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "تيار متألق",
         "2": "متلألئ السريع",
@@ -355,7 +510,7 @@
     },
     "dedicatedScholar": {
       "name": "الطالب المتفاني",
-      "summary": "اصطد عدداً إجمالياً من العناصر في جميع الجلسات",
+      "summary": "اصطد أحرفًا بعدد إجمالي: {{goal}}.",
       "tiers": {
         "1": "المبتدئ المجتهد",
         "2": "القارئ المخلص",
@@ -364,7 +519,7 @@
     },
     "accuracyAce": {
       "name": "بطل الدقة",
-      "summary": "أكمل جلسات بدقة 90٪ أو أعلى",
+      "summary": "أكمل ألعابًا بدقة 90٪ أو أعلى، بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "العين الحادة",
         "2": "التركيز الدقيق",
@@ -373,7 +528,7 @@
     },
     "speedDemon": {
       "name": "شيطان السرعة",
-      "summary": "أكمل جلسات بسرعة تدفق سريعة",
+      "summary": "أكمل ألعابًا بسرعة عالية، بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "التيار السريع",
         "2": "العداء المسرع",
@@ -382,7 +537,7 @@
     },
     "explorer": {
       "name": "المستكشف",
-      "summary": "جرب أوضاع لعب وتحديات مختلفة",
+      "summary": "جرّب أوضاع لعب مختلفة بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "المتجول الفضولي",
         "2": "المسافر الشجاع",
@@ -391,7 +546,7 @@
     },
     "perfectionist": {
       "name": "الكمالي",
-      "summary": "أكمل جلسات بدون أخطاء",
+      "summary": "أكمل ألعابًا مثالية (بدون أخطاء) بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "الماسك الحذر",
         "2": "أستاذ الدقة",
@@ -400,7 +555,7 @@
     },
     "earlyBird": {
       "name": "الطائر المبكر",
-      "summary": "العب جلسات في ساعات الصباح (5 صباحاً-11 صباحاً)",
+      "summary": "العب ألعابًا في الصباح (5 صباحًا-11 صباحًا) بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "مجدف الفجر",
         "2": "سباح الشروق",
@@ -409,7 +564,7 @@
     },
     "nightOwl": {
       "name": "بومة الليل",
-      "summary": "العب جلسات في ساعات المساء (8 مساءً-2 صباحاً)",
+      "summary": "العب ألعابًا في الليل (8 مساءً-2 صباحًا) بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "مسافر الغسق",
         "2": "ملاح ضوء القمر",
@@ -418,7 +573,7 @@
     },
     "comebackKid": {
       "name": "العائد",
-      "summary": "عد للعب بعد كسر سلسلة",
+      "summary": "عد للعب بعد كسر سلسلة، بعدد مرات: {{goal}}.",
       "tiers": {
         "1": "بداية جديدة",
         "2": "الروح المرنة",
@@ -427,7 +582,7 @@
     },
     "marathonRunner": {
       "name": "عداء الماراثون",
-      "summary": "العب جلسات ممتدة مع 30+ لقطة",
+      "summary": "أكمل ألعابًا طويلة (30+ لقطة) بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "المجدف المتحمل",
         "2": "سباح المسافات",
@@ -436,7 +591,7 @@
     },
     "weekendWarrior": {
       "name": "محارب نهاية الأسبوع",
-      "summary": "العب جلسات في عطلات نهاية الأسبوع (السبت أو الأحد)",
+      "summary": "العب ألعابًا في عطلات نهاية الأسبوع بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "المبتدئ السبتي",
         "2": "المنتظم الأسبوعي",
@@ -445,7 +600,7 @@
     },
     "varietySeeker": {
       "name": "الباحث عن التنوع",
-      "summary": "تدرب على العديد من الأحرف الفريدة المختلفة",
+      "summary": "تدرب على أحرف مختلفة بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "المتعلم المتنوع",
         "2": "المستكشف الواسع",
@@ -454,7 +609,7 @@
     },
     "rapidLearner": {
       "name": "المتعلم السريع",
-      "summary": "حسّن الدقة في الأحرف التي كانت ضعيفة سابقاً",
+      "summary": "حسّن أحرفًا ضعيفة إلى دقة 50٪ أو أعلى، بالعدد التالي: {{goal}}.",
       "tiers": {
         "1": "المتعلم السريع",
         "2": "المحسّن السريع",
@@ -865,6 +1020,60 @@
         "2": "حرفي الكلمات",
         "3": "سيد الكلمات"
       }
+    },
+    "bridgeArchitect": {
+      "name": "معماري المفردات",
+      "summary": "أكمل جلسات باني المفردات: {{goal}}",
+      "tiers": {
+        "1": "واضع الألواح",
+        "2": "باني المفردات",
+        "3": "المعماري الخبير"
+      }
+    },
+    "bridgePerfectionist": {
+      "name": "متقن المفردات",
+      "summary": "أكمل جلسات باني المفردات دون خسارة القلوب: {{goal}}",
+      "tiers": {
+        "1": "أساس متين",
+        "2": "بناء بلا عيوب",
+        "3": "مفردات لا تنكسر"
+      }
+    },
+    "dungeonDelver": {
+      "name": "مستكشف الزنزانة",
+      "summary": "انتصر في معارك الكتابة العميقة: {{goal}}",
+      "tiers": {
+        "1": "الناسخ المتدرّب",
+        "2": "مقاتل الرونات",
+        "3": "سيد الزنزانة"
+      }
+    },
+    "ironWill": {
+      "name": "إرادة حديدية",
+      "summary": "أكمل جولات منتصرة في الكتابة العميقة: {{goal}}",
+      "tiers": {
+        "1": "النصر الأول",
+        "2": "محارب متمرّس",
+        "3": "بطل أسطوري"
+      }
+    },
+    "runeVanquisher": {
+      "name": "قاهر الرونات",
+      "summary": "اهزم الزعماء الصغار في الكتابة العميقة: {{goal}}",
+      "tiers": {
+        "1": "قاتل الزعماء",
+        "2": "محطّم الرونات",
+        "3": "القاهر الأعظم"
+      }
+    },
+    "wordCollector": {
+      "name": "جامع الكلمات",
+      "summary": "أكمل كلمات في باني المفردات: {{goal}}",
+      "tiers": {
+        "1": "جامع مبتدئ",
+        "2": "عاشق الكلمات",
+        "3": "سيد المعجم"
+      }
     }
   },
   "daily": {
@@ -976,6 +1185,26 @@
       "doubleSession": {
         "title": "الجلسة المزدوجة",
         "description": "أكمل جلستين اليوم."
+      },
+      "bridgePerfect": {
+        "description": "أكمل جلسة في باني المفردات دون خسارة أي قلب.",
+        "title": "مفردات بإتقان"
+      },
+      "bridgeSession": {
+        "description": "أكمل جلسة في باني المفردات.",
+        "title": "عبور المفردات"
+      },
+      "bridgeWords": {
+        "description": "أكمل 5 كلمات في باني المفردات.",
+        "title": "باني الكلمات"
+      },
+      "deepScriptCombat": {
+        "description": "انتصر في 3 معارك في الكتابة العميقة.",
+        "title": "محارب الزنزانة"
+      },
+      "deepScriptRun": {
+        "description": "أكمل جولة منتصرة في الكتابة العميقة.",
+        "title": "قاهر الزنزانة"
       }
     },
     "constraints": {
@@ -985,7 +1214,7 @@
     }
   },
   "common": {
-    "close": "يغلق",
+    "close": "إغلاق",
     "viewDetails": "عرض التفاصيل",
     "player": "لاعب",
     "patientPaddler": "المجدف الصبور",
@@ -1017,7 +1246,7 @@
   "tutorials": {
     "firstTime": {
       "welcome": {
-        "title": "مرحبا بكم في نهر الرسالة!",
+        "title": "مرحبا بك في نهر الحروف!",
         "description": "نهر الحروف يساعدك على تعلم الحروف من خلال لعبة تفاعلية. أولاً، دعنا نقوم بإعداد لغاتك!"
       },
       "appLanguage": {
@@ -1034,7 +1263,7 @@
       },
       "navigation": {
         "title": "الملاحة",
-        "description": "استخدم شريط التنقل السفلي للاستكشاف. تعرض الصفحة الرئيسية تقدمك، ويعرض Learn معلومات اللغة، وتعرض الإنجازات الشارات، وتتيح لك الإعدادات التخصيص."
+        "description": "استخدم شريط التنقل السفلي للاستكشاف. تعرض الرئيسية تقدمك، ويبدأ «العب» لعبة، وتتيح لك القراءة التدرّب على قراءة النصوص، وتعرض الإنجازات الشارات، وتتيح لك الإعدادات التخصيص."
       },
       "progress": {
         "title": "التقدم المحرز الخاص بك",
@@ -1045,8 +1274,8 @@
         "description": "أكمل المهام اليومية لكسب نجوم إضافية. تتم إعادة تعيين المهام كل يوم عند منتصف الليل بتوقيت القدس."
       },
       "navigateToAchievements": {
-        "title": "دعونا التحقق من الإنجازات!",
-        "description": "دعونا نرى ما هي الشارات التي يمكنك الحصول عليها. سوف ننتقل إلى صفحة الإنجازات الآن."
+        "title": "لنتحقق من الإنجازات!",
+        "description": "دعنا نرى ما هي الشارات التي يمكنك الحصول عليها. سوف ننتقل إلى صفحة الإنجازات الآن."
       },
       "achievementsOverview": {
         "title": "مجموعة الشارة الخاصة بك",
@@ -1096,7 +1325,7 @@
       },
       "tourRead": {
         "title": "تعلم",
-        "description": "تصفح معلومات اللغة والمواد المرجعية."
+        "description": "تدرّب على ترجمة النصوص كلمة بكلمة. اختر نصًا، واكتب الترجمات، واضغط Enter للمتابعة."
       },
       "tourComplete": {
         "title": "اكتملت الجولة!",
@@ -1126,7 +1355,10 @@
     "classic": "كلاسيكي",
     "special": "خاص",
     "polyglot": "متعدد اللغات",
-    "dedication": "التفاني"
+    "dedication": "التفاني",
+    "bridgeBuilder": "باني المفردات",
+    "deepScript": "الكتابة العميقة",
+    "letterRiver": "نهر الحروف"
   },
   "dailyQuests": {
     "catch10Letters": {
@@ -1161,180 +1393,1476 @@
   "reading": {
     "cafeTalk": {
       "conversationGlue": {
-        "title": "Conversation Glue",
-        "subtitle": "Essential discourse markers and connectors"
+        "title": "روابط الحديث",
+        "subtitle": "أدوات الربط وعبارات الحوار الأساسية"
       },
       "timeSequencing": {
-        "title": "Time & Sequencing",
-        "subtitle": "Words for expressing when things happen"
+        "title": "الوقت والتسلسل",
+        "subtitle": "كلمات للتعبير عن وقت حدوث الأشياء"
       },
       "peopleWords": {
-        "title": "People Words",
-        "subtitle": "Pronouns and references to people"
+        "title": "كلمات عن الناس",
+        "subtitle": "الضمائر والإشارة إلى الأشخاص"
       },
       "coreStoryVerbs": {
-        "title": "Core Story Verbs",
-        "subtitle": "Essential action verbs for storytelling"
+        "title": "أفعال السرد الأساسية",
+        "subtitle": "أفعال أساسية لرواية القصص"
       },
       "lifeLogistics": {
-        "title": "Life Logistics",
-        "subtitle": "Daily life and practical words"
+        "title": "شؤون الحياة",
+        "subtitle": "الحياة اليومية وكلمات عملية"
       },
       "reactionsFeelings": {
-        "title": "Reactions & Feelings",
-        "subtitle": "Emotional responses and descriptions"
+        "title": "ردود الفعل والمشاعر",
+        "subtitle": "التعبير عن المشاعر والأوصاف"
       },
       "everydayTopics": {
-        "title": "Everyday Topics",
-        "subtitle": "Common conversation topics and things"
+        "title": "مواضيع يومية",
+        "subtitle": "موضوعات وأشياء شائعة في الحديث"
       }
     },
     "meaning": {
-      "so": "so",
-      "but": "but",
-      "well": "well",
-      "actually": "actually",
-      "maybe": "maybe",
-      "probably": "probably",
-      "basically": "basically",
-      "anyway": "anyway",
-      "also": "also",
-      "too": "too (also)",
-      "either": "either",
-      "neither": "neither",
-      "however": "however",
-      "therefore": "therefore",
-      "meanwhile": "meanwhile",
-      "besides": "besides",
-      "instead": "instead",
-      "otherwise": "otherwise",
-      "still": "still",
-      "yet": "yet",
-      "just": "just",
-      "even": "even",
-      "already": "already",
-      "almost": "almost",
-      "quite": "quite",
-      "now": "now",
-      "then": "then",
-      "when": "when",
-      "before": "before",
-      "after": "after",
-      "during": "during",
-      "while": "while",
-      "until": "until",
-      "since": "since",
-      "today": "today",
-      "yesterday": "yesterday",
-      "tomorrow": "tomorrow",
-      "soon": "soon",
-      "later": "later",
-      "early": "early",
-      "late": "late",
-      "always": "always",
-      "never": "never",
-      "sometimes": "sometimes",
-      "often": "often",
-      "I": "I",
-      "you": "you",
-      "he": "he",
-      "she": "she",
-      "we": "we",
-      "they": "they",
-      "who": "who",
-      "someone": "someone",
-      "everyone": "everyone",
-      "nobody": "nobody",
-      "friend": "friend",
-      "family": "family",
-      "person": "person",
-      "people": "people",
-      "child": "child",
-      "parent": "parent",
-      "neighbor": "neighbor",
-      "stranger": "stranger",
-      "go": "go",
-      "come": "come",
-      "see": "see",
-      "hear": "hear",
-      "say": "say",
-      "tell": "tell",
-      "ask": "ask",
-      "think": "think",
-      "know": "know",
-      "want": "want",
-      "need": "need",
-      "like": "like (verb)",
-      "love": "love",
-      "hate": "hate",
-      "make": "make",
-      "do": "do",
-      "get": "get",
-      "give": "give",
-      "take": "take",
-      "find": "find",
-      "lose": "lose",
-      "try": "try",
-      "eat": "eat",
-      "drink": "drink",
-      "sleep": "sleep",
-      "work": "work",
-      "study": "study",
-      "home": "home",
-      "house": "house",
-      "place": "place",
-      "time": "time",
-      "day": "day",
-      "money": "money",
-      "buy": "buy",
-      "pay": "pay",
-      "help": "help",
-      "wait": "wait",
-      "leave": "leave",
-      "arrive": "arrive",
-      "start": "start",
-      "finish": "finish",
-      "stop": "stop",
-      "happy": "happy",
-      "sad": "sad",
-      "angry": "angry",
-      "scared": "scared",
-      "surprised": "surprised",
-      "tired": "tired",
-      "excited": "excited",
-      "bored": "bored",
-      "worried": "worried",
-      "confused": "confused",
-      "okay": "okay",
-      "fine": "fine",
-      "great": "great",
-      "bad": "bad",
-      "terrible": "terrible",
-      "wonderful": "wonderful",
-      "nice": "nice",
-      "beautiful": "beautiful",
-      "ugly": "ugly",
-      "strange": "strange",
-      "food": "food",
-      "water": "water",
-      "coffee": "coffee",
-      "weather": "weather",
-      "book": "book",
-      "phone": "phone",
-      "car": "car",
-      "street": "street",
-      "city": "city",
-      "country": "country",
-      "language": "language",
-      "word": "word",
-      "thing": "thing",
-      "something": "something",
-      "nothing": "nothing",
-      "everything": "everything",
-      "problem": "problem",
-      "question": "question",
-      "answer": "answer",
-      "idea": "idea"
+      "so": "إذن؛ لذا",
+      "but": "لكن",
+      "well": "حسناً",
+      "actually": "في الواقع",
+      "maybe": "ربما",
+      "probably": "على الأرجح",
+      "basically": "في الأساس",
+      "anyway": "على أي حال",
+      "also": "أيضاً",
+      "too": "أيضاً",
+      "either": "أو؛ إما",
+      "neither": "لا هذا ولا ذاك",
+      "however": "ومع ذلك",
+      "therefore": "لذلك",
+      "meanwhile": "في هذه الأثناء",
+      "besides": "علاوة على ذلك",
+      "instead": "بدلاً من ذلك",
+      "otherwise": "وإلا",
+      "still": "لا يزال",
+      "yet": "بعدُ؛ ما زال",
+      "just": "فقط",
+      "even": "حتى",
+      "already": "بالفعل",
+      "almost": "تقريباً",
+      "quite": "إلى حدّ ما",
+      "now": "الآن",
+      "then": "ثم",
+      "when": "متى",
+      "before": "قبل",
+      "after": "بعد",
+      "during": "أثناء",
+      "while": "بينما",
+      "until": "حتى",
+      "since": "منذ",
+      "today": "اليوم",
+      "yesterday": "أمس",
+      "tomorrow": "غداً",
+      "soon": "قريباً",
+      "later": "لاحقاً",
+      "early": "مبكر",
+      "late": "متأخر",
+      "always": "دائماً",
+      "never": "أبداً",
+      "sometimes": "أحياناً",
+      "often": "غالباً",
+      "I": "أنا",
+      "you": "أنت",
+      "he": "هو",
+      "she": "هي",
+      "we": "نحن",
+      "they": "هم",
+      "who": "مَن",
+      "someone": "شخص ما",
+      "everyone": "الجميع",
+      "nobody": "لا أحد",
+      "friend": "صديق",
+      "family": "عائلة",
+      "person": "شخص",
+      "people": "ناس",
+      "child": "طفل",
+      "parent": "والد",
+      "neighbor": "جار",
+      "stranger": "غريب",
+      "go": "ذهب",
+      "come": "جاء",
+      "see": "رأى",
+      "hear": "سمع",
+      "say": "قال",
+      "tell": "أخبر",
+      "ask": "سأل",
+      "think": "فكّر",
+      "know": "عرف",
+      "want": "أراد",
+      "need": "احتاج",
+      "like": "أحبّ؛ أعجبه",
+      "love": "أحب",
+      "hate": "كره",
+      "make": "صنع",
+      "do": "فعل",
+      "get": "حصل على",
+      "give": "أعطى",
+      "take": "أخذ",
+      "find": "وجد",
+      "lose": "أضاع؛ فقد",
+      "try": "حاول؛ جرّب",
+      "eat": "أكل",
+      "drink": "شرب",
+      "sleep": "نام",
+      "work": "عمل",
+      "study": "درس",
+      "home": "بيت",
+      "house": "منزل",
+      "place": "مكان",
+      "time": "وقت",
+      "day": "يوم",
+      "money": "نقود",
+      "buy": "اشترى",
+      "pay": "دفع",
+      "help": "ساعد",
+      "wait": "انتظر",
+      "leave": "غادر",
+      "arrive": "وصل",
+      "start": "بدأ",
+      "finish": "أنهى",
+      "stop": "توقف",
+      "happy": "سعيد",
+      "sad": "حزين",
+      "angry": "غاضب",
+      "scared": "خائف",
+      "surprised": "متفاجئ",
+      "tired": "متعب",
+      "excited": "متحمس",
+      "bored": "ضجر",
+      "worried": "قلق",
+      "confused": "مرتبك",
+      "okay": "حسناً",
+      "fine": "بخير",
+      "great": "رائع",
+      "bad": "سيئ",
+      "terrible": "فظيع",
+      "wonderful": "مدهش",
+      "nice": "لطيف",
+      "beautiful": "جميل",
+      "ugly": "قبيح",
+      "strange": "غريب",
+      "food": "طعام",
+      "water": "ماء",
+      "coffee": "قهوة",
+      "weather": "طقس",
+      "book": "كتاب",
+      "phone": "هاتف",
+      "car": "سيارة",
+      "street": "شارع",
+      "city": "مدينة",
+      "country": "بلد",
+      "language": "لغة",
+      "word": "كلمة",
+      "thing": "شيء",
+      "something": "شيء ما",
+      "nothing": "لا شيء",
+      "everything": "كل شيء",
+      "problem": "مشكلة",
+      "question": "سؤال",
+      "answer": "إجابة",
+      "idea": "فكرة",
+      "boker": "صباح",
+      "emet": "الحقيقة",
+      "erev": "مساء",
+      "goodbye": "وداعًا؛ مع السلامة",
+      "hello": "مرحبًا؛ أهلًا",
+      "ken": "نعم",
+      "lehitraot": "وداعًا؛ إلى اللقاء",
+      "no": "لا",
+      "please": "من فضلك",
+      "shalom": "مرحبًا؛ سلام؛ وداعًا",
+      "sorry": "آسف؛ عذرًا",
+      "todah": "شكرًا",
+      "torah": "التوراة؛ الشريعة اليهودية",
+      "tov": "جيد",
+      "yes": "نعم"
+    },
+    "accepted": "مقبول",
+    "answer": "الإجابة",
+    "back": "رجوع",
+    "hideAnswer": "إخفاء الإجابة",
+    "instruction": "اكتب ثم اضغط على مفتاح المسافة",
+    "meaningNotPronunciation": "هذا هو المعنى. اكتب الآن كيف تُنطق الكلمة.",
+    "mobileInstruction": "اكتب الترجمة واضغط «التالي» للمتابعة",
+    "next": "التالي",
+    "results": {
+      "back": "رجوع",
+      "meaning": "المعنى",
+      "practiceWord": "كلمة التدريب",
+      "title": "نتائج القراءة",
+      "translation": "الترجمة",
+      "tryAgain": "حاول مجددًا",
+      "yourAnswer": "إجابتك"
+    },
+    "showAnswer": "إظهار الإجابة",
+    "streak": "السلسلة",
+    "textNotFound": "لم يُعثر على نص القراءة.",
+    "typeHere": "اكتب الترجمة...",
+    "word": "الكلمة"
+  },
+  "bridgeBuilder": {
+    "vocabJourney": {
+      "optionBridgeBuilderSubtitle": "ابنِ مفرداتك بدروس موجّهة.",
+      "optionBridgeBuilderTitle": "تعلّم — باني المفردات",
+      "packActionContinue": "تابع",
+      "packActionReview": "راجع",
+      "packActionStart": "ابدأ",
+      "packSceneDone": "مكتمل",
+      "packStatusComplete": "مكتملة",
+      "packStatusCurrent": "الحالية",
+      "packStatusLocked": "مقفلة",
+      "packStatusNext": "التالية",
+      "packsInSection": "الحزم في {{section}}",
+      "pickPackInSection": "اختر حزمة من هذا القسم.",
+      "readInContextDone": "اكتمل المشهد — العب مجددًا في أي وقت.",
+      "sectionPackCount": "{{section}} · الحزم: {{count}}",
+      "sectionPackDrawer": "حزم {{section}}",
+      "sectionPackTray": "الحزم في {{section}}",
+      "showAllPacks": "عرض كل الحزم",
+      "wordDetailsUnavailable": "التفاصيل غير متاحة"
+    }
+  },
+  "conversation": {
+    "beat": {
+      "almostThere": "أوشكت!",
+      "correct": "صحيح!",
+      "errorNoLine": "لم يُعثر على الجملة",
+      "errorUnknownModule": "نوع تمرين غير معروف",
+      "exit": "خروج",
+      "keepGoing": "واصل التدرّب!",
+      "next": "متابعة",
+      "progress": "الخطوة {{current}} من {{total}}",
+      "savePhrase": "احفظ العبارة في SRS",
+      "transcript": "نص المحادثة",
+      "transcriptTitle": "الخطوات السابقة"
+    },
+    "brief": {
+      "back": "العودة إلى المواقف",
+      "difficulty": "الصعوبة",
+      "goal1": "التعرّف على العبارات العبرية الشائعة وفهمها",
+      "goal2": "التدرّب على النطق الصحيح",
+      "goal3": "تقوية التذكّر والطلاقة في الكتابة",
+      "goal4": "ربط الكلمات العبرية باستخدامها في الحياة الواقعية",
+      "goals": "أهداف التعلّم",
+      "modulesDescription": "ستتدرّب على كل عبارة باستخدام هذه التمارين:",
+      "noRouteStops": "لا توجد محطات متاحة لهذه المحادثة بعد.",
+      "phrases": "العبارات",
+      "practiceModules": "وحدات التدريب",
+      "start": "ابدأ التدريب",
+      "tip1": "استخدم زر الصوت لسماع نطق المتحدثين الأصليين",
+      "tip2": "احفظ العبارات التي تريد مراجعتها لاحقًا",
+      "tip3": "خذ وقتك، لا داعي للعجلة!",
+      "tips": "نصائح",
+      "totalBeats": "إجمالي الخطوات"
+    },
+    "card": {
+      "description": "تدرّب على محادثات عبرية واقعية من خلال تمارين تفاعلية",
+      "feature1": "استمع",
+      "feature2": "تحدّث",
+      "feature3": "اكتب",
+      "feature4": "اختر",
+      "title": "تدريب المحادثة"
+    },
+    "list": {
+      "back": "رجوع",
+      "beats": "خطوات",
+      "continue": "واصل التدرّب",
+      "difficulty": {
+        "easy": "سهل",
+        "hard": "صعب",
+        "medium": "متوسط"
+      },
+      "empty": "لا توجد مواقف متاحة بعد",
+      "intro": {
+        "description": "يعلّمك كل موقف عبارات عملية من خلال تمارين الاستماع والتحدث والكتابة.",
+        "title": "تعلّم من خلال المحادثة"
+      },
+      "phrases": "عبارات",
+      "practiced": "تمّ التدرّب عليها",
+      "progress": "التقدّم",
+      "start": "ابدأ التعلم",
+      "subtitle": "تدرّب على محادثات عبرية من الحياة الواقعية",
+      "subtitleDualRole": "تدرّب على طرفَي المحادثة",
+      "title": "تدريب المحادثة",
+      "titleDualRole": "محادثات بدورين",
+      "unavailable": "لا يتوفر تدريب محادثة لهذه اللغة بعد."
+    },
+    "modeSelector": {
+      "subtitle": "اختر نمط التدرّب",
+      "title": "تدريب المحادثة"
+    },
+    "modules": {
+      "buildLine": {
+        "answerLabel": "جملتك",
+        "check": "تحقّق",
+        "emptyAnswer": "اضغط على البطاقات أدناه لبناء الجملة",
+        "hint": "اضغط على الكلمات بالترتيب الصحيح.",
+        "instruction": "ابنِ الجملة",
+        "reset": "إعادة",
+        "targetLabel": "عبّر عن هذا المعنى",
+        "wordBankLabel": "بنك الكلمات"
+      },
+      "chooseReply": {
+        "contextLabel": "كيف ستردّ؟",
+        "hideTransliterations": "إخفاء النطق",
+        "hint": "اختر الجملة المناسبة لهذا الموقف.",
+        "instruction": "اختر الردّ",
+        "showTransliterations": "إظهار النطق"
+      },
+      "correct": "صحيح!",
+      "guidedReplyChoice": {
+        "contextLabel": "تريد أن تقول:",
+        "description": "اختر العبارة العبرية الصحيحة من بين عدة خيارات",
+        "hideTransliterations": "إخفاء النقحرة",
+        "hint": "اختر الرد العبري الصحيح",
+        "instruction": "اختر العبارة العبرية",
+        "name": "اختر الرد بالعبرية",
+        "showTransliterations": "إظهار النقحرة"
+      },
+      "incorrect": "ليس تمامًا. إليك الإجابة الصحيحة:",
+      "listenMeaningChoice": {
+        "description": "استمع إلى العبرية واختر الترجمة الإنجليزية الصحيحة",
+        "hint": "شغّل الصوت واختر الترجمة الإنجليزية الصحيحة",
+        "instruction": "استمع واختر المعنى",
+        "name": "استمع واختر المعنى",
+        "playHint": "انقر لسماع العبارة العبرية"
+      },
+      "partial": "اقتربت! تحقّق من الإجابة الصحيحة أدناه.",
+      "readAndMatch": {
+        "hint": "اقرأ الجملة كاملة ثم اختر المطابق.",
+        "instruction": "اقرأ وطابِق",
+        "submitHint": "اضغط على الإجابة المحددة مرة أخرى لإرسالها"
+      },
+      "shadowRepeat": {
+        "description": "استمع إلى العبارة العبرية وردّدها بصوت عالٍ",
+        "encouragement": "الترديد خلف المتحدث يساعد على بناء ذاكرة عضلية للنطق",
+        "feedback": "أحسنت التدرّب!",
+        "hebrewLabel": "العبرية",
+        "hideText": "إخفاء النص",
+        "hint": "استمع إلى العبارة وردّدها بصوت عالٍ",
+        "instruction": "استمع وردّد",
+        "name": "ردّد خلف المتحدث",
+        "playHint": "استمع قدر ما تحتاج",
+        "pronunciationLabel": "النطق",
+        "showText": "إظهار النص للمساعدة",
+        "skip": "تخطَّ الآن",
+        "success": "قلتُها!"
+      },
+      "speechLineRecognition": {
+        "emptyTranscript": "ستظهر جملتك المنطوقة هنا.",
+        "error": "لم أتمكّن من سماعك بوضوح. حاول مرة أخرى أو تخطَّ الآن.",
+        "heardLabel": "ما سمعته",
+        "heardResponse": "سمعت: {{transcript}}",
+        "hint": "استمع أولًا، ثم اضغط على الميكروفون وانطق الجملة العبرية.",
+        "instruction": "انطق الجملة بصوت عالٍ",
+        "kicker": "إحماء صوتي",
+        "listening": "جارٍ الاستماع...",
+        "matchGood": "يبدو مطابقًا.",
+        "matchLow": "لا يبدو قريبًا بعد.",
+        "matchPartial": "قريب. ربما تنقص بعض الكلمات.",
+        "missingWords": "الناقص: {{words}}",
+        "skip": "تخطَّ",
+        "skipped": "تم تخطي محاولة النطق",
+        "startListening": "ابدأ التحدث",
+        "stopListening": "إيقاف الاستماع",
+        "submit": "استخدم هذه الإجابة",
+        "targetLabel": "الجملة المطلوبة",
+        "unsupported": "التعرّف على الصوت غير متاح في هذا المتصفح بعد. تخطَّ الآن، أو جرّب Chrome/Edge على جهاز يمكنه استخدام الميكروفون."
+      },
+      "submit": "إرسال",
+      "typeInput": {
+        "contextLabel": "تريد أن تقول:",
+        "correctAnswer": "الإجابة الصحيحة:",
+        "description": "اكتب العبارة بالعبرية أو بالنقحرة",
+        "hebrew": "العبرية",
+        "hint": "نصيحة: استمع إلى الصوت للمساعدة في النطق",
+        "hintHebrew": "اكتب العبارة بالعبرية",
+        "hintTranslit": "اكتب الكتابة الصوتية (النطق)",
+        "instruction": "اكتب الإجابة",
+        "name": "اكتب الإجابة",
+        "placeholderHebrew": "اكتب بالعبرية...",
+        "placeholderTranslit": "اكتب الكتابة الصوتية...",
+        "switchToEnglish": "إظهار الإنجليزية",
+        "switchToHebrew": "التبديل إلى العبرية",
+        "switchToTranslit": "التبديل إلى النقحرة",
+        "transliteration": "النقحرة"
+      }
+    },
+    "recap": {
+      "accuracy": "الدقة",
+      "beatsCompleted": "الخطوات المكتملة",
+      "breakdown": "تفاصيل الأداء",
+      "completed": "اكتملت الجلسة",
+      "correct": "صحيح",
+      "excellent": "ممتاز!",
+      "excellentMsg": "أنت تتقن هذه العبارات!",
+      "finish": "إنهاء",
+      "good": "جهد جيد!",
+      "goodMsg": "واصل التدرّب وستتحسّن!",
+      "great": "أحسنت!",
+      "greatMsg": "أنت تحرز تقدمًا ملموسًا!",
+      "incorrect": "خطأ",
+      "keepGoing": "استمر!",
+      "keepGoingMsg": "التعلّم يحتاج إلى وقت - أنت على الطريق الصحيح!",
+      "partial": "جزئي",
+      "phrasesPracticed": "العبارات المتدرَّب عليها",
+      "practiceAgain": "تدرّب مجددًا",
+      "reviewSaved": "راجع المحفوظات",
+      "savedCount": "عدد العبارات المحفوظة للمراجعة: {{count}}",
+      "savedPhrases": "العبارات المحفوظة",
+      "reviewShort": "مراجعة"
+    },
+    "scenarios": {
+      "at-home": {
+        "subtitle": "تحدّث عن البيت والعائلة",
+        "title": "في البيت"
+      },
+      "food-eating": {
+        "subtitle": "اطلب الطعام وتحدّث عن الوجبات",
+        "title": "الطعام والأكل"
+      },
+      "greetings-introductions": {
+        "subtitle": "تعارف وتبادل التحية بالعبرية",
+        "title": "التحيات والتعارف"
+      },
+      "numbers-time": {
+        "subtitle": "التعبير عن الوقت والكميات",
+        "title": "الأرقام والوقت"
+      }
+    }
+  },
+  "journey": {
+    "banner": {
+      "stage": "المرحلة {{number}} من {{total}} · {{label}}"
+    },
+    "chip": {
+      "reinforcement": "تقوية · كل المراحل",
+      "stage": "المرحلة {{number}} · {{label}}",
+      "stagesReadConversation": "المرحلتان 3–4 · الجمل والمحادثة"
+    },
+    "intro": {
+      "howTitle": "كيف تتعلّمها",
+      "laterCta": "ربما لاحقًا",
+      "modesTitle": "ألعاب هذه المرحلة",
+      "playCta": "العب",
+      "stageTitle": "المرحلة {{number}}: {{label}}",
+      "startCta": "ابدأ {{label}}",
+      "unlockedBanner": "فُتحت مرحلة جديدة!",
+      "whatTitle": "ماذا ستتعلّم"
+    },
+    "modes": {
+      "bridgeBuilder": "بناء الجسر",
+      "conversation": "Cafe Talk",
+      "dailyReview": "المراجعة اليومية",
+      "deepScript": "Deep Script",
+      "letterRiver": "نهر الحروف",
+      "loosePlanks": "ألواح سائبة",
+      "reading": "مشاهد القراءة",
+      "sentences": "تدريب الجمل"
+    },
+    "nextStep": {
+      "nextUp": "المرحلة التالية: {{label}}",
+      "startCta": "ابدأ {{label}}",
+      "unlockedTitle": "أنت جاهز للتقدّم: فُتحت مرحلة {{label}}!"
+    },
+    "reinforcement": {
+      "dailyReview": "تكرار متباعد لكل ما تعلّمته",
+      "deepScript": "جولات في الزنزانة تقوّي الحروف والكلمات والجمل"
+    },
+    "stages": {
+      "conversation": {
+        "label": "المحادثة",
+        "tagline": "استخدمها في الحوار"
+      },
+      "letters": {
+        "label": "الحروف",
+        "tagline": "تعرّف على الأبجدية"
+      },
+      "reading": {
+        "label": "الجمل والقراءة",
+        "tagline": "اقرأ وكوّن الجمل"
+      },
+      "words": {
+        "label": "الكلمات",
+        "tagline": "انطق وابنِ مفرداتك"
+      }
+    },
+    "testOut": {
+      "failedBody": "واصل التدرّب — ستصل قريبًا.",
+      "failedTitle": "ليس بعد",
+      "passedBody": "المرحلة التالية مفتوحة الآن.",
+      "passedTitle": "لقد نجحت!"
+    },
+    "unlock": {
+      "conversation": {
+        "progress": "اكتمل {{current}} من {{target}} من مشاهد القراءة",
+        "remaining": "المشاهد المتبقية للفتح: {{remaining}}",
+        "requirement": "أكمل مشاهد القراءة: {{target}}"
+      },
+      "letters": {
+        "requirement": "متاح منذ البداية"
+      },
+      "reading": {
+        "progress": "اكتملت {{current}} من {{target}} من حزم الكلمات",
+        "remaining": "الحزم المتبقية للفتح: {{remaining}}",
+        "requirement": "أكمل حزم الكلمات في بناء الجسر: {{target}}"
+      },
+      "words": {
+        "progress": "تدرّبت على {{current}} من {{target}} من الحروف",
+        "remaining": "الحروف المتبقية للفتح: {{remaining}}",
+        "requirement": "تدرّب على الحروف في نهر الحروف: {{target}}"
+      }
+    }
+  },
+  "packScene": {
+    "brief": {
+      "back": "رجوع",
+      "goalLabel": "الهدف: ",
+      "sceneLabel": "المشهد",
+      "start": "ابدأ المشهد",
+      "title": "تدرّب في السياق"
+    },
+    "buildLine": {
+      "answerPlaceholder": "اضغط على الكلمات لبناء إجابتك",
+      "continue": "متابعة",
+      "correctMessage": "إجابة جميلة.",
+      "tapHint": "اختر كلمات إجابتك.",
+      "tryAgain": "حاول مجددًا",
+      "tryAgainMessage": "ليست هذه الإجابة تمامًا. يمكنك المحاولة مجددًا أو المتابعة."
+    },
+    "chooseReply": {
+      "continue": "متابعة",
+      "correctMessage": "هذا مناسب للمشهد.",
+      "wrongMessage": "هذا لا يناسب هذا الموقف."
+    },
+    "recap": {
+      "finish": "العودة إلى الرحلة",
+      "title": "اكتمل المشهد!",
+      "youRecognised": "تعرّفت على",
+      "youUsed": "استخدمت"
+    },
+    "scene": {
+      "exit": "الخروج من المشهد"
+    },
+    "spotWords": {
+      "continue": "متابعة",
+      "hint": "اضغط على الكلمات من حزمتك.",
+      "instruction": "اعثر على الكلمات التي تعرفها",
+      "lineLabel": "اضغط على الكلمات التي تعرفها من حزمتك",
+      "packWordsFound": "من كلمات الحزمة",
+      "tapHint": "اضغط على الكلمات التي تعرفها من هذه الحزمة."
+    },
+    "unavailable": {
+      "back": "رجوع",
+      "missingLinesCount": "عدد الجمل غير المترجمة بعد: {{count}}."
+    }
+  },
+  "postGame": {
+    "actions": {
+      "home": "الرئيسية",
+      "playAgain": "العب مجددًا"
+    },
+    "levelUp": {
+      "more": "+{count} من الحروف الأخرى حُدّثت",
+      "nextReview": "المراجعة بعد",
+      "title": "تحديث التقدّم"
+    },
+    "missed": {
+      "hint": "ستظهر هذه الحروف أكثر في جلستك القادمة!",
+      "title": "حروف للمراجعة"
+    },
+    "stats": {
+      "accuracyLabel": "الدقة",
+      "heartsLabel": "القلوب",
+      "lettersLabel": "الحروف",
+      "scoreLabel": "النقاط"
+    },
+    "subtitle": "عمل رائع! إليك أداؤك:",
+    "title": "اكتملت الجلسة!"
+  },
+  "srs": {
+    "maturity": {
+      "learning": "قيد التعلّم",
+      "mature": "راسخ",
+      "young": "حديث"
+    }
+  },
+  "ui": {
+    "achievementShareCard": {
+      "brand": "Letter River",
+      "continue": "متابعة",
+      "dismiss": "إغلاق",
+      "languages": {
+        "amharic": "الأمهرية",
+        "arabic": "العربية",
+        "bengali": "البنغالية",
+        "english": "الإنجليزية",
+        "french": "الفرنسية",
+        "hebrew": "العبرية",
+        "hindi": "الهندية",
+        "japanese": "اليابانية",
+        "mandarin": "الماندرين",
+        "portuguese": "البرتغالية",
+        "russian": "الروسية",
+        "spanish": "الإسبانية"
+      },
+      "levelShort": "مستوى {{level}}",
+      "player": "اللاعب"
+    },
+    "achievementsView": {
+      "allAchievements": "كل الإنجازات ({{count}})",
+      "claimStars": "استلم +{{stars}}",
+      "claimableAwards": "جوائز جاهزة للاستلام",
+      "claimingReward": "جارٍ استلام المكافأة...",
+      "completeMilestones": "أكمل {{count}} من المراحل.",
+      "completeOneMilestone": "أكمل مرحلة واحدة ({{count}}).",
+      "currentMilestone": "المرحلة الحالية • {{name}}",
+      "groups": {
+        "bridgeBuilder": "بناء الجسر",
+        "deepScript": "الكتابة العميقة",
+        "letterRiver": "نهر الحروف",
+        "moreAchievements": "إنجازات أخرى"
+      },
+      "level": "المستوى {{level}}",
+      "mostRecent": "الأحدث",
+      "noAchievements": "لا توجد إنجازات متاحة بعد.",
+      "noClaimable": "لا توجد إنجازات جاهزة للاستلام حاليًا.",
+      "noInProgress": "لا توجد مراحل قيد التقدم بعد.",
+      "noInProgressSection": "لا توجد مراحل قيد التقدم في هذا القسم.",
+      "percentCompleted": "مكتمل بنسبة {{percent}}%",
+      "polyglotPioneer": "رائد تعدد اللغات",
+      "polyglotPioneerSummary": "أكملت 5 مسارات لغوية مختلفة.",
+      "upcomingMilestones": "المراحل القادمة",
+      "xpToLevel": "{{current}} / {{total}} XP للمستوى {{level}}"
+    },
+    "app": {
+      "skipToContent": "تخطَّ إلى المحتوى"
+    },
+    "archiveScreen": {
+      "addedToCombat": "أُضيف إلى معركتك القادمة",
+      "collect": "اجمع",
+      "collected": "تم الجمع",
+      "insight": "تدرس النصوص القديمة وتكتسب فهمًا لأنماط الحروف.",
+      "title": "قاعة المحفوظات"
+    },
+    "battleTransition": {
+      "bossEncounter": "مواجهة الزعيم",
+      "encounter": "مواجهة"
+    },
+    "bridgeBuilderGame": {
+      "back": "رجوع",
+      "bridgeCollapsed": "انهار الجسر!",
+      "bridgeComplete": "اكتمل الجسر!",
+      "bridgeGaveOut": "انهار الجسر. استعد قبل الانتقال إلى المحادثة.",
+      "buildAgain": "ابنِ مجددًا",
+      "continueToChat": "تابع إلى المحادثة",
+      "heartsLabel": "{{hearts}} من {{maxHearts}} قلوب",
+      "next": "التالي",
+      "points": "{{count}} نقطة",
+      "pts": "نقطة"
+    },
+    "bridgeBuilderSetup": {
+      "alreadyKnow": "تعرف بعض {{language}} بالفعل؟",
+      "backToGuided": "العودة إلى المسار الموجَّه",
+      "bridgeBuilder": "بناء الجسر",
+      "bridgeBuilderComplete": "اكتمل بناء الجسر",
+      "bridgeBuilderNotComplete": "لم يكتمل بناء الجسر",
+      "complete": "مكتمل",
+      "continue": "متابعة",
+      "continueDeepScript": "تابع الكتابة العميقة",
+      "continueVocabBuilder": "تابع باني المفردات",
+      "deepScript": "الكتابة العميقة",
+      "deepScriptComplete": "اكتملت الكتابة العميقة",
+      "deepScriptDone": "انتهت الكتابة العميقة",
+      "deepScriptFloor": "طابق الكتابة العميقة",
+      "deepScriptFloorDesc": "طابق زنزانة مبني من هذه الحزمة",
+      "deepScriptNotComplete": "لم تكتمل الكتابة العميقة",
+      "difficultyBand": {
+        "Advanced": "متقدم",
+        "Core": "أساسي",
+        "Starter": "مبتدئ"
+      },
+      "expertTitle": "ابحث وصفِّ في مكتبتك",
+      "floatingPlanksComplete": "اكتملت الألواح العائمة",
+      "floatingPlanksNotComplete": "لم تكتمل الألواح العائمة",
+      "fullyCompleted": "مكتمل بالكامل",
+      "goalTitle": "ماذا تريد أن تفعل اليوم؟",
+      "goals": {
+        "all": "كل الأهداف",
+        "ask-questions": "طرح الأسئلة",
+        "connect-ideas": "ربط الأفكار",
+        "reading-patterns": "أنماط القراءة",
+        "sound-natural": "تحدّث بشكل طبيعي",
+        "time-and-sequence": "الزمن والتسلسل"
+      },
+      "lastUsedDeepScript": "آخر استخدام: الكتابة العميقة",
+      "lastUsedVocabBuilder": "آخر استخدام: باني المفردات",
+      "loosePlanks": "ألواح سائبة",
+      "minutes": "{{count}} د",
+      "newCount": "{{count}} جديدة",
+      "notCompleted": "غير مكتمل",
+      "packCheckComplete": "اكتمل فحص كلمات {{pack}} — واصل التدرب!",
+      "packCount": "{{count}} حزمة",
+      "partiallyCompleted": "مكتمل جزئيًا",
+      "planksDone": "انتهت الألواح",
+      "play": "العب",
+      "primaryType": {
+        "connector": "أداة ربط",
+        "mixed": "متنوع",
+        "noun": "اسم",
+        "phrase": "عبارة",
+        "reading-pattern": "نمط قراءة",
+        "verb": "فعل"
+      },
+      "progressDots": "نقاط التقدم",
+      "quickWordCheck": "فحص سريع للكلمات",
+      "quickWordCheckDesc": "تعرفها بالفعل؟ تخطَّ المقدمة",
+      "quizCovered": "ضمن اختبار فحص المهارة",
+      "quizPassed": "اجتزت الاختبار!",
+      "readyForSentences": "جاهزة لتدريب الجمل: {{packs}}",
+      "reviewCount": "{{count}} للمراجعة",
+      "reviewDueNow": "حان وقت المراجعة",
+      "reviewLocked": "أكمل حزمة أولًا لفتح المراجعة.",
+      "reviewSummary": "{{due}} مستحقة · {{weak}} عناصر ضعيفة",
+      "searchPlaceholder": "ابحث في الحزم أو الأهداف",
+      "sentenceReady": "جاهز الآن للجمل!",
+      "skillCheckComplete": "اكتمل فحص المهارة — واصل التدرب لتأكيد المزيد من الكلمات!",
+      "skillCheckDesc": "أجرِ فحص مهارة سريعًا لفتح الحزم التي تتقنها",
+      "sortDifficulty": "الصعوبة",
+      "sortRecommended": "موصى به",
+      "sortTime": "الأقصر وقتًا",
+      "start": "ابدأ",
+      "startDueReview": "ابدأ المراجعة المستحقة",
+      "statusDone": "تم",
+      "statusLocked": "مقفل",
+      "statusNew": "جديد",
+      "statusStarted": "قيد التعلم",
+      "tabAdvancedTools": "أدوات متقدمة",
+      "tabAllPacks": "كل الحزم",
+      "tabBrowseByGoal": "تصفح حسب الهدف",
+      "tabJourney": "الرحلة",
+      "vocabBuilder": "باني المفردات",
+      "vocabBuilderDesc": "تدريب منظّم بالحزم",
+      "vocabularyViews": "طرق عرض المفردات",
+      "wordConfirmed": "تم تأكيد {{count}} كلمة من فحص مهارتك",
+      "wordConfirmedInPack": "تم تأكيد {{correct}}/{{total}} كلمة في {{pack}}",
+      "wordCount": "{{count}} كلمات",
+      "wordsConfirmed": "تم تأكيد {{count}} كلمات من فحص مهارتك",
+      "wordsConfirmedInPack": "تم تأكيد {{correct}}/{{total}} كلمات في {{pack}}"
+    },
+    "combatScreen": {
+      "battle": "معركة",
+      "chooseRune": "اختر رمزًا سحريًا",
+      "consonants": "الحروف الساكنة",
+      "generateLetter": "ولّد حرفًا",
+      "letterTray": "صينية الحروف",
+      "loading": "جارٍ التحميل...",
+      "openGameMenu": "فتح قائمة اللعبة",
+      "overwhelmed": "غلبتك المعركة...",
+      "proceed": "متابعة",
+      "vowels": "الحركات",
+      "wordVanquished": "هُزمت الكلمة!"
+    },
+    "conversationRecap": {
+      "againShort": "مجددًا"
+    },
+    "dailyView": {
+      "claimAll": "استلم الكل +{{stars}}",
+      "claimReward": "استلم +{{reward}}",
+      "claimedOn": "استُلمت في {{date}}",
+      "claimedToday": "استُلمت اليوم",
+      "claiming": "جارٍ الاستلام…",
+      "complete": "مكتمل",
+      "inProgress": "قيد التقدم",
+      "inProgressEllipsis": "قيد التقدم…",
+      "keepGoing": "واصل!",
+      "loading": "جارٍ تحميل المهام اليومية…",
+      "modes": {
+        "bridgeBuilder": "باني المفردات",
+        "deepScript": "الكتابة العميقة",
+        "letterRiver": "نهر الحروف"
+      },
+      "questComplete": "اكتملت المهمة",
+      "questReward": "مكافأة المهمة",
+      "rewardCollected": "تم استلام المكافأة",
+      "tipFocus": "مهمة التركيز تحتسب الالتقاطات المثالية لـ {{letter}} — أفلت بدقة.",
+      "tipSpice": "مهمة التوابل تتحقق من القيد المطلوب — فعّل الإعداد قبل أن تضغط على البدء وأنهِ جلسة لإتمامها.",
+      "tipWarmup": "تكتمل مهمة الإحماء عند إنهاء جلستَي لعب كاملتين.",
+      "tipsTitle": "نصائح لجولة اليوم"
+    },
+    "deepScriptMode": {
+      "gameMenu": "قائمة اللعبة",
+      "menu": "القائمة",
+      "resume": "استئناف",
+      "settings": "الإعدادات"
+    },
+    "dualRoleModeSelector": {
+      "back": "رجوع",
+      "dualRoleDescription": "تعلّم بأداء دورَي المتحدث أ والمتحدث ب في محادثات قصيرة. يتناوب كل دور بين الاستماع/التحدث والكتابة/الاختيار.",
+      "dualRoleSubtitle": "أدِّ طرفَي الحوار",
+      "dualRoleTitle": "محادثة بدورين",
+      "featureAlternating": "أزواج تمارين متناوبة (استماع←ترديد، كتابة←اختيار)",
+      "featureProgression": "تقدّم يشبه المحادثة",
+      "featureReinforcement": "تعزيز العبارات الجديدة",
+      "featureShortSessions": "جلسات أقصر وأكثر تركيزًا (4 أدوار)",
+      "recommended": "★ موصى به"
+    },
+    "dualRoleSession": {
+      "loading": "جارٍ تحميل المحادثة..."
+    },
+    "emptyState": {
+      "noAchievementsDescription": "ابدأ اللعب لتحصل على أول إنجاز!",
+      "noAchievementsTitle": "لا إنجازات بعد",
+      "nothingToReviewDescription": "عمل رائع! لقد أنجزت كل شيء.",
+      "nothingToReviewTitle": "لا شيء للمراجعة",
+      "questsCompleteDescription": "عُد غدًا لتحديات يومية جديدة.",
+      "questsCompleteTitle": "اكتملت كل المهام!",
+      "startPlaying": "ابدأ اللعب"
+    },
+    "errorBoundary": {
+      "crashed": "حدث عطل ما."
+    },
+    "explorationScreen": {
+      "bubbleMinigame": "لعبة مصغرة لمطابقة الفقاعات",
+      "clearMoreWords": "أنجز {{count}} كلمات أخرى من الحزمة قبل أن تُفتح بوابة الذاكرة.",
+      "clearOneMoreWord": "أنجز كلمة واحدة أخرى من الحزمة قبل أن تُفتح بوابة الذاكرة.",
+      "cleared": "تم التطهير",
+      "compassNorth": "ش",
+      "memorySeal": "ختم ذاكرة يسد هذا الباب. أحرز 80%+ في بوابة الذاكرة للدخول.",
+      "openGameMenu": "فتح قائمة اللعبة",
+      "pillarObject": "عنصر لعبة: عمود",
+      "unexploredBehind": "ممر غير مستكشف خلفك",
+      "unexploredPassage": "ممر غير مستكشف"
+    },
+    "featureErrorBoundary": {
+      "tryAgain": "حاول مجددًا",
+      "unableToLoad": "تعذّر تحميل {{feature}}",
+      "unableToLoadFeature": "تعذّر تحميل هذه الميزة"
+    },
+    "firstSessionSuccess": {
+      "continue": "متابعة",
+      "dailyQuests": "عُد غدًا لمهامك اليومية",
+      "lettersLearned": "الحروف المتعلَّمة",
+      "message": "أكملت جلستك الأولى. واصل!",
+      "starsEarned": "النجوم المكتسبة",
+      "title": "بداية رائعة!",
+      "tryVocabBuilder": "جرّب باني المفردات للتدرب على الكلمات",
+      "whatsNext": "ما التالي"
+    },
+    "floatingCapsules": {
+      "completed": "اكتمل!",
+      "continue": "متابعة",
+      "mismatches": "حالات عدم التطابق: {{count}}",
+      "showHint": "إظهار تلميح",
+      "time": "الوقت: {{seconds}} ث",
+      "wordsLearned": "الكلمات المتعلَّمة:"
+    },
+    "gameContext": {
+      "adjustGoal": "تعديل الهدف",
+      "associationModeDescription": "تعرض السلال صورًا، اسحب إلى الصورة التي تبدأ بصوت الحرف.",
+      "associationModeLabel": "نمط الربط",
+      "associationModeTitle": "نمط الربط",
+      "clickModeDescription": "انقر على حرف لتحديده، ثم انقر على سلة لوضعه بدلًا من السحب. يجعل هذا اللعب أسهل إذا كان السحب صعبًا عليك.",
+      "clickModeLabel": "نمط النقر",
+      "clickModeTitle": "نمط النقر",
+      "close": "إغلاق",
+      "darkModeDescription": "التبديل إلى ألوان داكنة أريح للعين في الإضاءة الخافتة.",
+      "darkModeLabel": "الوضع الداكن",
+      "darkModeTitle": "الوضع الداكن",
+      "decreaseGoal": "تقليل الهدف",
+      "fontDefault": "الافتراضي",
+      "fontLexendDyslexia": "Lexend / Noto Sans (مناسب لعسر القراءة)",
+      "gameFontDescription": "اختر من خطوط مختلفة تشمل خيارات مناسبة لعسر القراءة. بعض الخطوط مصممة خصيصًا لتسهيل التمييز بين الحروف.",
+      "gameFontLabel": "خط اللعبة",
+      "gameFontTitle": "خط اللعبة",
+      "gameSpeedDescription": "يتحكم في سرعة حركة الحروف على الشاشة. السرعات الأبطأ تمنحك وقتًا أطول للتعرف على الحروف وسحبها.",
+      "goalInformation": "معلومات الهدف",
+      "goalProgress": "تقدم الهدف",
+      "goalSettings": "إعدادات الهدف",
+      "increaseGoal": "زيادة الهدف",
+      "pauseGame": "إيقاف اللعبة مؤقتًا",
+      "randomLettersDescription": "تظهر الحروف بترتيب عشوائي بدلًا من التسلسل الأبجدي المعتاد، لتدريب متنوع.",
+      "reducedMotionDescription": "يبسّط الرسوم المتحركة بإزالة الدوران وأنماط الحركة المعقدة، فتتحرك الحروف في خطوط مستقيمة يسهل تتبعها.",
+      "showIntroductionsDescription": "يعرض شاشة تعريف لكل حرف جديد قبل ظهوره في اللعبة، لتتعلمه قبل اللعب.",
+      "shuffle": "خلط",
+      "slowRiverDescription": "تتحرك الحروف إلى وسط الشاشة وتبقى هناك بدلًا من الخروج من الحافة. يمنحك هذا وقتًا غير محدود للتعرف على كل حرف ووضعه.",
+      "slowRiverLabel": "نمط النهر البطيء",
+      "slowRiverTitle": "نمط النهر البطيء"
+    },
+    "guardianSigilEncounter": {
+      "answerPool": "مجموعة إجابات الحارس",
+      "meaning": "المعنى",
+      "title": "ختم الحارس",
+      "transliteration": "النقحرة"
+    },
+    "inspectPanel": {
+      "close": "إغلاق",
+      "defaultText": {
+        "altar": "مذبح من السَّبَج المصقول. تتوهج رموز منقوشة على حافته بهدوء، في انتظار شيء من انتباهك.",
+        "bookshelf": "صفوف من النصوص القديمة تشققت كعوبها مع الزمن. يبدو أن أحد المجلدات ينبض بضوء خافت.",
+        "chest": "صندوق مغبرّ عند الحائط. شيء ما يلمع بداخله. تعثر على جرعة شفاء صغيرة.",
+        "mural": "رسم جداري يصوّر أنماط جذور قديمة تتفرع كشجرة عظيمة.",
+        "other": "تفحص الشيء عن قرب.",
+        "scrollStand": "لفيفة مفرودة على حامل برونزي. لا يزال حبرها يلمع كأنه كُتب للتو.",
+        "sigil": "ختم يشتعل في الهواء أمامك — مخلوق من الكلمات في انتظارك."
+      },
+      "take": "خذ"
+    },
+    "journeyMap": {
+      "completedStageAria": "{{stage}} (مكتملة)",
+      "current": "الحالية",
+      "currentStageAria": "{{stage}} (الحالية)",
+      "stages": {
+        "conversation": "المحادثة",
+        "letters": "الحروف",
+        "reading": "القراءة",
+        "words": "الكلمات"
+      },
+      "title": "رحلة التعلم"
+    },
+    "kitSelectScreen": {
+      "beginExpedition": "ابدأ الرحلة الاستكشافية",
+      "chooseSource": "اختر مصدر الكلمات",
+      "chooseType": "اختر نوع الرحلة الاستكشافية",
+      "noSeenPacks": "العب حزمة في باني المفردات أولًا لفتحها هنا.",
+      "packSentencesDesc": "استخدم كلمات من حزمة تعلمتها",
+      "packWordsDesc": "اسحب كلمات من حزمة منتقاة",
+      "random": "عشوائي",
+      "randomSeenPack": "حزمة عشوائية سبق رؤيتها",
+      "randomSentencesDesc": "من جميع الكلمات المتعلَّمة",
+      "randomWordsDesc": "من مجموعة الكلمات الكاملة",
+      "sentenceExpedition": "رحلة الجمل",
+      "sentences": "الجمل",
+      "sentencesDesc": "كوّن جملًا من قطع الكلمات",
+      "sentencesLocked": "أكمل حزمة مفردات لفتحها",
+      "title": "الكتابة العميقة",
+      "wordExpedition": "رحلة الكلمات",
+      "wordPack": "حزمة كلمات",
+      "words": "الكلمات",
+      "wordsDesc": "تهجَّ الكلمات حرفًا حرفًا"
+    },
+    "loosePlanksGame": {
+      "back": "رجوع",
+      "done": "تم",
+      "next": "التالي",
+      "planksSecured": "ثُبّتت الألواح!",
+      "tapMatching": "الآن اضغط على اللوح المطابق",
+      "tapToSelect": "اضغط على لوح لتحديده"
+    },
+    "memoryGateMiniGame": {
+      "chooseMeaning": "اختر المعنى الصحيح",
+      "chooseTransliteration": "اختر النقحرة الصحيحة",
+      "correct": "صحيح.",
+      "correctCheckMeaning": "صحيح. الآن تحقق من المعنى.",
+      "correctCheckTransliteration": "صحيح. الآن تحقق من النقحرة.",
+      "gateUnsealed": "فُكّ ختم البوابة",
+      "mistakes": "{{count}} أخطاء",
+      "notYet": "ليس بعد. ستعود هذه الكلمة قرب النهاية.",
+      "proceed": "متابعة",
+      "sealRejects": "الختم يرفض محاولتك",
+      "success": "نسبة النجاح {{percent}}%",
+      "title": "بوابة الذاكرة",
+      "tryAgain": "حاول مجددًا"
+    },
+    "moduleCard": {
+      "back": "رجوع",
+      "dictionary": "القاموس",
+      "grammar": "القواعد",
+      "grammarPart": "القواعد – الجزء {{number}}",
+      "locked": "أكمل الوحدة السابقة لفتح هذا الدرس",
+      "matchEmojis": "طابق الكلمات مع رموزها التعبيرية",
+      "noSentences": "لا توجد جمل متاحة",
+      "percentComplete": "مكتمل {{percent}}%",
+      "playGame": "العب",
+      "practice": "تدرّب",
+      "practiceGrammar": "تدرب على القواعد بكلمات المفردات",
+      "practiceVocabulary": "تدرب على كلمات المفردات",
+      "sentenceCount": "{{count}} جمل",
+      "sentenceReading": "قراءة الجمل",
+      "startGame": "ابدأ اللعبة",
+      "startGrammar": "ابدأ القواعد",
+      "startReading": "ابدأ القراءة",
+      "vocabPractice": "تدريب المفردات",
+      "vocabularyPart": "المفردات – الجزء {{number}}"
+    },
+    "moduleDictionary": {
+      "close": "إغلاق",
+      "grammarCount": "القواعد ({{count}} كلمات)",
+      "title": "قاموس {{module}}",
+      "transliteration": "النقحرة",
+      "vocabularyCount": "المفردات ({{count}} كلمات)"
+    },
+    "onboardingGoal": {
+      "goals": {
+        "beginner": {
+          "description": "ابدأ من الصفر وتعلّم الأبجدية خطوة بخطوة.",
+          "title": "أنا مبتدئ تمامًا"
+        },
+        "familiar": {
+          "description": "أتعرف على بعض الحروف وأريد التقدم.",
+          "title": "أعرف القليل"
+        },
+        "returning": {
+          "description": "أعرف الأساسيات وأريد الحفاظ على مستواي.",
+          "title": "أريد تدريبًا يوميًا"
+        }
+      },
+      "subtitle": "يساعدنا هذا على تخصيص تجربتك الأولى.",
+      "title": "ما الذي أتى بك إلى هنا؟"
+    },
+    "packVowelLayoutsIntro": {
+      "beatOne": "{{count}} نبضة",
+      "beatOther": "{{count}} نبضات",
+      "empty": "لا توجد أنماط حركات مصنفة في هذه الحزمة بعد.",
+      "instructions": "اضغط على أيقونة لتتعلم نمط حركاتها.",
+      "startPractice": "ابدأ التدريب",
+      "title": "أنماط الحركات"
+    },
+    "paywallModal": {
+      "badges": {
+        "annual": "أفضل قيمة",
+        "lifetime": "دفعة واحدة"
+      },
+      "features": {
+        "all_inclusive": "وصول غير محدود لكل الأنماط",
+        "bar_chart": "إحصاءات تعلم متقدمة",
+        "explore": "جولات غير محدودة في الكتابة العميقة",
+        "extension": "كل حزم المفردات مفتوحة"
+      },
+      "monthlyEquivalent": "($3.99/شهريًا)",
+      "notNow": "ليس الآن",
+      "plans": {
+        "annual": "سنوي",
+        "lifetime": "مدى الحياة",
+        "monthly": "شهري"
+      },
+      "priceOneTime": "${{amount}} دفعة واحدة",
+      "pricePerMonth": "${{amount}}/شهر",
+      "pricePerYear": "${{amount}}/سنة",
+      "startPremium": "ابدأ بريميوم",
+      "trialNote": "تجربة مجانية 7 أيام. ألغِ في أي وقت.",
+      "unlockFeature": "افتح {{feature}}",
+      "upgrade": "الترقية إلى بريميوم"
+    },
+    "pillarMiniGame": {
+      "aligned": "تمت محاذاة العمود",
+      "proceed": "متابعة",
+      "wordLabel": "الكلمة {{word}}"
+    },
+    "premiumValueScreen": {
+      "benefits": {
+        "bar_chart": {
+          "desc": "رؤى معمقة حول تقدمك في التعلم",
+          "title": "إحصاءات متقدمة"
+        },
+        "block": {
+          "desc": "بلا مقاطعات، تعلُّم فقط",
+          "title": "تجربة بلا إعلانات"
+        },
+        "explore": {
+          "desc": "بلا حد يومي للجولات — استكشف بلا نهاية",
+          "title": "الكتابة العميقة بلا حدود"
+        },
+        "extension": {
+          "desc": "افتح كل حزم الكلمات في بناء الجسر",
+          "title": "كل حزم المفردات"
+        },
+        "favorite": {
+          "desc": "ساعدنا في إضافة لغات وميزات جديدة",
+          "title": "ادعم التطوير"
+        },
+        "forum": {
+          "desc": "تدرب على كل سيناريوهات الحوار",
+          "title": "محادثات بلا حدود"
+        },
+        "palette": {
+          "desc": "خصص بيئة تعلمك",
+          "title": "سمات مخصصة"
+        },
+        "waves": {
+          "desc": "مجاني دائمًا — بلا أي حدود",
+          "title": "نهر الحروف بلا حدود"
+        }
+      },
+      "bestValue": "أفضل قيمة",
+      "continueLearning": "تابع التعلم",
+      "maybeLater": "ربما لاحقًا",
+      "monthlyEquivalent": "($3.99/شهريًا)",
+      "plans": {
+        "annual": "سنوي",
+        "lifetime": "مدى الحياة",
+        "monthly": "شهري"
+      },
+      "priceOneTime": "${{amount}} دفعة واحدة",
+      "pricePerMonth": "${{amount}}/شهر",
+      "pricePerYear": "${{amount}}/سنة",
+      "startPremium": "ابدأ بريميوم",
+      "subtitle": "افتح تجربة التعلم الكاملة",
+      "thankYou": "شكرًا لدعمك نهر الحروف. كل الميزات مفتوحة.",
+      "title": "نهر الحروف بريميوم",
+      "trialNote": "تجربة مجانية 7 أيام. ألغِ في أي وقت. الأسعار بالدولار الأمريكي.",
+      "youArePremium": "لديك بريميوم!"
+    },
+    "premiumWelcomeModal": {
+      "continue": "متابعة",
+      "features": {
+        "bar_chart": "إحصاءات التعلم المتقدمة جاهزة",
+        "explore": "جولات زنزانة غير محدودة في الكتابة العميقة",
+        "extension": "كل حزم المفردات مفتوحة الآن",
+        "forum": "كل سيناريوهات المحادثة متاحة"
+      },
+      "suggestion": "استكشف حزمة مفردات جديدة في بناء الجسر — كل الحزم مفتوحة الآن!",
+      "thankYou": "شكرًا لدعمك نهر الحروف. إليك ما فُتح للتو:",
+      "title": "مرحبًا بك في بريميوم!",
+      "tryThisFirst": "جرّب هذا أولًا"
+    },
+    "profileEditorModal": {
+      "avatarOption": "خيار الصورة الرمزية",
+      "cancel": "إلغاء",
+      "chooseAvatar": "اختر صورة رمزية",
+      "close": "إغلاق",
+      "displayName": "اسم العرض",
+      "save": "حفظ",
+      "title": "تعديل الملف الشخصي"
+    },
+    "progressContext": {
+      "allTiersComplete": "اكتملت كل الدرجات! +{{stars}} ⭐ يتوفر الآن إنجاز جديد.",
+      "claimErrorDescription": "تعذرت إضافة النجوم إلى ملفك. حاول مجددًا.",
+      "claimErrorTitle": "خطأ في استلام المكافأة",
+      "claimFromQuest": "استلم +{{count}} ⭐ من هذه المهمة!",
+      "claimedStars": "استلمت +{{stars}} ⭐",
+      "dailyRewardClaimed": "تم استلام المكافأة اليومية",
+      "dailyRewardsClaimed": "تم استلام المكافآت اليومية",
+      "freezePurchased": "اشتريت تجميدًا مقابل {{count}} نجمة. سلسلتك محمية ليوم فائت واحد.",
+      "freezeTitle": "تم تفعيل التجميد!",
+      "freezeUsedFree": "استخدمت تجميدًا مجانيًا. سلسلتك محمية ليوم فائت واحد.",
+      "levelUpDescription": "وصلت إلى المستوى {{level}}!",
+      "levelUpTitle": "ارتقيت مستوى!",
+      "mastered": "أتقنتها! +{{stars}} ⭐ فُتح إنجاز جديد!",
+      "milestone100": "جحيم المئة",
+      "milestone14": "نار الأسبوعين",
+      "milestone3": "شرارة 3 أيام",
+      "milestone30": "وهج الشهر",
+      "milestone7": "شعلة الأسبوع",
+      "milestoneDescription": "+{{stars}} نجمة لسلسلتك البالغة {{days}} يومًا!",
+      "questCompleteClaim": "اكتملت المهمة! استلم مكافأتك.",
+      "questCompleteTitle": "اكتملت {{title}}",
+      "starsAdded": "أُضيفت +{{stars}} ⭐ إلى ملفك",
+      "streakRestoredDescription": "أُصلحت سلسلتك مقابل {{count}} نجمة.",
+      "streakRestoredTitle": "استُعيدت السلسلة!",
+      "tierNumber": "الدرجة {{tier}}",
+      "tierReady": "الدرجة {{tier}} جاهزة للاستلام! +{{stars}} ⭐"
+    },
+    "pwaInstallPrompt": {
+      "description": "أضفه إلى الشاشة الرئيسية للوصول السريع واللعب دون اتصال!",
+      "install": "تثبيت",
+      "notNow": "ليس الآن",
+      "title": "ثبّت نهر الحروف"
+    },
+    "readingArea": {
+      "closeCorrectAnswer": "اقتربت! الإجابة الصحيحة هي:",
+      "perfect": "ممتاز!",
+      "pressEnterNext": "اضغط Enter للمتابعة إلى الجملة التالية",
+      "reviewingPrevious": "مراجعة الكلمة السابقة",
+      "typeFullSentence": "اكتب الجملة كاملة...",
+      "vowelLayoutHint": "تلميح نمط الحركات"
+    },
+    "reminderPrompt": {
+      "enable": "تفعيل",
+      "gentleNudge": "سنرسل لك تذكيرًا لطيفًا كل يوم.",
+      "notNow": "ليس الآن",
+      "personalReminder": "اضبط تذكيرًا شخصيًا للتدرب كل يوم.",
+      "question": "أتريد تذكيرًا يوميًا للحفاظ على سلسلتك؟"
+    },
+    "roomChoiceScreen": {
+      "choosePath": "اختر طريقك",
+      "guardianAwaits": "الحارس في انتظارك",
+      "retreat": "انسحاب",
+      "roomProgress": "الغرفة {{current}} / {{total}}",
+      "won": "{{count}} انتصارات"
+    },
+    "runEndScreen": {
+      "backToMenu": "العودة إلى القائمة",
+      "defeat": "ابتلعت المحفوظات باحثًا آخر...",
+      "encountersCleared": "المواجهات المنجزة",
+      "expeditionComplete": "اكتملت الرحلة الاستكشافية!",
+      "floorCleared": "تم تطهير الطابق {{floor}}!",
+      "guardianFallenDescend": "سقط الحارس. انزل إلى الطابق التالي أو عُد إلى الجسر.",
+      "guardianFallenDone": "سقط الحارس. اكتملت رحلة هذه الحزمة.",
+      "newExpedition": "رحلة جديدة",
+      "nextFloor": "الطابق التالي",
+      "roomsExplored": "الغرف المستكشفة",
+      "runEnded": "انتهت الجولة",
+      "sentencesBuilt": "الجمل المكوَّنة",
+      "sentencesLost": "كانت الجمل صعبة للغاية...",
+      "sentencesWon": "أتقنت كل الجمل. أحسنت!",
+      "wordsDefeated": "الكلمات المهزومة",
+      "wordsLearned": "الكلمات المتعلَّمة"
+    },
+    "runStatusBar": {
+      "won": "{{count}} انتصارات"
+    },
+    "sentenceCombatScreen": {
+      "connectorSlot": "خانة أداة الربط: اضغط لكشف المعنى",
+      "connectors": "أدوات الربط",
+      "expeditionComplete": "اكتملت الرحلة الاستكشافية!",
+      "finish": "إنهاء",
+      "loading": "جارٍ التحميل...",
+      "openGameMenu": "فتح قائمة اللعبة",
+      "overwhelmed": "غلبتك المعركة...",
+      "packWord": "كلمة من الحزمة",
+      "packWords": "كلمات الحزمة",
+      "proceed": "متابعة",
+      "sentenceComplete": "اكتملت الجملة!",
+      "wordBlocks": "قطع الكلمات",
+      "wordBreakdown": "تحليل كلمة بكلمة"
+    },
+    "sentenceIntroPopup": {
+      "skip": "تخطَّ",
+      "skipAria": "تخطي المقدمة",
+      "title": "تعلّم هذه الكلمات"
+    },
+    "sessionNextStep": {
+      "needsPracticeOne": "{{letters}} يحتاج إلى مزيد من التدريب",
+      "needsPracticeOther": "{{letters}} تحتاج إلى مزيد من التدريب",
+      "practicedImprovedOne": "تدربت على {{count}} حرف، وتحسّن {{improved}}",
+      "practicedImprovedOther": "تدربت على {{count}} أحرف، وتحسّن {{improved}}",
+      "practicedOne": "تدربت على {{count}} حرف",
+      "practicedOther": "تدربت على {{count}} أحرف",
+      "whatsNext": "ما التالي"
+    },
+    "settingsView": {
+      "active": "نشط",
+      "appFontDescription": "يغيّر خط واجهة التطبيق فقط. نصوص أنماط اللعب تستخدم إعداد خط اللعبة المنفصل.",
+      "appFontHeading": "خط التطبيق",
+      "appFontLabel": "خط التطبيق",
+      "appFontTitle": "خط التطبيق",
+      "appLanguage": "لغة التطبيق",
+      "associationModeDescription": "يعرض إشارات مصورة تساعد على ربط الحرف بصوته عبر التداعيات البصرية.",
+      "associationModeLabel": "نمط الربط",
+      "associationModeTitle": "نمط الربط",
+      "backToHome": "العودة إلى الرئيسية",
+      "clickModeDescription": "يتيح لك النقر لتحديد الحروف ووضعها بدلًا من السحب.",
+      "clickModeLabel": "نمط النقر",
+      "clickModeTitle": "نمط النقر",
+      "darkModeDescription": "التبديل إلى ألوان داكنة أريح للعين في الإضاءة الخافتة.",
+      "darkModeLabel": "الوضع الداكن",
+      "darkModeTitle": "الوضع الداكن",
+      "fontDefault": "الافتراضي",
+      "fontShuffleDescription": "يبدّل أنماط خط الحروف عشوائيًا أثناء اللعب لتعتاد التعرف على أشكالها المطبعية المختلفة.",
+      "fontShuffleLabel": "خلط الخطوط",
+      "fontShuffleTitle": "خلط الخطوط",
+      "gameFontDescription": "اختر من خطوط مختلفة تشمل خيارات مناسبة لعسر القراءة لتحسين الوضوح والراحة.",
+      "gameFontHeading": "خط اللعبة",
+      "gameFontLabel": "خط اللعبة",
+      "gameFontTitle": "خط اللعبة",
+      "gameSettings": "إعدادات اللعبة",
+      "gameSounds": "أصوات اللعبة",
+      "imLearning": "أتعلم",
+      "languagePreferences": "تفضيلات اللغة",
+      "letterRiverSettings": "إعدادات نهر الحروف",
+      "levelBadge": "مستوى {{level}}",
+      "logOut": "تسجيل الخروج",
+      "profileAvatar": "الصورة الرمزية للملف",
+      "progress": "التقدم",
+      "pronunciationAudio": "صوت النطق",
+      "randomLettersDescription": "يعرض الحروف بترتيب عشوائي بدلًا من تسلسل ثابت لتدريب أكثر تنوعًا.",
+      "reducedMotionDescription": "يقلل تعقيد الرسوم المتحركة لتجربة أهدأ وتتبع أسهل.",
+      "showInfoFor": "{{name}}: عرض المعلومات",
+      "showIntroductionsDescription": "يعرض شاشة تعريف لكل حرف جديد قبل اللعب لتطّلع على الأصوات والأشكال أولًا.",
+      "showVowelPointsDescription": "يعرض الكلمات العبرية بالتشكيل (النيقود) كما في كتب المبتدئين. أوقفه للتدرب على قراءة العبرية دون تشكيل كما تظهر في النصوص اليومية.",
+      "showVowelPointsTitle": "التشكيل العبري",
+      "slowRiverDescription": "يُبقي الحروف على الشاشة مدة أطول لتحظى بوقت أكبر للتعرف عليها ووضعها.",
+      "slowRiverLabel": "نمط النهر البطيء",
+      "slowRiverTitle": "نمط النهر البطيء",
+      "soundAudio": "الصوت",
+      "startingLettersDescription": "يحدد عدد الحروف المقدَّمة في بداية التدريب. القيم الأقل تسهّل البداية.",
+      "startingLettersLabel": "حروف البداية",
+      "startingLettersTitle": "حروف البداية",
+      "title": "الإعدادات",
+      "version": "تطبيق River Mint للغات — الإصدار {{version}}",
+      "volume": "مستوى الصوت",
+      "vowelPointsLabel": "التشكيل العبري",
+      "xpProgress": "{{current}} / {{total}} XP"
+    },
+    "shareButton": {
+      "copiedDescription": "نتيجتك جاهزة للصق والمشاركة.",
+      "copiedTitle": "نُسخ إلى الحافظة!",
+      "copyResult": "نسخ النتيجة",
+      "couldNotShareDescription": "جرّب التقاط صورة شاشة للبطاقة بدلًا من ذلك!",
+      "couldNotShareTitle": "تعذرت المشاركة",
+      "failedDescription": "حدث خطأ ما. حاول مجددًا!",
+      "failedTitle": "فشلت المشاركة",
+      "share": "مشاركة",
+      "shared": "تمت المشاركة!"
+    },
+    "shareCard": {
+      "accuracy": "الدقة",
+      "brand": "نهر الحروف",
+      "floors": "الطوابق",
+      "languages": {
+        "amharic": "الأمهرية",
+        "arabic": "العربية",
+        "bengali": "البنغالية",
+        "english": "الإنجليزية",
+        "french": "الفرنسية",
+        "hebrew": "العبرية",
+        "hindi": "الهندية",
+        "japanese": "اليابانية",
+        "mandarin": "الماندرين",
+        "portuguese": "البرتغالية",
+        "russian": "الروسية",
+        "spanish": "الإسبانية"
+      },
+      "letters": "الحروف",
+      "modes": {
+        "bridgeBuilder": "بناء الجسر",
+        "deepScript": "الكتابة العميقة",
+        "letterRiver": "نهر الحروف"
+      },
+      "pack": "الحزمة",
+      "player": "اللاعب",
+      "result": "النتيجة",
+      "score": "النقاط",
+      "streak": "السلسلة",
+      "words": "الكلمات"
+    },
+    "shrineScreen": {
+      "accept": "اقبل البركة",
+      "blessed": "نلت البركة",
+      "subtitle": "اختر بركة تحملها معك",
+      "title": "مزار قديم"
+    },
+    "skillCheck": {
+      "progress": "{{current}} من {{total}}",
+      "prompts": {
+        "letter": "ما هذا الحرف؟",
+        "sentence": "ماذا تعني هذه الجملة؟",
+        "vocab": "ماذا تعني هذه الكلمة؟"
+      },
+      "skip": "تخطَّ",
+      "title": "فحص سريع للمهارة",
+      "types": {
+        "letter": "حرف",
+        "sentence": "جملة",
+        "vocab": "مفردات"
+      }
+    },
+    "speakButton": {
+      "speak": "انطق",
+      "speakText": "انطق النص",
+      "speakWord": "انطق الكلمة",
+      "speaking": "جارٍ النطق..."
+    },
+    "streakMilestoneModal": {
+      "bonusStars": "+{{stars}} نجمة",
+      "claimLater": "استلام لاحقًا",
+      "claimReward": "استلم المكافأة",
+      "claimed": "تم الاستلام!",
+      "streakAchieved": "حققت سلسلة {{days}} يومًا!"
+    },
+    "toastContext": {
+      "dismissNotification": "إغلاق الإشعار"
+    },
+    "vowelLayoutIcon": {
+      "ariaLabel": "نمط الحركات: {{vowels}}",
+      "newLayout": "نمط جديد"
+    },
+    "vowelLayoutSystem": {
+      "beatOne": "{{count}} نبضة",
+      "beatOther": "{{count}} نبضات",
+      "colorsBody": "يمثل كل لون صوت حركة مختلفًا. تُظهر الأجزاء الملونة تسلسل الحركات بالترتيب:",
+      "colorsHeading": "الألوان = أصوات الحركات",
+      "gotIt": "فهمت!",
+      "howToAppear": "تظهر الأيقونات في منطقة القراءة بجانب كل كلمة",
+      "howToClick": "انقر على أي أيقونة لترى نمط الحركات المفصّل لتلك الكلمة",
+      "howToGuide": "استخدم الأيقونات دليلًا بصريًا أثناء القراءة",
+      "howToHeading": "كيفية استخدام الأيقونات",
+      "howToNewDot": "تعني نقطة \"NEW\" أنك لم تتعلم ذلك النمط بعد",
+      "shapes": {
+        "circle": "دائرة",
+        "diamond": "معيّن",
+        "square": "مربع",
+        "triangle": "مثلث"
+      },
+      "shapesBody": "يدلك الشكل على عدد أصوات الحركات (النبضات) في الكلمة:",
+      "shapesHeading": "الأشكال = عدد أصوات الحركات",
+      "sounds": {
+        "A": "\"a\" (آ)",
+        "E": "\"e\" (إيه)",
+        "I": "\"i\" (إي)",
+        "O": "\"o\" (أو المفتوحة)",
+        "U": "\"u\" (أُو)",
+        "Y": "\"y\" (آي)"
+      },
+      "subtitle": "فهم النظام البصري",
+      "title": "أنماط الحركات",
+      "whatAreIconsBody": "تتبع الكلمات أنماط حركات. تساعدك هذه الأيقونات الملونة على تصوّر تسلسل الحركات في كل كلمة وتعلمه. تُقرأ باتجاه عقارب الساعة بدءًا من أعلى كل شكل عند الساعة 12. تظهر كل أيقونة بجانب النص أثناء تدربك على القراءة.",
+      "whatAreIconsHeading": "ما هذه الأيقونات؟"
+    },
+    "vowelLayoutTeaching": {
+      "close": "إغلاق",
+      "gotIt": "فهمت! ✓",
+      "sequenceLabel": "تسلسل الحركات:",
+      "sounds": {
+        "A": "\"a\" (آ)",
+        "E": "\"e\" (إيه)",
+        "I": "\"i\" (إي)",
+        "O": "\"o\" (أو المفتوحة)",
+        "U": "\"u\" (أُو)",
+        "Y": "\"y\" (آي)"
+      },
+      "soundsHeading": "أصوات الحركات:",
+      "title": "نمط {{sequence}}",
+      "tokenVowel": "حركة {{token}}"
+    },
+    "weeklyRecapCard": {
+      "brand": "Letter River",
+      "buildOne": "ابنِ واحدة!",
+      "dismiss": "إغلاق",
+      "lettersPracticed": "الحروف المتدرَّب عليها",
+      "levelShort": "مستوى {{level}}",
+      "modes": {
+        "bridgeBuilder": "بناء الجسر",
+        "deepScript": "الكتابة العميقة",
+        "letterRiver": "نهر الحروف",
+        "loosePlanks": "ألواح سائبة",
+        "unknown": "غير معروف",
+        "vocabulary": "المفردات"
+      },
+      "mostPlayed": "الأكثر لعبًا",
+      "sessionsPlayed": "الجلسات المكتملة",
+      "starsEarned": "النجوم المكتسبة",
+      "streak": "السلسلة",
+      "streakDays": "{{count}} أيام",
+      "subtitle": "تقدمك هذا الأسبوع",
+      "title": "ملخص الأسبوع"
+    },
+    "whyLetterRiver": {
+      "blocks": {
+        "letters": {
+          "description": "التقط الحروف وهي تنساب في النهر وابنِ القدرة على تمييزها بشكل طبيعي.",
+          "title": "تعلّم الحروف باللعب"
+        },
+        "reading": {
+          "description": "انتقل من الحروف إلى الجمل ثم إلى طلاقة قراءة حقيقية بالسرعة التي تناسبك.",
+          "title": "تقدّم إلى القراءة والمحادثة"
+        },
+        "words": {
+          "description": "اجمع الحروف في كلمات عبر ألعاب المفردات وتحديات بناء الجسور.",
+          "title": "كوّن الكلمات بتدريب موجّه"
+        }
+      },
+      "dontShowAgain": "لا تعرض هذا مجددًا",
+      "start": "هيا نبدأ!",
+      "subtitle": "ثلاث خطوات نحو الطلاقة",
+      "title": "كيف يعمل نهر الحروف"
     }
   }
 }

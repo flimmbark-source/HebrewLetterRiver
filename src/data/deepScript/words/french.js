@@ -57,7 +57,7 @@ export const deepScriptWordsFrench = [
   { id: 'ds-fr-arbre', nativeScript: 'arbre', hebrew: 'arbre', letters: ['a','r','b','r','e'], transliteration: 'arbre', english: 'tree', meaning: 'tree', languageId: 'french', difficulty: 3, tags: ['nature','concrete'] },
   { id: 'ds-fr-chien', nativeScript: 'chien', hebrew: 'chien', letters: ['c','h','i','e','n'], transliteration: 'chien', english: 'dog', meaning: 'dog', languageId: 'french', difficulty: 3, tags: ['animal','concrete'] },
   { id: 'ds-fr-pluie', nativeScript: 'pluie', hebrew: 'pluie', letters: ['p','l','u','i','e'], transliteration: 'pluie', english: 'rain', meaning: 'rain', languageId: 'french', difficulty: 3, tags: ['nature','concrete'], enemyType: 'amplifier' },
-  { id: 'ds-fr-coeur', nativeScript: 'coeur', hebrew: 'coeur', letters: ['c','o','e','u','r'], transliteration: 'coeur', english: 'heart', meaning: 'heart', languageId: 'french', difficulty: 3, tags: ['body','abstract'] },
+  { id: 'ds-fr-coeur', nativeScript: 'cœur', hebrew: 'cœur', letters: ['c','œ','u','r'], transliteration: 'cœur', english: 'heart', meaning: 'heart', languageId: 'french', difficulty: 3, tags: ['body','abstract'] },
 
   /* ═══════════════════════════════════════════════════════════
      Difficulty 4-5 — 6+ letter words, including minibosses

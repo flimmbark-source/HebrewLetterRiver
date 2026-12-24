@@ -21,25 +21,40 @@
     "title": "字母河",
     "tagline": "流动、学习并庆祝每一次捕获。",
     "nav": {
-      "home": "家",
-      "play": "玩",
+      "home": "首页",
+      "play": "游戏",
       "achievements": "成就",
       "learn": "学习",
-      "settings": "设置"
+      "settings": "设置",
+      "primary": "主导航",
+      "read": "阅读"
     },
     "languagePicker": {
       "label": "应用程序语言",
       "helper": "设置界面语言。",
-      "onboardingTitle": "选择您的语言",
-      "onboardingSubtitle": "选择您想要练习的界面语言和字母表。",
+      "onboardingTitle": "选择你的语言",
+      "onboardingSubtitle": "选择你想要练习的界面语言和字母表。",
       "confirm": "开始学习"
     },
     "practicePicker": {
       "label": "练习语言",
-      "helper": "选择您想要探索的语言包。"
+      "helper": "选择你想要探索的语言包。"
     },
     "footer": {
       "resetNotice": "重置时间为每天 00:00 亚洲/耶路撒冷。"
+    },
+    "languagePreview": "预览",
+    "notFound": {
+      "body": "你打开的页面不属于字母河。返回首页继续学习吧。",
+      "eyebrow": "页面未找到",
+      "home": "返回首页",
+      "title": "这段河湾还不存在"
+    },
+    "playMode": {
+      "conversation": {
+        "description": "练习真实对话，在语境中阅读",
+        "name": "对话"
+      }
     }
   },
   "home": {
@@ -93,12 +108,47 @@
     "dailyQuests": {
       "title": "每日任务",
       "resetsAt": "在{{time}}重置"
+    },
+    "scenic": {
+      "aboutStage": "这里学什么？",
+      "available": "可开始",
+      "common": {
+        "continue": "继续"
+      },
+      "deepScript": {
+        "reinforceSubtitle": "巩固：字母、单词和句子"
+      },
+      "lockedCta": "继续学习{{stage}}",
+      "lockedStatus": "已锁定",
+      "lockedSubtitle": "已锁定 · {{requirement}}",
+      "plan": {
+        "core": "核心",
+        "questsSubtitle": "完成今日任务赢取星星",
+        "questsTitle": "每日任务",
+        "reinforce": "巩固",
+        "reviewSubtitle": "{{count}} 个项目待复习",
+        "reviewTitle": "每日复习",
+        "warmup": "热身"
+      },
+      "reading": {
+        "detail": "句子结构与引导阅读",
+        "planTitle": "句子与阅读",
+        "subtitle": "阅读由你学过的词组成的短文",
+        "title": "句子与阅读"
+      },
+      "testOut": "已经会了？测试跳过",
+      "words": {
+        "continuePack": "继续{{pack}}",
+        "defaultPack": "你的词包"
+      }
     }
   },
   "game": {
     "labels": {
       "level": "等级",
-      "score": "分数"
+      "score": "分数",
+      "bestStreak": "最佳连续记录",
+      "bestWave": "最佳波次"
     },
     "controls": {
       "leave": "离开游戏",
@@ -112,14 +162,17 @@
     },
     "setup": {
       "title": "字母河",
-      "subtitleFallback": "把移动的{{noun}}拖到正确的方框！",
+      "subtitleFallback": "把字母拖到正确的方框里！",
       "prompt": "选择你想要练习的内容：",
       "installDescription": "安装应用程序",
       "defaultNoun": "字",
       "defaultModeLabel": "核心实践",
       "defaultModeDescription": "练习主要角色。",
       "goal": "目标",
-      "goalTooltip": "击败这一级别以赢得游戏！"
+      "goalTooltip": "击败这一级别以赢得游戏！",
+      "letterPreview": "预览：本课程目前教授 {{total}} 个字母中的 {{taught}} 个。",
+      "letterPreviewOpen": "预览：本课程目前教授 {{taught}} 个入门字符。",
+      "selectAtLeastOne": "开始游戏前，请至少选择 1 个选项。"
     },
     "modes": {
       "letters": {
@@ -226,6 +279,21 @@
         "label": "语音学",
         "description": "练习声音模式和发音。",
         "noun": "声音"
+      },
+      "consonants-basic": {
+        "description": "练习 א–ת（不含元音点和词尾形）。",
+        "label": "辅音",
+        "noun": "字母"
+      },
+      "final-forms": {
+        "description": "练习字母的词尾形：ך, ם, ן, ף, ץ",
+        "label": "词尾形",
+        "noun": "字母"
+      },
+      "niqqud": {
+        "description": "在承载字母上练习元音符号。",
+        "label": "元音（元音点）",
+        "noun": "元音"
       }
     },
     "accessibility": {
@@ -271,7 +339,7 @@
     "status": {
       "bonusRound": "奖金回合！",
       "bonusInstruction": "抓住宝石！",
-      "lives": "生活",
+      "lives": "生命",
       "levelUp": "升级！"
     },
     "pause": {
@@ -283,7 +351,7 @@
   },
   "achievements": {
     "title": "成就",
-    "description": "推进每一层以收集星星。每一个里程碑都会为您沿着希伯来字母河顺流而下的旅程提供动力。",
+    "description": "推进每一层以收集星星。每一个里程碑都会为你沿着希伯来字母河顺流而下的旅程提供动力。",
     "tier": "等级",
     "tierProgress": "层 {{current}} / {{total}}",
     "next": "下一页：{{label}}",
@@ -296,13 +364,13 @@
     "moreTiersPlural": "+{{count}} 个级别",
     "profile": {
       "title": "玩家资料",
-      "description": "追踪您的星星进度并领取奖励以在河流等级中提升。",
+      "description": "追踪你的星星进度并领取奖励以在河流等级中提升。",
       "starsToNextLevel": "升级所需星星",
       "totalStarsEarned": "总共获得的星星",
       "currentStarBalance": "当前星星余额",
       "starsReadyToClaim": "准备领取的星星",
       "dailyBadgeReady": "每日徽章已准备",
-      "claimStarsToLevel": "领取 +{{stars}} ⭐ 将它们添加到您的等级。"
+      "claimStarsToLevel": "领取 +{{stars}} ⭐ 将它们添加到你的等级。"
     },
     "levelNames": {
       "1": "耐心的桨手",
@@ -321,19 +389,106 @@
     "title": "学习",
     "intro": "深入学习精心策划的课程来掌握每个字母。新的学习模块即将在这里出现！",
     "body": "在那之前，继续探索河流并定期回来查看指导练习课程、发音技巧和文化见解。",
-    "cafeTalk": "Cafe Talk",
-    "cafeTalkDesc": "Essential conversational vocabulary for everyday communication."
+    "cafeTalk": "咖啡馆闲聊",
+    "cafeTalkDesc": "日常交流必备的口语词汇。",
+    "comingSoon": "更多练习内容即将上线，敬请再来看看！",
+    "contextualPack": {
+      "eyebrow": "来自词汇旅程",
+      "heading": "在语境中阅读：{{pack}}",
+      "start": "开始语境阅读",
+      "title": "在语境中阅读",
+      "unavailable": "此词包的语境阅读尚不支持所选语言。"
+    },
+    "dictionary": {
+      "button": "词典",
+      "meaning": "含义",
+      "noResults": "没有匹配的单词。",
+      "noWords": "本单元暂无单词。",
+      "practiceWord": "练习单词",
+      "search": "搜索单词...",
+      "title": "词典",
+      "translation": "翻译",
+      "words": "个单词"
+    },
+    "logbook": {
+      "subtitle": "顺流而下，练习真实对话。",
+      "title": "河流航行日志",
+      "todayRoutes": "今日路线"
+    },
+    "mode": {
+      "sentences": "句子",
+      "vocab": "练习词汇"
+    },
+    "noTexts": "此语言暂无阅读内容。",
+    "route": {
+      "begin": "开始路线",
+      "chooseStop": "选择路线站点",
+      "continue": "继续",
+      "start": "开始路线",
+      "stopLabel": "第 {{number}} 站"
+    },
+    "sentence": {
+      "card": {
+        "callToAction": "打开句子练习",
+        "progress": "已练习"
+      },
+      "dictionary": "词典条目",
+      "dictionaryTab": "词典",
+      "difficulty": "等级 {{level}}",
+      "freeResponsePlaceholder": "输入你的翻译...",
+      "grade": {
+        "correct": "正确",
+        "incorrect": "错误",
+        "partial": "部分正确"
+      },
+      "gradeAction": "评分",
+      "gradeHint": "输入翻译后点按“评分”",
+      "grammarBase": "词干",
+      "grammarBaseMissing": "尚未找到原形",
+      "grammarComingSoon": "详细语法说明即将推出。",
+      "grammarConfidence": "置信度",
+      "grammarFallback": "暂无词形提示。",
+      "grammarMeaning": "组合含义",
+      "grammarMeaningFallback": "含义提示即将推出",
+      "grammarNotes": "备注",
+      "grammarOriginal": "原词",
+      "grammarPlaceholder": "语法解析",
+      "grammarPrefixes": "前缀",
+      "grammarSegments": "构成部分",
+      "grammarSuffixes": "后缀",
+      "grammarTab": "语法",
+      "guidedPlaceholder": "组合你的翻译...",
+      "lastResult": "上次：{{result}}",
+      "listeningMode": "先听模式",
+      "listeningPending": "有音频时会先播放。现在请点按显示文本。",
+      "next": "下一个",
+      "noDictionary": "尚未找到词典条目。",
+      "noResponse": "未作答",
+      "noSentence": "暂时没有可用的句子。",
+      "restartCard": "重做本卡",
+      "resultsSummary": "你完成了这张卡片！来看看你的表现。",
+      "resultsTitle": "句子练习结果",
+      "showText": "显示文本",
+      "translationPrompt": "翻译这个句子",
+      "useHint": "用作提示",
+      "wordHelper": "单词助手",
+      "yourAnswerLabel": "你的答案"
+    },
+    "sentenceReadingTitle": "句子阅读",
+    "sentencesIntro": "点按单词获取帮助来练习整句，然后试着翻译。",
+    "starter": "入门",
+    "starterDesc": "非常适合初学者。用简短易懂的文章打好基础。"
   },
   "settings": {
     "title": "设置",
-    "subtitle": "配置您的偏好",
+    "subtitle": "配置你的偏好",
     "languageSettings": "语言设置",
     "gameSettings": "游戏设置"
   },
   "badges": {
     "firstFlow": {
       "name": "第一流",
-      "summary": "完整播放 {{gameName}}。",
+      "summary": "完成 {{goal}} 局游戏。",
       "tiers": {
         "1": "青铜电流",
         "2": "银价飙升",
@@ -342,7 +497,7 @@
     },
     "steadyStreak": {
       "name": "连胜保持者",
-      "summary": "连续几天登录并玩。",
+      "summary": "连续玩 {{goal}} 天。",
       "tiers": {
         "1": "周末浪潮",
         "2": "月光奔跑",
@@ -351,7 +506,7 @@
     },
     "letterMaster": {
       "name": "信大师",
-      "summary": "抓住物品而不丢失。",
+      "summary": "连续接住 {{goal}} 个字母且无失误。",
       "tiers": {
         "1": "聚焦飞溅",
         "2": "精密流量",
@@ -360,7 +515,7 @@
     },
     "gemChaser": {
       "name": "宝石追逐者",
-      "summary": "赢得奖励回合并收集河流宝石。",
+      "summary": "赢得 {{goal}} 个奖励回合。",
       "tiers": {
         "1": "波光粼粼的溪流",
         "2": "快速闪烁",
@@ -369,7 +524,7 @@
     },
     "dedicatedScholar": {
       "name": "专注学者",
-      "summary": "在所有会话中捕获总数量的项目",
+      "summary": "累计接住 {{goal}} 个字母",
       "tiers": {
         "1": "勤奋新手",
         "2": "专注读者",
@@ -378,7 +533,7 @@
     },
     "accuracyAce": {
       "name": "精准高手",
-      "summary": "以90%或更高的准确率完成会话",
+      "summary": "以90%或更高的准确率完成 {{goal}} 局游戏",
       "tiers": {
         "1": "锐利之眼",
         "2": "敏锐专注",
@@ -387,7 +542,7 @@
     },
     "speedDemon": {
       "name": "速度恶魔",
-      "summary": "启用快速流动速度完成会话",
+      "summary": "以快速速度完成 {{goal}} 局游戏",
       "tiers": {
         "1": "急流",
         "2": "快速跑者",
@@ -396,7 +551,7 @@
     },
     "explorer": {
       "name": "探险家",
-      "summary": "尝试不同的游戏模式和挑战",
+      "summary": "尝试 {{goal}} 种不同的游戏模式",
       "tiers": {
         "1": "好奇旅者",
         "2": "勇敢航海家",
@@ -405,7 +560,7 @@
     },
     "perfectionist": {
       "name": "完美主义者",
-      "summary": "无错误完成会话",
+      "summary": "完成 {{goal}} 局完美游戏（无错误）",
       "tiers": {
         "1": "细心捕手",
         "2": "精准大师",
@@ -414,7 +569,7 @@
     },
     "earlyBird": {
       "name": "早起鸟",
-      "summary": "在早晨时段玩会话（5:00-11:00）",
+      "summary": "在早晨玩 {{goal}} 局游戏（5:00-11:00）",
       "tiers": {
         "1": "黎明划手",
         "2": "日出游泳者",
@@ -423,7 +578,7 @@
     },
     "nightOwl": {
       "name": "夜猫子",
-      "summary": "在晚上时段玩会话（20:00-2:00）",
+      "summary": "在夜间玩 {{goal}} 局游戏（20:00-2:00）",
       "tiers": {
         "1": "暮光旅者",
         "2": "月光导航者",
@@ -432,7 +587,7 @@
     },
     "comebackKid": {
       "name": "回归者",
-      "summary": "在打破连胜后回来玩",
+      "summary": "在连胜中断后回来玩 {{goal}} 次",
       "tiers": {
         "1": "全新开始",
         "2": "坚韧精神",
@@ -441,7 +596,7 @@
     },
     "marathonRunner": {
       "name": "马拉松跑者",
-      "summary": "玩30次以上捕获的延长会话",
+      "summary": "完成 {{goal}} 局长时游戏（接住30次以上）",
       "tiers": {
         "1": "耐力划手",
         "2": "长距离游泳者",
@@ -450,7 +605,7 @@
     },
     "weekendWarrior": {
       "name": "周末勇士",
-      "summary": "在周末玩会话（周六或周日）",
+      "summary": "在周末玩 {{goal}} 局游戏",
       "tiers": {
         "1": "周六新手",
         "2": "周末常客",
@@ -459,7 +614,7 @@
     },
     "varietySeeker": {
       "name": "多样化追求者",
-      "summary": "练习许多不同的独特字母",
+      "summary": "练习 {{goal}} 个不同的字母",
       "tiers": {
         "1": "多样化学习者",
         "2": "广泛探索者",
@@ -468,7 +623,7 @@
     },
     "rapidLearner": {
       "name": "快速学习者",
-      "summary": "在以前薄弱的字母上提高准确性",
+      "summary": "将 {{goal}} 个薄弱字母的准确率提高到50%以上",
       "tiers": {
         "1": "快速学生",
         "2": "迅速进步者",
@@ -879,6 +1034,60 @@
         "2": "单词工匠",
         "3": "单词大师"
       }
+    },
+    "bridgeArchitect": {
+      "name": "词汇建筑师",
+      "summary": "完成{{goal}}局词汇构建器。",
+      "tiers": {
+        "1": "铺板工",
+        "2": "词汇建造者",
+        "3": "建筑大师"
+      }
+    },
+    "bridgePerfectionist": {
+      "name": "词汇完美主义者",
+      "summary": "在词汇构建器中完成{{goal}}局，且不损失爱心。",
+      "tiers": {
+        "1": "坚实根基",
+        "2": "无瑕建造",
+        "3": "牢不可破的词汇"
+      }
+    },
+    "dungeonDelver": {
+      "name": "地牢探险者",
+      "summary": "在深层文字中赢得{{goal}}场战斗。",
+      "tiers": {
+        "1": "见习抄写员",
+        "2": "符文斗士",
+        "3": "地牢主宰"
+      }
+    },
+    "ironWill": {
+      "name": "钢铁意志",
+      "summary": "在深层文字中胜利通关{{goal}}次。",
+      "tiers": {
+        "1": "首次征服",
+        "2": "百战勇士",
+        "3": "传奇冠军"
+      }
+    },
+    "runeVanquisher": {
+      "name": "符文征服者",
+      "summary": "在深层文字中击败{{goal}}个小头目。",
+      "tiers": {
+        "1": "首领杀手",
+        "2": "破符者",
+        "3": "至尊征服者"
+      }
+    },
+    "wordCollector": {
+      "name": "单词收藏家",
+      "summary": "在词汇构建器中完成{{goal}}个单词。",
+      "tiers": {
+        "1": "新手收藏家",
+        "2": "单词爱好者",
+        "3": "词汇大师"
+      }
     }
   },
   "daily": {
@@ -887,7 +1096,7 @@
       "claimStars": "领取你的星星",
       "rewardsCollected": "奖励已收集",
       "completeQuests": "完成任务以赚取星星",
-      "starsReady": "您在已完成的任务中有 +{{stars}} ⭐ 准备就绪。",
+      "starsReady": "你在已完成的任务中有 +{{stars}} ⭐ 准备就绪。",
       "finishQuests": "完成任务以解锁他们的星星奖励。"
     },
     "tasks": {
@@ -990,6 +1199,26 @@
       "doubleSession": {
         "title": "双倍会话",
         "description": "今天完成两次会话。"
+      },
+      "bridgePerfect": {
+        "description": "在词汇构建器中完成一局，且不损失任何爱心。",
+        "title": "完美词汇"
+      },
+      "bridgeSession": {
+        "description": "完成一局词汇构建器。",
+        "title": "词汇渡河"
+      },
+      "bridgeWords": {
+        "description": "在词汇构建器中完成5个单词。",
+        "title": "造词能手"
+      },
+      "deepScriptCombat": {
+        "description": "在深层文字中赢得3场战斗。",
+        "title": "地牢战士"
+      },
+      "deepScriptRun": {
+        "description": "在深层文字中胜利通关一次。",
+        "title": "地牢征服者"
       }
     },
     "constraints": {
@@ -1018,27 +1247,27 @@
     "firstTime": {
       "welcome": {
         "title": "欢迎来到信河！",
-        "description": "Letter River 可帮助您通过互动游戏学习字母。首先，让我们设置您的语言！"
+        "description": "Letter River 可帮助你通过互动游戏学习字母。首先，让我们设置你的语言！"
       },
       "appLanguage": {
-        "title": "选择您的界面语言",
-        "description": "这将设置所有菜单、按钮和说明的语言。选择您阅读起来最舒服的语言。"
+        "title": "选择你的界面语言",
+        "description": "这将设置所有菜单、按钮和说明的语言。选择你阅读起来最舒服的语言。"
       },
       "practiceLanguage": {
         "title": "选择要学的内容",
-        "description": "选择您要练习的语言！这决定了您将在游戏中看到哪些字母。"
+        "description": "选择你要练习的语言！这决定了你将在游戏中看到哪些字母。"
       },
       "confirmLanguages": {
         "title": "让我们开始吧！",
-        "description": "准备好后单击“继续”。您可以稍后在“设置”中更改这些内容。"
+        "description": "准备好后单击“继续”。你可以稍后在“设置”中更改这些内容。"
       },
       "navigation": {
         "title": "导航",
-        "description": "使用底部导航进行探索。主页显示您的进度，学习显示语言信息，成就显示徽章，设置允许您自定义。"
+        "description": "使用底部导航进行探索。首页显示你的进度，游戏开始一局，阅读让你练习阅读文本，成就显示徽章，设置让你自定义。"
       },
       "progress": {
         "title": "你的进步",
-        "description": "在这里您可以追踪您的连胜记录、等级和最新徽章。您玩的每场游戏都会赢得星星来升级！"
+        "description": "在这里你可以追踪你的连胜记录、等级和最新徽章。你玩的每场游戏都会赢得星星来升级！"
       },
       "quests": {
         "title": "每日任务",
@@ -1046,27 +1275,27 @@
       },
       "navigateToAchievements": {
         "title": "让我们来检查一下成就吧！",
-        "description": "让我们看看您可以获得哪些徽章。我们现在将导航到成就页面。"
+        "description": "让我们看看你可以获得哪些徽章。我们现在将导航到成就页面。"
       },
       "achievementsOverview": {
-        "title": "您的徽章收藏",
-        "description": "通过完成挑战来赢得徽章！每个徽章都会记录您的成就。"
+        "title": "你的徽章收藏",
+        "description": "通过完成挑战来赢得徽章！每个徽章都会记录你的成就。"
       },
       "badgeTiers": {
         "title": "徽章等级",
         "description": "每个徽章都分为铜牌、银牌和金牌。完成更艰巨的目标来升级并赢得更多星星！"
       },
       "navigateToSettings": {
-        "title": "定制您的体验",
-        "description": "现在，让我们访问“设置”，看看如何根据您的学习风格定制游戏。"
+        "title": "定制你的体验",
+        "description": "现在，让我们访问“设置”，看看如何根据你的学习风格定制游戏。"
       },
       "settingsIntro": {
         "title": "设置和辅助功能",
-        "description": "在这里您可以自定义游戏的运行方式以满足您的需求。每个人的学习方式都不一样！"
+        "description": "在这里你可以自定义游戏的运行方式以满足你的需求。每个人的学习方式都不一样！"
       },
       "accessibilityOptions": {
         "title": "辅助功能",
-        "description": "调整游戏速度、使用适合阅读障碍的字体、启用点击模式而不是拖动等等。尝试不同的设置，找到最适合您的设置！"
+        "description": "调整游戏速度、使用适合阅读障碍的字体、启用点击模式而不是拖动等等。尝试不同的设置，找到最适合你的设置！"
       },
       "backToHome": {
         "title": "准备好玩了吗？",
@@ -1074,7 +1303,7 @@
       },
       "playButton": {
         "title": "开始你的第一个游戏",
-        "description": "当您准备好练习时，请点击下面的“播放”按钮！我们将指导您完成游戏设置。"
+        "description": "当你准备好练习时，请点击下面的“播放”按钮！我们将指导你完成游戏设置。"
       }
     },
     "tour": {
@@ -1084,23 +1313,23 @@
       },
       "homeFeatures": {
         "title": "主屏幕",
-        "description": "跟踪您的进度、完成每日任务并从这里访问游戏。"
+        "description": "跟踪你的进度、完成每日任务并从这里访问游戏。"
       },
       "tourAchievements": {
         "title": "成就",
-        "description": "查看所有可用徽章并跟踪您的成就。"
+        "description": "查看所有可用徽章并跟踪你的成就。"
       },
       "tourSettings": {
         "title": "设置和辅助功能",
-        "description": "自定义游戏速度、字体和辅助功能选项以匹配您的学习风格。"
+        "description": "自定义游戏速度、字体和辅助功能选项以匹配你的学习风格。"
       },
       "tourRead": {
         "title": "学习",
-        "description": "浏览语言信息和参考资料。"
+        "description": "逐词练习翻译文本。选择一篇文本，输入译文，然后按 Enter 继续。"
       },
       "tourComplete": {
         "title": "游览结束！",
-        "description": "您已经看到了所有主要功能。随时单击“播放”按钮即可开始练习！"
+        "description": "你已经看到了所有主要功能。随时单击“播放”按钮即可开始练习！"
       }
     },
     "gameSetup": {
@@ -1110,11 +1339,11 @@
       },
       "practiceModes": {
         "title": "练习什么",
-        "description": "选择辅音、元音或组合字母。您可以练习一种类型或混合使用它们！"
+        "description": "选择辅音、元音或组合字母。你可以练习一种类型或混合使用它们！"
       },
       "goalSetting": {
         "title": "设定你的目标",
-        "description": "使用 + 和 - 设置您必须击败才能赢得比赛的级别。如果你是新手，从低级别开始，提高以改进！"
+        "description": "使用 + 和 - 设置你必须击败才能赢得比赛的级别。如果你是新手，从低级别开始，提高以改进！"
       },
       "startGame": {
         "title": "准备好？让我们玩！",
@@ -1126,7 +1355,10 @@
     "classic": "经典",
     "special": "特殊",
     "polyglot": "多语言者",
-    "dedication": "奉献"
+    "dedication": "奉献",
+    "bridgeBuilder": "词汇构建器",
+    "deepScript": "深层文字",
+    "letterRiver": "字母河"
   },
   "dailyQuests": {
     "catch10Letters": {
@@ -1161,180 +1393,1476 @@
   "reading": {
     "cafeTalk": {
       "conversationGlue": {
-        "title": "Conversation Glue",
-        "subtitle": "Essential discourse markers and connectors"
+        "title": "对话衔接词",
+        "subtitle": "必备的话语标记和连接词"
       },
       "timeSequencing": {
-        "title": "Time & Sequencing",
-        "subtitle": "Words for expressing when things happen"
+        "title": "时间与顺序",
+        "subtitle": "表达事情发生时间的词"
       },
       "peopleWords": {
-        "title": "People Words",
-        "subtitle": "Pronouns and references to people"
+        "title": "人称词",
+        "subtitle": "代词和对人的称呼"
       },
       "coreStoryVerbs": {
-        "title": "Core Story Verbs",
-        "subtitle": "Essential action verbs for storytelling"
+        "title": "叙事核心动词",
+        "subtitle": "讲故事必备的动作动词"
       },
       "lifeLogistics": {
-        "title": "Life Logistics",
-        "subtitle": "Daily life and practical words"
+        "title": "生活事务",
+        "subtitle": "日常生活实用词"
       },
       "reactionsFeelings": {
-        "title": "Reactions & Feelings",
-        "subtitle": "Emotional responses and descriptions"
+        "title": "反应与感受",
+        "subtitle": "情绪反应与描述"
       },
       "everydayTopics": {
-        "title": "Everyday Topics",
-        "subtitle": "Common conversation topics and things"
+        "title": "日常话题",
+        "subtitle": "常见的聊天话题和事物"
       }
     },
     "meaning": {
-      "so": "so",
-      "but": "but",
-      "well": "well",
-      "actually": "actually",
-      "maybe": "maybe",
-      "probably": "probably",
-      "basically": "basically",
-      "anyway": "anyway",
-      "also": "also",
-      "too": "too (also)",
-      "either": "either",
-      "neither": "neither",
-      "however": "however",
-      "therefore": "therefore",
-      "meanwhile": "meanwhile",
-      "besides": "besides",
-      "instead": "instead",
-      "otherwise": "otherwise",
-      "still": "still",
-      "yet": "yet",
-      "just": "just",
-      "even": "even",
-      "already": "already",
-      "almost": "almost",
-      "quite": "quite",
-      "now": "now",
-      "then": "then",
-      "when": "when",
-      "before": "before",
-      "after": "after",
-      "during": "during",
-      "while": "while",
-      "until": "until",
-      "since": "since",
-      "today": "today",
-      "yesterday": "yesterday",
-      "tomorrow": "tomorrow",
-      "soon": "soon",
-      "later": "later",
-      "early": "early",
-      "late": "late",
-      "always": "always",
-      "never": "never",
-      "sometimes": "sometimes",
-      "often": "often",
-      "I": "I",
-      "you": "you",
-      "he": "he",
-      "she": "she",
-      "we": "we",
-      "they": "they",
-      "who": "who",
-      "someone": "someone",
-      "everyone": "everyone",
-      "nobody": "nobody",
-      "friend": "friend",
-      "family": "family",
-      "person": "person",
-      "people": "people",
-      "child": "child",
-      "parent": "parent",
-      "neighbor": "neighbor",
-      "stranger": "stranger",
-      "go": "go",
-      "come": "come",
-      "see": "see",
-      "hear": "hear",
-      "say": "say",
-      "tell": "tell",
-      "ask": "ask",
-      "think": "think",
-      "know": "know",
-      "want": "want",
-      "need": "need",
-      "like": "like (verb)",
-      "love": "love",
-      "hate": "hate",
-      "make": "make",
-      "do": "do",
-      "get": "get",
-      "give": "give",
-      "take": "take",
-      "find": "find",
-      "lose": "lose",
-      "try": "try",
-      "eat": "eat",
-      "drink": "drink",
-      "sleep": "sleep",
-      "work": "work",
-      "study": "study",
-      "home": "home",
-      "house": "house",
-      "place": "place",
-      "time": "time",
-      "day": "day",
-      "money": "money",
-      "buy": "buy",
-      "pay": "pay",
-      "help": "help",
-      "wait": "wait",
-      "leave": "leave",
-      "arrive": "arrive",
-      "start": "start",
-      "finish": "finish",
-      "stop": "stop",
-      "happy": "happy",
-      "sad": "sad",
-      "angry": "angry",
-      "scared": "scared",
-      "surprised": "surprised",
-      "tired": "tired",
-      "excited": "excited",
-      "bored": "bored",
-      "worried": "worried",
-      "confused": "confused",
-      "okay": "okay",
-      "fine": "fine",
-      "great": "great",
-      "bad": "bad",
-      "terrible": "terrible",
-      "wonderful": "wonderful",
-      "nice": "nice",
-      "beautiful": "beautiful",
-      "ugly": "ugly",
-      "strange": "strange",
-      "food": "food",
-      "water": "water",
-      "coffee": "coffee",
-      "weather": "weather",
-      "book": "book",
-      "phone": "phone",
-      "car": "car",
-      "street": "street",
-      "city": "city",
-      "country": "country",
-      "language": "language",
-      "word": "word",
-      "thing": "thing",
-      "something": "something",
-      "nothing": "nothing",
-      "everything": "everything",
-      "problem": "problem",
-      "question": "question",
-      "answer": "answer",
-      "idea": "idea"
+      "so": "那么; 所以",
+      "but": "但是",
+      "well": "好啦; 快说",
+      "actually": "其实",
+      "maybe": "也许",
+      "probably": "大概",
+      "basically": "基本上",
+      "anyway": "反正",
+      "also": "也",
+      "too": "也 (同样)",
+      "either": "或者; 要么",
+      "neither": "两者都不",
+      "however": "然而",
+      "therefore": "因此",
+      "meanwhile": "与此同时",
+      "besides": "此外",
+      "instead": "代替; 而是",
+      "otherwise": "否则",
+      "still": "仍然",
+      "yet": "还",
+      "just": "只是",
+      "even": "甚至",
+      "already": "已经",
+      "almost": "几乎",
+      "quite": "相当",
+      "now": "现在",
+      "then": "然后",
+      "when": "什么时候",
+      "before": "之前",
+      "after": "之后",
+      "during": "期间",
+      "while": "当…时",
+      "until": "直到",
+      "since": "自从",
+      "today": "今天",
+      "yesterday": "昨天",
+      "tomorrow": "明天",
+      "soon": "很快",
+      "later": "稍后",
+      "early": "早",
+      "late": "晚",
+      "always": "总是",
+      "never": "从不",
+      "sometimes": "有时",
+      "often": "经常",
+      "I": "我",
+      "you": "你",
+      "he": "他",
+      "she": "她",
+      "we": "我们",
+      "they": "他们",
+      "who": "谁",
+      "someone": "某人",
+      "everyone": "大家",
+      "nobody": "没有人",
+      "friend": "朋友",
+      "family": "家人",
+      "person": "人",
+      "people": "人们",
+      "child": "孩子",
+      "parent": "家长",
+      "neighbor": "邻居",
+      "stranger": "陌生人",
+      "go": "去; 走",
+      "come": "来",
+      "see": "看见",
+      "hear": "听见",
+      "say": "说",
+      "tell": "告诉",
+      "ask": "问",
+      "think": "想",
+      "know": "知道",
+      "want": "想要",
+      "need": "需要",
+      "like": "喜欢",
+      "love": "爱",
+      "hate": "讨厌",
+      "make": "做",
+      "do": "做",
+      "get": "得到",
+      "give": "给",
+      "take": "拿",
+      "find": "找到",
+      "lose": "丢失",
+      "try": "尝试",
+      "eat": "吃",
+      "drink": "喝",
+      "sleep": "睡觉",
+      "work": "工作",
+      "study": "学习",
+      "home": "家",
+      "house": "房子",
+      "place": "地方",
+      "time": "时间",
+      "day": "天",
+      "money": "钱",
+      "buy": "买",
+      "pay": "付钱",
+      "help": "帮助",
+      "wait": "等",
+      "leave": "离开",
+      "arrive": "到达",
+      "start": "开始",
+      "finish": "完成",
+      "stop": "停止",
+      "happy": "开心",
+      "sad": "难过",
+      "angry": "生气",
+      "scared": "害怕",
+      "surprised": "惊讶",
+      "tired": "累",
+      "excited": "兴奋",
+      "bored": "无聊",
+      "worried": "担心",
+      "confused": "困惑",
+      "okay": "好的",
+      "fine": "还好",
+      "great": "很棒",
+      "bad": "糟糕",
+      "terrible": "糟透了",
+      "wonderful": "美妙",
+      "nice": "不错",
+      "beautiful": "美丽",
+      "ugly": "丑",
+      "strange": "奇怪",
+      "food": "食物",
+      "water": "水",
+      "coffee": "咖啡",
+      "weather": "天气",
+      "book": "书",
+      "phone": "电话",
+      "car": "汽车",
+      "street": "街道",
+      "city": "城市",
+      "country": "国家",
+      "language": "语言",
+      "word": "词",
+      "thing": "东西",
+      "something": "某事",
+      "nothing": "什么都没有",
+      "everything": "一切",
+      "problem": "问题",
+      "question": "提问；问题",
+      "answer": "答案",
+      "idea": "主意",
+      "boker": "早晨",
+      "emet": "真理",
+      "erev": "晚上",
+      "goodbye": "再见; 拜拜",
+      "hello": "你好; 嗨",
+      "ken": "是",
+      "lehitraot": "再见; 回头见",
+      "no": "不; 不是",
+      "please": "请",
+      "shalom": "你好; 和平; 再见",
+      "sorry": "对不起; 不好意思",
+      "todah": "谢谢; 多谢",
+      "torah": "妥拉; 犹太律法",
+      "tov": "好",
+      "yes": "是"
+    },
+    "accepted": "也接受",
+    "answer": "答案",
+    "back": "返回",
+    "hideAnswer": "隐藏答案",
+    "instruction": "输入后按空格键",
+    "meaningNotPronunciation": "那是它的意思。现在请输入这个词的读音。",
+    "mobileInstruction": "输入翻译，然后点按“下一步”继续",
+    "next": "下一个",
+    "results": {
+      "back": "返回",
+      "meaning": "含义",
+      "practiceWord": "练习单词",
+      "title": "阅读结果",
+      "translation": "翻译",
+      "tryAgain": "再试一次",
+      "yourAnswer": "你的答案"
+    },
+    "showAnswer": "显示答案",
+    "streak": "连胜",
+    "textNotFound": "未找到阅读文本。",
+    "typeHere": "输入翻译...",
+    "word": "单词"
+  },
+  "bridgeBuilder": {
+    "vocabJourney": {
+      "optionBridgeBuilderSubtitle": "通过引导课程积累词汇。",
+      "optionBridgeBuilderTitle": "学习 — 桥梁建造者",
+      "packActionContinue": "继续",
+      "packActionReview": "复习",
+      "packActionStart": "开始",
+      "packSceneDone": "已完成",
+      "packStatusComplete": "已完成",
+      "packStatusCurrent": "当前",
+      "packStatusLocked": "已锁定",
+      "packStatusNext": "下一个",
+      "packsInSection": "“{{section}}”中的词包",
+      "pickPackInSection": "从本单元中选择一个词包。",
+      "readInContextDone": "场景已完成 — 随时可以再玩一次。",
+      "sectionPackCount": "{{section}} · {{count}} 个词包",
+      "sectionPackDrawer": "{{section}}词包",
+      "sectionPackTray": "“{{section}}”中的词包",
+      "showAllPacks": "显示所有词包",
+      "wordDetailsUnavailable": "暂无详情"
+    }
+  },
+  "conversation": {
+    "beat": {
+      "almostThere": "就快对了！",
+      "correct": "正确！",
+      "errorNoLine": "未找到台词",
+      "errorUnknownModule": "未知的模块类型",
+      "exit": "退出",
+      "keepGoing": "继续练习！",
+      "next": "继续",
+      "progress": "第 {{current}} / {{total}} 回合",
+      "savePhrase": "将短语保存到 SRS",
+      "transcript": "对话记录",
+      "transcriptTitle": "之前的对话节拍"
+    },
+    "brief": {
+      "back": "返回场景列表",
+      "difficulty": "难度",
+      "goal1": "识别并理解常用希伯来语短语",
+      "goal2": "练习正确发音",
+      "goal3": "提升回忆能力和输入流畅度",
+      "goal4": "将希伯来语单词与实际用法联系起来",
+      "goals": "学习目标",
+      "modulesDescription": "你将通过以下练习来练习每个短语：",
+      "noRouteStops": "此对话暂时没有可用的路线站点。",
+      "phrases": "短语",
+      "practiceModules": "练习模块",
+      "start": "开始练习",
+      "tip1": "使用音频按钮听母语者发音",
+      "tip2": "保存想以后复习的短语",
+      "tip3": "慢慢来，不用着急！",
+      "tips": "小贴士",
+      "totalBeats": "总回合数"
+    },
+    "card": {
+      "description": "通过互动练习掌握实用的希伯来语对话",
+      "feature1": "听",
+      "feature2": "说",
+      "feature3": "输入",
+      "feature4": "选择",
+      "title": "对话练习"
+    },
+    "list": {
+      "back": "返回",
+      "beats": "个回合",
+      "continue": "继续练习",
+      "difficulty": {
+        "easy": "简单",
+        "hard": "困难",
+        "medium": "中等"
+      },
+      "empty": "暂时没有可用的场景",
+      "intro": {
+        "description": "每个场景通过听、说和输入练习教你实用短语。",
+        "title": "在对话中学习"
+      },
+      "phrases": "个短语",
+      "practiced": "已练习",
+      "progress": "进度",
+      "start": "开始学习",
+      "subtitle": "练习实用的希伯来语对话",
+      "subtitleDualRole": "练习对话中的两个角色",
+      "title": "对话练习",
+      "titleDualRole": "双角色对话",
+      "unavailable": "此语言暂无对话练习。"
+    },
+    "modeSelector": {
+      "subtitle": "选择练习模式",
+      "title": "对话练习"
+    },
+    "modules": {
+      "buildLine": {
+        "answerLabel": "你的台词",
+        "check": "检查",
+        "emptyAnswer": "点按下方词块组成句子",
+        "hint": "按正确顺序点按词块。",
+        "instruction": "组句",
+        "reset": "重置",
+        "targetLabel": "拼出这个意思",
+        "wordBankLabel": "词库"
+      },
+      "chooseReply": {
+        "contextLabel": "你会怎么回应？",
+        "hideTransliterations": "隐藏发音",
+        "hint": "选择适合此刻的那句话。",
+        "instruction": "选择回复",
+        "showTransliterations": "显示发音"
+      },
+      "correct": "正确！",
+      "guidedReplyChoice": {
+        "contextLabel": "你想说：",
+        "description": "从多个选项中选出正确的希伯来语短语",
+        "hideTransliterations": "隐藏转写",
+        "hint": "选出正确的希伯来语回应",
+        "instruction": "选择希伯来语短语",
+        "name": "选择希伯来语回应",
+        "showTransliterations": "显示转写"
+      },
+      "incorrect": "不太对。正确答案是：",
+      "listenMeaningChoice": {
+        "description": "听希伯来语，选出正确的英文翻译",
+        "hint": "播放音频，选择正确的英文翻译",
+        "instruction": "听一听，选出意思",
+        "name": "听音选义",
+        "playHint": "点击收听希伯来语短语"
+      },
+      "partial": "很接近了！请查看下方的正确答案。",
+      "readAndMatch": {
+        "hint": "读完整句，然后选出匹配项。",
+        "instruction": "阅读匹配",
+        "submitHint": "再次点按所选答案即可提交"
+      },
+      "shadowRepeat": {
+        "description": "听希伯来语短语并大声跟读",
+        "encouragement": "跟读有助于形成发音的肌肉记忆",
+        "feedback": "练得很棒！",
+        "hebrewLabel": "希伯来语",
+        "hideText": "隐藏文本",
+        "hint": "听短语并大声跟读",
+        "instruction": "影子跟读",
+        "name": "跟读模仿",
+        "playHint": "可以反复多听几遍",
+        "pronunciationLabel": "发音",
+        "showText": "显示文本辅助",
+        "skip": "暂时跳过",
+        "success": "我说出来了！"
+      },
+      "speechLineRecognition": {
+        "emptyTranscript": "你说的话会显示在这里。",
+        "error": "没听清楚。请再试一次，或暂时跳过。",
+        "heardLabel": "我听到的",
+        "heardResponse": "听到：{{transcript}}",
+        "hint": "先听一遍，然后按麦克风说出希伯来语句子。",
+        "instruction": "大声说出这句话",
+        "kicker": "开口热身",
+        "listening": "正在聆听...",
+        "matchGood": "听起来匹配。",
+        "matchLow": "还不太接近。",
+        "matchPartial": "很接近了，可能漏了几个词。",
+        "missingWords": "缺少：{{words}}",
+        "skip": "跳过",
+        "skipped": "已跳过语音尝试",
+        "startListening": "开始说话",
+        "stopListening": "停止聆听",
+        "submit": "使用此回答",
+        "targetLabel": "目标句子",
+        "unsupported": "此浏览器暂不支持语音识别。请暂时跳过，或在可使用麦克风的设备上试用 Chrome/Edge。"
+      },
+      "submit": "提交",
+      "typeInput": {
+        "contextLabel": "你想说：",
+        "correctAnswer": "正确答案：",
+        "description": "输入希伯来语短语或转写",
+        "hebrew": "希伯来语",
+        "hint": "提示：听音频可帮助掌握发音",
+        "hintHebrew": "输入希伯来语短语",
+        "hintTranslit": "输入转写（发音）",
+        "instruction": "输入答案",
+        "name": "输入答案",
+        "placeholderHebrew": "用希伯来语输入...",
+        "placeholderTranslit": "输入音译...",
+        "switchToEnglish": "显示英语",
+        "switchToHebrew": "切换到希伯来语",
+        "switchToTranslit": "切换到转写",
+        "transliteration": "转写"
+      }
+    },
+    "recap": {
+      "accuracy": "准确率",
+      "beatsCompleted": "完成回合",
+      "breakdown": "表现明细",
+      "completed": "本次练习完成",
+      "correct": "正确",
+      "excellent": "太棒了！",
+      "excellentMsg": "你正在熟练掌握这些短语！",
+      "finish": "完成",
+      "good": "表现不错！",
+      "goodMsg": "坚持练习，你会进步的！",
+      "great": "做得好！",
+      "greatMsg": "你进步得很扎实！",
+      "incorrect": "错误",
+      "keepGoing": "继续加油！",
+      "keepGoingMsg": "学习需要时间，你的方向是对的！",
+      "partial": "部分正确",
+      "phrasesPracticed": "练习过的短语",
+      "practiceAgain": "再练一次",
+      "reviewSaved": "复习已保存内容",
+      "savedCount": "你保存了 {{count}} 个短语待复习",
+      "savedPhrases": "已保存的短语",
+      "reviewShort": "复习"
+    },
+    "scenarios": {
+      "at-home": {
+        "subtitle": "聊聊家和家人",
+        "title": "在家里"
+      },
+      "food-eating": {
+        "subtitle": "点餐并聊聊三餐",
+        "title": "饮食"
+      },
+      "greetings-introductions": {
+        "subtitle": "用希伯来语打招呼、认识新朋友",
+        "title": "问候与介绍"
+      },
+      "numbers-time": {
+        "subtitle": "表达时间和数量",
+        "title": "数字与时间"
+      }
+    }
+  },
+  "journey": {
+    "banner": {
+      "stage": "第 {{number}} / {{total}} 阶段 · {{label}}"
+    },
+    "chip": {
+      "reinforcement": "巩固 · 所有阶段",
+      "stage": "阶段 {{number}} · {{label}}",
+      "stagesReadConversation": "阶段 3–4 · 句子与对话"
+    },
+    "intro": {
+      "howTitle": "学习方式",
+      "laterCta": "以后再说",
+      "modesTitle": "本阶段的游戏",
+      "playCta": "开始玩",
+      "stageTitle": "第 {{number}} 阶段：{{label}}",
+      "startCta": "开始{{label}}",
+      "unlockedBanner": "新阶段已解锁！",
+      "whatTitle": "学习内容"
+    },
+    "modes": {
+      "bridgeBuilder": "桥梁建造者",
+      "conversation": "Cafe Talk",
+      "dailyReview": "每日复习",
+      "deepScript": "Deep Script",
+      "letterRiver": "字母河",
+      "loosePlanks": "松散木板",
+      "reading": "阅读场景",
+      "sentences": "句子练习"
+    },
+    "nextStep": {
+      "nextUp": "下一阶段：{{label}}",
+      "startCta": "开始{{label}}",
+      "unlockedTitle": "可以进阶了：{{label}}已解锁！"
+    },
+    "reinforcement": {
+      "dailyReview": "对所学内容进行间隔重复",
+      "deepScript": "通过地下城闯关巩固字母、单词和句子"
+    },
+    "stages": {
+      "conversation": {
+        "label": "对话",
+        "tagline": "在对话中运用"
+      },
+      "letters": {
+        "label": "字母",
+        "tagline": "认识字母表"
+      },
+      "reading": {
+        "label": "句子与阅读",
+        "tagline": "阅读和组句"
+      },
+      "words": {
+        "label": "词汇",
+        "tagline": "练发音，积累词汇"
+      }
+    },
+    "testOut": {
+      "failedBody": "继续练习，很快就能达到了。",
+      "failedTitle": "还差一点",
+      "passedBody": "下一阶段现已解锁。",
+      "passedTitle": "你通过了！"
+    },
+    "unlock": {
+      "conversation": {
+        "progress": "已完成 {{current}} / {{target}} 个阅读场景",
+        "remaining": "再完成 {{remaining}} 个场景即可解锁",
+        "requirement": "完成 {{target}} 个阅读场景"
+      },
+      "letters": {
+        "requirement": "一开始即可使用"
+      },
+      "reading": {
+        "progress": "已完成 {{current}} / {{target}} 个词包",
+        "remaining": "再完成 {{remaining}} 个词包即可解锁",
+        "requirement": "在桥梁建造者中完成 {{target}} 个词包"
+      },
+      "words": {
+        "progress": "已练习 {{current}} / {{target}} 个字母",
+        "remaining": "再练习 {{remaining}} 个字母即可解锁",
+        "requirement": "在字母河中练习 {{target}} 个字母"
+      }
+    }
+  },
+  "packScene": {
+    "brief": {
+      "back": "返回",
+      "goalLabel": "目标：",
+      "sceneLabel": "场景",
+      "start": "开始场景",
+      "title": "在语境中练习"
+    },
+    "buildLine": {
+      "answerPlaceholder": "点按单词组成你的回答",
+      "continue": "继续",
+      "correctMessage": "回答得好。",
+      "tapHint": "挑选单词组成回答。",
+      "tryAgain": "再试一次",
+      "tryAgainMessage": "还不太对。你可以再试一次或继续。"
+    },
+    "chooseReply": {
+      "continue": "继续",
+      "correctMessage": "这句话用在这里很合适。",
+      "wrongMessage": "这句话不适合此刻。"
+    },
+    "recap": {
+      "finish": "返回旅程",
+      "title": "场景完成！",
+      "youRecognised": "你认出了",
+      "youUsed": "你用到了"
+    },
+    "scene": {
+      "exit": "退出场景"
+    },
+    "spotWords": {
+      "continue": "继续",
+      "hint": "点按词包中的单词。",
+      "instruction": "找出你认识的词",
+      "lineLabel": "点按你认得的词包单词",
+      "packWordsFound": "个词包单词已找到",
+      "tapHint": "点按你在此词包中认得的单词。"
+    },
+    "unavailable": {
+      "back": "返回",
+      "missingLinesCount": "还有 {{count}} 行尚未翻译。"
+    }
+  },
+  "postGame": {
+    "actions": {
+      "home": "首页",
+      "playAgain": "再玩一次"
+    },
+    "levelUp": {
+      "more": "另有 +{count} 个字母已更新",
+      "nextReview": "距下次复习",
+      "title": "进度更新"
+    },
+    "missed": {
+      "hint": "这些字母在下次练习中会更常出现！",
+      "title": "待复习的字母"
+    },
+    "stats": {
+      "accuracyLabel": "准确率",
+      "heartsLabel": "爱心",
+      "lettersLabel": "字母",
+      "scoreLabel": "得分"
+    },
+    "subtitle": "干得漂亮！来看看你的表现：",
+    "title": "本次练习完成！"
+  },
+  "srs": {
+    "maturity": {
+      "learning": "学习中",
+      "mature": "熟练",
+      "young": "初熟"
+    }
+  },
+  "ui": {
+    "achievementShareCard": {
+      "brand": "字母河",
+      "continue": "继续",
+      "dismiss": "关闭",
+      "languages": {
+        "amharic": "阿姆哈拉语",
+        "arabic": "阿拉伯语",
+        "bengali": "孟加拉语",
+        "english": "英语",
+        "french": "法语",
+        "hebrew": "希伯来语",
+        "hindi": "印地语",
+        "japanese": "日语",
+        "mandarin": "普通话",
+        "portuguese": "葡萄牙语",
+        "russian": "俄语",
+        "spanish": "西班牙语"
+      },
+      "levelShort": "Lv. {{level}}",
+      "player": "玩家"
+    },
+    "achievementsView": {
+      "allAchievements": "全部成就（{{count}}）",
+      "claimStars": "领取 +{{stars}}",
+      "claimableAwards": "可领取的奖励",
+      "claimingReward": "正在领取奖励...",
+      "completeMilestones": "完成{{count}}个里程碑。",
+      "completeOneMilestone": "完成{{count}}个里程碑。",
+      "currentMilestone": "当前里程碑 • {{name}}",
+      "groups": {
+        "bridgeBuilder": "桥梁建造者",
+        "deepScript": "深层文字",
+        "letterRiver": "字母河",
+        "moreAchievements": "更多成就"
+      },
+      "level": "第{{level}}级",
+      "mostRecent": "最近获得",
+      "noAchievements": "暂无可用成就。",
+      "noClaimable": "当前没有可领取的成就。",
+      "noInProgress": "暂无进行中的里程碑。",
+      "noInProgressSection": "本分区没有进行中的里程碑。",
+      "percentCompleted": "已完成 {{percent}}%",
+      "polyglotPioneer": "多语先锋",
+      "polyglotPioneerSummary": "完成了5条不同的语言学习路线。",
+      "upcomingMilestones": "即将达成的里程碑",
+      "xpToLevel": "距第{{level}}级 {{current}} / {{total}} XP"
+    },
+    "app": {
+      "skipToContent": "跳到正文"
+    },
+    "archiveScreen": {
+      "addedToCombat": "已加入你的下一场战斗",
+      "collect": "收集",
+      "collected": "已收集",
+      "insight": "你研读古籍，领悟了字母的规律。",
+      "title": "典籍室"
+    },
+    "battleTransition": {
+      "bossEncounter": "首领战",
+      "encounter": "遭遇战"
+    },
+    "bridgeBuilderGame": {
+      "back": "返回",
+      "bridgeCollapsed": "桥塌了！",
+      "bridgeComplete": "桥建好了！",
+      "bridgeGaveOut": "桥撑不住了。进入聊天前先重整一下吧。",
+      "buildAgain": "再建一次",
+      "continueToChat": "继续聊天",
+      "heartsLabel": "{{maxHearts}}颗心中剩{{hearts}}颗",
+      "next": "下一步",
+      "points": "{{count}}分",
+      "pts": "分"
+    },
+    "bridgeBuilderSetup": {
+      "alreadyKnow": "已经会一些{{language}}了？",
+      "backToGuided": "返回引导模式",
+      "bridgeBuilder": "桥梁建造者",
+      "bridgeBuilderComplete": "桥梁建造者已完成",
+      "bridgeBuilderNotComplete": "桥梁建造者未完成",
+      "complete": "已完成",
+      "continue": "继续",
+      "continueDeepScript": "继续深层文字",
+      "continueVocabBuilder": "继续词汇构建器",
+      "deepScript": "深层文字",
+      "deepScriptComplete": "深层文字已完成",
+      "deepScriptDone": "深层文字已通关",
+      "deepScriptFloor": "深层文字楼层",
+      "deepScriptFloorDesc": "由此词包生成的地牢楼层",
+      "deepScriptNotComplete": "深层文字未完成",
+      "difficultyBand": {
+        "Advanced": "高级",
+        "Core": "核心",
+        "Starter": "入门"
+      },
+      "expertTitle": "搜索和筛选你的词库",
+      "floatingPlanksComplete": "漂浮木板已完成",
+      "floatingPlanksNotComplete": "漂浮木板未完成",
+      "fullyCompleted": "全部完成",
+      "goalTitle": "今天你想做什么？",
+      "goals": {
+        "all": "全部目标",
+        "ask-questions": "提问",
+        "connect-ideas": "连接想法",
+        "reading-patterns": "阅读规律",
+        "sound-natural": "说得更自然",
+        "time-and-sequence": "时间与顺序"
+      },
+      "lastUsedDeepScript": "上次使用：深层文字",
+      "lastUsedVocabBuilder": "上次使用：词汇构建器",
+      "loosePlanks": "松散木板",
+      "minutes": "{{count}} 分钟",
+      "newCount": "{{count}} 个新词",
+      "notCompleted": "未完成",
+      "packCheckComplete": "{{pack}}的单词检测完成——继续练习吧！",
+      "packCount": "{{count}} 个词包",
+      "partiallyCompleted": "部分完成",
+      "planksDone": "木板已完成",
+      "play": "开始玩",
+      "primaryType": {
+        "connector": "连接词",
+        "mixed": "混合",
+        "noun": "名词",
+        "phrase": "短语",
+        "reading-pattern": "阅读规律",
+        "verb": "动词"
+      },
+      "progressDots": "进度圆点",
+      "quickWordCheck": "单词快测",
+      "quickWordCheckDesc": "这些已经会了？跳过介绍",
+      "quizCovered": "已在水平测试中涵盖",
+      "quizPassed": "测验通过！",
+      "readyForSentences": "可以开始句子练习：{{packs}}",
+      "reviewCount": "{{count}} 个复习",
+      "reviewDueNow": "现在该复习了",
+      "reviewLocked": "先完成一个词包即可解锁复习。",
+      "reviewSummary": "{{due}} 个待复习 · {{weak}} 个薄弱项",
+      "searchPlaceholder": "搜索词包或目标",
+      "sentenceReady": "现在可以学句子了！",
+      "skillCheckComplete": "水平测试完成——继续练习以确认更多单词！",
+      "skillCheckDesc": "做个快速水平测试，解锁你已掌握的词包",
+      "sortDifficulty": "难度",
+      "sortRecommended": "推荐",
+      "sortTime": "用时最短",
+      "start": "开始",
+      "startDueReview": "开始复习",
+      "statusDone": "完成",
+      "statusLocked": "未解锁",
+      "statusNew": "新",
+      "statusStarted": "进行中",
+      "tabAdvancedTools": "高级工具",
+      "tabAllPacks": "所有词包",
+      "tabBrowseByGoal": "按目标浏览",
+      "tabJourney": "学习旅程",
+      "vocabBuilder": "词汇构建器",
+      "vocabBuilderDesc": "按词包系统练习",
+      "vocabularyViews": "词汇视图",
+      "wordConfirmed": "水平测试确认了 {{count}} 个单词",
+      "wordConfirmedInPack": "在{{pack}}中确认了 {{correct}}/{{total}} 个单词",
+      "wordCount": "{{count}} 个单词",
+      "wordsConfirmed": "水平测试确认了 {{count}} 个单词",
+      "wordsConfirmedInPack": "在{{pack}}中确认了 {{correct}}/{{total}} 个单词"
+    },
+    "combatScreen": {
+      "battle": "战斗",
+      "chooseRune": "选择一个符文",
+      "consonants": "辅音",
+      "generateLetter": "生成字母",
+      "letterTray": "字母托盘",
+      "loading": "加载中...",
+      "openGameMenu": "打开游戏菜单",
+      "overwhelmed": "招架不住了...",
+      "proceed": "前进",
+      "vowels": "元音",
+      "wordVanquished": "单词已击败！"
+    },
+    "conversationRecap": {
+      "againShort": "再来一次"
+    },
+    "dailyView": {
+      "claimAll": "全部领取 +{{stars}}",
+      "claimReward": "领取 +{{reward}}",
+      "claimedOn": "已于{{date}}领取",
+      "claimedToday": "今日已领取",
+      "claiming": "领取中…",
+      "complete": "已完成",
+      "inProgress": "进行中",
+      "inProgressEllipsis": "进行中…",
+      "keepGoing": "继续加油！",
+      "loading": "正在加载每日任务…",
+      "modes": {
+        "bridgeBuilder": "词汇构建器",
+        "deepScript": "深层文字",
+        "letterRiver": "字母河"
+      },
+      "questComplete": "任务完成",
+      "questReward": "任务奖励",
+      "rewardCollected": "奖励已领取",
+      "tipFocus": "“专注”任务统计含{{letter}}的完美接住——请精准投放。",
+      "tipSpice": "“调味”任务检查限定条件——按开始前先切换该设置，完成一次练习即可达成。",
+      "tipWarmup": "完成两局完整游戏，“热身”任务即达成。",
+      "tipsTitle": "今日挑战小贴士"
+    },
+    "deepScriptMode": {
+      "gameMenu": "游戏菜单",
+      "menu": "菜单",
+      "resume": "继续游戏",
+      "settings": "设置"
+    },
+    "dualRoleModeSelector": {
+      "back": "返回",
+      "dualRoleDescription": "在简短对话中同时扮演说话人A和B来学习。每一轮在听/说与输入/选择之间交替。",
+      "dualRoleSubtitle": "扮演对话双方",
+      "dualRoleTitle": "双角色对话",
+      "featureAlternating": "交替模块组合（听→跟读，输入→选择）",
+      "featureProgression": "类似真实对话的进程",
+      "featureReinforcement": "巩固新短语",
+      "featureShortSessions": "更短、更专注的练习（4轮）",
+      "recommended": "★ 推荐"
+    },
+    "dualRoleSession": {
+      "loading": "正在加载对话..."
+    },
+    "emptyState": {
+      "noAchievementsDescription": "开始游戏，赢得你的第一个成就！",
+      "noAchievementsTitle": "暂无成就",
+      "nothingToReviewDescription": "干得漂亮！你已全部复习完毕。",
+      "nothingToReviewTitle": "没有待复习内容",
+      "questsCompleteDescription": "明天再来挑战新的每日任务。",
+      "questsCompleteTitle": "所有任务已完成！",
+      "startPlaying": "开始游戏"
+    },
+    "errorBoundary": {
+      "crashed": "出错了。"
+    },
+    "explorationScreen": {
+      "bubbleMinigame": "气泡配对小游戏",
+      "clearMoreWords": "再攻克 {{count}} 个词包单词，记忆之门即可开启。",
+      "clearOneMoreWord": "再攻克 1 个词包单词，记忆之门即可开启。",
+      "cleared": "已攻克",
+      "compassNorth": "北",
+      "memorySeal": "记忆封印挡住了这扇门。在记忆之门中得分达到80%以上即可进入。",
+      "openGameMenu": "打开游戏菜单",
+      "pillarObject": "石柱游戏物件",
+      "unexploredBehind": "身后有未探索的通道",
+      "unexploredPassage": "未探索的通道"
+    },
+    "featureErrorBoundary": {
+      "tryAgain": "重试",
+      "unableToLoad": "无法加载{{feature}}",
+      "unableToLoadFeature": "无法加载此功能"
+    },
+    "firstSessionSuccess": {
+      "continue": "继续",
+      "dailyQuests": "明天回来做每日任务吧",
+      "lettersLearned": "学会的字母",
+      "message": "你完成了第一次练习。继续加油！",
+      "starsEarned": "获得的星星",
+      "title": "开门红！",
+      "tryVocabBuilder": "试试用词汇构建器练单词",
+      "whatsNext": "接下来"
+    },
+    "floatingCapsules": {
+      "completed": "完成！",
+      "continue": "继续",
+      "mismatches": "配对错误：{{count}}",
+      "showHint": "显示提示",
+      "time": "用时：{{seconds}}秒",
+      "wordsLearned": "学会的单词："
+    },
+    "gameContext": {
+      "adjustGoal": "调整目标",
+      "associationModeDescription": "桶上显示图片，将字母拖到以该字母发音开头的图片上。",
+      "associationModeLabel": "联想模式",
+      "associationModeTitle": "联想模式",
+      "clickModeDescription": "点击字母将其选中，再点击桶放置，无需拖动。如果你拖动不便，这样玩起来更轻松。",
+      "clickModeLabel": "点击模式",
+      "clickModeTitle": "点击模式",
+      "close": "关闭",
+      "darkModeDescription": "切换为深色配色，在弱光环境下更护眼。",
+      "darkModeLabel": "深色模式",
+      "darkModeTitle": "深色模式",
+      "decreaseGoal": "降低目标",
+      "fontDefault": "默认",
+      "fontLexendDyslexia": "Lexend / Noto Sans（阅读障碍友好）",
+      "gameFontDescription": "可选择多种字体，包括阅读障碍友好字体。部分字体经专门设计，让字母更易区分。",
+      "gameFontLabel": "游戏字体",
+      "gameFontTitle": "游戏字体",
+      "gameSpeedDescription": "控制字母在屏幕上移动的快慢。速度越慢，你辨认和拖动字母的时间越充裕。",
+      "goalInformation": "目标说明",
+      "goalProgress": "目标进度",
+      "goalSettings": "目标设置",
+      "increaseGoal": "提高目标",
+      "pauseGame": "暂停游戏",
+      "randomLettersDescription": "字母按随机顺序出现，而非常规字母表顺序，练习更多样。",
+      "reducedMotionDescription": "去除旋转和复杂运动，简化动画，让字母直线移动，更便于追踪。",
+      "showIntroductionsDescription": "每个新字母在游戏中出现前先显示介绍页面，帮助你先认识再开玩。",
+      "shuffle": "随机打乱",
+      "slowRiverDescription": "字母移到屏幕中央后停住，不会流出屏幕。你可以不限时地辨认并放置每个字母。",
+      "slowRiverLabel": "慢流模式",
+      "slowRiverTitle": "慢流模式"
+    },
+    "guardianSigilEncounter": {
+      "answerPool": "守护者备选答案",
+      "meaning": "含义",
+      "title": "守护者印记",
+      "transliteration": "转写"
+    },
+    "inspectPanel": {
+      "close": "关闭",
+      "defaultText": {
+        "altar": "一座抛光黑曜石祭坛。边缘刻着的符文泛着微光，静待你倾注专注。",
+        "bookshelf": "一排排古籍，书脊因年代久远而开裂。其中一卷似乎闪烁着微光。",
+        "chest": "一只积满灰尘的宝箱靠在墙边。里面有东西闪闪发亮。你找到了一小瓶治疗药水。",
+        "mural": "一幅壁画，描绘着古老的词根纹样如巨树般分枝蔓延。",
+        "other": "你仔细端详这件物品。",
+        "scrollStand": "青铜架上摊开着一幅卷轴。墨迹仍微微闪光，仿佛刚刚写就。",
+        "sigil": "一道印记在你眼前的空中燃起——一只词语生物正等着你。"
+      },
+      "take": "拿取"
+    },
+    "journeyMap": {
+      "completedStageAria": "{{stage}}（已完成）",
+      "current": "当前",
+      "currentStageAria": "{{stage}}（当前）",
+      "stages": {
+        "conversation": "对话",
+        "letters": "字母",
+        "reading": "阅读",
+        "words": "单词"
+      },
+      "title": "学习旅程"
+    },
+    "kitSelectScreen": {
+      "beginExpedition": "开始远征",
+      "chooseSource": "选择单词来源",
+      "chooseType": "选择远征类型",
+      "noSeenPacks": "先在词汇构建器中玩过词包，即可在此解锁。",
+      "packSentencesDesc": "使用已学词包中的单词",
+      "packWordsDesc": "从精选词包中抽取单词",
+      "random": "随机",
+      "randomSeenPack": "随机已学词包",
+      "randomSentencesDesc": "从所有学过的单词中抽取",
+      "randomWordsDesc": "从完整词库中抽取",
+      "sentenceExpedition": "句子远征",
+      "sentences": "句子",
+      "sentencesDesc": "用词块组句",
+      "sentencesLocked": "完成一个词汇包即可解锁",
+      "title": "深层文字",
+      "wordExpedition": "单词远征",
+      "wordPack": "单词包",
+      "words": "单词",
+      "wordsDesc": "逐个字母拼写单词"
+    },
+    "loosePlanksGame": {
+      "back": "返回",
+      "done": "完成",
+      "next": "下一步",
+      "planksSecured": "木板固定好了！",
+      "tapMatching": "现在点按匹配的木板",
+      "tapToSelect": "点按木板即可选中"
+    },
+    "memoryGateMiniGame": {
+      "chooseMeaning": "选择正确的含义",
+      "chooseTransliteration": "选择正确的转写",
+      "correct": "正确。",
+      "correctCheckMeaning": "正确。现在来检查含义。",
+      "correctCheckTransliteration": "正确。现在来检查转写。",
+      "gateUnsealed": "大门已解封",
+      "mistakes": "{{count}} 次错误",
+      "notYet": "还差一点。这个单词会在快结束时再次出现。",
+      "proceed": "前进",
+      "sealRejects": "封印拒绝了你",
+      "success": "成功率 {{percent}}%",
+      "title": "记忆之门",
+      "tryAgain": "再试一次"
+    },
+    "moduleCard": {
+      "back": "返回",
+      "dictionary": "词典",
+      "grammar": "语法",
+      "grammarPart": "语法第{{number}}部分",
+      "locked": "完成上一个模块即可解锁本课",
+      "matchEmojis": "将单词与表情符号配对",
+      "noSentences": "暂无可用句子",
+      "percentComplete": "已完成 {{percent}}%",
+      "playGame": "玩游戏",
+      "practice": "练习",
+      "practiceGrammar": "结合词汇练习语法",
+      "practiceVocabulary": "练习词汇单词",
+      "sentenceCount": "{{count}} 个句子",
+      "sentenceReading": "句子阅读",
+      "startGame": "开始游戏",
+      "startGrammar": "开始学语法",
+      "startReading": "开始阅读",
+      "vocabPractice": "词汇练习",
+      "vocabularyPart": "词汇第{{number}}部分"
+    },
+    "moduleDictionary": {
+      "close": "关闭",
+      "grammarCount": "语法（{{count}} 个单词）",
+      "title": "{{module}}词典",
+      "transliteration": "转写",
+      "vocabularyCount": "词汇（{{count}} 个单词）"
+    },
+    "onboardingGoal": {
+      "goals": {
+        "beginner": {
+          "description": "从零开始，一步步学习字母表。",
+          "title": "我是纯新手"
+        },
+        "familiar": {
+          "description": "我认识一些字母，想再提高。",
+          "title": "我懂一点"
+        },
+        "returning": {
+          "description": "我掌握了基础，想保持熟练。",
+          "title": "我想每天练习"
+        }
+      },
+      "subtitle": "这能帮我们为你定制初次体验。",
+      "title": "你为什么来到这里？"
+    },
+    "packVowelLayoutsIntro": {
+      "beatOne": "{{count}} 拍",
+      "beatOther": "{{count}} 拍",
+      "empty": "此词包尚未标注元音布局。",
+      "instructions": "点按图标，学习它的元音模式。",
+      "startPractice": "开始练习",
+      "title": "元音模式"
+    },
+    "paywallModal": {
+      "badges": {
+        "annual": "超值之选",
+        "lifetime": "一次买断"
+      },
+      "features": {
+        "all_inclusive": "无限畅玩所有模式",
+        "bar_chart": "高级学习统计",
+        "explore": "深层文字无限次挑战",
+        "extension": "解锁全部词汇包"
+      },
+      "monthlyEquivalent": "（$3.99/月）",
+      "notNow": "暂不",
+      "plans": {
+        "annual": "按年",
+        "lifetime": "终身",
+        "monthly": "按月"
+      },
+      "priceOneTime": "${{amount}} 一次性",
+      "pricePerMonth": "${{amount}}/月",
+      "pricePerYear": "${{amount}}/年",
+      "startPremium": "开通高级版",
+      "trialNote": "7天免费试用。可随时取消。",
+      "unlockFeature": "解锁{{feature}}",
+      "upgrade": "升级到高级版"
+    },
+    "pillarMiniGame": {
+      "aligned": "石柱已对齐",
+      "proceed": "前进",
+      "wordLabel": "单词 {{word}}"
+    },
+    "premiumValueScreen": {
+      "benefits": {
+        "bar_chart": {
+          "desc": "深入了解你的学习进度",
+          "title": "高级统计"
+        },
+        "block": {
+          "desc": "不受打扰，专心学习",
+          "title": "无广告体验"
+        },
+        "explore": {
+          "desc": "没有每日次数限制——尽情探索",
+          "title": "深层文字无限玩"
+        },
+        "extension": {
+          "desc": "解锁桥梁建造者中的所有词包",
+          "title": "全部词汇包"
+        },
+        "favorite": {
+          "desc": "帮助我们添加新语言和新功能",
+          "title": "支持开发"
+        },
+        "forum": {
+          "desc": "练习每一个对话场景",
+          "title": "对话无限练"
+        },
+        "palette": {
+          "desc": "打造个性化学习环境",
+          "title": "自定义主题"
+        },
+        "waves": {
+          "desc": "永久免费——绝无限制",
+          "title": "字母河无限玩"
+        }
+      },
+      "bestValue": "超值之选",
+      "continueLearning": "继续学习",
+      "maybeLater": "以后再说",
+      "monthlyEquivalent": "（$3.99/月）",
+      "plans": {
+        "annual": "按年",
+        "lifetime": "终身",
+        "monthly": "按月"
+      },
+      "priceOneTime": "${{amount}} 一次性",
+      "pricePerMonth": "${{amount}}/月",
+      "pricePerYear": "${{amount}}/年",
+      "startPremium": "开通高级版",
+      "subtitle": "解锁完整学习体验",
+      "thankYou": "感谢你支持字母河。所有功能均已解锁。",
+      "title": "字母河高级版",
+      "trialNote": "7天免费试用。可随时取消。价格以美元计。",
+      "youArePremium": "你已是高级版用户！"
+    },
+    "premiumWelcomeModal": {
+      "continue": "继续",
+      "features": {
+        "bar_chart": "高级学习统计已就绪",
+        "explore": "深层文字地牢无限次挑战",
+        "extension": "全部词汇包现已解锁",
+        "forum": "所有对话场景均可使用"
+      },
+      "suggestion": "去桥梁建造者探索新的词汇包吧——现在全部解锁了！",
+      "thankYou": "感谢你支持字母河。刚刚解锁的内容如下：",
+      "title": "欢迎加入高级版！",
+      "tryThisFirst": "先试试这个"
+    },
+    "profileEditorModal": {
+      "avatarOption": "头像选项",
+      "cancel": "取消",
+      "chooseAvatar": "选择头像",
+      "close": "关闭",
+      "displayName": "显示名称",
+      "save": "保存",
+      "title": "编辑个人资料"
+    },
+    "progressContext": {
+      "allTiersComplete": "全部等级已完成！+{{stars}} ⭐ 新成就现已开放。",
+      "claimErrorDescription": "星星未能添加到你的个人资料。请重试。",
+      "claimErrorTitle": "领取奖励出错",
+      "claimFromQuest": "从此任务领取 +{{count}} ⭐！",
+      "claimedStars": "已领取 +{{stars}} ⭐",
+      "dailyRewardClaimed": "每日奖励已领取",
+      "dailyRewardsClaimed": "每日奖励已领取",
+      "freezePurchased": "已用 {{count}} 颗星星购买冻结卡。漏掉1天，连胜也能保住。",
+      "freezeTitle": "冻结已启用！",
+      "freezeUsedFree": "已使用一张免费冻结卡。漏掉1天，连胜也能保住。",
+      "levelUpDescription": "你升到了第{{level}}级！",
+      "levelUpTitle": "升级！",
+      "mastered": "已精通！+{{stars}} ⭐ 解锁新成就！",
+      "milestone100": "百日烈焰",
+      "milestone14": "两周之火",
+      "milestone3": "3天星火",
+      "milestone30": "满月烈火",
+      "milestone7": "一周火焰",
+      "milestoneDescription": "{{days}}天连胜奖励 +{{stars}} 颗星星！",
+      "questCompleteClaim": "任务完成！领取你的奖励吧。",
+      "questCompleteTitle": "{{title}}已完成",
+      "starsAdded": "+{{stars}} ⭐ 已添加到你的个人资料",
+      "streakRestoredDescription": "已用 {{count}} 颗星星修复你的连胜。",
+      "streakRestoredTitle": "连胜已恢复！",
+      "tierNumber": "等级 {{tier}}",
+      "tierReady": "等级 {{tier}} 可领取！+{{stars}} ⭐"
+    },
+    "pwaInstallPrompt": {
+      "description": "添加到主屏幕，快速打开，离线也能玩！",
+      "install": "安装",
+      "notNow": "暂不",
+      "title": "安装字母河"
+    },
+    "readingArea": {
+      "closeCorrectAnswer": "差一点！正确答案是：",
+      "perfect": "完美！",
+      "pressEnterNext": "按 Enter 继续下一句",
+      "reviewingPrevious": "正在复习上一个单词",
+      "typeFullSentence": "输入完整句子...",
+      "vowelLayoutHint": "元音布局提示"
+    },
+    "reminderPrompt": {
+      "enable": "开启",
+      "gentleNudge": "我们每天会温和地提醒你一下。",
+      "notNow": "暂不",
+      "personalReminder": "设置一个专属提醒，每天练一练。",
+      "question": "要开启每日提醒来保持连胜吗？"
+    },
+    "roomChoiceScreen": {
+      "choosePath": "选择你的道路",
+      "guardianAwaits": "守护者在等你",
+      "retreat": "撤退",
+      "roomProgress": "房间 {{current}} / {{total}}",
+      "won": "胜 {{count}} 场"
+    },
+    "runEndScreen": {
+      "backToMenu": "返回菜单",
+      "defeat": "典籍库又吞噬了一位探寻者...",
+      "encountersCleared": "攻克遭遇战",
+      "expeditionComplete": "远征完成！",
+      "floorCleared": "第{{floor}}层已攻克！",
+      "guardianFallenDescend": "守护者已倒下。下到下一层，或返回桥上。",
+      "guardianFallenDone": "守护者已倒下。本词包远征完成。",
+      "newExpedition": "新的远征",
+      "nextFloor": "下一层",
+      "roomsExplored": "探索房间",
+      "runEnded": "本次挑战结束",
+      "sentencesBuilt": "组成句子",
+      "sentencesLost": "这些句子太难了...",
+      "sentencesWon": "所有句子都攻克了。干得好！",
+      "wordsDefeated": "击败单词",
+      "wordsLearned": "学会单词"
+    },
+    "runStatusBar": {
+      "won": "胜 {{count}} 场"
+    },
+    "sentenceCombatScreen": {
+      "connectorSlot": "连接词槽位：点按显示含义",
+      "connectors": "连接词",
+      "expeditionComplete": "远征完成！",
+      "finish": "结束",
+      "loading": "加载中...",
+      "openGameMenu": "打开游戏菜单",
+      "overwhelmed": "招架不住了...",
+      "packWord": "词包单词",
+      "packWords": "词包单词",
+      "proceed": "前进",
+      "sentenceComplete": "句子完成！",
+      "wordBlocks": "词块",
+      "wordBreakdown": "逐词解析"
+    },
+    "sentenceIntroPopup": {
+      "skip": "跳过",
+      "skipAria": "跳过介绍",
+      "title": "学习这些单词"
+    },
+    "sessionNextStep": {
+      "needsPracticeOne": "{{letters}}还需要多练习",
+      "needsPracticeOther": "{{letters}}还需要多练习",
+      "practicedImprovedOne": "练习了 {{count}} 个字母，{{improved}} 个进步",
+      "practicedImprovedOther": "练习了 {{count}} 个字母，{{improved}} 个进步",
+      "practicedOne": "练习了 {{count}} 个字母",
+      "practicedOther": "练习了 {{count}} 个字母",
+      "whatsNext": "接下来"
+    },
+    "settingsView": {
+      "active": "使用中",
+      "appFontDescription": "仅更改应用界面的字体。游戏模式中的文字使用单独的“游戏字体”设置。",
+      "appFontHeading": "应用字体",
+      "appFontLabel": "应用字体",
+      "appFontTitle": "应用字体",
+      "appLanguage": "应用语言",
+      "associationModeDescription": "显示图片提示，通过视觉联想帮助匹配字母与发音。",
+      "associationModeLabel": "联想模式",
+      "associationModeTitle": "联想模式",
+      "backToHome": "返回首页",
+      "clickModeDescription": "点击即可选择和放置字母，无需拖动。",
+      "clickModeLabel": "点击模式",
+      "clickModeTitle": "点击模式",
+      "darkModeDescription": "切换为深色配色，在弱光环境下更护眼。",
+      "darkModeLabel": "深色模式",
+      "darkModeTitle": "深色模式",
+      "fontDefault": "默认",
+      "fontShuffleDescription": "游戏中随机变换字母字体，帮助你认识不同的字形。",
+      "fontShuffleLabel": "字体随机",
+      "fontShuffleTitle": "字体随机",
+      "gameFontDescription": "可选择多种字体（包括阅读障碍友好字体），提升可读性和舒适度。",
+      "gameFontHeading": "游戏字体",
+      "gameFontLabel": "游戏字体",
+      "gameFontTitle": "游戏字体",
+      "gameSettings": "游戏设置",
+      "gameSounds": "游戏音效",
+      "imLearning": "我在学",
+      "languagePreferences": "语言偏好",
+      "letterRiverSettings": "字母河设置",
+      "levelBadge": "LVL {{level}}",
+      "logOut": "退出登录",
+      "profileAvatar": "个人头像",
+      "progress": "进度",
+      "pronunciationAudio": "发音音频",
+      "randomLettersDescription": "以随机顺序而非固定顺序呈现字母，练习更多样。",
+      "reducedMotionDescription": "减少动画复杂度，画面更平和，也更容易跟上。",
+      "showInfoFor": "{{name}}：显示说明",
+      "showIntroductionsDescription": "每个新字母开玩前先显示介绍页面，让你先预览发音和字形。",
+      "showVowelPointsDescription": "像初学者读物一样，显示带元音点（niqqud）的希伯来语单词。关闭后可练习阅读日常文本中不带元音点的希伯来语。",
+      "showVowelPointsTitle": "希伯来语元音点",
+      "slowRiverDescription": "字母在屏幕上停留更久，让你有更多时间辨认和放置。",
+      "slowRiverLabel": "慢流模式",
+      "slowRiverTitle": "慢流模式",
+      "soundAudio": "声音与音频",
+      "startingLettersDescription": "设置练习开始时引入的字母数量。数量少一些，上手更轻松。",
+      "startingLettersLabel": "起始字母数",
+      "startingLettersTitle": "起始字母数",
+      "title": "设置",
+      "version": "River Mint Language App — 版本 {{version}}",
+      "volume": "音量",
+      "vowelPointsLabel": "希伯来语元音点",
+      "xpProgress": "{{current}} / {{total}} XP"
+    },
+    "shareButton": {
+      "copiedDescription": "你的成绩已可粘贴分享。",
+      "copiedTitle": "已复制到剪贴板！",
+      "copyResult": "复制成绩",
+      "couldNotShareDescription": "试试给卡片截个图吧！",
+      "couldNotShareTitle": "无法分享",
+      "failedDescription": "出了点问题。请再试一次！",
+      "failedTitle": "分享失败",
+      "share": "分享",
+      "shared": "已分享！"
+    },
+    "shareCard": {
+      "accuracy": "正确率",
+      "brand": "字母河",
+      "floors": "层数",
+      "languages": {
+        "amharic": "阿姆哈拉语",
+        "arabic": "阿拉伯语",
+        "bengali": "孟加拉语",
+        "english": "英语",
+        "french": "法语",
+        "hebrew": "希伯来语",
+        "hindi": "印地语",
+        "japanese": "日语",
+        "mandarin": "普通话",
+        "portuguese": "葡萄牙语",
+        "russian": "俄语",
+        "spanish": "西班牙语"
+      },
+      "letters": "字母",
+      "modes": {
+        "bridgeBuilder": "桥梁建造者",
+        "deepScript": "深层文字",
+        "letterRiver": "字母河"
+      },
+      "pack": "词包",
+      "player": "玩家",
+      "result": "成绩",
+      "score": "得分",
+      "streak": "连胜",
+      "words": "单词"
+    },
+    "shrineScreen": {
+      "accept": "接受祝福",
+      "blessed": "已受祝福",
+      "subtitle": "选择一项祝福继续前行",
+      "title": "古老神龛"
+    },
+    "skillCheck": {
+      "progress": "第 {{current}} / {{total}} 题",
+      "prompts": {
+        "letter": "这是什么字母？",
+        "sentence": "这个句子是什么意思？",
+        "vocab": "这个单词是什么意思？"
+      },
+      "skip": "跳过",
+      "title": "快速水平测试",
+      "types": {
+        "letter": "字母",
+        "sentence": "句子",
+        "vocab": "词汇"
+      }
+    },
+    "speakButton": {
+      "speak": "朗读",
+      "speakText": "朗读文本",
+      "speakWord": "朗读单词",
+      "speaking": "朗读中..."
+    },
+    "streakMilestoneModal": {
+      "bonusStars": "+{{stars}} 颗星星",
+      "claimLater": "稍后领取",
+      "claimReward": "领取奖励",
+      "claimed": "已领取！",
+      "streakAchieved": "达成 {{days}} 天连胜！"
+    },
+    "toastContext": {
+      "dismissNotification": "关闭通知"
+    },
+    "vowelLayoutIcon": {
+      "ariaLabel": "元音布局：{{vowels}}",
+      "newLayout": "新布局"
+    },
+    "vowelLayoutSystem": {
+      "beatOne": "{{count}} 拍",
+      "beatOther": "{{count}} 拍",
+      "colorsBody": "每种颜色代表一个不同的元音。彩色分段按顺序显示元音排列：",
+      "colorsHeading": "颜色 = 元音",
+      "gotIt": "知道了！",
+      "howToAppear": "图标显示在阅读区域中每个单词旁边",
+      "howToClick": "点击任意图标，查看该单词的详细元音模式",
+      "howToGuide": "阅读时把图标当作视觉指引",
+      "howToHeading": "图标使用方法",
+      "howToNewDot": "“NEW”圆点表示你还没学过该模式",
+      "shapes": {
+        "circle": "圆形",
+        "diamond": "菱形",
+        "square": "正方形",
+        "triangle": "三角形"
+      },
+      "shapesBody": "形状表示单词有几个元音（拍）：",
+      "shapesHeading": "形状 = 元音数量",
+      "sounds": {
+        "A": "“a”（啊）",
+        "E": "“e”（诶）",
+        "I": "“i”（衣）",
+        "O": "“o”（哦）",
+        "U": "“u”（乌）",
+        "Y": "“y”（爱）"
+      },
+      "subtitle": "认识这套视觉系统",
+      "title": "元音模式",
+      "whatAreIconsBody": "单词遵循一定的元音模式。这些彩色图标帮助你直观地学习每个单词的元音顺序。从每个图形顶部的12点钟位置开始，按顺时针方向读。练习阅读时，图标会显示在目标文本旁边。",
+      "whatAreIconsHeading": "这些图标是什么？"
+    },
+    "vowelLayoutTeaching": {
+      "close": "关闭",
+      "gotIt": "知道了！ ✓",
+      "sequenceLabel": "元音顺序：",
+      "sounds": {
+        "A": "“a”（啊）",
+        "E": "“e”（诶）",
+        "I": "“i”（衣）",
+        "O": "“o”（哦）",
+        "U": "“u”（乌）",
+        "Y": "“y”（爱）"
+      },
+      "soundsHeading": "元音发音：",
+      "title": "{{sequence}} 模式",
+      "tokenVowel": "元音 {{token}}"
+    },
+    "weeklyRecapCard": {
+      "brand": "字母河",
+      "buildOne": "来建立一个！",
+      "dismiss": "关闭",
+      "lettersPracticed": "练习字母",
+      "levelShort": "Lv. {{level}}",
+      "modes": {
+        "bridgeBuilder": "桥梁建造者",
+        "deepScript": "深层文字",
+        "letterRiver": "字母河",
+        "loosePlanks": "松散木板",
+        "unknown": "未知",
+        "vocabulary": "词汇"
+      },
+      "mostPlayed": "玩得最多",
+      "sessionsPlayed": "练习次数",
+      "starsEarned": "获得星星",
+      "streak": "连胜",
+      "streakDays": "{{count}} 天",
+      "subtitle": "你本周的进度",
+      "title": "每周回顾"
+    },
+    "whyLetterRiver": {
+      "blocks": {
+        "letters": {
+          "description": "接住顺河漂来的字母，自然而然地认识它们。",
+          "title": "边玩边学字母"
+        },
+        "reading": {
+          "description": "按自己的节奏，从字母到句子，再到真正流利地阅读。",
+          "title": "进阶到阅读和对话"
+        },
+        "words": {
+          "description": "通过词汇游戏和搭桥挑战，把字母组合成单词。",
+          "title": "在引导练习中组词"
+        }
+      },
+      "dontShowAgain": "不再显示",
+      "start": "开始吧！",
+      "subtitle": "三步走向流利",
+      "title": "字母河怎么玩"
     }
   }
 }

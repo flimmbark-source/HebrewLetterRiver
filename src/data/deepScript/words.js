@@ -90,6 +90,8 @@ export const deepScriptWords = [
   { id: 'ds-gvul',   hebrew: 'גבול', letters: ['ג','ב','ו','ל'], transliteration: 'gvul', english: 'border',  difficulty: 2, tags: ['place','abstract'] },
   { id: 'ds-anan',   hebrew: 'ענן',  letters: ['ע','נ','ן'],   transliteration: 'anan',   english: 'cloud',   difficulty: 2, tags: ['nature','concrete'] },
   { id: 'ds-geshem', hebrew: 'גשם',  letters: ['ג','ש','ם'],   transliteration: 'geshem', english: 'rain',    difficulty: 2, tags: ['nature','concrete'] },
+  { id: 'ds-yareach', hebrew: 'ירח',  letters: ['י','ר','ח'],   transliteration: 'yareach', english: 'moon',    difficulty: 2, tags: ['nature','concrete'] },
+  { id: 'ds-perach', hebrew: 'פרח',  letters: ['פ','ר','ח'],   transliteration: 'perach', english: 'flower',  difficulty: 2, tags: ['nature','concrete'] },
 
   /* ═══════════════════════════════════════════════════════════
      Difficulty 3 — 3-4 letter words, common vocabulary
@@ -113,7 +115,7 @@ export const deepScriptWords = [
   { id: 'ds-cherev',    hebrew: 'חרב',   letters: ['ח','ר','ב'],           transliteration: 'cherev',    english: 'sword',      difficulty: 3, tags: ['object','concrete'], root: 'חרב', enemyType: 'amplifier' },
   { id: 'ds-magen',     hebrew: 'מגן',   letters: ['מ','ג','ן'],           transliteration: 'magen',     english: 'shield',     difficulty: 3, tags: ['object','concrete'] },
   { id: 'ds-keter',     hebrew: 'כתר',   letters: ['כ','ת','ר'],           transliteration: 'keter',     english: 'crown',      difficulty: 3, tags: ['object','concrete'] },
-  { id: 'ds-shulchan',  hebrew: 'שלחן',  letters: ['ש','ל','ח','ן'],       transliteration: 'shulchan',  english: 'table',      difficulty: 3, tags: ['object','concrete'], enemyType: 'spawner' },
+  { id: 'ds-shulchan',  hebrew: 'שולחן',  letters: ['ש','ו','ל','ח','ן'],       transliteration: 'shulchan',  english: 'table',      difficulty: 3, tags: ['object','concrete'], enemyType: 'spawner' },
   { id: 'ds-kiseh',     hebrew: 'כסא',   letters: ['כ','ס','א'],           transliteration: 'kiseh',     english: 'chair / throne', difficulty: 3, tags: ['object','concrete'] },
   { id: 'ds-lechem2',   hebrew: 'מלח',   letters: ['מ','ל','ח'],           transliteration: 'melach',    english: 'salt',       difficulty: 3, tags: ['food','concrete'] },
   { id: 'ds-yayin',     hebrew: 'יין',   letters: ['י','י','ן'],           transliteration: 'yayin',     english: 'wine',       difficulty: 3, tags: ['food','concrete'], enemyType: 'amplifier' },
@@ -131,7 +133,7 @@ export const deepScriptWords = [
 
   { id: 'ds-mishpacha', hebrew: 'משפחה', letters: ['מ','ש','פ','ח','ה'],   transliteration: 'mishpacha', english: 'family',      difficulty: 4, tags: ['person','abstract'], enemyType: 'spawner' },
   { id: 'ds-choshech',  hebrew: 'חושך',  letters: ['ח','ו','ש','ך'],       transliteration: 'choshech',  english: 'darkness',    difficulty: 4, tags: ['nature','abstract'], enemyType: 'amplifier' },
-  { id: 'ds-chochmah',  hebrew: 'חכמה',  letters: ['ח','כ','מ','ה'],       transliteration: 'chochmah',  english: 'wisdom',      difficulty: 4, tags: ['abstract'], root: 'חכם', enemyType: 'amplifier' },
+  { id: 'ds-chochmah',  hebrew: 'חכמה',  letters: ['ח','כ','מ','ה'],       transliteration: 'chochma',  english: 'wisdom',      difficulty: 4, tags: ['abstract'], root: 'חכם', enemyType: 'amplifier' },
   { id: 'ds-bereshit',  hebrew: 'בראשית', letters: ['ב','ר','א','ש','י','ת'], transliteration: 'bereshit', english: 'beginning',  difficulty: 4, tags: ['abstract','literary'], enemyType: 'spawner' },
   { id: 'ds-malchut',   hebrew: 'מלכות', letters: ['מ','ל','כ','ו','ת'],   transliteration: 'malchut',  english: 'kingdom',     difficulty: 4, tags: ['place','abstract'], root: 'מלך', enemyType: 'amplifier' },
   { id: 'ds-talmid',    hebrew: 'תלמיד', letters: ['ת','ל','מ','י','ד'],   transliteration: 'talmid',   english: 'student',     difficulty: 4, tags: ['person','concrete'], root: 'למד' },
@@ -139,23 +141,21 @@ export const deepScriptWords = [
   { id: 'ds-shofet',    hebrew: 'שופט',  letters: ['ש','ו','פ','ט'],       transliteration: 'shofet',   english: 'judge',       difficulty: 4, tags: ['person','concrete'], root: 'שפט', enemyType: 'amplifier' },
   { id: 'ds-kohen',     hebrew: 'כוהן',  letters: ['כ','ו','ה','ן'],       transliteration: 'kohen',    english: 'priest',      difficulty: 4, tags: ['person','concrete'] },
   { id: 'ds-navi',      hebrew: 'נביא',  letters: ['נ','ב','י','א'],       transliteration: 'navi',     english: 'prophet',     difficulty: 4, tags: ['person','concrete'], enemyType: 'spawner' },
-  { id: 'ds-gevurah',   hebrew: 'גבורה', letters: ['ג','ב','ו','ר','ה'],   transliteration: 'gevurah',  english: 'heroism',     difficulty: 4, tags: ['abstract'], enemyType: 'amplifier' },
+  { id: 'ds-gevurah',   hebrew: 'גבורה', letters: ['ג','ב','ו','ר','ה'],   transliteration: 'gevura',  english: 'heroism',     difficulty: 4, tags: ['abstract'], enemyType: 'amplifier' },
   { id: 'ds-tzedek',    hebrew: 'צדק',   letters: ['צ','ד','ק'],           transliteration: 'tzedek',   english: 'justice',     difficulty: 4, tags: ['abstract'], root: 'צדק' },
   { id: 'ds-shalom2',   hebrew: 'שלמה',  letters: ['ש','ל','מ','ה'],       transliteration: 'shlomoh',  english: 'Solomon',     difficulty: 4, tags: ['person','proper'], root: 'שלם', enemyType: 'spawner' },
   { id: 'ds-mikdash',   hebrew: 'מקדש',  letters: ['מ','ק','ד','ש'],       transliteration: 'mikdash',  english: 'temple',      difficulty: 4, tags: ['place','concrete'], root: 'קדש', enemyType: 'amplifier' },
   { id: 'ds-menorah',   hebrew: 'מנורה', letters: ['מ','נ','ו','ר','ה'],   transliteration: 'menorah',  english: 'menorah',     difficulty: 4, tags: ['object','concrete'], enemyType: 'spawner' },
-  { id: 'ds-shirah',    hebrew: 'שירה',  letters: ['ש','י','ר','ה'],       transliteration: 'shirah',   english: 'poetry / song', difficulty: 4, tags: ['abstract','art'], root: 'שיר' },
-  { id: 'ds-tefilah',   hebrew: 'תפילה', letters: ['ת','פ','י','ל','ה'],   transliteration: 'tefilah',  english: 'prayer',      difficulty: 4, tags: ['abstract'], root: 'פלל', enemyType: 'amplifier' },
-  { id: 'ds-neshamah',  hebrew: 'נשמה',  letters: ['נ','ש','מ','ה'],       transliteration: 'neshamah', english: 'spirit / breath', difficulty: 4, tags: ['abstract'], enemyType: 'spawner' },
-  { id: 'ds-teshuvah',  hebrew: 'תשובה', letters: ['ת','ש','ו','ב','ה'],   transliteration: 'teshuvah', english: 'repentance / answer', difficulty: 4, tags: ['abstract'], root: 'שוב', enemyType: 'amplifier' },
-  { id: 'ds-simchah',   hebrew: 'שמחה',  letters: ['ש','מ','ח','ה'],       transliteration: 'simchah',  english: 'joy',         difficulty: 4, tags: ['abstract','common'] },
+  { id: 'ds-shirah',    hebrew: 'שירה',  letters: ['ש','י','ר','ה'],       transliteration: 'shira',   english: 'poetry / song', difficulty: 4, tags: ['abstract','art'], root: 'שיר' },
+  { id: 'ds-tefilah',   hebrew: 'תפילה', letters: ['ת','פ','י','ל','ה'],   transliteration: 'tefila',  english: 'prayer',      difficulty: 4, tags: ['abstract'], root: 'פלל', enemyType: 'amplifier' },
+  { id: 'ds-neshamah',  hebrew: 'נשמה',  letters: ['נ','ש','מ','ה'],       transliteration: 'neshama', english: 'spirit / breath', difficulty: 4, tags: ['abstract'], enemyType: 'spawner' },
+  { id: 'ds-teshuvah',  hebrew: 'תשובה', letters: ['ת','ש','ו','ב','ה'],   transliteration: 'teshuva', english: 'repentance / answer', difficulty: 4, tags: ['abstract'], root: 'שוב', enemyType: 'amplifier' },
+  { id: 'ds-simchah',   hebrew: 'שמחה',  letters: ['ש','מ','ח','ה'],       transliteration: 'simcha',  english: 'joy',         difficulty: 4, tags: ['abstract','common'] },
   { id: 'ds-chalon',    hebrew: 'חלון',  letters: ['ח','ל','ו','ן'],       transliteration: 'chalon',   english: 'window',      difficulty: 4, tags: ['object','concrete'], enemyType: 'spawner' },
   { id: 'ds-mitbach',   hebrew: 'מטבח',  letters: ['מ','ט','ב','ח'],       transliteration: 'mitbach',  english: 'kitchen',     difficulty: 4, tags: ['place','concrete'], enemyType: 'amplifier' },
   { id: 'ds-omanut',   hebrew: 'אמנות', letters: ['א','מ','נ','ו','ת'],   transliteration: 'omanut',   english: 'art',         difficulty: 4, tags: ['abstract','culture'], enemyType: 'spawner' },
   { id: 'ds-chofesh',  hebrew: 'חופש',  letters: ['ח','ו','פ','ש'],       transliteration: 'chofesh',  english: 'freedom / vacation', difficulty: 4, tags: ['abstract','common'], enemyType: 'amplifier' },
-  { id: 'ds-regel',    hebrew: 'רגל',   letters: ['ר','ג','ל'],           transliteration: 'regel',    english: 'foot / leg',  difficulty: 3, tags: ['body','concrete'] },
   { id: 'ds-sheket',   hebrew: 'שקט',   letters: ['ש','ק','ט'],           transliteration: 'sheket',   english: 'quiet',       difficulty: 3, tags: ['abstract','common'] },
-  { id: 'ds-kochav',   hebrew: 'כוכב',  letters: ['כ','ו','כ','ב'],       transliteration: 'kochav',   english: 'star',        difficulty: 3, tags: ['nature','concrete'] },
 
   /* ═══════════════════════════════════════════════════════════
      Difficulty 5 — Long/complex words, challenge tier
@@ -163,7 +163,7 @@ export const deepScriptWords = [
 
   { id: 'ds-yerushalayim', hebrew: 'ירושלים', letters: ['י','ר','ו','ש','ל','י','ם'], transliteration: 'yerushalayim', english: 'Jerusalem', difficulty: 5, tags: ['place','proper'], isMiniboss: true, enemyType: 'corruptor' },
   { id: 'ds-mashiach',     hebrew: 'משיח',    letters: ['מ','ש','י','ח'],             transliteration: 'mashiach',     english: 'messiah / anointed', difficulty: 5, tags: ['person','abstract'], isMiniboss: true, enemyType: 'amplifier' },
-  { id: 'ds-beresheet2',   hebrew: 'התחלה',   letters: ['ה','ת','ח','ל','ה'],         transliteration: 'hatchalah',    english: 'the beginning', difficulty: 5, tags: ['abstract','literary'], isMiniboss: true, enemyType: 'spawner' },
+  { id: 'ds-beresheet2',   hebrew: 'התחלה',   letters: ['ה','ת','ח','ל','ה'],         transliteration: 'hatchala',    english: 'beginning', difficulty: 5, tags: ['abstract','literary'], isMiniboss: true, enemyType: 'spawner' },
 ];
 
 // ─── Enrich all words with language-agnostic fields ─────────

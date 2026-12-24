@@ -1,4 +1,10 @@
 import React from 'react';
+import { useLocalization } from './context/LocalizationContext.jsx';
+
+function CrashHeading() {
+  const { t } = useLocalization();
+  return <h2>{t('ui.errorBoundary.crashed', 'Something crashed.')}</h2>;
+}
 
 export class ErrorBoundary extends React.Component {
   constructor(props) {
@@ -18,7 +24,7 @@ export class ErrorBoundary extends React.Component {
     if (this.state.hasError) {
       return (
         <div style={{ padding: 16 }}>
-          <h2>Something crashed.</h2>
+          <CrashHeading />
           <pre style={{ whiteSpace: 'pre-wrap' }}>
             {String(this.state.error)}
           </pre>

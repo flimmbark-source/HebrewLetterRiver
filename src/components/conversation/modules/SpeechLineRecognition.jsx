@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import SpeakButton from '../../SpeakButton.jsx';
 import { useLocalization } from '../../../context/LocalizationContext.jsx';
+import { getDisplaySentence } from '../../../lib/hebrewSentenceDisplay.js';
 
 function getSpeechRecognition() {
   if (typeof window === 'undefined') return null;
@@ -258,7 +259,7 @@ export default function SpeechLineRecognition({ line, onResult }) {
           {t('conversation.modules.speechLineRecognition.targetLabel', 'Target line')}
         </div>
         <div className="mt-2 text-3xl font-bold leading-tight text-[#183d2e]" dir="rtl">
-          {line.he}
+          {getDisplaySentence(line.he)}
         </div>
       </div>
 

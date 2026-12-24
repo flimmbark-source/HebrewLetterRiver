@@ -17,7 +17,7 @@ import { LanguageProvider, useLanguage } from './context/LanguageContext.jsx';
 import { ExperimentProvider } from './context/ExperimentContext.jsx';
 import { TutorialProvider, useTutorial } from './context/TutorialContext.jsx';
 import { PremiumProvider } from './context/PremiumContext.jsx';
-import { getFormattedLanguageName } from './lib/languageUtils.js';
+import { getFormattedLanguageName, getPracticeLanguageLabel } from './lib/languageUtils.js';
 import { applyRouteMeta } from './lib/routeMeta.js';
 import { trackException, trackPageView } from './lib/telemetry.js';
 import ErrorBoundary from './components/ErrorBoundary.jsx';
@@ -133,7 +133,7 @@ function LanguageOnboardingModal() {
             >
               {languageOptions.map((option) => (
                 <option key={option.id} value={option.id}>
-                  {getFormattedLanguageName(option, translateOnboarding)}
+                  {getPracticeLanguageLabel(option, translateOnboarding)}
                 </option>
               ))}
             </select>
@@ -265,7 +265,7 @@ function Shell() {
 
   return (
     <div className={`app-shell ${appFontClass}`}>
-      <a className="skip-link" href="#main-content">Skip to content</a>
+      <a className="skip-link" href="#main-content">{t('ui.app.skipToContent', 'Skip to content')}</a>
       <MaterialSymbolFallbacks />
       <LanguageOnboardingModal />
       <OnboardingFlow />

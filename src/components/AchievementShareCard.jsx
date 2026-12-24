@@ -1,6 +1,7 @@
 import React from 'react';
 import Icon from './Icon.jsx';
 import ShareButton from './ShareButton.jsx';
+import { useLocalization } from '../context/LocalizationContext.jsx';
 
 /**
  * AchievementShareCard (SHARE-04)
@@ -46,8 +47,11 @@ export default function AchievementShareCard({
   streakCount,
   onDismiss,
 }) {
+  const { t } = useLocalization();
   const flag = LANGUAGE_FLAGS[languageId] || '🌐';
-  const langName = LANGUAGE_NAMES[languageId] || languageId || '';
+  const langName = LANGUAGE_NAMES[languageId]
+    ? t(`ui.achievementShareCard.languages.${languageId}`, LANGUAGE_NAMES[languageId])
+    : languageId || '';
   const tierStyle = TIER_COLORS[badgeTier] || TIER_COLORS.Gold;
   const streak = streakCount ?? 0;
 
@@ -87,7 +91,7 @@ export default function AchievementShareCard({
           type="button"
           onClick={onDismiss}
           className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full text-white/50 transition-colors hover:bg-white/10 hover:text-white"
-          aria-label="Dismiss"
+          aria-label={t('ui.achievementShareCard.dismiss', 'Dismiss')}
         >
           <Icon name="close" className="text-xl" />
         </button>
@@ -128,8 +132,8 @@ export default function AchievementShareCard({
 
         {/* Player & language info */}
         <div className="mb-5 flex items-center justify-center gap-4 text-xs text-white/50">
-          <span className="font-bold">{playerName || 'Player'}</span>
-          <span>Lv. {playerLevel ?? 1}</span>
+          <span className="font-bold">{playerName || t('ui.achievementShareCard.player', 'Player')}</span>
+          <span>{t('ui.achievementShareCard.levelShort', 'Lv. {{level}}', { level: playerLevel ?? 1 })}</span>
           <span className="flex items-center gap-1">
             <span>{flag}</span> {langName}
           </span>
@@ -148,12 +152,12 @@ export default function AchievementShareCard({
             onClick={onDismiss}
             className="w-full rounded-full px-5 py-3 text-center text-sm font-bold text-white/60 transition-colors hover:text-white/80"
           >
-            Continue
+            {t('ui.achievementShareCard.continue', 'Continue')}
           </button>
         </div>
 
         {/* Brand line */}
-        <p className="mt-4 text-center text-[10px] font-bold text-white/20">Letter River</p>
+        <p className="mt-4 text-center text-[10px] font-bold text-white/20">{t('ui.achievementShareCard.brand', 'Letter River')}</p>
       </div>
     </div>
   );
