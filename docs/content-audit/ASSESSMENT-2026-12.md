@@ -57,7 +57,7 @@ Hebrew is fully aligned. In the preview languages, the word games are almost ent
 - Interface translations
 - Conversation scenarios built at runtime
 - Reading-text titles
-- 6 items left for a native speaker (`phase3-changes.json`)
+- 6 items left for a native speaker ([NATIVE-REVIEW.md](NATIVE-REVIEW.md))
 - The Hindi, Bengali and Amharic Cafe Talk lists, which are untranslated and hidden
 
 ## Recommended order

@@ -11,7 +11,9 @@
       "play": "遊ぶ",
       "achievements": "実績",
       "learn": "学習",
-      "settings": "設定"
+      "settings": "設定",
+      "primary": "メインナビゲーション",
+      "read": "読む"
     },
     "languagePicker": {
       "label": "アプリの言語",
@@ -26,6 +28,28 @@
     },
     "footer": {
       "resetNotice": "リセットは毎日 00:00 アジア/エルサレムに行われます。"
+    },
+    "languagePreview": "プレビュー",
+    "notFound": {
+      "body": "開いたページは文字の川にはありません。ホームに戻って学習を続けましょう。",
+      "eyebrow": "ページが見つかりません",
+      "home": "ホームへ",
+      "title": "この川の曲がり角はまだありません"
+    },
+    "playMode": {
+      "conversation": {
+        "description": "実際の会話を練習し、文脈の中で読みましょう",
+        "name": "会話"
+      },
+      "deepScript": {
+        "description": "語彙の言葉で無限のダンジョンを探索しましょう"
+      },
+      "letterRiver": {
+        "description": "川を流れる文字をつかまえましょう"
+      },
+      "vocabBuilder": {
+        "description": "ゲームで語彙を学び、練習しましょう"
+      }
     }
   },
   "home": {
@@ -79,12 +103,47 @@
     "dailyQuests": {
       "title": "デイリークエスト",
       "resetsAt": "{{time}}にリセット"
+    },
+    "scenic": {
+      "aboutStage": "ここでは何を学ぶ？",
+      "available": "利用可能",
+      "common": {
+        "continue": "続ける"
+      },
+      "deepScript": {
+        "reinforceSubtitle": "強化: 文字・単語・文"
+      },
+      "lockedCta": "{{stage}}を続ける",
+      "lockedStatus": "ロック中",
+      "lockedSubtitle": "ロック中 · {{requirement}}",
+      "plan": {
+        "core": "メイン",
+        "questsSubtitle": "今日のクエストでスターを獲得",
+        "questsTitle": "デイリークエスト",
+        "reinforce": "強化",
+        "reviewSubtitle": "{{count}}個が復習待ち",
+        "reviewTitle": "毎日の復習",
+        "warmup": "準備運動"
+      },
+      "reading": {
+        "detail": "文の構造とガイド付き読解",
+        "planTitle": "文と読解",
+        "subtitle": "知っている単語でできた文章を読みましょう",
+        "title": "文と読解"
+      },
+      "testOut": "もう知っていますか？テストで飛ばす",
+      "words": {
+        "continuePack": "{{pack}}を続ける",
+        "defaultPack": "単語パック"
+      }
     }
   },
   "game": {
     "labels": {
       "level": "レベル",
-      "score": "スコア"
+      "score": "スコア",
+      "bestStreak": "最長連続記録",
+      "bestWave": "最高ウェーブ"
     },
     "controls": {
       "leave": "ゲームから離れる",
@@ -105,7 +164,10 @@
       "defaultModeLabel": "コアプラクティス",
       "defaultModeDescription": "主要な文字セットを練習します。",
       "goal": "目標",
-      "goalTooltip": "このレベルを倒してゲームに勝利！"
+      "goalTooltip": "このレベルを倒してゲームに勝利！",
+      "letterPreview": "プレビュー: このコースで現在学べる文字は{{total}}文字中{{taught}}文字です。",
+      "letterPreviewOpen": "プレビュー: このコースで現在学べる入門文字は{{taught}}文字です。",
+      "selectAtLeastOne": "ゲームを始める前に、少なくとも1つ選んでください。"
     },
     "modes": {
       "letters": {
@@ -212,6 +274,21 @@
         "label": "音声学",
         "description": "音のパターンと発音を練習します。",
         "noun": "音"
+      },
+      "consonants-basic": {
+        "description": "ニクダーと語末形なしで א–ת を練習します。",
+        "label": "子音",
+        "noun": "文字"
+      },
+      "final-forms": {
+        "description": "文字の語末形を練習します: ך, ם, ן, ף, ץ",
+        "label": "語末形",
+        "noun": "文字"
+      },
+      "niqqud": {
+        "description": "台になる文字に付けた母音記号を練習します。",
+        "label": "母音（ニクダー）",
+        "noun": "母音"
       }
     },
     "accessibility": {
@@ -307,8 +384,95 @@
     "title": "学ぶ",
     "intro": "厳選されたレッスンに飛び込んで、それぞれの文字をマスターしましょう。新しい学習モジュールが間もなくここに登場します!",
     "body": "それまでは川の探索を続け、ガイド付きの練習セッション、発音のヒント、文化的な洞察を定期的にチェックしてください。",
-    "cafeTalk": "Cafe Talk",
-    "cafeTalkDesc": "Essential conversational vocabulary for everyday communication."
+    "cafeTalk": "カフェトーク",
+    "cafeTalkDesc": "日常のコミュニケーションに欠かせない会話の語彙。",
+    "comingSoon": "新しい練習コンテンツを準備中です。またチェックしてください！",
+    "contextualPack": {
+      "eyebrow": "語彙の旅から",
+      "heading": "文脈で読む: {{pack}}",
+      "start": "文脈読解を始める",
+      "title": "文脈で読む",
+      "unavailable": "このパックの文脈読解は、選択した言語ではまだ利用できません。"
+    },
+    "dictionary": {
+      "button": "辞書",
+      "meaning": "意味",
+      "noResults": "検索に一致する単語はありません。",
+      "noWords": "このセクションには単語がありません。",
+      "practiceWord": "単語を練習",
+      "search": "単語を検索...",
+      "title": "辞書",
+      "translation": "翻訳",
+      "words": "語"
+    },
+    "logbook": {
+      "subtitle": "川を下りながら、実際の会話を練習しましょう。",
+      "title": "川の航海日誌",
+      "todayRoutes": "今日のルート"
+    },
+    "mode": {
+      "sentences": "文",
+      "vocab": "語彙を練習"
+    },
+    "noTexts": "この言語の読み物はまだありません。",
+    "route": {
+      "begin": "ルートを開始",
+      "chooseStop": "ルートの停留所を選ぶ",
+      "continue": "続ける",
+      "start": "ルートを開始",
+      "stopLabel": "停留所 {{number}}"
+    },
+    "sentence": {
+      "card": {
+        "callToAction": "文の練習を開く",
+        "progress": "練習済み"
+      },
+      "dictionary": "辞書の項目",
+      "dictionaryTab": "辞書",
+      "difficulty": "ティア {{level}}",
+      "freeResponsePlaceholder": "翻訳を入力...",
+      "grade": {
+        "correct": "正解",
+        "incorrect": "不正解",
+        "partial": "部分正解"
+      },
+      "gradeAction": "採点",
+      "gradeHint": "翻訳を入力してから「採点」をタップ",
+      "grammarBase": "語幹",
+      "grammarBaseMissing": "基本形はまだ見つかりません",
+      "grammarComingSoon": "詳しい文法解説は近日公開です。",
+      "grammarConfidence": "信頼度",
+      "grammarFallback": "形態のヒントはまだありません。",
+      "grammarMeaning": "組み合わせた意味",
+      "grammarMeaningFallback": "意味のヒントは近日公開",
+      "grammarNotes": "メモ",
+      "grammarOriginal": "元の形",
+      "grammarPlaceholder": "文法の解説",
+      "grammarPrefixes": "接頭辞",
+      "grammarSegments": "構成要素",
+      "grammarSuffixes": "接尾辞",
+      "grammarTab": "文法",
+      "guidedPlaceholder": "翻訳を組み立てる...",
+      "lastResult": "前回: {{result}}",
+      "listeningMode": "まず聞く",
+      "listeningPending": "音声がある場合は先に再生されます。今はタップしてテキストを表示してください。",
+      "next": "次へ",
+      "noDictionary": "辞書の項目はまだ見つかりません。",
+      "noResponse": "回答なし",
+      "noSentence": "利用できる文はまだありません。",
+      "restartCard": "カードをやり直す",
+      "resultsSummary": "このカードを終えました！結果はこちらです。",
+      "resultsTitle": "文の練習結果",
+      "showText": "テキストを表示",
+      "translationPrompt": "この文を翻訳してください",
+      "useHint": "ヒントとして使う",
+      "wordHelper": "単語ヘルパー",
+      "yourAnswerLabel": "あなたの答え"
+    },
+    "sentenceReadingTitle": "文の読解",
+    "sentencesIntro": "単語をタップしてヒントを見ながら文を練習し、翻訳してみましょう。",
+    "starter": "入門",
+    "starterDesc": "初心者にぴったり。短くてやさしい文章で基礎を固めましょう。"
   },
   "settings": {
     "title": "設定",
@@ -865,6 +1029,60 @@
         "2": "単語職人",
         "3": "単語マスター"
       }
+    },
+    "bridgeArchitect": {
+      "name": "語彙の建築家",
+      "summary": "語彙ビルダーのセッションを{{goal}}回完了しましょう。",
+      "tiers": {
+        "1": "板張り職人",
+        "2": "語彙ビルダー",
+        "3": "マスター建築家"
+      }
+    },
+    "bridgePerfectionist": {
+      "name": "語彙の完璧主義者",
+      "summary": "ハートを失わずに語彙ビルダーのセッションを{{goal}}回完了しましょう。",
+      "tiers": {
+        "1": "堅固な土台",
+        "2": "完璧な建築",
+        "3": "不屈の語彙"
+      }
+    },
+    "dungeonDelver": {
+      "name": "ダンジョン探索者",
+      "summary": "ディープスクリプトの戦闘で{{goal}}回勝利しましょう。",
+      "tiers": {
+        "1": "見習い書記",
+        "2": "ルーン戦士",
+        "3": "ダンジョンマスター"
+      }
+    },
+    "ironWill": {
+      "name": "鉄の意志",
+      "summary": "ディープスクリプトの挑戦を{{goal}}回勝利で終えましょう。",
+      "tiers": {
+        "1": "初めての制覇",
+        "2": "歴戦の戦士",
+        "3": "伝説の王者"
+      }
+    },
+    "runeVanquisher": {
+      "name": "ルーンの征服者",
+      "summary": "ディープスクリプトでミニボスを{{goal}}体倒しましょう。",
+      "tiers": {
+        "1": "ボスキラー",
+        "2": "ルーンブレイカー",
+        "3": "至高の征服者"
+      }
+    },
+    "wordCollector": {
+      "name": "単語コレクター",
+      "summary": "語彙ビルダーで{{goal}}語を完成させましょう。",
+      "tiers": {
+        "1": "新米コレクター",
+        "2": "単語愛好家",
+        "3": "語彙の達人"
+      }
     }
   },
   "daily": {
@@ -976,6 +1194,26 @@
       "doubleSession": {
         "title": "ダブルセッション",
         "description": "今日、2回のセッションを完了しましょう。"
+      },
+      "bridgePerfect": {
+        "description": "ハートを失わずに語彙ビルダーのセッションを完了しましょう。",
+        "title": "完璧な語彙"
+      },
+      "bridgeSession": {
+        "description": "語彙ビルダーのセッションを1回完了しましょう。",
+        "title": "語彙の橋渡り"
+      },
+      "bridgeWords": {
+        "description": "語彙ビルダーで5語を完成させましょう。",
+        "title": "単語づくり"
+      },
+      "deepScriptCombat": {
+        "description": "ディープスクリプトの戦闘で3回勝利しましょう。",
+        "title": "ダンジョンの戦士"
+      },
+      "deepScriptRun": {
+        "description": "ディープスクリプトの挑戦を勝利で終えましょう。",
+        "title": "ダンジョン制覇者"
       }
     },
     "constraints": {
@@ -1126,7 +1364,10 @@
     "classic": "クラシック",
     "special": "スペシャル",
     "polyglot": "ポリグロット",
-    "dedication": "献身"
+    "dedication": "献身",
+    "bridgeBuilder": "語彙ビルダー",
+    "deepScript": "ディープスクリプト",
+    "letterRiver": "文字の川"
   },
   "dailyQuests": {
     "catch10Letters": {
@@ -1161,180 +1402,1480 @@
   "reading": {
     "cafeTalk": {
       "conversationGlue": {
-        "title": "Conversation Glue",
-        "subtitle": "Essential discourse markers and connectors"
+        "title": "会話のつなぎ言葉",
+        "subtitle": "欠かせない談話標識と接続表現"
       },
       "timeSequencing": {
-        "title": "Time & Sequencing",
-        "subtitle": "Words for expressing when things happen"
+        "title": "時間と順序",
+        "subtitle": "出来事がいつ起こるかを表す言葉"
       },
       "peopleWords": {
-        "title": "People Words",
-        "subtitle": "Pronouns and references to people"
+        "title": "人を表す言葉",
+        "subtitle": "代名詞と人の呼び方"
       },
       "coreStoryVerbs": {
-        "title": "Core Story Verbs",
-        "subtitle": "Essential action verbs for storytelling"
+        "title": "物語の基本動詞",
+        "subtitle": "物語を語るのに欠かせない動作の動詞"
       },
       "lifeLogistics": {
-        "title": "Life Logistics",
-        "subtitle": "Daily life and practical words"
+        "title": "暮らしの言葉",
+        "subtitle": "日常生活と実用的な単語"
       },
       "reactionsFeelings": {
-        "title": "Reactions & Feelings",
-        "subtitle": "Emotional responses and descriptions"
+        "title": "反応と気持ち",
+        "subtitle": "感情的な反応と描写"
       },
       "everydayTopics": {
-        "title": "Everyday Topics",
-        "subtitle": "Common conversation topics and things"
+        "title": "身近な話題",
+        "subtitle": "よくある会話の話題や物事"
       }
     },
     "meaning": {
       "so": "それで; じゃあ",
-      "but": "but",
-      "well": "well",
-      "actually": "actually",
-      "maybe": "maybe",
-      "probably": "probably",
-      "basically": "basically",
-      "anyway": "anyway",
-      "also": "also",
-      "too": "too (also)",
-      "either": "either",
-      "neither": "neither",
-      "however": "however",
-      "therefore": "therefore",
-      "meanwhile": "meanwhile",
-      "besides": "besides",
-      "instead": "instead",
-      "otherwise": "otherwise",
-      "still": "still",
-      "yet": "yet",
-      "just": "just",
-      "even": "even",
-      "already": "already",
-      "almost": "almost",
-      "quite": "quite",
-      "now": "now",
-      "then": "then",
-      "when": "when",
-      "before": "before",
-      "after": "after",
-      "during": "during",
-      "while": "while",
-      "until": "until",
-      "since": "since",
-      "today": "today",
-      "yesterday": "yesterday",
-      "tomorrow": "tomorrow",
-      "soon": "soon",
-      "later": "later",
-      "early": "early",
-      "late": "late",
-      "always": "always",
-      "never": "never",
-      "sometimes": "sometimes",
-      "often": "often",
+      "but": "でも",
+      "well": "さあ; ほら",
+      "actually": "実は",
+      "maybe": "もしかしたら",
+      "probably": "たぶん",
+      "basically": "基本的に",
+      "anyway": "とにかく",
+      "also": "また",
+      "too": "も (また)",
+      "either": "または; どちらか",
+      "neither": "どちらも〜ない",
+      "however": "しかし",
+      "therefore": "だから",
+      "meanwhile": "その間に",
+      "besides": "それに",
+      "instead": "代わりに",
+      "otherwise": "さもないと",
+      "still": "まだ",
+      "yet": "まだ",
+      "just": "ただ",
+      "even": "〜さえ",
+      "already": "もう",
+      "almost": "ほとんど",
+      "quite": "かなり",
+      "now": "今",
+      "then": "それから",
+      "when": "いつ",
+      "before": "前に",
+      "after": "〜の後で",
+      "during": "〜の間",
+      "while": "〜ながら",
+      "until": "〜まで",
+      "since": "〜以来",
+      "today": "今日",
+      "yesterday": "昨日",
+      "tomorrow": "明日",
+      "soon": "もうすぐ",
+      "later": "あとで",
+      "early": "早く",
+      "late": "遅く",
+      "always": "いつも",
+      "never": "決して〜ない",
+      "sometimes": "時々",
+      "often": "よく",
       "I": "私",
-      "you": "you",
+      "you": "あなた",
       "he": "彼",
-      "she": "she",
+      "she": "彼女",
       "we": "私たち",
-      "they": "they",
-      "who": "who",
-      "someone": "someone",
-      "everyone": "everyone",
-      "nobody": "nobody",
-      "friend": "friend",
-      "family": "family",
-      "person": "person",
-      "people": "people",
-      "child": "child",
-      "parent": "parent",
-      "neighbor": "neighbor",
-      "stranger": "stranger",
+      "they": "彼ら",
+      "who": "誰",
+      "someone": "誰か",
+      "everyone": "みんな",
+      "nobody": "誰も〜ない",
+      "friend": "友達",
+      "family": "家族",
+      "person": "人",
+      "people": "人々",
+      "child": "子ども",
+      "parent": "親",
+      "neighbor": "隣人",
+      "stranger": "知らない人",
       "go": "行く",
-      "come": "come",
-      "see": "see",
-      "hear": "hear",
-      "say": "say",
-      "tell": "tell",
-      "ask": "ask",
-      "think": "think",
-      "know": "know",
-      "want": "want",
-      "need": "need",
-      "like": "like (verb)",
-      "love": "love",
-      "hate": "hate",
-      "make": "make",
+      "come": "来る",
+      "see": "見る",
+      "hear": "聞く",
+      "say": "言う",
+      "tell": "伝える",
+      "ask": "尋ねる",
+      "think": "考える",
+      "know": "知る",
+      "want": "欲しい",
+      "need": "必要とする",
+      "like": "好む",
+      "love": "愛する",
+      "hate": "嫌う",
+      "make": "作る",
       "do": "する",
-      "get": "get",
-      "give": "give",
-      "take": "take",
-      "find": "find",
-      "lose": "lose",
-      "try": "try",
-      "eat": "eat",
-      "drink": "drink",
-      "sleep": "sleep",
-      "work": "work",
-      "study": "study",
-      "home": "home",
-      "house": "house",
-      "place": "place",
-      "time": "time",
-      "day": "day",
-      "money": "money",
-      "buy": "buy",
-      "pay": "pay",
-      "help": "help",
-      "wait": "wait",
-      "leave": "leave",
-      "arrive": "arrive",
-      "start": "start",
-      "finish": "finish",
-      "stop": "stop",
-      "happy": "happy",
-      "sad": "sad",
-      "angry": "angry",
-      "scared": "scared",
-      "surprised": "surprised",
-      "tired": "tired",
-      "excited": "excited",
-      "bored": "bored",
-      "worried": "worried",
-      "confused": "confused",
-      "okay": "okay",
-      "fine": "fine",
-      "great": "great",
-      "bad": "bad",
-      "terrible": "terrible",
-      "wonderful": "wonderful",
-      "nice": "nice",
-      "beautiful": "beautiful",
-      "ugly": "ugly",
-      "strange": "strange",
-      "food": "food",
-      "water": "water",
-      "coffee": "coffee",
-      "weather": "weather",
-      "book": "book",
-      "phone": "phone",
-      "car": "car",
-      "street": "street",
-      "city": "city",
-      "country": "country",
-      "language": "language",
-      "word": "word",
-      "thing": "thing",
-      "something": "something",
-      "nothing": "nothing",
-      "everything": "everything",
-      "problem": "problem",
-      "question": "question",
-      "answer": "answer",
-      "idea": "idea"
+      "get": "手に入れる",
+      "give": "あげる",
+      "take": "取る",
+      "find": "見つける",
+      "lose": "失う",
+      "try": "試す",
+      "eat": "食べる",
+      "drink": "飲む",
+      "sleep": "寝る",
+      "work": "働く",
+      "study": "勉強する",
+      "home": "家",
+      "house": "家",
+      "place": "場所",
+      "time": "時間",
+      "day": "日",
+      "money": "お金",
+      "buy": "買う",
+      "pay": "払う",
+      "help": "助ける",
+      "wait": "待つ",
+      "leave": "去る",
+      "arrive": "着く",
+      "start": "始める",
+      "finish": "終える",
+      "stop": "止まる; 止める",
+      "happy": "嬉しい",
+      "sad": "悲しい",
+      "angry": "怒っている",
+      "scared": "怖い",
+      "surprised": "驚いた",
+      "tired": "疲れた",
+      "excited": "わくわくする",
+      "bored": "退屈した",
+      "worried": "心配している",
+      "confused": "混乱した",
+      "okay": "オーケー",
+      "fine": "大丈夫",
+      "great": "最高",
+      "bad": "悪い",
+      "terrible": "ひどい",
+      "wonderful": "すばらしい",
+      "nice": "すてき",
+      "beautiful": "美しい",
+      "ugly": "醜い",
+      "strange": "変な",
+      "food": "食べ物",
+      "water": "水",
+      "coffee": "コーヒー",
+      "weather": "天気",
+      "book": "本",
+      "phone": "電話",
+      "car": "車",
+      "street": "通り",
+      "city": "都市",
+      "country": "国",
+      "language": "言語",
+      "word": "単語",
+      "thing": "もの",
+      "something": "何か",
+      "nothing": "何も〜ない",
+      "everything": "すべて",
+      "problem": "問題",
+      "question": "質問",
+      "answer": "答え",
+      "idea": "アイデア",
+      "boker": "朝",
+      "emet": "真実",
+      "erev": "夕方",
+      "goodbye": "さようなら; バイバイ",
+      "hello": "こんにちは; やあ",
+      "ken": "はい",
+      "lehitraot": "さようなら; またね",
+      "no": "いいえ",
+      "please": "お願いします",
+      "shalom": "こんにちは; 平和; さようなら",
+      "sorry": "ごめんなさい; すみません",
+      "todah": "ありがとう; どうも",
+      "torah": "トーラー; ユダヤ律法",
+      "tov": "良い",
+      "yes": "はい"
+    },
+    "accepted": "許容される答え",
+    "answer": "答え",
+    "back": "戻る",
+    "hideAnswer": "答えを隠す",
+    "instruction": "入力してスペースキーを押してください",
+    "meaningNotPronunciation": "それは意味です。今度は単語の発音を入力してください。",
+    "mobileInstruction": "訳を入力して「次へ」をタップしてください",
+    "next": "次へ",
+    "results": {
+      "back": "戻る",
+      "meaning": "意味",
+      "practiceWord": "単語を練習",
+      "title": "読解の結果",
+      "translation": "翻訳",
+      "tryAgain": "もう一度挑戦",
+      "yourAnswer": "あなたの答え"
+    },
+    "showAnswer": "答えを表示",
+    "streak": "ストリーク",
+    "textNotFound": "読解テキストが見つかりません。",
+    "typeHere": "翻訳を入力...",
+    "word": "単語"
+  },
+  "bridgeBuilder": {
+    "vocabJourney": {
+      "optionBridgeBuilderSubtitle": "ガイド付きレッスンで語彙を増やしましょう。",
+      "optionBridgeBuilderTitle": "学ぶ — ブリッジビルダー",
+      "packActionContinue": "続ける",
+      "packActionReview": "復習",
+      "packActionStart": "開始",
+      "packSceneDone": "完了",
+      "packStatusComplete": "完了",
+      "packStatusCurrent": "現在",
+      "packStatusLocked": "ロック中",
+      "packStatusNext": "次",
+      "packsInSection": "{{section}}のパック",
+      "pickPackInSection": "このセクションからパックを選んでください。",
+      "readInContextDone": "シーン完了 — いつでももう一度プレイできます。",
+      "sectionPackCount": "{{section}} · {{count}}パック",
+      "sectionPackDrawer": "{{section}}のパック",
+      "sectionPackTray": "{{section}}のパック",
+      "showAllPacks": "すべてのパックを表示",
+      "startPath": "学習ルートを始めましょう",
+      "wordDetailsUnavailable": "詳細はありません"
+    }
+  },
+  "conversation": {
+    "beat": {
+      "almostThere": "あと少し！",
+      "correct": "正解！",
+      "errorNoLine": "セリフが見つかりません",
+      "errorUnknownModule": "不明なモジュールタイプです",
+      "exit": "終了",
+      "keepGoing": "練習を続けましょう！",
+      "next": "続ける",
+      "progress": "ステップ {{current}} / {{total}}",
+      "savePhrase": "フレーズを SRS に保存",
+      "transcript": "会話の記録",
+      "transcriptTitle": "これまでのビート"
+    },
+    "brief": {
+      "back": "シナリオ一覧に戻る",
+      "difficulty": "難易度",
+      "goal1": "よく使うヘブライ語フレーズを聞き取り、理解する",
+      "goal2": "正しい発音を練習する",
+      "goal3": "思い出す力と入力の流暢さを高める",
+      "goal4": "ヘブライ語の単語を実際の使い方に結びつける",
+      "goals": "学習目標",
+      "modulesDescription": "各フレーズを次の練習で学びます:",
+      "noRouteStops": "この会話にはまだ利用できるルートの停留所がありません。",
+      "phrases": "フレーズ",
+      "practiceModules": "練習モジュール",
+      "start": "練習を始める",
+      "tip1": "音声ボタンでネイティブの発音を聞きましょう",
+      "tip2": "あとで復習したいフレーズは保存しましょう",
+      "tip3": "あわてずに、ゆっくりどうぞ！",
+      "tips": "ヒント",
+      "totalBeats": "総ステップ数"
+    },
+    "card": {
+      "description": "インタラクティブな練習で実生活のヘブライ語会話を身につけましょう",
+      "feature1": "聞く",
+      "feature2": "話す",
+      "feature3": "入力",
+      "feature4": "選ぶ",
+      "title": "会話練習"
+    },
+    "list": {
+      "back": "戻る",
+      "beats": "ステップ",
+      "continue": "練習を続ける",
+      "difficulty": {
+        "easy": "かんたん",
+        "hard": "むずかしい",
+        "medium": "ふつう"
+      },
+      "empty": "利用できるシナリオはまだありません",
+      "intro": {
+        "description": "各シナリオで、聞く・話す・入力する練習を通して実用フレーズを学びます。",
+        "title": "会話で学ぶ"
+      },
+      "phrases": "フレーズ",
+      "practiced": "練習済み",
+      "progress": "進捗",
+      "start": "学習を始める",
+      "subtitle": "実生活で使えるヘブライ語会話を練習",
+      "subtitleDualRole": "会話の両方の役を練習",
+      "title": "会話練習",
+      "titleDualRole": "ふたつの役で会話",
+      "unavailable": "この言語の会話練習はまだ利用できません。"
+    },
+    "modeSelector": {
+      "subtitle": "練習モードを選んでください",
+      "title": "会話練習"
+    },
+    "modules": {
+      "buildLine": {
+        "answerLabel": "あなたのセリフ",
+        "check": "確認",
+        "emptyAnswer": "下の単語チップをタップして文を作りましょう",
+        "hint": "単語チップを正しい順にタップしてください。",
+        "instruction": "セリフを組み立てる",
+        "reset": "リセット",
+        "targetLabel": "この意味の文を作る",
+        "wordBankLabel": "単語バンク"
+      },
+      "chooseReply": {
+        "contextLabel": "どう返しますか？",
+        "hideTransliterations": "発音を隠す",
+        "hint": "この場面に合うセリフを選んでください。",
+        "instruction": "返事を選ぶ",
+        "showTransliterations": "発音を表示"
+      },
+      "correct": "正解！",
+      "guidedReplyChoice": {
+        "contextLabel": "言いたいこと:",
+        "description": "複数の選択肢から正しいヘブライ語フレーズを選びます",
+        "hideTransliterations": "翻字を非表示",
+        "hint": "正しいヘブライ語の返答を選んでください",
+        "instruction": "ヘブライ語のフレーズを選んでください",
+        "name": "ヘブライ語の返答を選ぶ",
+        "showTransliterations": "翻字を表示"
+      },
+      "incorrect": "残念。正しい答えはこちら:",
+      "listenMeaningChoice": {
+        "description": "ヘブライ語を聞いて、正しい英語訳を選びます",
+        "hint": "音声を再生して、正しい英語訳を選んでください",
+        "instruction": "聞いて意味を選んでください",
+        "name": "聞いて意味を選ぶ",
+        "playHint": "クリックしてヘブライ語のフレーズを聞く"
+      },
+      "partial": "惜しい！下の正しい答えを確認しましょう。",
+      "readAndMatch": {
+        "hint": "文全体を読んでから、合うものを選んでください。",
+        "instruction": "読んで選ぶ",
+        "submitHint": "選んだ答えをもう一度タップして送信"
+      },
+      "shadowRepeat": {
+        "description": "ヘブライ語のフレーズを聞いて声に出して繰り返します",
+        "encouragement": "シャドーイングは発音を体で覚えるのに役立ちます",
+        "feedback": "よくがんばりました！",
+        "hebrewLabel": "ヘブライ語",
+        "hideText": "テキストを隠す",
+        "hint": "フレーズを聞いて、声に出して繰り返しましょう",
+        "instruction": "シャドーイング",
+        "name": "シャドーイング",
+        "playHint": "何度でも聞けます",
+        "pronunciationLabel": "発音",
+        "showText": "ヒントにテキストを表示",
+        "skip": "今はスキップ",
+        "success": "言えました！"
+      },
+      "speechLineRecognition": {
+        "emptyTranscript": "話した内容がここに表示されます。",
+        "error": "うまく聞き取れませんでした。もう一度試すか、今はスキップしてください。",
+        "heardLabel": "聞き取った内容",
+        "heardResponse": "聞き取り: {{transcript}}",
+        "hint": "まず聞いてから、マイクを押してヘブライ語の文を言いましょう。",
+        "instruction": "セリフを声に出して言う",
+        "kicker": "声のウォーミングアップ",
+        "listening": "聞き取り中...",
+        "matchGood": "合っているようです。",
+        "matchLow": "まだ近くないようです。",
+        "matchPartial": "惜しい。いくつか単語が抜けているかもしれません。",
+        "missingWords": "不足: {{words}}",
+        "skip": "スキップ",
+        "skipped": "音声チャレンジをスキップしました",
+        "startListening": "話し始める",
+        "stopListening": "聞き取りを停止",
+        "submit": "この回答を使う",
+        "targetLabel": "お手本の文",
+        "unsupported": "このブラウザはまだ音声認識に対応していません。今はスキップするか、マイクが使える端末の Chrome / Edge をお試しください。"
+      },
+      "submit": "送信",
+      "typeInput": {
+        "contextLabel": "言いたいこと：",
+        "correctAnswer": "正しい答え:",
+        "description": "ヘブライ語のフレーズか翻字を入力します",
+        "hebrew": "ヘブライ語",
+        "hint": "ヒント: 音声を聞くと発音の参考になります",
+        "hintHebrew": "ヘブライ語のフレーズを入力してください",
+        "hintTranslit": "翻字（発音）を入力してください",
+        "instruction": "答えを入力",
+        "name": "答えを入力",
+        "placeholderHebrew": "ヘブライ語で入力...",
+        "placeholderTranslit": "翻字を入力...",
+        "switchToEnglish": "英語を表示",
+        "switchToHebrew": "ヘブライ語に切替",
+        "switchToTranslit": "翻字に切り替え",
+        "transliteration": "翻字"
+      }
+    },
+    "recap": {
+      "accuracy": "精度",
+      "beatsCompleted": "完了ステップ",
+      "breakdown": "成績の内訳",
+      "completed": "セッション完了",
+      "correct": "正解",
+      "excellent": "素晴らしい！",
+      "excellentMsg": "これらのフレーズをものにしています！",
+      "finish": "終了",
+      "good": "よくがんばりました！",
+      "goodMsg": "練習を続ければ上達します！",
+      "great": "よくできました！",
+      "greatMsg": "着実に上達しています！",
+      "incorrect": "不正解",
+      "keepGoing": "その調子で！",
+      "keepGoingMsg": "学習には時間がかかります。順調に進んでいますよ！",
+      "partial": "部分正解",
+      "phrasesPracticed": "練習したフレーズ",
+      "practiceAgain": "もう一度練習",
+      "reviewSaved": "保存した項目を復習",
+      "savedCount": "復習用に{{count}}個のフレーズを保存しました",
+      "savedPhrases": "保存したフレーズ",
+      "reviewShort": "復習"
+    },
+    "scenarios": {
+      "at-home": {
+        "subtitle": "家や家族について話す",
+        "title": "家で"
+      },
+      "food-eating": {
+        "subtitle": "料理を注文して食事の話をする",
+        "title": "食べ物と食事"
+      },
+      "greetings-introductions": {
+        "subtitle": "ヘブライ語であいさつして知り合う",
+        "title": "あいさつと自己紹介"
+      },
+      "numbers-time": {
+        "subtitle": "時間や数量を表現する",
+        "title": "数字と時間"
+      }
+    }
+  },
+  "journey": {
+    "banner": {
+      "stage": "ステージ {{number}} / {{total}} · {{label}}"
+    },
+    "chip": {
+      "reinforcement": "強化 · 全ステージ",
+      "stage": "ステージ {{number}} · {{label}}",
+      "stagesReadConversation": "ステージ 3〜4 · 文と会話"
+    },
+    "intro": {
+      "howTitle": "学び方",
+      "laterCta": "あとで",
+      "modesTitle": "このステージのゲーム",
+      "playCta": "プレイ",
+      "stageTitle": "ステージ {{number}}: {{label}}",
+      "startCta": "{{label}}を始める",
+      "unlockedBanner": "新しいステージが解放されました！",
+      "whatTitle": "学ぶ内容"
+    },
+    "modes": {
+      "bridgeBuilder": "ブリッジビルダー",
+      "conversation": "Cafe Talk",
+      "dailyReview": "毎日の復習",
+      "deepScript": "Deep Script",
+      "letterRiver": "文字の川",
+      "loosePlanks": "ルーズプランク",
+      "reading": "読解シーン",
+      "sentences": "文の練習"
+    },
+    "nextStep": {
+      "nextUp": "次のステージ: {{label}}",
+      "startCta": "{{label}}を始める",
+      "unlockedTitle": "次に進めます：{{label}}が解放されました！"
+    },
+    "reinforcement": {
+      "dailyReview": "学んだすべてを間隔反復で復習",
+      "deepScript": "ダンジョン探索で文字・単語・文を強化"
+    },
+    "stages": {
+      "conversation": {
+        "label": "会話",
+        "tagline": "対話で使ってみる"
+      },
+      "letters": {
+        "label": "文字",
+        "tagline": "アルファベットを覚える"
+      },
+      "reading": {
+        "label": "文と読解",
+        "tagline": "文を読んで組み立てる"
+      },
+      "words": {
+        "label": "単語",
+        "tagline": "発音して語彙を増やす"
+      }
+    },
+    "testOut": {
+      "failedBody": "練習を続ければ、すぐにできるようになります。",
+      "failedTitle": "あと一歩",
+      "passedBody": "次のステージが解放されました。",
+      "passedTitle": "合格です！"
+    },
+    "unlock": {
+      "conversation": {
+        "progress": "読解シーン {{current}} / {{target}} 完了",
+        "remaining": "解放まであと{{remaining}}シーン",
+        "requirement": "読解シーンを{{target}}個完了する"
+      },
+      "letters": {
+        "requirement": "最初から利用できます"
+      },
+      "reading": {
+        "progress": "単語パック {{current}} / {{target}} 完了",
+        "remaining": "解放まであと{{remaining}}パック",
+        "requirement": "ブリッジビルダーで単語パックを{{target}}個完了する"
+      },
+      "words": {
+        "progress": "文字 {{current}} / {{target}} 練習済み",
+        "remaining": "解放まであと{{remaining}}文字",
+        "requirement": "文字の川で文字を{{target}}個練習する"
+      }
+    }
+  },
+  "packScene": {
+    "brief": {
+      "back": "戻る",
+      "goalLabel": "目標：",
+      "sceneLabel": "シーン",
+      "start": "シーンを開始",
+      "title": "文脈の中で練習"
+    },
+    "buildLine": {
+      "answerPlaceholder": "単語をタップして答えを作りましょう",
+      "continue": "続ける",
+      "correctMessage": "いい答えです。",
+      "tapHint": "答えに使う単語を選んでください。",
+      "tryAgain": "もう一度",
+      "tryAgainMessage": "少し違います。もう一度試すか、先に進めます。"
+    },
+    "chooseReply": {
+      "continue": "続ける",
+      "correctMessage": "この場面にぴったりです。",
+      "wrongMessage": "この場面には合いません。"
+    },
+    "recap": {
+      "finish": "旅に戻る",
+      "title": "シーン完了！",
+      "youRecognised": "認識できた単語",
+      "youUsed": "使った単語"
+    },
+    "scene": {
+      "exit": "シーンを終了"
+    },
+    "spotWords": {
+      "continue": "続ける",
+      "hint": "パックの単語をタップしてください。",
+      "instruction": "知っている単語を探しましょう",
+      "lineLabel": "パックで覚えた単語をタップ",
+      "packWordsFound": "個のパック単語を発見",
+      "tapHint": "このパックで覚えた単語をタップしてください。"
+    },
+    "unavailable": {
+      "back": "戻る",
+      "missingLinesCount": "{{count}}行がまだ翻訳されていません。"
+    }
+  },
+  "postGame": {
+    "actions": {
+      "home": "ホーム",
+      "playAgain": "もう一度プレイ"
+    },
+    "levelUp": {
+      "more": "ほか +{count}文字も更新されました",
+      "nextReview": "次の復習まで",
+      "title": "進捗の更新"
+    },
+    "missed": {
+      "hint": "これらの文字は次のセッションでより多く出題されます！",
+      "title": "復習する文字"
+    },
+    "stats": {
+      "accuracyLabel": "精度",
+      "heartsLabel": "ハート",
+      "lettersLabel": "文字",
+      "scoreLabel": "スコア"
+    },
+    "subtitle": "お疲れさまでした！今回の結果です：",
+    "title": "セッション完了！"
+  },
+  "srs": {
+    "maturity": {
+      "learning": "学習中",
+      "mature": "定着",
+      "young": "定着途中"
+    }
+  },
+  "streak": {
+    "startJourney": "旅を始めましょう！"
+  },
+  "ui": {
+    "achievementShareCard": {
+      "brand": "文字の川",
+      "continue": "続ける",
+      "dismiss": "閉じる",
+      "languages": {
+        "amharic": "アムハラ語",
+        "arabic": "アラビア語",
+        "bengali": "ベンガル語",
+        "english": "英語",
+        "french": "フランス語",
+        "hebrew": "ヘブライ語",
+        "hindi": "ヒンディー語",
+        "japanese": "日本語",
+        "mandarin": "中国語（普通話）",
+        "portuguese": "ポルトガル語",
+        "russian": "ロシア語",
+        "spanish": "スペイン語"
+      },
+      "levelShort": "Lv. {{level}}",
+      "player": "プレイヤー"
+    },
+    "achievementsView": {
+      "allAchievements": "すべての実績（{{count}}）",
+      "claimStars": "受け取る +{{stars}}",
+      "claimableAwards": "受け取れる報酬",
+      "claimingReward": "報酬を受け取り中...",
+      "completeMilestones": "マイルストーンを{{count}}個達成しました。",
+      "completeOneMilestone": "マイルストーンを{{count}}個達成しました。",
+      "currentMilestone": "現在のマイルストーン • {{name}}",
+      "groups": {
+        "bridgeBuilder": "ブリッジビルダー",
+        "deepScript": "ディープスクリプト",
+        "letterRiver": "文字の川",
+        "moreAchievements": "その他の実績"
+      },
+      "level": "レベル{{level}}",
+      "mostRecent": "最新",
+      "noAchievements": "まだ実績はありません。",
+      "noClaimable": "現在受け取れる実績はありません。",
+      "noInProgress": "進行中のマイルストーンはまだありません。",
+      "noInProgressSection": "このセクションに進行中のマイルストーンはありません。",
+      "percentCompleted": "{{percent}}% 達成",
+      "polyglotPioneer": "多言語の開拓者",
+      "polyglotPioneerSummary": "5つの言語コースを完了しました。",
+      "upcomingMilestones": "次のマイルストーン",
+      "xpToLevel": "レベル{{level}}まで {{current}} / {{total}} XP"
+    },
+    "app": {
+      "skipToContent": "本文へスキップ"
+    },
+    "archiveScreen": {
+      "addedToCombat": "次の戦闘に追加されました",
+      "collect": "集める",
+      "collected": "収集済み",
+      "insight": "古代の書物を読み解き、文字のパターンへの理解を深めました。",
+      "title": "書庫の間"
+    },
+    "battleTransition": {
+      "bossEncounter": "ボス戦",
+      "encounter": "遭遇"
+    },
+    "bridgeBuilderGame": {
+      "back": "戻る",
+      "bridgeCollapsed": "橋が崩れました！",
+      "bridgeComplete": "橋が完成しました！",
+      "bridgeGaveOut": "橋が持ちこたえられませんでした。チャットに進む前に立て直しましょう。",
+      "buildAgain": "もう一度作る",
+      "continueToChat": "チャットへ進む",
+      "heartsLabel": "ハート {{maxHearts}}個中{{hearts}}個",
+      "next": "次へ",
+      "points": "{{count}}ポイント",
+      "pts": "pt"
+    },
+    "bridgeBuilderSetup": {
+      "alreadyKnow": "{{language}}を少し知っていますか？",
+      "backToGuided": "ガイド付きに戻る",
+      "bridgeBuilder": "ブリッジビルダー",
+      "bridgeBuilderComplete": "ブリッジビルダー完了",
+      "bridgeBuilderNotComplete": "ブリッジビルダー未完了",
+      "complete": "完了",
+      "continue": "続ける",
+      "continueDeepScript": "ディープスクリプトを続ける",
+      "continueVocabBuilder": "語彙ビルダーを続ける",
+      "deepScript": "ディープスクリプト",
+      "deepScriptComplete": "ディープスクリプト完了",
+      "deepScriptDone": "ディープスクリプト済み",
+      "deepScriptFloor": "ディープスクリプトのフロア",
+      "deepScriptFloorDesc": "このパックから作られたダンジョンのフロア",
+      "deepScriptNotComplete": "ディープスクリプト未完了",
+      "difficultyBand": {
+        "Advanced": "上級",
+        "Core": "基本",
+        "Starter": "入門"
+      },
+      "expertTitle": "ライブラリを検索・絞り込み",
+      "floatingPlanksComplete": "フローティングプランク完了",
+      "floatingPlanksNotComplete": "フローティングプランク未完了",
+      "fullyCompleted": "すべて完了",
+      "goalTitle": "今日は何をしたいですか？",
+      "goals": {
+        "all": "すべての目標",
+        "ask-questions": "質問する",
+        "connect-ideas": "考えをつなぐ",
+        "reading-patterns": "読み方のパターン",
+        "sound-natural": "自然に話す",
+        "time-and-sequence": "時間と順序"
+      },
+      "lastUsedDeepScript": "前回: ディープスクリプト",
+      "lastUsedVocabBuilder": "前回: 語彙ビルダー",
+      "loosePlanks": "ルーズプランク",
+      "minutes": "{{count}}分",
+      "newCount": "新規 {{count}}",
+      "notCompleted": "未完了",
+      "packCheckComplete": "{{pack}}の単語チェックが完了しました。練習を続けましょう！",
+      "packCount": "{{count}}パック",
+      "partiallyCompleted": "一部完了",
+      "planksDone": "プランク完了",
+      "play": "プレイ",
+      "primaryType": {
+        "connector": "接続語",
+        "mixed": "混合",
+        "noun": "名詞",
+        "phrase": "フレーズ",
+        "reading-pattern": "読み方パターン",
+        "verb": "動詞"
+      },
+      "progressDots": "進捗ドット",
+      "quickWordCheck": "クイック単語チェック",
+      "quickWordCheckDesc": "もう知っていますか？導入をスキップできます",
+      "quizCovered": "スキルチェックで確認済み",
+      "quizPassed": "クイズ合格！",
+      "readyForSentences": "文の練習ができます: {{packs}}",
+      "reviewCount": "復習 {{count}}",
+      "reviewDueNow": "復習の時期です",
+      "reviewLocked": "復習を開くには、まずパックを1つ完了してください。",
+      "reviewSummary": "復習 {{due}}件 · 苦手 {{weak}}件",
+      "searchPlaceholder": "パックや目標を検索",
+      "sentenceReady": "文の練習ができるようになりました！",
+      "skillCheckComplete": "スキルチェック完了。練習を続けて、確認できる単語を増やしましょう！",
+      "skillCheckDesc": "簡単なスキルチェックで、習得済みのパックを開放しましょう",
+      "sortDifficulty": "難易度",
+      "sortRecommended": "おすすめ",
+      "sortTime": "所要時間が短い順",
+      "start": "開始",
+      "startDueReview": "復習を始める",
+      "statusDone": "完了",
+      "statusLocked": "ロック中",
+      "statusNew": "新規",
+      "statusStarted": "開始済み",
+      "tabAdvancedTools": "上級ツール",
+      "tabAllPacks": "すべてのパック",
+      "tabBrowseByGoal": "目標から探す",
+      "tabJourney": "学習の旅",
+      "vocabBuilder": "語彙ビルダー",
+      "vocabBuilderDesc": "パックごとの体系的な練習",
+      "vocabularyViews": "語彙の表示方法",
+      "wordConfirmed": "スキルチェックで{{count}}語を確認しました",
+      "wordConfirmedInPack": "{{pack}}で{{correct}}/{{total}}語を確認しました",
+      "wordCount": "{{count}}語",
+      "wordsConfirmed": "スキルチェックで{{count}}語を確認しました",
+      "wordsConfirmedInPack": "{{pack}}で{{correct}}/{{total}}語を確認しました"
+    },
+    "combatScreen": {
+      "battle": "バトル",
+      "chooseRune": "ルーンを選ぶ",
+      "consonants": "子音",
+      "generateLetter": "文字を生成",
+      "letterTray": "文字トレイ",
+      "loading": "読み込み中...",
+      "openGameMenu": "ゲームメニューを開く",
+      "overwhelmed": "圧倒されました...",
+      "proceed": "進む",
+      "vowels": "母音",
+      "wordVanquished": "単語を撃破！"
+    },
+    "conversationRecap": {
+      "againShort": "もう一度"
+    },
+    "dailyView": {
+      "claimAll": "すべて受け取る +{{stars}}",
+      "claimReward": "受け取る +{{reward}}",
+      "claimedOn": "{{date}}に受け取り済み",
+      "claimedToday": "今日は受け取り済み",
+      "claiming": "受け取り中…",
+      "complete": "完了",
+      "inProgress": "進行中",
+      "inProgressEllipsis": "進行中…",
+      "keepGoing": "その調子！",
+      "loading": "デイリークエストを読み込み中…",
+      "modes": {
+        "bridgeBuilder": "語彙ビルダー",
+        "deepScript": "ディープスクリプト",
+        "letterRiver": "文字の川"
+      },
+      "questComplete": "クエスト完了",
+      "questReward": "クエスト報酬",
+      "rewardCollected": "報酬を受け取りました",
+      "tipFocus": "「フォーカス」は{{letter}}の完璧なキャッチを数えます。正確にドロップしましょう。",
+      "tipSpice": "「スパイス」は条件をチェックします。開始を押す前に設定を切り替え、セッションを最後までプレイするとクリアです。",
+      "tipWarmup": "「ウォームアップ」はゲームセッションを2回最後までプレイすると完了です。",
+      "tipsTitle": "今日のプレイのヒント"
+    },
+    "deepScriptMode": {
+      "gameMenu": "ゲームメニュー",
+      "menu": "メニュー",
+      "resume": "再開",
+      "settings": "設定"
+    },
+    "dualRoleModeSelector": {
+      "back": "戻る",
+      "dualRoleDescription": "短い会話で話者Aと話者Bの両方を演じて学びます。ターンごとに「聞く・話す」と「入力する・選ぶ」が交互に出ます。",
+      "dualRoleSubtitle": "会話の両方の役をプレイ",
+      "dualRoleTitle": "ふたつの役で会話",
+      "featureAlternating": "交互のモジュールペア（聞く→シャドーイング、入力→選ぶ）",
+      "featureProgression": "会話のような流れ",
+      "featureReinforcement": "新しいフレーズの定着",
+      "featureShortSessions": "短く集中できるセッション（4ターン）",
+      "recommended": "★ おすすめ"
+    },
+    "dualRoleSession": {
+      "loading": "会話を読み込み中..."
+    },
+    "emptyState": {
+      "noAchievementsDescription": "プレイして最初の実績を獲得しましょう！",
+      "noAchievementsTitle": "まだ実績はありません",
+      "nothingToReviewDescription": "よくできました！復習はすべて終わっています。",
+      "nothingToReviewTitle": "復習するものはありません",
+      "questsCompleteDescription": "新しいデイリーチャレンジは明日また挑戦できます。",
+      "questsCompleteTitle": "すべてのクエストを完了しました！",
+      "startPlaying": "プレイを始める"
+    },
+    "errorBoundary": {
+      "crashed": "問題が発生しました。"
+    },
+    "explorationScreen": {
+      "bubbleMinigame": "バブルマッチングのミニゲーム",
+      "clearMoreWords": "記憶の門を開くには、パックの単語をあと{{count}}個クリアしましょう。",
+      "clearOneMoreWord": "記憶の門を開くには、パックの単語をあと1個クリアしましょう。",
+      "cleared": "クリア済み",
+      "compassNorth": "北",
+      "memorySeal": "記憶の封印がこの扉を塞いでいます。記憶の門で80%以上を取ると入れます。",
+      "openGameMenu": "ゲームメニューを開く",
+      "pillarObject": "柱のゲームオブジェクト",
+      "unexploredBehind": "背後に未探索の通路",
+      "unexploredPassage": "未探索の通路"
+    },
+    "featureErrorBoundary": {
+      "tryAgain": "もう一度試す",
+      "unableToLoad": "{{feature}}を読み込めません",
+      "unableToLoadFeature": "この機能を読み込めません"
+    },
+    "firstSessionSuccess": {
+      "continue": "続ける",
+      "dailyQuests": "明日またデイリークエストに挑戦しましょう",
+      "lettersLearned": "学んだ文字",
+      "message": "最初のセッションを完了しました。この調子で続けましょう！",
+      "starsEarned": "獲得したスター",
+      "title": "いいスタート！",
+      "tryVocabBuilder": "語彙ビルダーで単語を練習してみましょう",
+      "whatsNext": "次にすること"
+    },
+    "floatingCapsules": {
+      "completed": "完了！",
+      "continue": "続ける",
+      "mismatches": "ミス: {{count}}",
+      "showHint": "ヒントを表示",
+      "time": "タイム: {{seconds}}秒",
+      "wordsLearned": "学んだ単語:"
+    },
+    "gameContext": {
+      "adjustGoal": "目標を調整",
+      "associationModeDescription": "バケツに画像が表示されます。その文字の音で始まる画像へドラッグしましょう。",
+      "associationModeLabel": "連想モード",
+      "associationModeTitle": "連想モード",
+      "clickModeDescription": "ドラッグする代わりに、文字をクリックして選び、バケツをクリックして配置します。ドラッグが難しい場合に遊びやすくなります。",
+      "clickModeLabel": "クリックモード",
+      "clickModeTitle": "クリックモード",
+      "close": "閉じる",
+      "darkModeDescription": "暗い場所でも目に優しいダークカラーに切り替えます。",
+      "darkModeLabel": "ダークモード",
+      "darkModeTitle": "ダークモード",
+      "decreaseGoal": "目標を下げる",
+      "fontDefault": "デフォルト",
+      "fontLexendDyslexia": "Lexend / Noto Sans（ディスレクシア向け）",
+      "gameFontDescription": "ディスレクシア向けを含むさまざまなフォントから選べます。文字を見分けやすく設計されたフォントもあります。",
+      "gameFontLabel": "ゲームのフォント",
+      "gameFontTitle": "ゲームのフォント",
+      "gameSpeedDescription": "画面上で文字が動く速さを調整します。遅くすると、文字を見分けてドラッグする時間が増えます。",
+      "goalInformation": "目標についての情報",
+      "goalProgress": "目標の進捗",
+      "goalSettings": "目標の設定",
+      "increaseGoal": "目標を上げる",
+      "pauseGame": "ゲームを一時停止",
+      "randomLettersDescription": "文字が通常の順番ではなくランダムに登場し、変化のある練習ができます。",
+      "reducedMotionDescription": "回転や複雑な動きをなくしてアニメーションを簡略化します。文字がまっすぐ動くので追いやすくなります。",
+      "showIntroductionsDescription": "新しい文字がゲームに登場する前に紹介画面を表示し、プレイ前に文字を覚えられます。",
+      "shuffle": "シャッフル",
+      "slowRiverDescription": "文字は画面の外へ流れず、中央まで来て止まります。時間を気にせず文字を見分けて配置できます。",
+      "slowRiverLabel": "ゆったり川モード",
+      "slowRiverTitle": "ゆったり川モード"
+    },
+    "guardianSigilEncounter": {
+      "answerPool": "守護者の回答候補",
+      "meaning": "意味",
+      "title": "守護者の印章",
+      "transliteration": "翻字"
+    },
+    "inspectPanel": {
+      "close": "閉じる",
+      "defaultText": {
+        "altar": "磨き上げられた黒曜石の祭壇。縁に刻まれたルーンが淡く光り、注意を捧げられるのを待っています。",
+        "bookshelf": "古代の書物が何列も並び、背表紙は年月でひび割れています。一冊だけがかすかな光を放っているようです。",
+        "chest": "ほこりをかぶった宝箱が壁際にあります。中で何かが光っています。小さな回復薬を手に入れました。",
+        "mural": "古代の語根の模様が大樹のように枝分かれする様子を描いた壁画です。",
+        "other": "対象をじっくり調べます。",
+        "scrollStand": "青銅の台に広げられた巻物。インクは書かれたばかりのように今もきらめいています。",
+        "sigil": "目の前の空中に印章が燃え上がり、言葉の魔物が待ち受けています。"
+      },
+      "take": "取る"
+    },
+    "journeyMap": {
+      "completedStageAria": "{{stage}}（完了）",
+      "current": "現在",
+      "currentStageAria": "{{stage}}（現在）",
+      "stages": {
+        "conversation": "会話",
+        "letters": "文字",
+        "reading": "読解",
+        "words": "単語"
+      },
+      "title": "学習の旅"
+    },
+    "kitSelectScreen": {
+      "beginExpedition": "探検を始める",
+      "chooseSource": "単語の出どころを選ぶ",
+      "chooseType": "探検の種類を選ぶ",
+      "noSeenPacks": "ここで開放するには、先に語彙ビルダーでパックをプレイしてください。",
+      "packSentencesDesc": "学んだパックの単語を使う",
+      "packWordsDesc": "厳選されたパックから単語を出題",
+      "random": "ランダム",
+      "randomSeenPack": "学習済みパックからランダム",
+      "randomSentencesDesc": "学んだすべての単語から出題",
+      "randomWordsDesc": "全単語から出題",
+      "sentenceExpedition": "文の探検",
+      "sentences": "文",
+      "sentencesDesc": "単語ブロックで文を組み立てる",
+      "sentencesLocked": "語彙パックを1つ完了すると開放されます",
+      "title": "ディープスクリプト",
+      "wordExpedition": "単語の探検",
+      "wordPack": "単語パック",
+      "words": "単語",
+      "wordsDesc": "1文字ずつ単語をつづる"
+    },
+    "loosePlanksGame": {
+      "back": "戻る",
+      "done": "完了",
+      "next": "次へ",
+      "planksSecured": "板を固定しました！",
+      "tapMatching": "次に、対応する板をタップ",
+      "tapToSelect": "板をタップして選択"
+    },
+    "memoryGateMiniGame": {
+      "chooseMeaning": "正しい意味を選んでください",
+      "chooseTransliteration": "正しい翻字を選んでください",
+      "correct": "正解です。",
+      "correctCheckMeaning": "正解です。次は意味を確認しましょう。",
+      "correctCheckTransliteration": "正解です。次は翻字を確認しましょう。",
+      "gateUnsealed": "門の封印が解けました",
+      "mistakes": "ミス {{count}}回",
+      "notYet": "まだです。この単語は終盤にもう一度出ます。",
+      "proceed": "進む",
+      "sealRejects": "封印に阻まれました",
+      "success": "成功率 {{percent}}%",
+      "title": "記憶の門",
+      "tryAgain": "もう一度"
+    },
+    "moduleCard": {
+      "back": "戻る",
+      "dictionary": "辞書",
+      "grammar": "文法",
+      "grammarPart": "文法パート{{number}}",
+      "locked": "このレッスンを開放するには、前のモジュールを完了してください",
+      "matchEmojis": "単語と絵文字をマッチさせる",
+      "noSentences": "利用できる文はありません",
+      "percentComplete": "{{percent}}% 完了",
+      "playGame": "ゲームをプレイ",
+      "practice": "練習",
+      "practiceGrammar": "語彙の単語で文法を練習",
+      "practiceVocabulary": "語彙の単語を練習",
+      "sentenceCount": "{{count}}文",
+      "sentenceReading": "文の読解",
+      "startGame": "ゲームを始める",
+      "startGrammar": "文法を始める",
+      "startReading": "読解を始める",
+      "vocabPractice": "語彙の練習",
+      "vocabularyPart": "語彙パート{{number}}"
+    },
+    "moduleDictionary": {
+      "close": "閉じる",
+      "grammarCount": "文法（{{count}}語）",
+      "title": "{{module}}の辞書",
+      "transliteration": "翻字",
+      "vocabularyCount": "語彙（{{count}}語）"
+    },
+    "onboardingGoal": {
+      "goals": {
+        "beginner": {
+          "description": "ゼロから始めて、アルファベットを一歩ずつ学びます。",
+          "title": "まったくの初心者です"
+        },
+        "familiar": {
+          "description": "いくつかの文字はわかるので、レベルアップしたいです。",
+          "title": "少し知っています"
+        },
+        "returning": {
+          "description": "基本はわかるので、感覚を保ちたいです。",
+          "title": "毎日練習したいです"
+        }
+      },
+      "subtitle": "最初の体験をあなたに合わせるために使います。",
+      "title": "何をきっかけに始めますか？"
+    },
+    "packVowelLayoutsIntro": {
+      "beatOne": "{{count}}拍",
+      "beatOther": "{{count}}拍",
+      "empty": "このパックには、まだ母音レイアウトが設定されていません。",
+      "instructions": "アイコンをタップして母音パターンを学びましょう。",
+      "startPractice": "練習を始める",
+      "title": "母音パターン"
+    },
+    "paywallModal": {
+      "badges": {
+        "annual": "一番お得",
+        "lifetime": "買い切り"
+      },
+      "features": {
+        "all_inclusive": "すべてのモードが無制限",
+        "bar_chart": "詳しい学習統計",
+        "explore": "ディープスクリプトを無制限にプレイ",
+        "extension": "すべての語彙パックを開放"
+      },
+      "monthlyEquivalent": "（$3.99/月）",
+      "notNow": "今はしない",
+      "plans": {
+        "annual": "年額",
+        "lifetime": "永久版",
+        "monthly": "月額"
+      },
+      "priceOneTime": "${{amount}}（買い切り）",
+      "pricePerMonth": "${{amount}}/月",
+      "pricePerYear": "${{amount}}/年",
+      "startPremium": "プレミアムを始める",
+      "trialNote": "7日間の無料体験。いつでも解約できます。",
+      "unlockFeature": "{{feature}}を開放",
+      "upgrade": "プレミアムにアップグレード"
+    },
+    "pillarMiniGame": {
+      "aligned": "柱がそろいました",
+      "proceed": "進む",
+      "wordLabel": "単語 {{word}}"
+    },
+    "premiumValueScreen": {
+      "benefits": {
+        "bar_chart": {
+          "desc": "学習の進み具合を詳しく分析",
+          "title": "詳しい統計"
+        },
+        "block": {
+          "desc": "中断なし、学習に集中",
+          "title": "広告なし"
+        },
+        "explore": {
+          "desc": "1日の回数制限なし。好きなだけ探検できます",
+          "title": "ディープスクリプト無制限"
+        },
+        "extension": {
+          "desc": "ブリッジビルダーの全単語パックを開放",
+          "title": "すべての語彙パック"
+        },
+        "favorite": {
+          "desc": "新しい言語や機能の追加を応援してください",
+          "title": "開発を支援"
+        },
+        "forum": {
+          "desc": "すべての会話シナリオを練習",
+          "title": "会話が無制限"
+        },
+        "palette": {
+          "desc": "学習環境を自分好みに",
+          "title": "カスタムテーマ"
+        },
+        "waves": {
+          "desc": "ずっと無料。制限はありません",
+          "title": "文字の川は無制限"
+        }
+      },
+      "bestValue": "一番お得",
+      "continueLearning": "学習を続ける",
+      "maybeLater": "また後で",
+      "monthlyEquivalent": "（$3.99/月）",
+      "plans": {
+        "annual": "年額",
+        "lifetime": "永久版",
+        "monthly": "月額"
+      },
+      "priceOneTime": "${{amount}}（買い切り）",
+      "pricePerMonth": "${{amount}}/月",
+      "pricePerYear": "${{amount}}/年",
+      "startPremium": "プレミアムを始める",
+      "subtitle": "すべての学習体験を開放",
+      "thankYou": "文字の川を応援していただきありがとうございます。すべての機能が開放されています。",
+      "title": "文字の川プレミアム",
+      "trialNote": "7日間の無料体験。いつでも解約できます。価格は米ドルです。",
+      "youArePremium": "プレミアム会員です！"
+    },
+    "premiumWelcomeModal": {
+      "continue": "続ける",
+      "features": {
+        "bar_chart": "詳しい学習統計が使えます",
+        "explore": "ディープスクリプトのダンジョンを無制限に探検",
+        "extension": "すべての語彙パックが開放されました",
+        "forum": "すべての会話シナリオが利用可能"
+      },
+      "suggestion": "ブリッジビルダーで新しい語彙パックを探してみましょう。全パックが開放されました！",
+      "thankYou": "文字の川を応援していただきありがとうございます。開放された内容はこちらです:",
+      "title": "プレミアムへようこそ！",
+      "tryThisFirst": "まずはこれを試しましょう"
+    },
+    "profileEditorModal": {
+      "avatarOption": "アバターの選択肢",
+      "cancel": "キャンセル",
+      "chooseAvatar": "アバターを選ぶ",
+      "close": "閉じる",
+      "displayName": "表示名",
+      "save": "保存",
+      "title": "プロフィールを編集"
+    },
+    "progressContext": {
+      "allTiersComplete": "全ティア達成！+{{stars}} ⭐ 新しい実績に挑戦できます。",
+      "claimErrorDescription": "スターをプロフィールに追加できませんでした。もう一度お試しください。",
+      "claimErrorTitle": "報酬の受け取りエラー",
+      "claimFromQuest": "このクエストで +{{count}} ⭐ を受け取りましょう！",
+      "claimedStars": "+{{stars}} ⭐ を受け取りました",
+      "dailyRewardClaimed": "デイリー報酬を受け取りました",
+      "dailyRewardsClaimed": "デイリー報酬を受け取りました",
+      "freezePurchased": "{{count}}スターでフリーズを購入しました。1日休んでもストリークは守られます。",
+      "freezeTitle": "フリーズを有効にしました！",
+      "freezeUsedFree": "無料フリーズを使いました。1日休んでもストリークは守られます。",
+      "levelUpDescription": "レベル{{level}}に到達しました！",
+      "levelUpTitle": "レベルアップ！",
+      "mastered": "マスター！+{{stars}} ⭐ 新しい実績を獲得！",
+      "milestone100": "百日の業火",
+      "milestone14": "2週間の炎",
+      "milestone3": "3日間の火花",
+      "milestone30": "1か月の猛火",
+      "milestone7": "1週間の灯火",
+      "milestoneDescription": "{{days}}日連続ストリークで +{{stars}}スター！",
+      "questCompleteClaim": "クエスト完了！報酬を受け取りましょう。",
+      "questCompleteTitle": "{{title}} 完了",
+      "starsAdded": "+{{stars}} ⭐ をプロフィールに追加しました",
+      "streakRestoredDescription": "{{count}}スターでストリークを修復しました。",
+      "streakRestoredTitle": "ストリーク復活！",
+      "tierNumber": "ティア {{tier}}",
+      "tierReady": "ティア {{tier}} の報酬を受け取れます！+{{stars}} ⭐"
+    },
+    "pwaInstallPrompt": {
+      "description": "ホーム画面に追加すると、すぐにアクセスでき、オフラインでも遊べます！",
+      "install": "インストール",
+      "notNow": "今はしない",
+      "title": "文字の川をインストール"
+    },
+    "readingArea": {
+      "closeCorrectAnswer": "惜しい！正解は:",
+      "perfect": "完璧！",
+      "pressEnterNext": "Enterキーを押すと次の文へ進みます",
+      "reviewingPrevious": "前の単語を復習中",
+      "typeFullSentence": "文全体を入力...",
+      "vowelLayoutHint": "母音レイアウトのヒント"
+    },
+    "reminderPrompt": {
+      "enable": "有効にする",
+      "gentleNudge": "毎日やさしくお知らせします。",
+      "notNow": "今はしない",
+      "personalReminder": "毎日の練習用に自分だけのリマインダーを設定しましょう。",
+      "question": "ストリークを続けるために、毎日のリマインダーを受け取りますか？"
+    },
+    "roomChoiceScreen": {
+      "choosePath": "道を選ぶ",
+      "guardianAwaits": "守護者が待っています",
+      "retreat": "撤退",
+      "roomProgress": "部屋 {{current}} / {{total}}",
+      "won": "{{count}}勝"
+    },
+    "runEndScreen": {
+      "backToMenu": "メニューに戻る",
+      "defeat": "書庫がまた一人の探求者を飲み込みました...",
+      "encountersCleared": "突破した戦闘",
+      "expeditionComplete": "探検完了！",
+      "floorCleared": "フロア{{floor}}クリア！",
+      "guardianFallenDescend": "守護者は倒れました。次のフロアへ降りるか、橋へ戻りましょう。",
+      "guardianFallenDone": "守護者は倒れました。このパックの探検は完了です。",
+      "newExpedition": "新しい探検",
+      "nextFloor": "次のフロア",
+      "roomsExplored": "探索した部屋",
+      "runEnded": "ラン終了",
+      "sentencesBuilt": "作った文",
+      "sentencesLost": "文は手ごわすぎました...",
+      "sentencesWon": "すべての文を攻略しました。お見事！",
+      "wordsDefeated": "倒した単語",
+      "wordsLearned": "学んだ単語"
+    },
+    "runStatusBar": {
+      "won": "{{count}}勝"
+    },
+    "sentenceCombatScreen": {
+      "connectorSlot": "接続語スロット: タップして意味を表示",
+      "connectors": "接続語",
+      "expeditionComplete": "探検完了！",
+      "finish": "終了",
+      "loading": "読み込み中...",
+      "openGameMenu": "ゲームメニューを開く",
+      "overwhelmed": "圧倒されました...",
+      "packWord": "パックの単語",
+      "packWords": "パックの単語",
+      "proceed": "進む",
+      "sentenceComplete": "文が完成！",
+      "wordBlocks": "単語ブロック",
+      "wordBreakdown": "単語ごとの解説"
+    },
+    "sentenceIntroPopup": {
+      "skip": "スキップ",
+      "skipAria": "紹介をスキップ",
+      "title": "これらの単語を覚えましょう"
+    },
+    "sessionNextStep": {
+      "needsPracticeOne": "{{letters}}はもう少し練習が必要です",
+      "needsPracticeOther": "{{letters}}はもう少し練習が必要です",
+      "practicedImprovedOne": "{{count}}文字を練習、{{improved}}文字が上達",
+      "practicedImprovedOther": "{{count}}文字を練習、{{improved}}文字が上達",
+      "practicedOne": "{{count}}文字を練習しました",
+      "practicedOther": "{{count}}文字を練習しました",
+      "whatsNext": "次にすること"
+    },
+    "settingsView": {
+      "active": "使用中",
+      "appFontDescription": "アプリ画面のフォントのみを変更します。ゲーム内の文字は別の「ゲームのフォント」設定を使います。",
+      "appFontHeading": "アプリのフォント",
+      "appFontLabel": "アプリのフォント",
+      "appFontTitle": "アプリのフォント",
+      "appLanguage": "アプリの言語",
+      "associationModeDescription": "画像のヒントを表示し、視覚的な連想で文字と音を結びつけやすくします。",
+      "associationModeLabel": "連想モード",
+      "associationModeTitle": "連想モード",
+      "backToHome": "ホームに戻る",
+      "clickModeDescription": "ドラッグの代わりに、クリックで文字を選んで配置できます。",
+      "clickModeLabel": "クリックモード",
+      "clickModeTitle": "クリックモード",
+      "darkModeDescription": "暗い場所でも目に優しいダークカラーに切り替えます。",
+      "darkModeLabel": "ダークモード",
+      "darkModeTitle": "ダークモード",
+      "fontDefault": "デフォルト",
+      "fontShuffleDescription": "プレイ中に文字の書体をランダムに変え、さまざまな字形を見分ける力を養います。",
+      "fontShuffleLabel": "フォントシャッフル",
+      "fontShuffleTitle": "フォントシャッフル",
+      "gameFontDescription": "ディスレクシア向けを含むさまざまなフォントから選んで、読みやすさと快適さを高められます。",
+      "gameFontHeading": "ゲームのフォント",
+      "gameFontLabel": "ゲームのフォント",
+      "gameFontTitle": "ゲームのフォント",
+      "gameSettings": "ゲーム設定",
+      "gameSounds": "ゲームの効果音",
+      "imLearning": "学習中の言語",
+      "languagePreferences": "言語の設定",
+      "letterRiverSettings": "文字の川の設定",
+      "levelBadge": "LVL {{level}}",
+      "logOut": "ログアウト",
+      "profileAvatar": "プロフィールのアバター",
+      "progress": "進捗",
+      "pronunciationAudio": "発音の音声",
+      "randomLettersDescription": "固定の順番ではなくランダムに文字を出題し、変化のある練習ができます。",
+      "reducedMotionDescription": "アニメーションを抑えて、落ち着いた画面で文字を追いやすくします。",
+      "showInfoFor": "{{name}}: 説明を表示",
+      "showIntroductionsDescription": "新しい文字ごとにプレイ前の紹介画面を表示し、先に音と形を確認できます。",
+      "showVowelPointsDescription": "初心者向けの本と同じように、ヘブライ語の単語を母音記号（ニクダー）付きで表示します。オフにすると、日常の文章と同じ母音記号なしのヘブライ語を読む練習ができます。",
+      "showVowelPointsTitle": "ヘブライ語の母音記号",
+      "slowRiverDescription": "文字が画面に長く残るので、見分けて配置する時間が増えます。",
+      "slowRiverLabel": "ゆったり川モード",
+      "slowRiverTitle": "ゆったり川モード",
+      "soundAudio": "サウンドと音声",
+      "startingLettersDescription": "練習の開始時に紹介する文字の数を設定します。少なくすると始めやすくなります。",
+      "startingLettersLabel": "最初の文字数",
+      "startingLettersTitle": "最初の文字数",
+      "title": "設定",
+      "version": "River Mint Language App — バージョン {{version}}",
+      "volume": "音量",
+      "vowelPointsLabel": "ヘブライ語の母音記号",
+      "xpProgress": "{{current}} / {{total}} XP"
+    },
+    "shareButton": {
+      "copiedDescription": "結果を貼り付けてシェアできます。",
+      "copiedTitle": "クリップボードにコピーしました！",
+      "copyResult": "結果をコピー",
+      "couldNotShareDescription": "代わりにカードのスクリーンショットを撮ってみてください！",
+      "couldNotShareTitle": "シェアできませんでした",
+      "failedDescription": "問題が発生しました。もう一度お試しください！",
+      "failedTitle": "シェアに失敗しました",
+      "share": "シェア",
+      "shared": "シェアしました！"
+    },
+    "shareCard": {
+      "accuracy": "正確率",
+      "brand": "文字の川",
+      "floors": "フロア",
+      "languages": {
+        "amharic": "アムハラ語",
+        "arabic": "アラビア語",
+        "bengali": "ベンガル語",
+        "english": "英語",
+        "french": "フランス語",
+        "hebrew": "ヘブライ語",
+        "hindi": "ヒンディー語",
+        "japanese": "日本語",
+        "mandarin": "中国語（普通話）",
+        "portuguese": "ポルトガル語",
+        "russian": "ロシア語",
+        "spanish": "スペイン語"
+      },
+      "letters": "文字",
+      "modes": {
+        "bridgeBuilder": "ブリッジビルダー",
+        "deepScript": "ディープスクリプト",
+        "letterRiver": "文字の川"
+      },
+      "pack": "パック",
+      "player": "プレイヤー",
+      "result": "結果",
+      "score": "スコア",
+      "streak": "ストリーク",
+      "words": "単語"
+    },
+    "shrineScreen": {
+      "accept": "祝福を受ける",
+      "blessed": "祝福されました",
+      "subtitle": "持っていく祝福を選びましょう",
+      "title": "古代の祠"
+    },
+    "skillCheck": {
+      "progress": "{{current}} / {{total}}",
+      "prompts": {
+        "letter": "この文字は何ですか？",
+        "sentence": "この文はどういう意味ですか？",
+        "vocab": "この単語はどういう意味ですか？"
+      },
+      "skip": "スキップ",
+      "title": "クイックスキルチェック",
+      "types": {
+        "letter": "文字",
+        "sentence": "文",
+        "vocab": "語彙"
+      }
+    },
+    "speakButton": {
+      "speak": "読み上げ",
+      "speakText": "テキストを読み上げる",
+      "speakWord": "単語を読み上げる",
+      "speaking": "読み上げ中..."
+    },
+    "streakMilestoneModal": {
+      "bonusStars": "+{{stars}}スター",
+      "claimLater": "後で受け取る",
+      "claimReward": "報酬を受け取る",
+      "claimed": "受け取りました！",
+      "streakAchieved": "{{days}}日連続ストリーク達成！"
+    },
+    "toastContext": {
+      "dismissNotification": "通知を閉じる"
+    },
+    "vowelLayoutIcon": {
+      "ariaLabel": "母音レイアウト: {{vowels}}",
+      "newLayout": "新しいレイアウト"
+    },
+    "vowelLayoutSystem": {
+      "beatOne": "{{count}}拍",
+      "beatOther": "{{count}}拍",
+      "colorsBody": "色はそれぞれ異なる母音の音を表します。色の区切りは母音の順番を示しています:",
+      "colorsHeading": "色 = 母音の音",
+      "gotIt": "わかりました！",
+      "howToAppear": "アイコンは読解エリアの各単語の横に表示されます",
+      "howToClick": "アイコンをクリックすると、その単語の母音パターンが詳しく見られます",
+      "howToGuide": "読むときの目印としてアイコンを使いましょう",
+      "howToHeading": "アイコンの使い方",
+      "howToNewDot": "「NEW」の点は、そのパターンをまだ学んでいないことを示します",
+      "shapes": {
+        "circle": "円",
+        "diamond": "ひし形",
+        "square": "四角",
+        "triangle": "三角"
+      },
+      "shapesBody": "形は単語にある母音の音（拍）の数を表します:",
+      "shapesHeading": "形 = 母音の数",
+      "sounds": {
+        "A": "「a」（ア）",
+        "E": "「e」（エ）",
+        "I": "「i」（イ）",
+        "O": "「o」（オ）",
+        "U": "「u」（ウ）",
+        "Y": "「y」（アイ）"
+      },
+      "subtitle": "視覚システムの仕組み",
+      "title": "母音パターン",
+      "whatAreIconsBody": "単語には母音のパターンがあります。このカラフルなアイコンは、各単語の母音の順番を目で見て覚えるのに役立ちます。各図形の上部（12時の位置）から時計回りに読みます。読解の練習中、アイコンは対象のテキストの横に表示されます。",
+      "whatAreIconsHeading": "このアイコンは何ですか？"
+    },
+    "vowelLayoutTeaching": {
+      "close": "閉じる",
+      "gotIt": "わかりました！ ✓",
+      "sequenceLabel": "母音の順番:",
+      "sounds": {
+        "A": "「a」（ア）",
+        "E": "「e」（エ）",
+        "I": "「i」（イ）",
+        "O": "「o」（オ）",
+        "U": "「u」（ウ）",
+        "Y": "「y」（アイ）"
+      },
+      "soundsHeading": "母音の音:",
+      "title": "{{sequence}}パターン",
+      "tokenVowel": "母音 {{token}}"
+    },
+    "weeklyRecapCard": {
+      "brand": "文字の川",
+      "buildOne": "作ってみましょう！",
+      "dismiss": "閉じる",
+      "lettersPracticed": "練習した文字",
+      "levelShort": "Lv. {{level}}",
+      "modes": {
+        "bridgeBuilder": "ブリッジビルダー",
+        "deepScript": "ディープスクリプト",
+        "letterRiver": "文字の川",
+        "loosePlanks": "ルーズプランク",
+        "unknown": "不明",
+        "vocabulary": "語彙"
+      },
+      "mostPlayed": "一番遊んだモード",
+      "sessionsPlayed": "プレイしたセッション",
+      "starsEarned": "獲得スター",
+      "streak": "ストリーク",
+      "streakDays": "{{count}}日",
+      "subtitle": "今週の進捗",
+      "title": "週間まとめ"
+    },
+    "whyLetterRiver": {
+      "blocks": {
+        "letters": {
+          "description": "川を流れてくる文字をキャッチして、自然に覚えましょう。",
+          "title": "遊びながら文字を学ぶ"
+        },
+        "reading": {
+          "description": "文字から文へ、そして本当の読解力まで、自分のペースで進めます。",
+          "title": "読解と会話へステップアップ"
+        },
+        "words": {
+          "description": "語彙ゲームや橋づくりのチャレンジで、文字を組み合わせて単語を作ります。",
+          "title": "ガイド付き練習で単語を作る"
+        }
+      },
+      "dontShowAgain": "今後は表示しない",
+      "start": "始めましょう！",
+      "subtitle": "流暢さへの3ステップ",
+      "title": "文字の川の仕組み"
     }
   }
 }

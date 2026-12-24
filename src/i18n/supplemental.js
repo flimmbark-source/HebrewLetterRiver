@@ -516,7 +516,7 @@ export const supplementalDictionaries = {
         noPacks: 'Aucun pack disponible pour le moment.',
         allPacks: 'Tous les packs',
         currentPack: 'Pack actuel',
-        currentGoal: 'Appuyez pour plus de détails',
+        currentGoal: 'Appuie pour plus de détails',
         learnEverydayWords: 'Apprends {{count}} mots du quotidien',
         tapForPackDetails: 'Touche pour voir les détails du pack',
         openDetailsFor: 'Ouvrir les détails de {{title}}',

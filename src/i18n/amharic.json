@@ -19,7 +19,9 @@
       "play": "ተጫወት",
       "achievements": "ስኬቶች",
       "learn": "ተማር",
-      "settings": "ቅንብሮች"
+      "settings": "ቅንብሮች",
+      "primary": "ዋና ዳሰሳ",
+      "read": "ማንበብ"
     },
     "languagePicker": {
       "label": "የመተግበሪያ ቋንቋ",
@@ -34,6 +36,19 @@
     },
     "footer": {
       "resetNotice": "በየቀኑ በሰዓት 00:00 አሲያ/ኢየሩሳሌም ዳግም ማስጀመሪያ ይከሰታል።"
+    },
+    "languagePreview": "ቅድመ እይታ",
+    "notFound": {
+      "body": "የከፈቱት ገጽ የፊደል ወንዝ አካል አይደለም። መማርዎን ለመቀጠል ወደ ዋና ገጽ ይመለሱ።",
+      "eyebrow": "ገጹ አልተገኘም",
+      "home": "ወደ ዋና ገጽ ሂድ",
+      "title": "ይህ የወንዝ መታጠፊያ ገና የለም"
+    },
+    "playMode": {
+      "conversation": {
+        "description": "እውነተኛ ውይይቶችን ይለማመዱ እና በአውድ ውስጥ ያንብቡ",
+        "name": "ውይይት"
+      }
     }
   },
   "home": {
@@ -87,12 +102,47 @@
     "dailyQuests": {
       "title": "ዕለታዊ ፍለጋዎች",
       "resetsAt": "በ {{time}} ዳግም ይጀምራል"
+    },
+    "scenic": {
+      "aboutStage": "እዚህ ምን እማራለሁ?",
+      "available": "ይገኛል",
+      "common": {
+        "continue": "ቀጥል"
+      },
+      "deepScript": {
+        "reinforceSubtitle": "ማጠናከሪያ፦ ፊደላት፣ ቃላት እና አረፍተ ነገሮች"
+      },
+      "lockedCta": "በ{{stage}} ይቀጥሉ",
+      "lockedStatus": "ተቆልፏል",
+      "lockedSubtitle": "ተቆልፏል · {{requirement}}",
+      "plan": {
+        "core": "ዋና",
+        "questsSubtitle": "በዛሬ ፍለጋዎች ኮከቦችን ያግኙ",
+        "questsTitle": "ዕለታዊ ፍለጋዎች",
+        "reinforce": "ማጠናከሪያ",
+        "reviewSubtitle": "{{count}} ነገሮች ለክለሳ ዝግጁ",
+        "reviewTitle": "ዕለታዊ ክለሳ",
+        "warmup": "ማሟሟቂያ"
+      },
+      "reading": {
+        "detail": "የአረፍተ ነገር አወቃቀር እና የተመራ ንባብ",
+        "planTitle": "አረፍተ ነገሮች እና ንባብ",
+        "subtitle": "ከሚያውቋቸው ቃላት የተገነቡ ጽሑፎችን ያንብቡ",
+        "title": "አረፍተ ነገሮች እና ንባብ"
+      },
+      "testOut": "ይህን ያውቃሉ? በፈተና ይለፉ",
+      "words": {
+        "continuePack": "{{pack}} ቀጥል",
+        "defaultPack": "የቃላት ጥቅልዎ"
+      }
     }
   },
   "game": {
     "labels": {
       "level": "ደረጃ",
-      "score": "ነጥብ"
+      "score": "ነጥብ",
+      "bestStreak": "ምርጥ ተከታታይ",
+      "bestWave": "ምርጥ ሞገድ"
     },
     "controls": {
       "leave": "ጨዋታን ተው",
@@ -113,7 +163,10 @@
       "defaultModeLabel": "ዋና መለማመጃ",
       "defaultModeDescription": "ዋናውን የቁምፊዎች ስብስብ ይለማመዱ።",
       "goal": "ግብ",
-      "goalTooltip": "ጨዋታውን ለማሸነፍ ይህን ደረጃ ያሸንፉ!"
+      "goalTooltip": "ጨዋታውን ለማሸነፍ ይህን ደረጃ ያሸንፉ!",
+      "letterPreview": "ቅድመ እይታ፦ ይህ ኮርስ እስካሁን ከ{{total}} ፊደላት {{taught}} ያስተምራል።",
+      "letterPreviewOpen": "ቅድመ እይታ፦ ይህ ኮርስ እስካሁን {{taught}} የመጀመሪያ ቁምፊዎችን ያስተምራል።",
+      "selectAtLeastOne": "ጨዋታውን ከመጀመርዎ በፊት እባክዎ ቢያንስ 1 አማራጭ ይምረጡ።"
     },
     "modes": {
       "letters": {
@@ -220,6 +273,21 @@
         "label": "የድምፅ ጥናት",
         "description": "የድምፅ ቅጦችን እና አጠራርን ይለማመዱ።",
         "noun": "ድምፅ"
+      },
+      "consonants-basic": {
+        "description": "ያለ ኒቁድ እና ያለ የመጨረሻ ቅርጾች א–ת ይለማመዱ።",
+        "label": "ተነባቢዎች",
+        "noun": "ፊደል"
+      },
+      "final-forms": {
+        "description": "የመጨረሻ የፊደል ቅርጾችን ይለማመዱ፦ ך, ם, ן, ף, ץ",
+        "label": "የመጨረሻ ቅርጾች",
+        "noun": "ፊደል"
+      },
+      "niqqud": {
+        "description": "በተሸካሚ ፊደል ላይ የአናባቢ ምልክቶችን ይለማመዱ።",
+        "label": "አናባቢዎች (ኒቁድ)",
+        "noun": "አናባቢ"
       }
     },
     "accessibility": {
@@ -315,8 +383,95 @@
     "title": "ተማር",
     "intro": "እያንዳንዱን ፊደል ለመማር በተዘጋጁ ትምህርቶች ውስጥ ይግቡ። አዳዲስ የመማሪያ ሞጁሎች በቅርቡ እዚህ ይታያሉ!",
     "body": "እስከዚያ ድረስ፣ ወንዙን ማሰስ ይቀጥሉ እና የተመሩ የመለማመጃ ክፍለ ጊዜዎችን፣ የአጠራር ምክሮችን እና የባህል ግንዛቤዎችን በየጊዜው ይፈትሹ።",
-    "cafeTalk": "Cafe Talk",
-    "cafeTalkDesc": "Essential conversational vocabulary for everyday communication."
+    "cafeTalk": "የካፌ ወግ",
+    "cafeTalkDesc": "ለዕለት ተዕለት ግንኙነት አስፈላጊ የንግግር ቃላት።",
+    "comingSoon": "ለተጨማሪ የልምምድ ይዘት በቅርቡ ተመልሰው ይመልከቱ!",
+    "contextualPack": {
+      "eyebrow": "ከቃላት ጉዞ",
+      "heading": "በአውድ ውስጥ አንብብ፦ {{pack}}",
+      "start": "አውዳዊ ንባብ ጀምር",
+      "title": "በአውድ ውስጥ አንብብ",
+      "unavailable": "የዚህ ጥቅል አውዳዊ ንባብ በተመረጠው ቋንቋ እስካሁን አይገኝም።"
+    },
+    "dictionary": {
+      "button": "መዝገበ ቃላት",
+      "meaning": "ትርጉም",
+      "noResults": "ከፍለጋዎ ጋር የሚዛመድ ቃል የለም።",
+      "noWords": "በዚህ ክፍል ምንም ቃላት የሉም።",
+      "practiceWord": "ቃሉን ተለማመድ",
+      "search": "ቃላትን ፈልግ...",
+      "title": "መዝገበ ቃላት",
+      "translation": "ትርጉም",
+      "words": "ቃላት"
+    },
+    "logbook": {
+      "subtitle": "በወንዙ ቁልቁል ሲጓዙ እውነተኛ ውይይቶችን ይለማመዱ።",
+      "title": "የወንዝ ማስታወሻ ደብተር",
+      "todayRoutes": "የዛሬ ጉዞዎች"
+    },
+    "mode": {
+      "sentences": "አረፍተ ነገሮች",
+      "vocab": "ቃላት ተለማመድ"
+    },
+    "noTexts": "ለዚህ ቋንቋ እስካሁን የንባብ ጽሑፎች የሉም።",
+    "route": {
+      "begin": "ጉዞውን ጀምር",
+      "chooseStop": "የጉዞ ማቆሚያ ይምረጡ",
+      "continue": "ቀጥል",
+      "start": "ጉዞ ጀምር",
+      "stopLabel": "ማቆሚያ {{number}}"
+    },
+    "sentence": {
+      "card": {
+        "callToAction": "የአረፍተ ነገር ልምምድ ክፈት",
+        "progress": "ተለማምደዋል"
+      },
+      "dictionary": "የመዝገበ ቃላት ግቤት",
+      "dictionaryTab": "መዝገበ ቃላት",
+      "difficulty": "እርከን {{level}}",
+      "freeResponsePlaceholder": "ትርጉምዎን ይጻፉ...",
+      "grade": {
+        "correct": "ትክክል",
+        "incorrect": "ስህተት",
+        "partial": "በከፊል"
+      },
+      "gradeAction": "ገምግም",
+      "gradeHint": "ትርጉምዎን ይጻፉ፣ ከዚያ ገምግምን ይንኩ",
+      "grammarBase": "መሠረት",
+      "grammarBaseMissing": "መሠረታዊው ቅርጽ ገና አልተገኘም",
+      "grammarComingSoon": "ዝርዝር የሰዋሰው ማስታወሻዎች በቅርቡ ይመጣሉ።",
+      "grammarConfidence": "እርግጠኝነት",
+      "grammarFallback": "እስካሁን የቃል አወቃቀር ፍንጮች የሉም።",
+      "grammarMeaning": "የተጣመረ ትርጉም",
+      "grammarMeaningFallback": "የትርጉም ፍንጮች በቅርቡ ይመጣሉ",
+      "grammarNotes": "ማስታወሻዎች",
+      "grammarOriginal": "የመጀመሪያው",
+      "grammarPlaceholder": "የሰዋሰው ትንተና",
+      "grammarPrefixes": "ቅድመ ቅጥያዎች",
+      "grammarSegments": "ክፍሎች",
+      "grammarSuffixes": "ድህረ ቅጥያዎች",
+      "grammarTab": "ሰዋሰው",
+      "guidedPlaceholder": "ትርጉምዎን ይገንቡ...",
+      "lastResult": "የመጨረሻ፦ {{result}}",
+      "listeningMode": "መጀመሪያ ማዳመጥ",
+      "listeningPending": "ድምፅ ካለ መጀመሪያ ይጫወታል። ለአሁን ጽሑፉን ለማየት ይንኩ።",
+      "next": "ቀጣይ",
+      "noDictionary": "እስካሁን የመዝገበ ቃላት ግቤት አልተገኘም።",
+      "noResponse": "ምላሽ የለም",
+      "noSentence": "እስካሁን አረፍተ ነገር የለም።",
+      "restartCard": "ካርዱን እንደገና ጀምር",
+      "resultsSummary": "ይህን ካርድ ጨርሰዋል! ውጤትዎ ይህ ነው።",
+      "resultsTitle": "የአረፍተ ነገር ልምምድ ውጤቶች",
+      "showText": "ጽሑፍ አሳይ",
+      "translationPrompt": "ይህን አረፍተ ነገር ይተርጉሙ",
+      "useHint": "እንደ ፍንጭ ተጠቀም",
+      "wordHelper": "የቃል ረዳት",
+      "yourAnswerLabel": "የእርስዎ መልስ"
+    },
+    "sentenceReadingTitle": "የአረፍተ ነገር ንባብ",
+    "sentencesIntro": "ለእገዛ ቃላትን እየነኩ ሙሉ አረፍተ ነገሮችን ይለማመዱ፣ ከዚያ ለመተርጎም ይሞክሩ።",
+    "starter": "ጀማሪ",
+    "starterDesc": "ለጀማሪዎች ምርጥ። መሠረትዎን ለመገንባት አጫጭርና ቀላል ጽሑፎች።"
   },
   "settings": {
     "title": "ቅንብሮች",
@@ -873,6 +1028,60 @@
         "2": "የቃላት የእጅ ባለሙያ",
         "3": "የቃላት ማስተር"
       }
+    },
+    "bridgeArchitect": {
+      "name": "የቃላት አርክቴክት",
+      "summary": "{{goal}} የቃላት ገንቢ ክፍለ ጊዜዎችን ያጠናቅቁ።",
+      "tiers": {
+        "1": "ሳንቃ ደርዳሪ",
+        "2": "የቃላት ገንቢ",
+        "3": "ዋና አርክቴክት"
+      }
+    },
+    "bridgePerfectionist": {
+      "name": "የቃላት ፍጽምና ፈላጊ",
+      "summary": "ልብ ሳያጡ {{goal}} የቃላት ገንቢ ክፍለ ጊዜዎችን ያጠናቅቁ።",
+      "tiers": {
+        "1": "ጠንካራ መሠረት",
+        "2": "እንከን የለሽ ግንባታ",
+        "3": "የማይሰበር የቃላት እውቀት"
+      }
+    },
+    "dungeonDelver": {
+      "name": "የዋሻ አሳሽ",
+      "summary": "በጥልቅ ጽሕፈት {{goal}} ውጊያዎችን ያሸንፉ።",
+      "tiers": {
+        "1": "ተለማማጅ ጸሐፊ",
+        "2": "የሩን ተዋጊ",
+        "3": "የዋሻው ጌታ"
+      }
+    },
+    "ironWill": {
+      "name": "የብረት ፈቃድ",
+      "summary": "{{goal}} የጥልቅ ጽሕፈት ጉዞዎችን በድል ያጠናቅቁ።",
+      "tiers": {
+        "1": "የመጀመሪያ ድል",
+        "2": "ልምድ ያለው ተዋጊ",
+        "3": "አፈ ታሪካዊ ሻምፒዮን"
+      }
+    },
+    "runeVanquisher": {
+      "name": "የሩን ድል አድራጊ",
+      "summary": "በጥልቅ ጽሕፈት {{goal}} ትናንሽ አለቆችን ያሸንፉ።",
+      "tiers": {
+        "1": "አለቃ ገዳይ",
+        "2": "ሩን ሰባሪ",
+        "3": "የበላይ ድል አድራጊ"
+      }
+    },
+    "wordCollector": {
+      "name": "የቃላት ሰብሳቢ",
+      "summary": "በቃላት ገንቢ {{goal}} ቃላትን ያጠናቅቁ።",
+      "tiers": {
+        "1": "ጀማሪ ሰብሳቢ",
+        "2": "የቃላት አፍቃሪ",
+        "3": "የመዝገበ ቃላት ጌታ"
+      }
     }
   },
   "daily": {
@@ -984,6 +1193,26 @@
       "doubleSession": {
         "title": "ድርብ ክፍለ ጊዜ",
         "description": "ዛሬ ሁለት ክፍለ ጊዜዎችን ያጠናቅቁ።"
+      },
+      "bridgePerfect": {
+        "description": "ምንም ልብ ሳያጡ አንድ የቃላት ገንቢ ክፍለ ጊዜ ያጠናቅቁ።",
+        "title": "ፍጹም የቃላት ልምምድ"
+      },
+      "bridgeSession": {
+        "description": "አንድ የቃላት ገንቢ ክፍለ ጊዜ ያጠናቅቁ።",
+        "title": "የቃላት መሻገሪያ"
+      },
+      "bridgeWords": {
+        "description": "በቃላት ገንቢ 5 ቃላትን ያጠናቅቁ።",
+        "title": "ቃል ገንቢ"
+      },
+      "deepScriptCombat": {
+        "description": "በጥልቅ ጽሕፈት 3 ውጊያዎችን ያሸንፉ።",
+        "title": "የዋሻ ተዋጊ"
+      },
+      "deepScriptRun": {
+        "description": "አንድ የጥልቅ ጽሕፈት ጉዞ በድል ያጠናቅቁ።",
+        "title": "የዋሻ ድል አድራጊ"
       }
     },
     "constraints": {
@@ -1126,7 +1355,10 @@
     "classic": "ክላሲክ",
     "special": "ልዩ",
     "polyglot": "ፖሊግሎት",
-    "dedication": "ትጋት"
+    "dedication": "ትጋት",
+    "bridgeBuilder": "የቃላት ገንቢ",
+    "deepScript": "ጥልቅ ጽሕፈት",
+    "letterRiver": "የፊደል ወንዝ"
   },
   "dailyQuests": {
     "catch10Letters": {
@@ -1161,180 +1393,1476 @@
   "reading": {
     "cafeTalk": {
       "conversationGlue": {
-        "title": "Conversation Glue",
-        "subtitle": "Essential discourse markers and connectors"
+        "title": "የውይይት ማያያዣዎች",
+        "subtitle": "አስፈላጊ የንግግር ምልክቶች እና አያያዦች"
       },
       "timeSequencing": {
-        "title": "Time & Sequencing",
-        "subtitle": "Words for expressing when things happen"
+        "title": "ጊዜ እና ቅደም ተከተል",
+        "subtitle": "ነገሮች መቼ እንደሚከሰቱ የሚገልጹ ቃላት"
       },
       "peopleWords": {
-        "title": "People Words",
-        "subtitle": "Pronouns and references to people"
+        "title": "ሰዎችን የሚያመለክቱ ቃላት",
+        "subtitle": "ተውላጠ ስሞች እና ሰዎችን ማመልከቻዎች"
       },
       "coreStoryVerbs": {
-        "title": "Core Story Verbs",
-        "subtitle": "Essential action verbs for storytelling"
+        "title": "ዋና የትረካ ግሶች",
+        "subtitle": "ታሪክ ለመተረክ አስፈላጊ የድርጊት ግሶች"
       },
       "lifeLogistics": {
-        "title": "Life Logistics",
-        "subtitle": "Daily life and practical words"
+        "title": "የኑሮ ጉዳዮች",
+        "subtitle": "የዕለት ተዕለት ሕይወት እና ጠቃሚ ቃላት"
       },
       "reactionsFeelings": {
-        "title": "Reactions & Feelings",
-        "subtitle": "Emotional responses and descriptions"
+        "title": "ምላሾች እና ስሜቶች",
+        "subtitle": "ስሜታዊ ምላሾች እና መግለጫዎች"
       },
       "everydayTopics": {
-        "title": "Everyday Topics",
-        "subtitle": "Common conversation topics and things"
+        "title": "የዕለት ተዕለት ርዕሶች",
+        "subtitle": "የተለመዱ የውይይት ርዕሶች እና ነገሮች"
       }
     },
     "meaning": {
       "so": "ስለዚህ፤ ታዲያ",
-      "but": "but",
-      "well": "well",
-      "actually": "actually",
-      "maybe": "maybe",
-      "probably": "probably",
-      "basically": "basically",
-      "anyway": "anyway",
-      "also": "also",
-      "too": "too (also)",
-      "either": "either",
-      "neither": "neither",
-      "however": "however",
-      "therefore": "therefore",
-      "meanwhile": "meanwhile",
-      "besides": "besides",
-      "instead": "instead",
-      "otherwise": "otherwise",
-      "still": "still",
-      "yet": "yet",
-      "just": "just",
-      "even": "even",
-      "already": "already",
-      "almost": "almost",
-      "quite": "quite",
-      "now": "now",
-      "then": "then",
-      "when": "when",
-      "before": "before",
-      "after": "after",
-      "during": "during",
-      "while": "while",
-      "until": "until",
-      "since": "since",
-      "today": "today",
-      "yesterday": "yesterday",
-      "tomorrow": "tomorrow",
-      "soon": "soon",
-      "later": "later",
-      "early": "early",
-      "late": "late",
-      "always": "always",
-      "never": "never",
-      "sometimes": "sometimes",
-      "often": "often",
+      "but": "ግን",
+      "well": "እንግዲህ",
+      "actually": "በእውነቱ",
+      "maybe": "ምናልባት",
+      "probably": "ሳይሆን አይቀርም",
+      "basically": "በመሠረቱ",
+      "anyway": "ለማንኛውም",
+      "also": "በተጨማሪም",
+      "too": "ደግሞ (እንዲሁ)",
+      "either": "ወይም፤ ወይ",
+      "neither": "ሁለቱም አይደለም",
+      "however": "ሆኖም",
+      "therefore": "ስለዚህ",
+      "meanwhile": "በዚህ መካከል",
+      "besides": "ከዚህም በላይ",
+      "instead": "በምትኩ",
+      "otherwise": "አለበለዚያ",
+      "still": "አሁንም",
+      "yet": "ገና",
+      "just": "ብቻ",
+      "even": "እንኳን",
+      "already": "ቀድሞውኑ",
+      "almost": "ከሞላ ጎደል",
+      "quite": "በመጠኑ",
+      "now": "አሁን",
+      "then": "ከዚያ",
+      "when": "መቼ",
+      "before": "በፊት",
+      "after": "በኋላ",
+      "during": "በ... ወቅት",
+      "while": "እያለ",
+      "until": "እስከ",
+      "since": "ጀምሮ",
+      "today": "ዛሬ",
+      "yesterday": "ትናንት",
+      "tomorrow": "ነገ",
+      "soon": "በቅርቡ",
+      "later": "ቆየት ብሎ",
+      "early": "ቀደም ብሎ",
+      "late": "ዘግይቶ",
+      "always": "ሁልጊዜ",
+      "never": "በጭራሽ",
+      "sometimes": "አንዳንድ ጊዜ",
+      "often": "ብዙ ጊዜ",
       "I": "እኔ",
-      "you": "you",
+      "you": "አንተ፤ አንቺ",
       "he": "እሱ",
-      "she": "she",
+      "she": "እሷ",
       "we": "እኛ",
-      "they": "they",
-      "who": "who",
-      "someone": "someone",
-      "everyone": "everyone",
-      "nobody": "nobody",
-      "friend": "friend",
-      "family": "family",
-      "person": "person",
-      "people": "people",
-      "child": "child",
-      "parent": "parent",
-      "neighbor": "neighbor",
-      "stranger": "stranger",
+      "they": "እነሱ",
+      "who": "ማን",
+      "someone": "የሆነ ሰው",
+      "everyone": "ሁሉም ሰው",
+      "nobody": "ማንም",
+      "friend": "ጓደኛ",
+      "family": "ቤተሰብ",
+      "person": "ሰው",
+      "people": "ሰዎች",
+      "child": "ልጅ",
+      "parent": "ወላጅ",
+      "neighbor": "ጎረቤት",
+      "stranger": "የማያውቁት ሰው",
       "go": "መሄድ",
-      "come": "come",
-      "see": "see",
-      "hear": "hear",
-      "say": "say",
-      "tell": "tell",
-      "ask": "ask",
-      "think": "think",
-      "know": "know",
-      "want": "want",
-      "need": "need",
-      "like": "like (verb)",
-      "love": "love",
-      "hate": "hate",
-      "make": "make",
+      "come": "መምጣት",
+      "see": "ማየት",
+      "hear": "መስማት",
+      "say": "ማለት",
+      "tell": "መንገር",
+      "ask": "መጠየቅ",
+      "think": "ማሰብ",
+      "know": "ማወቅ",
+      "want": "መፈለግ",
+      "need": "ማስፈለግ",
+      "like": "መውደድ",
+      "love": "ማፍቀር",
+      "hate": "መጥላት",
+      "make": "ማዘጋጀት",
       "do": "ማድረግ",
-      "get": "get",
-      "give": "give",
-      "take": "take",
-      "find": "find",
-      "lose": "lose",
-      "try": "try",
-      "eat": "eat",
-      "drink": "drink",
-      "sleep": "sleep",
-      "work": "work",
-      "study": "study",
-      "home": "home",
-      "house": "house",
-      "place": "place",
-      "time": "time",
-      "day": "day",
-      "money": "money",
-      "buy": "buy",
-      "pay": "pay",
-      "help": "help",
-      "wait": "wait",
-      "leave": "leave",
-      "arrive": "arrive",
-      "start": "start",
-      "finish": "finish",
-      "stop": "stop",
-      "happy": "happy",
-      "sad": "sad",
-      "angry": "angry",
-      "scared": "scared",
-      "surprised": "surprised",
-      "tired": "tired",
-      "excited": "excited",
-      "bored": "bored",
-      "worried": "worried",
-      "confused": "confused",
-      "okay": "okay",
-      "fine": "fine",
-      "great": "great",
-      "bad": "bad",
-      "terrible": "terrible",
-      "wonderful": "wonderful",
-      "nice": "nice",
-      "beautiful": "beautiful",
-      "ugly": "ugly",
-      "strange": "strange",
-      "food": "food",
-      "water": "water",
-      "coffee": "coffee",
-      "weather": "weather",
-      "book": "book",
-      "phone": "phone",
-      "car": "car",
-      "street": "street",
-      "city": "city",
-      "country": "country",
-      "language": "language",
-      "word": "word",
-      "thing": "thing",
-      "something": "something",
-      "nothing": "nothing",
-      "everything": "everything",
-      "problem": "problem",
-      "question": "question",
-      "answer": "answer",
-      "idea": "idea"
+      "get": "መቀበል",
+      "give": "መስጠት",
+      "take": "መውሰድ",
+      "find": "ማግኘት (ፈልጎ)",
+      "lose": "ማጣት",
+      "try": "መሞከር",
+      "eat": "መብላት",
+      "drink": "መጠጣት",
+      "sleep": "መተኛት",
+      "work": "መሥራት (ሥራ)",
+      "study": "ማጥናት",
+      "home": "መኖሪያ ቤት",
+      "house": "ቤት",
+      "place": "ቦታ",
+      "time": "ጊዜ",
+      "day": "ቀን",
+      "money": "ገንዘብ",
+      "buy": "መግዛት",
+      "pay": "መክፈል",
+      "help": "መርዳት",
+      "wait": "መጠበቅ",
+      "leave": "መልቀቅ፤ መውጣት",
+      "arrive": "መድረስ",
+      "start": "መጀመር",
+      "finish": "መጨረስ",
+      "stop": "ማቆም",
+      "happy": "ደስተኛ",
+      "sad": "ያዘነ",
+      "angry": "የተናደደ",
+      "scared": "የፈራ",
+      "surprised": "የተገረመ",
+      "tired": "የደከመው",
+      "excited": "የጓጓ",
+      "bored": "የሰለቸው",
+      "worried": "የተጨነቀ",
+      "confused": "ግራ የተጋባ",
+      "okay": "እሺ",
+      "fine": "ደህና",
+      "great": "ግሩም",
+      "bad": "መጥፎ",
+      "terrible": "አስከፊ",
+      "wonderful": "ድንቅ",
+      "nice": "ደስ የሚል",
+      "beautiful": "ውብ",
+      "ugly": "አስቀያሚ",
+      "strange": "ያልተለመደ፤ የሚገርም",
+      "food": "ምግብ",
+      "water": "ውሃ",
+      "coffee": "ቡና",
+      "weather": "የአየር ሁኔታ",
+      "book": "መጽሐፍ",
+      "phone": "ስልክ",
+      "car": "መኪና",
+      "street": "መንገድ",
+      "city": "ከተማ",
+      "country": "አገር",
+      "language": "ቋንቋ",
+      "word": "ቃል",
+      "thing": "ነገር",
+      "something": "የሆነ ነገር",
+      "nothing": "ምንም ነገር",
+      "everything": "ሁሉም ነገር",
+      "problem": "ችግር",
+      "question": "ጥያቄ",
+      "answer": "መልስ",
+      "idea": "ሐሳብ",
+      "boker": "ጥዋት",
+      "emet": "እውነት",
+      "erev": "ምሽት",
+      "goodbye": "ደህና ሁን፤ ቻው",
+      "hello": "ሰላም",
+      "ken": "አዎ",
+      "lehitraot": "ደህና ሁን፤ እንገናኝ",
+      "no": "አይ",
+      "please": "እባክዎ",
+      "shalom": "ሰላም፤ ደህና ሁን",
+      "sorry": "ይቅርታ",
+      "todah": "አመሰግናለሁ",
+      "torah": "ቶራ፤ የአይሁድ ሕግ",
+      "tov": "ጥሩ",
+      "yes": "አዎ"
+    },
+    "accepted": "ተቀባይነት አግኝቷል",
+    "answer": "መልስ",
+    "back": "ተመለስ",
+    "hideAnswer": "መልስ ደብቅ",
+    "instruction": "ይጻፉና Space ይጫኑ",
+    "meaningNotPronunciation": "ይህ ትርጉሙ ነው። አሁን ቃሉ እንዴት እንደሚነበብ ይጻፉ።",
+    "mobileInstruction": "ትርጉሙን ይጻፉና ለመቀጠል ቀጣይን ይንኩ",
+    "next": "ቀጣይ",
+    "results": {
+      "back": "ተመለስ",
+      "meaning": "ትርጉም",
+      "practiceWord": "ቃሉን ተለማመድ",
+      "title": "የንባብ ውጤቶች",
+      "translation": "ትርጉም",
+      "tryAgain": "እንደገና ሞክር",
+      "yourAnswer": "የእርስዎ መልስ"
+    },
+    "showAnswer": "መልስ አሳይ",
+    "streak": "ተከታታይ",
+    "textNotFound": "የንባብ ጽሑፉ አልተገኘም።",
+    "typeHere": "ትርጉም ይጻፉ...",
+    "word": "ቃል"
+  },
+  "bridgeBuilder": {
+    "vocabJourney": {
+      "optionBridgeBuilderSubtitle": "በተመሩ ትምህርቶች የቃላት ክምችትዎን ይገንቡ።",
+      "optionBridgeBuilderTitle": "ተማር — ድልድይ ገንቢ",
+      "packActionContinue": "ቀጥል",
+      "packActionReview": "ከልስ",
+      "packActionStart": "ጀምር",
+      "packSceneDone": "ተጠናቋል",
+      "packStatusComplete": "ተጠናቋል",
+      "packStatusCurrent": "የአሁኑ",
+      "packStatusLocked": "ተቆልፏል",
+      "packStatusNext": "ቀጣይ",
+      "packsInSection": "በ{{section}} ውስጥ ያሉ ጥቅሎች",
+      "pickPackInSection": "ከዚህ ክፍል ጥቅል ይምረጡ።",
+      "readInContextDone": "ትዕይንቱ ተጠናቋል — በማንኛውም ጊዜ እንደገና ይጫወቱ።",
+      "sectionPackCount": "{{section}} · {{count}} ጥቅሎች",
+      "sectionPackDrawer": "የ{{section}} ጥቅሎች",
+      "sectionPackTray": "በ{{section}} ውስጥ ያሉ ጥቅሎች",
+      "showAllPacks": "ሁሉንም ጥቅሎች አሳይ",
+      "wordDetailsUnavailable": "ዝርዝሮች አይገኙም"
+    }
+  },
+  "conversation": {
+    "beat": {
+      "almostThere": "ሊደርሱ ነው!",
+      "correct": "ትክክል!",
+      "errorNoLine": "መስመሩ አልተገኘም",
+      "errorUnknownModule": "ያልታወቀ የሞጁል ዓይነት",
+      "exit": "ውጣ",
+      "keepGoing": "ልምምድዎን ይቀጥሉ!",
+      "next": "ቀጥል",
+      "progress": "እርምጃ {{current}} ከ{{total}}",
+      "savePhrase": "ሐረጉን ለክለሳ (SRS) አስቀምጥ",
+      "transcript": "የጽሑፍ ግልባጭ",
+      "transcriptTitle": "ቀዳሚ እርምጃዎች"
+    },
+    "brief": {
+      "back": "ወደ ሁኔታዎች ተመለስ",
+      "difficulty": "የክብደት ደረጃ",
+      "goal1": "የተለመዱ የዕብራይስጥ ሐረጎችን መለየትና መረዳት",
+      "goal2": "ትክክለኛ አጠራርን መለማመድ",
+      "goal3": "የማስታወስ እና የመጻፍ ቅልጥፍናን ማዳበር",
+      "goal4": "የዕብራይስጥ ቃላትን ከእውነተኛ አጠቃቀም ጋር ማገናኘት",
+      "goals": "የመማር ግቦች",
+      "modulesDescription": "እያንዳንዱን ሐረግ በእነዚህ መልመጃዎች ይለማመዳሉ፦",
+      "noRouteStops": "ለዚህ ውይይት እስካሁን የጉዞ ማቆሚያዎች የሉም።",
+      "phrases": "ሐረጎች",
+      "practiceModules": "የልምምድ ሞጁሎች",
+      "start": "ልምምድ ጀምር",
+      "tip1": "የአፍ መፍቻ ተናጋሪ አጠራርን ለመስማት የድምፅ ቁልፉን ይጠቀሙ",
+      "tip2": "በኋላ መከለስ የሚፈልጓቸውን ሐረጎች ያስቀምጡ",
+      "tip3": "ጊዜ ይውሰዱ - ችኮላ የለም!",
+      "tips": "ምክሮች",
+      "totalBeats": "ጠቅላላ እርምጃዎች"
+    },
+    "card": {
+      "description": "በይነተገናኝ መልመጃዎች የእውነተኛ ሕይወት የዕብራይስጥ ውይይቶችን ይለማመዱ",
+      "feature1": "ያዳምጡ",
+      "feature2": "ይናገሩ",
+      "feature3": "ይጻፉ",
+      "feature4": "ይምረጡ",
+      "title": "የውይይት ልምምድ"
+    },
+    "list": {
+      "back": "ተመለስ",
+      "beats": "እርምጃዎች",
+      "continue": "ልምምድ ቀጥል",
+      "difficulty": {
+        "easy": "ቀላል",
+        "hard": "ከባድ",
+        "medium": "መካከለኛ"
+      },
+      "empty": "እስካሁን ምንም ሁኔታዎች የሉም",
+      "intro": {
+        "description": "እያንዳንዱ ሁኔታ በማዳመጥ፣ በመናገር እና በመጻፍ መልመጃዎች ጠቃሚ ሐረጎችን ያስተምርዎታል።",
+        "title": "በውይይት ይማሩ"
+      },
+      "phrases": "ሐረጎች",
+      "practiced": "የተለማመዷቸው",
+      "progress": "እድገት",
+      "start": "መማር ጀምር",
+      "subtitle": "ከእውነተኛ ሕይወት የተወሰዱ የዕብራይስጥ ውይይቶችን ይለማመዱ",
+      "subtitleDualRole": "የውይይቱን ሁለቱንም ወገኖች ይለማመዱ",
+      "title": "የውይይት ልምምድ",
+      "titleDualRole": "የሁለት ሚና ውይይቶች",
+      "unavailable": "ለዚህ ቋንቋ የውይይት ልምምድ እስካሁን የለም።"
+    },
+    "modeSelector": {
+      "subtitle": "የልምምድ ሁነታዎን ይምረጡ",
+      "title": "የውይይት ልምምድ"
+    },
+    "modules": {
+      "buildLine": {
+        "answerLabel": "የእርስዎ መስመር",
+        "check": "አረጋግጥ",
+        "emptyAnswer": "አረፍተ ነገሩን ለመገንባት ከታች ያሉትን ቃላት ይንኩ",
+        "hint": "የቃላቱን ካርዶች በትክክለኛው ቅደም ተከተል ይንኩ።",
+        "instruction": "መስመሩን ይገንቡ",
+        "reset": "ዳግም አስጀምር",
+        "targetLabel": "ይህን ትርጉም ይገንቡ",
+        "wordBankLabel": "የቃላት ማከማቻ"
+      },
+      "chooseReply": {
+        "contextLabel": "እንዴት ይመልሳሉ?",
+        "hideTransliterations": "አጠራር ደብቅ",
+        "hint": "ለዚህ ቅጽበት የሚስማማውን መስመር ይምረጡ።",
+        "instruction": "ምላሹን ይምረጡ",
+        "showTransliterations": "አጠራር አሳይ"
+      },
+      "correct": "ትክክል!",
+      "guidedReplyChoice": {
+        "contextLabel": "ማለት የሚፈልጉት፦",
+        "description": "ከበርካታ አማራጮች ትክክለኛውን የዕብራይስጥ ሐረግ ይምረጡ",
+        "hideTransliterations": "አጠራር ደብቅ",
+        "hint": "ትክክለኛውን የዕብራይስጥ ምላሽ ይምረጡ",
+        "instruction": "የዕብራይስጡን ሐረግ ይምረጡ",
+        "name": "የዕብራይስጥ ምላሽ ምረጥ",
+        "showTransliterations": "አጠራር አሳይ"
+      },
+      "incorrect": "አልተሳካም። ትክክለኛው መልስ ይህ ነው፦",
+      "listenMeaningChoice": {
+        "description": "ዕብራይስጡን ያዳምጡና ትክክለኛውን የእንግሊዝኛ ትርጉም ይምረጡ",
+        "hint": "ድምፁን ያጫውቱና ትክክለኛውን የእንግሊዝኛ ትርጉም ይምረጡ",
+        "instruction": "ያዳምጡና ትርጉሙን ይምረጡ",
+        "name": "አዳምጥና ትርጉም ምረጥ",
+        "playHint": "የዕብራይስጡን ሐረግ ለመስማት ጠቅ ያድርጉ"
+      },
+      "partial": "ተቃርበዋል! ከታች ያለውን ትክክለኛ መልስ ይመልከቱ።",
+      "readAndMatch": {
+        "hint": "ሙሉውን መስመር ያንብቡ፣ ከዚያ የሚዛመደውን ይምረጡ።",
+        "instruction": "ያንብቡ እና ያዛምዱ",
+        "submitHint": "ለማስገባት የተመረጠውን መልስ እንደገና ይንኩ"
+      },
+      "shadowRepeat": {
+        "description": "የዕብራይስጡን ሐረግ ያዳምጡና ጮክ ብለው ይድገሙት",
+        "encouragement": "ተከትሎ መድገም ለአጠራር የጡንቻ ትውስታን ለማዳበር ይረዳል",
+        "feedback": "ግሩም ልምምድ!",
+        "hebrewLabel": "ዕብራይስጥ",
+        "hideText": "ጽሑፍ ደብቅ",
+        "hint": "ሐረጉን ያዳምጡ እና ጮክ ብለው ይድገሙት",
+        "instruction": "ተከትለው ይድገሙ",
+        "name": "ተከትለህ ድገም",
+        "playHint": "የሚያስፈልግዎትን ያህል ጊዜ ያዳምጡ",
+        "pronunciationLabel": "አጠራር",
+        "showText": "ለእገዛ ጽሑፉን አሳይ",
+        "skip": "ለአሁን ዝለል",
+        "success": "ተናገርኩት!"
+      },
+      "speechLineRecognition": {
+        "emptyTranscript": "የተናገሩት መስመር እዚህ ይታያል።",
+        "error": "በግልጽ መስማት አልቻልኩም። እንደገና ይሞክሩ ወይም ለአሁን ይዝለሉ።",
+        "heardLabel": "የሰማሁት",
+        "heardResponse": "የተሰማው፦ {{transcript}}",
+        "hint": "መጀመሪያ ያዳምጡ፣ ከዚያ ማይኩን ተጭነው የዕብራይስጡን አረፍተ ነገር ይናገሩ።",
+        "instruction": "መስመሩን ጮክ ብለው ይናገሩ",
+        "kicker": "የድምፅ ማሟሟቂያ",
+        "listening": "በማዳመጥ ላይ...",
+        "matchGood": "የሚዛመድ ይመስላል።",
+        "matchLow": "ገና የተቀራረበ አይመስልም።",
+        "matchPartial": "ተቃርቧል። አንዳንድ ቃላት ሳይጎድሉ አልቀሩም።",
+        "missingWords": "የጎደሉ፦ {{words}}",
+        "skip": "ዝለል",
+        "skipped": "የድምፅ ሙከራው ተዘሏል",
+        "startListening": "መናገር ጀምር",
+        "stopListening": "ማዳመጥ አቁም",
+        "submit": "ይህን መልስ ተጠቀም",
+        "targetLabel": "የሚባለው መስመር",
+        "unsupported": "የድምፅ ማወቂያ በዚህ አሳሽ ላይ እስካሁን አይገኝም። ለአሁን ዝለልን ይጠቀሙ፣ ወይም ማይክሮፎን መጠቀም በሚችል መሣሪያ ላይ Chrome/Edge ይሞክሩ።"
+      },
+      "submit": "አስገባ",
+      "typeInput": {
+        "contextLabel": "ማለት የሚፈልጉት፦",
+        "correctAnswer": "ትክክለኛው መልስ፦",
+        "description": "የዕብራይስጡን ሐረግ ወይም አጠራሩን በላቲን ፊደል ይጻፉ",
+        "hebrew": "ዕብራይስጥ",
+        "hint": "ጠቃሚ ምክር፦ ለአጠራር እገዛ ድምፁን ያዳምጡ",
+        "hintHebrew": "የዕብራይስጡን ሐረግ ይጻፉ",
+        "hintTranslit": "አጠራሩን በላቲን ፊደላት ይጻፉ",
+        "instruction": "መልሱን ይጻፉ",
+        "name": "መልሱን ጻፍ",
+        "placeholderHebrew": "በዕብራይስጥ ይጻፉ...",
+        "placeholderTranslit": "አጠራሩን በላቲን ፊደላት ይጻፉ...",
+        "switchToEnglish": "እንግሊዝኛ አሳይ",
+        "switchToHebrew": "ወደ ዕብራይስጥ ቀይር",
+        "switchToTranslit": "ወደ ላቲን ፊደል አጠራር ቀይር",
+        "transliteration": "አጠራር በላቲን ፊደል"
+      }
+    },
+    "recap": {
+      "accuracy": "ትክክለኛነት",
+      "beatsCompleted": "የተጠናቀቁ እርምጃዎች",
+      "breakdown": "የአፈጻጸም ዝርዝር",
+      "completed": "ክፍለ ጊዜው ተጠናቋል",
+      "correct": "ትክክል",
+      "excellent": "እጅግ በጣም ጥሩ!",
+      "excellentMsg": "እነዚህን ሐረጎች እየተካኑ ነው!",
+      "finish": "ጨርስ",
+      "good": "ጥሩ ጥረት!",
+      "goodMsg": "ልምምድዎን ከቀጠሉ ይሻሻላሉ!",
+      "great": "ግሩም ሥራ!",
+      "greatMsg": "ጠንካራ እድገት እያሳዩ ነው!",
+      "incorrect": "ስህተት",
+      "keepGoing": "ቀጥሉ!",
+      "keepGoingMsg": "መማር ጊዜ ይወስዳል - በትክክለኛው መንገድ ላይ ነዎት!",
+      "partial": "በከፊል",
+      "phrasesPracticed": "የተለማመዷቸው ሐረጎች",
+      "practiceAgain": "እንደገና ተለማመድ",
+      "reviewSaved": "የተቀመጡትን ከልስ",
+      "savedCount": "{{count}} ሐረጎችን ለክለሳ አስቀምጠዋል",
+      "savedPhrases": "የተቀመጡ ሐረጎች",
+      "reviewShort": "ክለሳ"
+    },
+    "scenarios": {
+      "at-home": {
+        "subtitle": "ስለ ቤትና ቤተሰብ ይነጋገሩ",
+        "title": "በቤት ውስጥ"
+      },
+      "food-eating": {
+        "subtitle": "ምግብ ይዘዙና ስለ ምግቦች ይነጋገሩ",
+        "title": "ምግብ እና አመጋገብ"
+      },
+      "greetings-introductions": {
+        "subtitle": "በዕብራይስጥ ሰላምታ ይለዋወጡና ይተዋወቁ",
+        "title": "ሰላምታ እና ትውውቅ"
+      },
+      "numbers-time": {
+        "subtitle": "ጊዜንና ብዛትን ይግለጹ",
+        "title": "ቁጥሮች እና ጊዜ"
+      }
+    }
+  },
+  "journey": {
+    "banner": {
+      "stage": "ደረጃ {{number}} ከ{{total}} · {{label}}"
+    },
+    "chip": {
+      "reinforcement": "ማጠናከሪያ · በሁሉም ደረጃ",
+      "stage": "ደረጃ {{number}} · {{label}}",
+      "stagesReadConversation": "ደረጃ 3–4 · አረፍተ ነገሮች እና ውይይት"
+    },
+    "intro": {
+      "howTitle": "እንዴት እንደሚማሩት",
+      "laterCta": "ምናልባት በኋላ",
+      "modesTitle": "በዚህ ደረጃ ያሉ ጨዋታዎች",
+      "playCta": "ተጫወት",
+      "stageTitle": "ደረጃ {{number}}፦ {{label}}",
+      "startCta": "{{label}} ጀምር",
+      "unlockedBanner": "አዲስ ደረጃ ተከፍቷል!",
+      "whatTitle": "ምን እንደሚማሩ"
+    },
+    "modes": {
+      "bridgeBuilder": "ድልድይ ገንቢ",
+      "conversation": "Cafe Talk",
+      "dailyReview": "ዕለታዊ ክለሳ",
+      "deepScript": "Deep Script",
+      "letterRiver": "የፊደል ወንዝ",
+      "loosePlanks": "የተለቀቁ ሰሌዳዎች",
+      "reading": "የንባብ ትዕይንቶች",
+      "sentences": "የአረፍተ ነገር ልምምድ"
+    },
+    "nextStep": {
+      "nextUp": "ቀጣይ ደረጃ፦ {{label}}",
+      "startCta": "{{label}} ጀምር",
+      "unlockedTitle": "ወደ ፊት ለመሄድ ዝግጁ ነዎት፦ {{label}} ተከፍቷል!"
+    },
+    "reinforcement": {
+      "dailyReview": "የተማሩትን ሁሉ በየጊዜ ልዩነት ይከልሱ",
+      "deepScript": "ፊደላትን፣ ቃላትን እና አረፍተ ነገሮችን የሚያጠናክሩ የዋሻ ጉዞዎች"
+    },
+    "stages": {
+      "conversation": {
+        "label": "ውይይት",
+        "tagline": "በንግግር ውስጥ ይጠቀሙበት"
+      },
+      "letters": {
+        "label": "ፊደላት",
+        "tagline": "ፊደላትን ይለዩ"
+      },
+      "reading": {
+        "label": "አረፍተ ነገሮች እና ንባብ",
+        "tagline": "አረፍተ ነገሮችን ያንብቡ እና ይገንቡ"
+      },
+      "words": {
+        "label": "ቃላት",
+        "tagline": "ይናገሩ እና የቃላት እውቀትዎን ያስፉ"
+      }
+    },
+    "testOut": {
+      "failedBody": "ልምምድዎን ይቀጥሉ — በቅርቡ ይደርሳሉ።",
+      "failedTitle": "ገና ትንሽ ይቀራል",
+      "passedBody": "ቀጣዩ ደረጃ አሁን ተከፍቷል።",
+      "passedTitle": "አልፈዋል!"
+    },
+    "unlock": {
+      "conversation": {
+        "progress": "ከ{{target}} የንባብ ትዕይንቶች {{current}} ተጠናቀዋል",
+        "remaining": "ለመክፈት ተጨማሪ {{remaining}} ትዕይንቶች",
+        "requirement": "{{target}} የንባብ ትዕይንቶችን ያጠናቅቁ"
+      },
+      "letters": {
+        "requirement": "ከመጀመሪያው ጀምሮ ይገኛል"
+      },
+      "reading": {
+        "progress": "ከ{{target}} የቃላት ጥቅሎች {{current}} ተጠናቀዋል",
+        "remaining": "ለመክፈት ተጨማሪ {{remaining}} ጥቅሎች",
+        "requirement": "በድልድይ ገንቢ {{target}} የቃላት ጥቅሎችን ያጠናቅቁ"
+      },
+      "words": {
+        "progress": "ከ{{target}} ፊደላት {{current}} ተለማምደዋል",
+        "remaining": "ለመክፈት ተጨማሪ {{remaining}} ፊደላት",
+        "requirement": "በፊደል ወንዝ {{target}} ፊደላትን ይለማመዱ"
+      }
+    }
+  },
+  "packScene": {
+    "brief": {
+      "back": "ተመለስ",
+      "goalLabel": "ግብ፦ ",
+      "sceneLabel": "ትዕይንት",
+      "start": "ትዕይንቱን ጀምር",
+      "title": "በአውድ ውስጥ ልምምድ"
+    },
+    "buildLine": {
+      "answerPlaceholder": "መልስዎን ለመገንባት ቃላትን ይንኩ",
+      "continue": "ቀጥል",
+      "correctMessage": "ጥሩ መልስ።",
+      "tapHint": "ለመልስዎ ቃላቱን ይምረጡ።",
+      "tryAgain": "እንደገና ሞክር",
+      "tryAgainMessage": "መልሱ ይህ አይደለም። እንደገና መሞከር ወይም መቀጠል ይችላሉ።"
+    },
+    "chooseReply": {
+      "continue": "ቀጥል",
+      "correctMessage": "ይህ በትዕይንቱ ውስጥ ይስማማል።",
+      "wrongMessage": "ይህ ለዚህ ቅጽበት አይስማማም።"
+    },
+    "recap": {
+      "finish": "ወደ ጉዞው ተመለስ",
+      "title": "ትዕይንቱ ተጠናቋል!",
+      "youRecognised": "የለዩዋቸው",
+      "youUsed": "የተጠቀሙባቸው"
+    },
+    "scene": {
+      "exit": "ከትዕይንቱ ውጣ"
+    },
+    "spotWords": {
+      "continue": "ቀጥል",
+      "hint": "ከጥቅልዎ የሆኑትን ቃላት ይንኩ።",
+      "instruction": "የሚያውቋቸውን ቃላት ያግኙ",
+      "lineLabel": "ከጥቅልዎ የሚያውቋቸውን ቃላት ይንኩ",
+      "packWordsFound": "የጥቅል ቃላት ተገኝተዋል",
+      "tapHint": "ከዚህ ጥቅል የሚያውቋቸውን ቃላት ይንኩ።"
+    },
+    "unavailable": {
+      "back": "ተመለስ",
+      "missingLinesCount": "{{count}} መስመር(ሮች) ገና አልተተረጎሙም።"
+    }
+  },
+  "postGame": {
+    "actions": {
+      "home": "ዋና ገጽ",
+      "playAgain": "እንደገና ተጫወት"
+    },
+    "levelUp": {
+      "more": "+{count} ተጨማሪ ፊደላት ተዘምነዋል",
+      "nextReview": "ቀጣይ ክለሳ በ",
+      "title": "የእድገት ማሻሻያ"
+    },
+    "missed": {
+      "hint": "እነዚህ ፊደላት በሚቀጥለው ክፍለ ጊዜዎ በብዛት ይታያሉ!",
+      "title": "የሚከለሱ ፊደላት"
+    },
+    "stats": {
+      "accuracyLabel": "ትክክለኛነት",
+      "heartsLabel": "ልቦች",
+      "lettersLabel": "ፊደላት",
+      "scoreLabel": "ነጥብ"
+    },
+    "subtitle": "ግሩም ሥራ! ውጤትዎ ይህ ነው፦",
+    "title": "ክፍለ ጊዜው ተጠናቋል!"
+  },
+  "srs": {
+    "maturity": {
+      "learning": "በመማር ላይ",
+      "mature": "የበሰለ",
+      "young": "አዲስ"
+    }
+  },
+  "ui": {
+    "achievementShareCard": {
+      "brand": "የፊደል ወንዝ",
+      "continue": "ቀጥል",
+      "dismiss": "አሰናብት",
+      "languages": {
+        "amharic": "አማርኛ",
+        "arabic": "ዓረብኛ",
+        "bengali": "ቤንጋሊ",
+        "english": "እንግሊዝኛ",
+        "french": "ፈረንሳይኛ",
+        "hebrew": "ዕብራይስጥ",
+        "hindi": "ሂንዲ",
+        "japanese": "ጃፓንኛ",
+        "mandarin": "ማንዳሪን",
+        "portuguese": "ፖርቹጋልኛ",
+        "russian": "ሩሲያኛ",
+        "spanish": "ስፓኒሽ"
+      },
+      "levelShort": "ደረጃ {{level}}",
+      "player": "ተጫዋች"
+    },
+    "achievementsView": {
+      "allAchievements": "ሁሉም ስኬቶች ({{count}})",
+      "claimStars": "+{{stars}} ተቀበል",
+      "claimableAwards": "ለመቀበል የተዘጋጁ ሽልማቶች",
+      "claimingReward": "ሽልማቱን በመቀበል ላይ...",
+      "completeMilestones": "{{count}} ምዕራፎችን ያጠናቅቁ።",
+      "completeOneMilestone": "{{count}} ምዕራፍ ያጠናቅቁ።",
+      "currentMilestone": "የአሁኑ ምዕራፍ • {{name}}",
+      "groups": {
+        "bridgeBuilder": "ድልድይ ገንቢ",
+        "deepScript": "ጥልቅ ጽሕፈት",
+        "letterRiver": "የፊደል ወንዝ",
+        "moreAchievements": "ተጨማሪ ስኬቶች"
+      },
+      "level": "ደረጃ {{level}}",
+      "mostRecent": "የቅርብ ጊዜ",
+      "noAchievements": "እስካሁን ምንም ስኬቶች የሉም።",
+      "noClaimable": "አሁን ለመቀበል የሚቻል ስኬት የለም።",
+      "noInProgress": "እስካሁን በሂደት ላይ ያለ ምዕራፍ የለም።",
+      "noInProgressSection": "በዚህ ክፍል በሂደት ላይ ያለ ምዕራፍ የለም።",
+      "percentCompleted": "{{percent}}% ተጠናቋል",
+      "polyglotPioneer": "የብዙ ቋንቋ ፈር ቀዳጅ",
+      "polyglotPioneerSummary": "5 የተለያዩ የቋንቋ መንገዶችን አጠናቅቀዋል።",
+      "upcomingMilestones": "ቀጣይ ምዕራፎች",
+      "xpToLevel": "ለደረጃ {{level}} {{current}} / {{total}} XP"
+    },
+    "app": {
+      "skipToContent": "ወደ ይዘቱ ዝለል"
+    },
+    "archiveScreen": {
+      "addedToCombat": "ወደ ቀጣዩ ውጊያዎ ታክሏል",
+      "collect": "ሰብስብ",
+      "collected": "ተሰብስቧል",
+      "insight": "ጥንታዊ ጽሑፎችን ያጠናሉ፣ የፊደላት ቅጦችንም ይረዳሉ።",
+      "title": "የመዝገብ ክፍል"
+    },
+    "battleTransition": {
+      "bossEncounter": "ከአለቃ ጋር ፍልሚያ",
+      "encounter": "ፍልሚያ"
+    },
+    "bridgeBuilderGame": {
+      "back": "ተመለስ",
+      "bridgeCollapsed": "ድልድዩ ፈረሰ!",
+      "bridgeComplete": "ድልድዩ ተጠናቋል!",
+      "bridgeGaveOut": "ድልድዩ ፈርሷል። ወደ ውይይቱ ከመሄድዎ በፊት እንደገና ይዘጋጁ።",
+      "buildAgain": "እንደገና ገንባ",
+      "continueToChat": "ወደ ውይይት ቀጥል",
+      "heartsLabel": "ከ{{maxHearts}} ልቦች {{hearts}}",
+      "next": "ቀጣይ",
+      "points": "{{count}} ነጥቦች",
+      "pts": "ነጥብ"
+    },
+    "bridgeBuilderSetup": {
+      "alreadyKnow": "ቀድሞውንም {{language}} በመጠኑ ያውቃሉ?",
+      "backToGuided": "ወደ ተመራው ተመለስ",
+      "bridgeBuilder": "ድልድይ ገንቢ",
+      "bridgeBuilderComplete": "ድልድይ ገንቢ ተጠናቋል",
+      "bridgeBuilderNotComplete": "ድልድይ ገንቢ አልተጠናቀቀም",
+      "complete": "ተጠናቋል",
+      "continue": "ቀጥል",
+      "continueDeepScript": "ጥልቅ ጽሕፈትን ቀጥል",
+      "continueVocabBuilder": "የቃላት ገንቢን ቀጥል",
+      "deepScript": "ጥልቅ ጽሕፈት",
+      "deepScriptComplete": "ጥልቅ ጽሕፈት ተጠናቋል",
+      "deepScriptDone": "ጥልቅ ጽሕፈት አልቋል",
+      "deepScriptFloor": "የጥልቅ ጽሕፈት ወለል",
+      "deepScriptFloorDesc": "ከዚህ ጥቅል የተገነባ የዋሻ ወለል",
+      "deepScriptNotComplete": "ጥልቅ ጽሕፈት አልተጠናቀቀም",
+      "difficultyBand": {
+        "Advanced": "የላቀ",
+        "Core": "ዋና",
+        "Starter": "ጀማሪ"
+      },
+      "expertTitle": "ቤተ-መጽሐፍትዎን ይፈልጉ እና ያጣሩ",
+      "floatingPlanksComplete": "ተንሳፋፊ ሰሌዳዎች ተጠናቋል",
+      "floatingPlanksNotComplete": "ተንሳፋፊ ሰሌዳዎች አልተጠናቀቀም",
+      "fullyCompleted": "ሙሉ በሙሉ ተጠናቋል",
+      "goalTitle": "ዛሬ ምን ማድረግ ይፈልጋሉ?",
+      "goals": {
+        "all": "ሁሉም ግቦች",
+        "ask-questions": "ጥያቄዎችን መጠየቅ",
+        "connect-ideas": "ሐሳቦችን ማያያዝ",
+        "reading-patterns": "የንባብ ቅጦች",
+        "sound-natural": "ተፈጥሯዊ አነጋገር",
+        "time-and-sequence": "ጊዜ እና ቅደም ተከተል"
+      },
+      "lastUsedDeepScript": "መጨረሻ የተጠቀሙት፦ ጥልቅ ጽሕፈት",
+      "lastUsedVocabBuilder": "መጨረሻ የተጠቀሙት፦ የቃላት ገንቢ",
+      "loosePlanks": "የተለቀቁ ሰሌዳዎች",
+      "minutes": "{{count}} ደቂቃ",
+      "newCount": "{{count}} አዲስ",
+      "notCompleted": "አልተጠናቀቀም",
+      "packCheckComplete": "የ{{pack}} የቃላት ፍተሻ ተጠናቋል — መለማመድዎን ይቀጥሉ!",
+      "packCount": "{{count}} ጥቅሎች",
+      "partiallyCompleted": "በከፊል ተጠናቋል",
+      "planksDone": "ሰሌዳዎቹ አልቀዋል",
+      "play": "ተጫወት",
+      "primaryType": {
+        "connector": "አያያዥ",
+        "mixed": "ድብልቅ",
+        "noun": "ስም",
+        "phrase": "ሐረግ",
+        "reading-pattern": "የንባብ ቅጥ",
+        "verb": "ግስ"
+      },
+      "progressDots": "የሂደት ነጥቦች",
+      "quickWordCheck": "ፈጣን የቃላት ፍተሻ",
+      "quickWordCheckDesc": "እነዚህን ቀድሞ ያውቃሉ? መግቢያውን ይዝለሉ",
+      "quizCovered": "በችሎታ ፍተሻ ጥያቄ ተሸፍኗል",
+      "quizPassed": "ፈተናውን አልፈዋል!",
+      "readyForSentences": "ለአረፍተ ነገር ልምምድ ዝግጁ፦ {{packs}}",
+      "reviewCount": "{{count}} ለክለሳ",
+      "reviewDueNow": "የክለሳ ጊዜ ደርሷል",
+      "reviewLocked": "ክለሳን ለመክፈት መጀመሪያ አንድ ጥቅል ያጠናቅቁ።",
+      "reviewSummary": "{{due}} ለክለሳ · {{weak}} ደካማ ንጥሎች",
+      "searchPlaceholder": "ጥቅሎችን ወይም ግቦችን ፈልግ",
+      "sentenceReady": "አሁን ለአረፍተ ነገር ዝግጁ!",
+      "skillCheckComplete": "የችሎታ ፍተሻ ተጠናቋል — ተጨማሪ ቃላትን ለማረጋገጥ መለማመድዎን ይቀጥሉ!",
+      "skillCheckDesc": "የተካኗቸውን ጥቅሎች ለመክፈት ፈጣን የችሎታ ፍተሻ ይውሰዱ",
+      "sortDifficulty": "ክብደት",
+      "sortRecommended": "የሚመከር",
+      "sortTime": "አጭሩ ጊዜ",
+      "start": "ጀምር",
+      "startDueReview": "የደረሰውን ክለሳ ጀምር",
+      "statusDone": "ተጠናቋል",
+      "statusLocked": "ተቆልፏል",
+      "statusNew": "አዲስ",
+      "statusStarted": "ተጀምሯል",
+      "tabAdvancedTools": "የላቁ መሣሪያዎች",
+      "tabAllPacks": "ሁሉም ጥቅሎች",
+      "tabBrowseByGoal": "በግብ አስስ",
+      "tabJourney": "ጉዞ",
+      "vocabBuilder": "የቃላት ገንቢ",
+      "vocabBuilderDesc": "የተዋቀረ የጥቅል ልምምድ",
+      "vocabularyViews": "የቃላት እይታዎች",
+      "wordConfirmed": "ከችሎታ ፍተሻዎ {{count}} ቃል ተረጋግጧል",
+      "wordConfirmedInPack": "በ{{pack}} {{correct}}/{{total}} ቃል ተረጋግጧል",
+      "wordCount": "{{count}} ቃላት",
+      "wordsConfirmed": "ከችሎታ ፍተሻዎ {{count}} ቃላት ተረጋግጠዋል",
+      "wordsConfirmedInPack": "በ{{pack}} {{correct}}/{{total}} ቃላት ተረጋግጠዋል"
+    },
+    "combatScreen": {
+      "battle": "ውጊያ",
+      "chooseRune": "ሩን ይምረጡ",
+      "consonants": "ተነባቢዎች",
+      "generateLetter": "ፊደል ፍጠር",
+      "letterTray": "የፊደል ሰሌዳ",
+      "loading": "በመጫን ላይ...",
+      "openGameMenu": "የጨዋታ ምናሌን ክፈት",
+      "overwhelmed": "ከአቅም በላይ ሆኗል...",
+      "proceed": "ቀጥል",
+      "vowels": "አናባቢዎች",
+      "wordVanquished": "ቃሉ ተሸንፏል!"
+    },
+    "conversationRecap": {
+      "againShort": "እንደገና"
+    },
+    "dailyView": {
+      "claimAll": "ሁሉንም ተቀበል +{{stars}}",
+      "claimReward": "+{{reward}} ተቀበል",
+      "claimedOn": "{{date}} ላይ ተቀብለዋል",
+      "claimedToday": "ዛሬ ተቀብለዋል",
+      "claiming": "በመቀበል ላይ…",
+      "complete": "ተጠናቋል",
+      "inProgress": "በሂደት ላይ",
+      "inProgressEllipsis": "በሂደት ላይ…",
+      "keepGoing": "ይቀጥሉ!",
+      "loading": "ዕለታዊ ፍለጋዎችን በመጫን ላይ…",
+      "modes": {
+        "bridgeBuilder": "የቃላት ገንቢ",
+        "deepScript": "ጥልቅ ጽሕፈት",
+        "letterRiver": "የፊደል ወንዝ"
+      },
+      "questComplete": "ፍለጋ ተጠናቋል",
+      "questReward": "የፍለጋ ሽልማት",
+      "rewardCollected": "ሽልማት ተሰብስቧል",
+      "tipFocus": "ትኩረት የሚቆጥረው {{letter}} የያዙ ፍጹም መያዣዎችን ነው — በጥንቃቄ ይጣሉ።",
+      "tipSpice": "ቅመም ገደብዎን ይፈትሻል — ጀምርን ከመጫንዎ በፊት ቅንብሩን ያብሩ እና እሱን ለማሟላት አንድ ክፍለ ጊዜ ይጨርሱ።",
+      "tipWarmup": "ማሞቂያ የሚጠናቀቀው ሁለት ሙሉ የጨዋታ ክፍለ ጊዜዎችን ሲጨርሱ ነው።",
+      "tipsTitle": "ለዛሬው ሩጫ ጠቃሚ ምክሮች"
+    },
+    "deepScriptMode": {
+      "gameMenu": "የጨዋታ ምናሌ",
+      "menu": "ምናሌ",
+      "resume": "ቀጥል",
+      "settings": "ቅንብሮች"
+    },
+    "dualRoleModeSelector": {
+      "back": "ተመለስ",
+      "dualRoleDescription": "በአጫጭር ውይይቶች ውስጥ ተናጋሪ ሀ እና ተናጋሪ ለ ሆነው በመጫወት ይማሩ። እያንዳንዱ ተራ በማዳመጥ/በመናገር እና በመጻፍ/በመምረጥ መካከል ይፈራረቃል።",
+      "dualRoleSubtitle": "የውይይቱን ሁለቱንም ወገኖች ይጫወቱ",
+      "dualRoleTitle": "የሁለት ሚና ውይይት",
+      "featureAlternating": "ተፈራራቂ የሞጁል ጥንዶች (አዳምጥ→ተከትለህ ድገም፣ ጻፍ→ምረጥ)",
+      "featureProgression": "ውይይት መሰል እድገት",
+      "featureReinforcement": "አዳዲስ ሐረጎችን ማጠናከሪያ",
+      "featureShortSessions": "አጭር እና ትኩረት ያላቸው ክፍለ ጊዜዎች (4 ተራዎች)",
+      "recommended": "★ የሚመከር"
+    },
+    "dualRoleSession": {
+      "loading": "ውይይቱን በመጫን ላይ..."
+    },
+    "emptyState": {
+      "noAchievementsDescription": "የመጀመሪያ ስኬትዎን ለማግኘት መጫወት ይጀምሩ!",
+      "noAchievementsTitle": "እስካሁን ምንም ስኬቶች የሉም",
+      "nothingToReviewDescription": "ግሩም ሥራ! ሁሉንም ጨርሰዋል።",
+      "nothingToReviewTitle": "የሚከለስ ነገር የለም",
+      "questsCompleteDescription": "ለአዳዲስ ዕለታዊ ፈተናዎች ነገ ይመለሱ።",
+      "questsCompleteTitle": "ሁሉም ፍለጋዎች ተጠናቀዋል!",
+      "startPlaying": "መጫወት ጀምር"
+    },
+    "errorBoundary": {
+      "crashed": "የሆነ ነገር ተበላሽቷል።"
+    },
+    "explorationScreen": {
+      "bubbleMinigame": "የአረፋ ማዛመጃ ትንሽ ጨዋታ",
+      "clearMoreWords": "የማስታወስ በር ከመከፈቱ በፊት ተጨማሪ {{count}} የጥቅል ቃላትን ያጽዱ።",
+      "clearOneMoreWord": "የማስታወስ በር ከመከፈቱ በፊት ተጨማሪ 1 የጥቅል ቃል ያጽዱ።",
+      "cleared": "ጸድቷል",
+      "compassNorth": "ሰ",
+      "memorySeal": "ይህን በር የማስታወስ ማኅተም ዘግቶታል። ለመግባት በማስታወስ በር 80%+ ያስመዝግቡ።",
+      "openGameMenu": "የጨዋታ ምናሌን ክፈት",
+      "pillarObject": "የዓምድ የጨዋታ ዕቃ",
+      "unexploredBehind": "ከኋላዎ ያልተዳሰሰ መተላለፊያ",
+      "unexploredPassage": "ያልተዳሰሰ መተላለፊያ"
+    },
+    "featureErrorBoundary": {
+      "tryAgain": "እንደገና ሞክር",
+      "unableToLoad": "{{feature}}ን መጫን አልተቻለም",
+      "unableToLoadFeature": "ይህን ባህሪ መጫን አልተቻለም"
+    },
+    "firstSessionSuccess": {
+      "continue": "ቀጥል",
+      "dailyQuests": "ለዕለታዊ ፍለጋዎችዎ ነገ ይመለሱ",
+      "lettersLearned": "የተማሯቸው ፊደላት",
+      "message": "የመጀመሪያ ክፍለ ጊዜዎን አጠናቅቀዋል። ይቀጥሉ!",
+      "starsEarned": "የተገኙ ኮከቦች",
+      "title": "ግሩም ጅማሮ!",
+      "tryVocabBuilder": "ለቃላት ልምምድ የቃላት ገንቢን ይሞክሩ",
+      "whatsNext": "ቀጥሎ ምን አለ"
+    },
+    "floatingCapsules": {
+      "completed": "ተጠናቋል!",
+      "continue": "ቀጥል",
+      "mismatches": "ያልተዛመዱ፦ {{count}}",
+      "showHint": "ፍንጭ አሳይ",
+      "time": "ጊዜ፦ {{seconds}} ሰ",
+      "wordsLearned": "የተማሯቸው ቃላት፦"
+    },
+    "gameContext": {
+      "adjustGoal": "ግብ አስተካክል",
+      "associationModeDescription": "መያዣዎቹ ምስሎችን ያሳያሉ፤ በፊደሉ ድምፅ ወደሚጀምረው ምስል ይጎትቱ።",
+      "associationModeLabel": "የማህበር ሁነታ",
+      "associationModeTitle": "የማህበር ሁነታ",
+      "clickModeDescription": "ከመጎተት ይልቅ ፊደሉን ጠቅ አድርገው ይምረጡ፣ ከዚያ ለማስቀመጥ መያዣውን ጠቅ ያድርጉ። መጎተት የሚያስቸግርዎት ከሆነ ይህ ጨዋታውን ያቀልልዎታል።",
+      "clickModeLabel": "የጠቅታ ሁነታ",
+      "clickModeTitle": "የጠቅታ ሁነታ",
+      "close": "ዝጋ",
+      "darkModeDescription": "ብርሃን አነስተኛ በሆነበት ቦታ ለዓይን ወደማይከብድ ጨለማ የቀለም ገጽታ ይቀይሩ።",
+      "darkModeLabel": "ጨለማ ሁነታ",
+      "darkModeTitle": "ጨለማ ሁነታ",
+      "decreaseGoal": "ግብ ቀንስ",
+      "fontDefault": "ነባሪ",
+      "fontLexendDyslexia": "Lexend / Noto Sans (ለዲስሌክሲያ ተስማሚ)",
+      "gameFontDescription": "ለዲስሌክሲያ ተስማሚ አማራጮችን ጨምሮ ከተለያዩ የፊደል ቅርጾች ይምረጡ። አንዳንዶቹ ፊደላትን በቀላሉ ለመለየት ተብለው የተሠሩ ናቸው።",
+      "gameFontLabel": "የጨዋታ ፊደል ቅርጽ",
+      "gameFontTitle": "የጨዋታ ፊደል ቅርጽ",
+      "gameSpeedDescription": "ፊደላት በማያ ገጹ ላይ የሚንቀሳቀሱበትን ፍጥነት ይቆጣጠራል። ዝግ ያለ ፍጥነት ፊደላትን ለመለየት እና ለመጎተት ተጨማሪ ጊዜ ይሰጥዎታል።",
+      "goalInformation": "ስለ ግቡ መረጃ",
+      "goalProgress": "የግብ እድገት",
+      "goalSettings": "የግብ ቅንብሮች",
+      "increaseGoal": "ግብ ጨምር",
+      "pauseGame": "ጨዋታውን ለአፍታ አቁም",
+      "randomLettersDescription": "ፊደላት ከመደበኛው የፊደል ቅደም ተከተል ይልቅ በዘፈቀደ ይታያሉ፤ ይህም የተለያየ ልምምድ ይሰጣል።",
+      "reducedMotionDescription": "ማሽከርከርን እና ውስብስብ እንቅስቃሴዎችን በማስወገድ እነማዎችን ያቀላል፤ በቀላሉ ለመከታተል ፊደላት በቀጥታ መስመር ይንቀሳቀሳሉ።",
+      "showIntroductionsDescription": "እያንዳንዱ አዲስ ፊደል በጨዋታው ውስጥ ከመታየቱ በፊት የመግቢያ ማያ ያሳያል፤ ከመጫወትዎ በፊት ፊደሉን ለመማር ይረዳዎታል።",
+      "shuffle": "ቀላቅል",
+      "slowRiverDescription": "ፊደላት ከማያ ገጹ ወጥተው ከመሄድ ይልቅ ወደ መሃል መጥተው እዚያ ይቆያሉ። ይህም እያንዳንዱን ፊደል ለመለየት እና ለማስቀመጥ ያልተገደበ ጊዜ ይሰጥዎታል።",
+      "slowRiverLabel": "የቀርፋፋ ወንዝ ሁነታ",
+      "slowRiverTitle": "የቀርፋፋ ወንዝ ሁነታ"
+    },
+    "guardianSigilEncounter": {
+      "answerPool": "የጠባቂው የመልስ ምርጫዎች",
+      "meaning": "ትርጉም",
+      "title": "የጠባቂ ምልክት",
+      "transliteration": "አጠራር በላቲን ፊደል"
+    },
+    "inspectPanel": {
+      "close": "ዝጋ",
+      "defaultText": {
+        "altar": "ከተወለወለ ጥቁር ድንጋይ የተሠራ መሠዊያ። በጠርዙ የተቀረጹት ሩኖች ትኩረትን እንደ መሥዋዕት እየጠበቁ በደብዛዛ ያበራሉ።",
+        "bookshelf": "በረድፍ የተደረደሩ ጥንታዊ ጽሑፎች፤ ጀርባቸው በዕድሜ ተሰነጣጥቋል። አንዱ ጥራዝ ደብዛዛ ብርሃን የሚነዝር ይመስላል።",
+        "chest": "አቧራ የለበሰ ሳጥን ግድግዳውን ተደግፎ ተቀምጧል። ውስጡ የሆነ ነገር ያብለጨልጫል። ትንሽ የፈውስ መጠጥ ያገኛሉ።",
+        "mural": "እንደ ትልቅ ዛፍ የሚዘረጉ ጥንታዊ የሥር ቅጦችን የሚያሳይ የግድግዳ ሥዕል።",
+        "other": "ዕቃውን በቅርበት ይመረምራሉ።",
+        "scrollStand": "በነሐስ ማስደገፊያ ላይ የተዘረጋ ጥቅልል። ቀለሙ አሁን የተጻፈ ይመስል አሁንም ያብለጨልጫል።",
+        "sigil": "አንድ ምልክት ከፊትዎ አየር ላይ ይነዳል — የቃል ፍጡር እየጠበቀዎት ነው።"
+      },
+      "take": "ውሰድ"
+    },
+    "journeyMap": {
+      "completedStageAria": "{{stage}} (ተጠናቋል)",
+      "current": "የአሁኑ",
+      "currentStageAria": "{{stage}} (የአሁኑ)",
+      "stages": {
+        "conversation": "ውይይት",
+        "letters": "ፊደላት",
+        "reading": "ንባብ",
+        "words": "ቃላት"
+      },
+      "title": "የትምህርት ጉዞ"
+    },
+    "kitSelectScreen": {
+      "beginExpedition": "ጉዞውን ጀምር",
+      "chooseSource": "የቃላት ምንጭዎን ይምረጡ",
+      "chooseType": "የጉዞ ዓይነትዎን ይምረጡ",
+      "noSeenPacks": "እዚህ ለመክፈት መጀመሪያ በቃላት ገንቢ ውስጥ አንድ ጥቅል ይጫወቱ።",
+      "packSentencesDesc": "ከተማሩት ጥቅል ቃላትን ይጠቀሙ",
+      "packWordsDesc": "ከተመረጠ ጥቅል ቃላትን ይውሰዱ",
+      "random": "በዘፈቀደ",
+      "randomSeenPack": "በዘፈቀደ የታየ ጥቅል",
+      "randomSentencesDesc": "ከተማሯቸው ቃላት ሁሉ ይውሰዱ",
+      "randomWordsDesc": "ከሙሉው የቃላት ክምችት ይውሰዱ",
+      "sentenceExpedition": "የአረፍተ ነገር ጉዞ",
+      "sentences": "አረፍተ ነገሮች",
+      "sentencesDesc": "ከቃላት ብሎኮች አረፍተ ነገሮችን ይገንቡ",
+      "sentencesLocked": "ለመክፈት አንድ የቃላት ጥቅል ያጠናቅቁ",
+      "title": "ጥልቅ ጽሕፈት",
+      "wordExpedition": "የቃላት ጉዞ",
+      "wordPack": "የቃላት ጥቅል",
+      "words": "ቃላት",
+      "wordsDesc": "ቃላትን ፊደል በፊደል ይጻፉ"
+    },
+    "loosePlanksGame": {
+      "back": "ተመለስ",
+      "done": "ጨርስ",
+      "next": "ቀጣይ",
+      "planksSecured": "ሰሌዳዎቹ ጸንተዋል!",
+      "tapMatching": "አሁን የሚዛመደውን ሰሌዳ ይንኩ",
+      "tapToSelect": "ለመምረጥ ሰሌዳ ይንኩ"
+    },
+    "memoryGateMiniGame": {
+      "chooseMeaning": "ትክክለኛውን ትርጉም ይምረጡ",
+      "chooseTransliteration": "ትክክለኛውን አጠራር ይምረጡ",
+      "correct": "ትክክል።",
+      "correctCheckMeaning": "ትክክል። አሁን ትርጉሙን ይመልከቱ።",
+      "correctCheckTransliteration": "ትክክል። አሁን አጠራሩን ይመልከቱ።",
+      "gateUnsealed": "በሩ ተከፈተ",
+      "mistakes": "{{count}} ስህተቶች",
+      "notYet": "ገና አይደለም። ይህ ቃል ወደ መጨረሻው አካባቢ ይመለሳል።",
+      "proceed": "ቀጥል",
+      "sealRejects": "ማኅተሙ ሙከራዎን አልተቀበለም",
+      "success": "{{percent}}% ስኬት",
+      "title": "የማስታወስ በር",
+      "tryAgain": "እንደገና ሞክር"
+    },
+    "moduleCard": {
+      "back": "ተመለስ",
+      "dictionary": "መዝገበ ቃላት",
+      "grammar": "ሰዋሰው",
+      "grammarPart": "ሰዋሰው ክፍል {{number}}",
+      "locked": "ይህን ትምህርት ለመክፈት ቀዳሚውን ሞጁል ያጠናቅቁ",
+      "matchEmojis": "ቃላትን ከኢሞጂዎቻቸው ጋር ያዛምዱ",
+      "noSentences": "ምንም አረፍተ ነገሮች የሉም",
+      "percentComplete": "{{percent}}% ተጠናቋል",
+      "playGame": "ጨዋታ ተጫወት",
+      "practice": "ተለማመድ",
+      "practiceGrammar": "ሰዋሰውን ከቃላት ጋር ይለማመዱ",
+      "practiceVocabulary": "ቃላትን ይለማመዱ",
+      "sentenceCount": "{{count}} አረፍተ ነገሮች",
+      "sentenceReading": "የአረፍተ ነገር ንባብ",
+      "startGame": "ጨዋታ ጀምር",
+      "startGrammar": "ሰዋሰው ጀምር",
+      "startReading": "ንባብ ጀምር",
+      "vocabPractice": "የቃላት ልምምድ",
+      "vocabularyPart": "ቃላት ክፍል {{number}}"
+    },
+    "moduleDictionary": {
+      "close": "ዝጋ",
+      "grammarCount": "ሰዋሰው ({{count}} ቃላት)",
+      "title": "የ{{module}} መዝገበ ቃላት",
+      "transliteration": "አጠራር በላቲን ፊደል",
+      "vocabularyCount": "ቃላት ({{count}} ቃላት)"
+    },
+    "onboardingGoal": {
+      "goals": {
+        "beginner": {
+          "description": "ከዜሮ ይጀምሩ እና ፊደላትን ደረጃ በደረጃ ይማሩ።",
+          "title": "ሙሉ በሙሉ አዲስ ነኝ"
+        },
+        "familiar": {
+          "description": "አንዳንድ ፊደላትን እለያለሁ፣ ደረጃዬን ማሳደግ እፈልጋለሁ።",
+          "title": "ትንሽ አውቃለሁ"
+        },
+        "returning": {
+          "description": "መሠረታዊውን አውቃለሁ፣ ብቃቴንም መጠበቅ እፈልጋለሁ።",
+          "title": "ዕለታዊ ልምምድ እፈልጋለሁ"
+        }
+      },
+      "subtitle": "ይህ የመጀመሪያ ተሞክሮዎን ከእርስዎ ጋር ለማስማማት ይረዳናል።",
+      "title": "ምን አመጣዎት?"
+    },
+    "packVowelLayoutsIntro": {
+      "beatOne": "{{count}} ምት",
+      "beatOther": "{{count}} ምቶች",
+      "empty": "በዚህ ጥቅል ውስጥ እስካሁን ምልክት የተደረገባቸው የአናባቢ አቀማመጦች የሉም።",
+      "instructions": "የአናባቢ ቅጡን ለመማር ምልክቱን ይንኩ።",
+      "startPractice": "ልምምድ ጀምር",
+      "title": "የአናባቢ ቅጦች"
+    },
+    "paywallModal": {
+      "badges": {
+        "annual": "ምርጥ ዋጋ",
+        "lifetime": "የአንድ ጊዜ"
+      },
+      "features": {
+        "all_inclusive": "ለሁሉም ሁነታዎች ያልተገደበ መዳረሻ",
+        "bar_chart": "የላቀ የትምህርት ስታቲስቲክስ",
+        "explore": "ያልተገደበ የጥልቅ ጽሕፈት ሩጫዎች",
+        "extension": "ሁሉም የቃላት ጥቅሎች ተከፍተዋል"
+      },
+      "monthlyEquivalent": "($3.99/ወር)",
+      "notNow": "አሁን አይደለም",
+      "plans": {
+        "annual": "ዓመታዊ",
+        "lifetime": "የዕድሜ ልክ",
+        "monthly": "ወርሃዊ"
+      },
+      "priceOneTime": "${{amount}} የአንድ ጊዜ",
+      "pricePerMonth": "${{amount}}/ወር",
+      "pricePerYear": "${{amount}}/ዓመት",
+      "startPremium": "ፕሪሚየም ጀምር",
+      "trialNote": "የ7 ቀን ነፃ ሙከራ። በማንኛውም ጊዜ መሰረዝ ይችላሉ።",
+      "unlockFeature": "{{feature}}ን ክፈት",
+      "upgrade": "ወደ ፕሪሚየም አሻሽል"
+    },
+    "pillarMiniGame": {
+      "aligned": "ዓምዱ ተስተካክሏል",
+      "proceed": "ቀጥል",
+      "wordLabel": "ቃል {{word}}"
+    },
+    "premiumValueScreen": {
+      "benefits": {
+        "bar_chart": {
+          "desc": "ስለ ትምህርት እድገትዎ ጥልቅ ግንዛቤ",
+          "title": "የላቀ ስታቲስቲክስ"
+        },
+        "block": {
+          "desc": "ያለ ማቋረጥ፣ ትምህርት ብቻ",
+          "title": "ከማስታወቂያ ነፃ ተሞክሮ"
+        },
+        "explore": {
+          "desc": "የዕለት የሩጫ ገደብ የለም — ያለማቋረጥ ያስሱ",
+          "title": "ያልተገደበ ጥልቅ ጽሕፈት"
+        },
+        "extension": {
+          "desc": "በድልድይ ገንቢ ውስጥ ያለውን እያንዳንዱን የቃላት ጥቅል ይክፈቱ",
+          "title": "ሁሉም የቃላት ጥቅሎች"
+        },
+        "favorite": {
+          "desc": "አዳዲስ ቋንቋዎችን እና ባህሪያትን እንድንጨምር ያግዙን",
+          "title": "ልማቱን ይደግፉ"
+        },
+        "forum": {
+          "desc": "እያንዳንዱን የውይይት ሁኔታ ይለማመዱ",
+          "title": "ያልተገደበ ውይይቶች"
+        },
+        "palette": {
+          "desc": "የመማሪያ አካባቢዎን ለራስዎ ያበጁ",
+          "title": "ብጁ ገጽታዎች"
+        },
+        "waves": {
+          "desc": "ሁልጊዜ ነፃ — መቼም ገደብ የለም",
+          "title": "ያልተገደበ የፊደል ወንዝ"
+        }
+      },
+      "bestValue": "ምርጥ ዋጋ",
+      "continueLearning": "መማር ቀጥል",
+      "maybeLater": "ምናልባት በኋላ",
+      "monthlyEquivalent": "($3.99/ወር)",
+      "plans": {
+        "annual": "ዓመታዊ",
+        "lifetime": "የዕድሜ ልክ",
+        "monthly": "ወርሃዊ"
+      },
+      "priceOneTime": "${{amount}} የአንድ ጊዜ",
+      "pricePerMonth": "${{amount}}/ወር",
+      "pricePerYear": "${{amount}}/ዓመት",
+      "startPremium": "ፕሪሚየም ጀምር",
+      "subtitle": "ሙሉውን የመማር ተሞክሮ ይክፈቱ",
+      "thankYou": "የፊደል ወንዝን ስለደገፉ እናመሰግናለን። ሁሉም ባህሪያት ተከፍተዋል።",
+      "title": "የፊደል ወንዝ ፕሪሚየም",
+      "trialNote": "የ7 ቀን ነፃ ሙከራ። በማንኛውም ጊዜ መሰረዝ ይችላሉ። ዋጋዎች በአሜሪካ ዶላር ናቸው።",
+      "youArePremium": "ፕሪሚየም አለዎት!"
+    },
+    "premiumWelcomeModal": {
+      "continue": "ቀጥል",
+      "features": {
+        "bar_chart": "የላቀ የትምህርት ስታቲስቲክስ ተዘጋጅቷል",
+        "explore": "ያልተገደበ የጥልቅ ጽሕፈት የዋሻ ሩጫዎች",
+        "extension": "ሁሉም የቃላት ጥቅሎች አሁን ተከፍተዋል",
+        "forum": "እያንዳንዱ የውይይት ሁኔታ ይገኛል"
+      },
+      "suggestion": "በድልድይ ገንቢ አዲስ የቃላት ጥቅል ያስሱ — ሁሉም ጥቅሎች አሁን ተከፍተዋል!",
+      "thankYou": "የፊደል ወንዝን ስለደገፉ እናመሰግናለን። አሁን የተከፈቱልዎት እነዚህ ናቸው፦",
+      "title": "እንኳን ወደ ፕሪሚየም በደህና መጡ!",
+      "tryThisFirst": "መጀመሪያ ይህን ይሞክሩ"
+    },
+    "profileEditorModal": {
+      "avatarOption": "የአምሳያ አማራጭ",
+      "cancel": "ይቅር",
+      "chooseAvatar": "አምሳያ ይምረጡ",
+      "close": "ዝጋ",
+      "displayName": "የሚታይ ስም",
+      "save": "አስቀምጥ",
+      "title": "መገለጫ አርትዕ"
+    },
+    "progressContext": {
+      "allTiersComplete": "ሁሉም እርከኖች ተጠናቀዋል! +{{stars}} ⭐ አዲስ ስኬት አሁን ይገኛል።",
+      "claimErrorDescription": "ኮከቦቹ ወደ መገለጫዎ መጨመር አልቻሉም። እባክዎ እንደገና ይሞክሩ።",
+      "claimErrorTitle": "ሽልማቱን በመቀበል ላይ ስህተት ተፈጥሯል",
+      "claimFromQuest": "ከዚህ ፍለጋ +{{count}} ⭐ ይቀበሉ!",
+      "claimedStars": "+{{stars}} ⭐ ተቀብለዋል",
+      "dailyRewardClaimed": "ዕለታዊ ሽልማት ተቀብለዋል",
+      "dailyRewardsClaimed": "ዕለታዊ ሽልማቶችን ተቀብለዋል",
+      "freezePurchased": "በ{{count}} ኮከቦች መጠበቂያ ገዝተዋል። ተከታታይነትዎ ለ1 ላመለጠ ቀን ተጠብቋል።",
+      "freezeTitle": "መጠበቂያው ነቅቷል!",
+      "freezeUsedFree": "ነፃ መጠበቂያ ተጠቅመዋል። ተከታታይነትዎ ለ1 ላመለጠ ቀን ተጠብቋል።",
+      "levelUpDescription": "ደረጃ {{level}} ደርሰዋል!",
+      "levelUpTitle": "ደረጃ ጨምረዋል!",
+      "mastered": "ተክነውታል! +{{stars}} ⭐ አዲስ ስኬት ተከፍቷል!",
+      "milestone100": "የመቶ ቀን ገሞራ",
+      "milestone14": "የሁለት ሳምንት እሳት",
+      "milestone3": "የ3 ቀን ብልጭታ",
+      "milestone30": "ወርሃዊ ነበልባል",
+      "milestone7": "ሳምንታዊ ነበልባል",
+      "milestoneDescription": "ለ{{days}} ቀናት ተከታታይነትዎ +{{stars}} ኮከቦች!",
+      "questCompleteClaim": "ፍለጋ ተጠናቋል! ሽልማትዎን ይቀበሉ።",
+      "questCompleteTitle": "{{title}} ተጠናቋል",
+      "starsAdded": "+{{stars}} ⭐ ወደ መገለጫዎ ተጨምሯል",
+      "streakRestoredDescription": "ተከታታይነትዎ በ{{count}} ኮከቦች ተጠግኗል።",
+      "streakRestoredTitle": "ተከታታይነት ተመልሷል!",
+      "tierNumber": "እርከን {{tier}}",
+      "tierReady": "እርከን {{tier}} ለመቀበል ተዘጋጅቷል! +{{stars}} ⭐"
+    },
+    "pwaInstallPrompt": {
+      "description": "በፍጥነት ለመክፈት እና ከመስመር ውጭ ለመጫወት ወደ መነሻ ማያ ገጽዎ ያክሉ!",
+      "install": "ጫን",
+      "notNow": "አሁን አይደለም",
+      "title": "የፊደል ወንዝን ይጫኑ"
+    },
+    "readingArea": {
+      "closeCorrectAnswer": "ተቃርበዋል! ትክክለኛው መልስ፦",
+      "perfect": "ፍጹም!",
+      "pressEnterNext": "ወደ ቀጣዩ አረፍተ ነገር ለመቀጠል Enter ይጫኑ",
+      "reviewingPrevious": "ቀዳሚውን ቃል በመከለስ ላይ",
+      "typeFullSentence": "ሙሉውን አረፍተ ነገር ይጻፉ...",
+      "vowelLayoutHint": "የአናባቢ አቀማመጥ ፍንጭ"
+    },
+    "reminderPrompt": {
+      "enable": "አንቃ",
+      "gentleNudge": "በየቀኑ ለስለስ ያለ ማስታወሻ እንልክልዎታለን።",
+      "notNow": "በኋላ",
+      "personalReminder": "በየቀኑ ለመለማመድ የግል ማስታወሻ ያዘጋጁ።",
+      "question": "ተከታታይነትዎን ለማስቀጠል ዕለታዊ ማስታወሻ ይፈልጋሉ?"
+    },
+    "roomChoiceScreen": {
+      "choosePath": "መንገድዎን ይምረጡ",
+      "guardianAwaits": "ጠባቂው እየጠበቀዎት ነው",
+      "retreat": "አፈግፍግ",
+      "roomProgress": "ክፍል {{current}} / {{total}}",
+      "won": "{{count}} አሸንፈዋል"
+    },
+    "runEndScreen": {
+      "backToMenu": "ወደ ምናሌ ተመለስ",
+      "defeat": "መዝገቡ ሌላ ፈላጊን ወሰደ...",
+      "encountersCleared": "የተጠናቀቁ ፍልሚያዎች",
+      "expeditionComplete": "ጉዞው ተጠናቋል!",
+      "floorCleared": "ወለል {{floor}} ተጠናቋል!",
+      "guardianFallenDescend": "ጠባቂው ወድቋል። ወደ ቀጣዩ ወለል ይውረዱ ወይም ወደ ድልድዩ ይመለሱ።",
+      "guardianFallenDone": "ጠባቂው ወድቋል። የዚህ ጥቅል ጉዞ ተጠናቋል።",
+      "newExpedition": "አዲስ ጉዞ",
+      "nextFloor": "ቀጣይ ወለል",
+      "roomsExplored": "የተዳሰሱ ክፍሎች",
+      "runEnded": "ሩጫው አብቅቷል",
+      "sentencesBuilt": "የተገነቡ አረፍተ ነገሮች",
+      "sentencesLost": "አረፍተ ነገሮቹ እጅግ ፈታኝ ሆኑ...",
+      "sentencesWon": "ሁሉንም አረፍተ ነገሮች አሸንፈዋል። ጎበዝ!",
+      "wordsDefeated": "የተሸነፉ ቃላት",
+      "wordsLearned": "የተማሯቸው ቃላት"
+    },
+    "runStatusBar": {
+      "won": "{{count}} አሸንፈዋል"
+    },
+    "sentenceCombatScreen": {
+      "connectorSlot": "የአያያዥ ቦታ፦ ትርጉሙን ለማየት ይንኩ",
+      "connectors": "አያያዦች",
+      "expeditionComplete": "ጉዞው ተጠናቋል!",
+      "finish": "ጨርስ",
+      "loading": "በመጫን ላይ...",
+      "openGameMenu": "የጨዋታ ምናሌን ክፈት",
+      "overwhelmed": "ከአቅም በላይ ሆኗል...",
+      "packWord": "የጥቅል ቃል",
+      "packWords": "የጥቅል ቃላት",
+      "proceed": "ቀጥል",
+      "sentenceComplete": "አረፍተ ነገሩ ተጠናቋል!",
+      "wordBlocks": "የቃላት ብሎኮች",
+      "wordBreakdown": "ቃል በቃል ዝርዝር"
+    },
+    "sentenceIntroPopup": {
+      "skip": "ዝለል",
+      "skipAria": "መግቢያውን ዝለል",
+      "title": "እነዚህን ቃላት ይማሩ"
+    },
+    "sessionNextStep": {
+      "needsPracticeOne": "{{letters}} ተጨማሪ ልምምድ ይፈልጋል",
+      "needsPracticeOther": "{{letters}} ተጨማሪ ልምምድ ይፈልጋሉ",
+      "practicedImprovedOne": "{{count}} ፊደል ተለማምደዋል፣ {{improved}} ተሻሽሏል",
+      "practicedImprovedOther": "{{count}} ፊደላት ተለማምደዋል፣ {{improved}} ተሻሽለዋል",
+      "practicedOne": "{{count}} ፊደል ተለማምደዋል",
+      "practicedOther": "{{count}} ፊደላት ተለማምደዋል",
+      "whatsNext": "ቀጥሎ ምን አለ"
+    },
+    "settingsView": {
+      "active": "ንቁ",
+      "appFontDescription": "የመተግበሪያውን በይነገጽ የፊደል ቅርጽ ብቻ ይቀይራል። የጨዋታ ሁነታ ጽሑፍ የተለየውን የጨዋታ ፊደል ቅርጽ ቅንብር ይጠቀማል።",
+      "appFontHeading": "የመተግበሪያ ፊደል ቅርጽ",
+      "appFontLabel": "የመተግበሪያ ፊደል ቅርጽ",
+      "appFontTitle": "የመተግበሪያ ፊደል ቅርጽ",
+      "appLanguage": "የመተግበሪያ ቋንቋ",
+      "associationModeDescription": "በእይታ ማህበራት ፊደልን ከድምፅ ጋር ማዛመድን ለማገዝ ምስል ላይ የተመሠረቱ ፍንጮችን ያሳያል።",
+      "associationModeLabel": "የማህበር ሁነታ",
+      "associationModeTitle": "የማህበር ሁነታ",
+      "backToHome": "ወደ ዋና ገጽ ተመለስ",
+      "clickModeDescription": "ከመጎተት ይልቅ ጠቅ አድርገው ፊደላትን ለመምረጥ እና ለማስቀመጥ ያስችልዎታል።",
+      "clickModeLabel": "የጠቅታ ሁነታ",
+      "clickModeTitle": "የጠቅታ ሁነታ",
+      "darkModeDescription": "ብርሃን አነስተኛ በሆነበት ቦታ ለዓይን ወደማይከብድ ጨለማ የቀለም ገጽታ ይቀይሩ።",
+      "darkModeLabel": "ጨለማ ሁነታ",
+      "darkModeTitle": "ጨለማ ሁነታ",
+      "fontDefault": "ነባሪ",
+      "fontShuffleDescription": "የተለያዩ የፊደል አጻጻፍ ቅርጾችን የመለየት ችሎታ ለማዳበር በጨዋታ ወቅት የፊደል ቅርጾችን በዘፈቀደ ይለዋውጣል።",
+      "fontShuffleLabel": "የፊደል ቅርጽ ቅይጥ",
+      "fontShuffleTitle": "የፊደል ቅርጽ ቅይጥ",
+      "gameFontDescription": "ለማንበብ ምቾት ለዲስሌክሲያ ተስማሚ አማራጮችን ጨምሮ ከተለያዩ የፊደል ቅርጾች ይምረጡ።",
+      "gameFontHeading": "የጨዋታ ፊደል ቅርጽ",
+      "gameFontLabel": "የጨዋታ ፊደል ቅርጽ",
+      "gameFontTitle": "የጨዋታ ፊደል ቅርጽ",
+      "gameSettings": "የጨዋታ ቅንብሮች",
+      "gameSounds": "የጨዋታ ድምፆች",
+      "imLearning": "የምማረው",
+      "languagePreferences": "የቋንቋ ምርጫዎች",
+      "letterRiverSettings": "የፊደል ወንዝ ቅንብሮች",
+      "levelBadge": "ደረጃ {{level}}",
+      "logOut": "ውጣ",
+      "profileAvatar": "የመገለጫ አምሳያ",
+      "progress": "እድገት",
+      "pronunciationAudio": "የአጠራር ድምፅ",
+      "randomLettersDescription": "ለተለያየ ልምምድ ፊደላትን ከተወሰነ ቅደም ተከተል ይልቅ በዘፈቀደ ያቀርባል።",
+      "reducedMotionDescription": "ለተረጋጋ እይታ እና በቀላሉ ለመከታተል የእነማዎችን ውስብስብነት ይቀንሳል።",
+      "showInfoFor": "{{name}}፦ መረጃ አሳይ",
+      "showIntroductionsDescription": "ድምፆቹን እና ቅርጾቹን አስቀድመው እንዲያዩ ከጨዋታው በፊት የእያንዳንዱን አዲስ ፊደል መግቢያ ያሳያል።",
+      "showVowelPointsDescription": "በጀማሪ መጻሕፍት እንደሚደረገው የዕብራይስጥ ቃላትን ከአናባቢ ነጥቦች (ኒቁድ) ጋር ያሳያል። በዕለት ተዕለት ጽሑፍ እንደሚታየው ነጥብ የሌለውን ዕብራይስጥ ማንበብ ለመለማመድ ያጥፉት።",
+      "showVowelPointsTitle": "የዕብራይስጥ አናባቢ ነጥቦች",
+      "slowRiverDescription": "እያንዳንዱን ለመለየት እና ለማስቀመጥ ተጨማሪ ጊዜ እንዲኖርዎ ፊደላትን በማያ ገጹ ላይ ረዘም ላለ ጊዜ ያቆያል።",
+      "slowRiverLabel": "የቀርፋፋ ወንዝ ሁነታ",
+      "slowRiverTitle": "የቀርፋፋ ወንዝ ሁነታ",
+      "soundAudio": "ድምፅ",
+      "startingLettersDescription": "በልምምድ መጀመሪያ ላይ ስንት ፊደላት እንደሚተዋወቁ ይወስናል። ዝቅተኛ ቁጥር ጅማሮን ሊያቀል ይችላል።",
+      "startingLettersLabel": "የመጀመሪያ ፊደላት",
+      "startingLettersTitle": "የመጀመሪያ ፊደላት",
+      "title": "ቅንብሮች",
+      "version": "River Mint የቋንቋ መተግበሪያ — ስሪት {{version}}",
+      "volume": "የድምፅ መጠን",
+      "vowelPointsLabel": "የዕብራይስጥ አናባቢ ነጥቦች",
+      "xpProgress": "{{current}} / {{total}} XP"
+    },
+    "shareButton": {
+      "copiedDescription": "ውጤትዎ ለመለጠፍ እና ለማጋራት ተዘጋጅቷል።",
+      "copiedTitle": "ወደ ቅንጥብ ሰሌዳ ተቀድቷል!",
+      "copyResult": "ውጤት ቅዳ",
+      "couldNotShareDescription": "በምትኩ የካርዱን ቅጽበታዊ ገጽ እይታ ለማንሳት ይሞክሩ!",
+      "couldNotShareTitle": "ማጋራት አልተቻለም",
+      "failedDescription": "የሆነ ችግር ተፈጥሯል። እንደገና ይሞክሩ!",
+      "failedTitle": "ማጋራት አልተሳካም",
+      "share": "አጋራ",
+      "shared": "ተጋርቷል!"
+    },
+    "shareCard": {
+      "accuracy": "ትክክለኛነት",
+      "brand": "የፊደል ወንዝ",
+      "floors": "ወለሎች",
+      "languages": {
+        "amharic": "አማርኛ",
+        "arabic": "ዓረብኛ",
+        "bengali": "ቤንጋሊ",
+        "english": "እንግሊዝኛ",
+        "french": "ፈረንሳይኛ",
+        "hebrew": "ዕብራይስጥ",
+        "hindi": "ሂንዲ",
+        "japanese": "ጃፓንኛ",
+        "mandarin": "ማንዳሪን",
+        "portuguese": "ፖርቹጋልኛ",
+        "russian": "ሩሲያኛ",
+        "spanish": "ስፓኒሽ"
+      },
+      "letters": "ፊደላት",
+      "modes": {
+        "bridgeBuilder": "ድልድይ ገንቢ",
+        "deepScript": "ጥልቅ ጽሕፈት",
+        "letterRiver": "የፊደል ወንዝ"
+      },
+      "pack": "ጥቅል",
+      "player": "ተጫዋች",
+      "result": "ውጤት",
+      "score": "ነጥብ",
+      "streak": "ተከታታይ",
+      "words": "ቃላት"
+    },
+    "shrineScreen": {
+      "accept": "በረከቱን ተቀበል",
+      "blessed": "ተባርከዋል",
+      "subtitle": "ይዘው የሚቀጥሉትን በረከት ይምረጡ",
+      "title": "ጥንታዊ መቅደስ"
+    },
+    "skillCheck": {
+      "progress": "{{current}} ከ{{total}}",
+      "prompts": {
+        "letter": "ይህ ፊደል ምንድን ነው?",
+        "sentence": "ይህ አረፍተ ነገር ምን ማለት ነው?",
+        "vocab": "ይህ ቃል ምን ማለት ነው?"
+      },
+      "skip": "ዝለል",
+      "title": "ፈጣን የችሎታ ፍተሻ",
+      "types": {
+        "letter": "ፊደል",
+        "sentence": "አረፍተ ነገር",
+        "vocab": "ቃላት"
+      }
+    },
+    "speakButton": {
+      "speak": "ተናገር",
+      "speakText": "ጽሑፉን አንብብ",
+      "speakWord": "ቃሉን ተናገር",
+      "speaking": "በመናገር ላይ..."
+    },
+    "streakMilestoneModal": {
+      "bonusStars": "+{{stars}} ኮከቦች",
+      "claimLater": "በኋላ ተቀበል",
+      "claimReward": "ሽልማት ተቀበል",
+      "claimed": "ተቀብለዋል!",
+      "streakAchieved": "የ{{days}} ቀን ተከታታይነት አሳክተዋል!"
+    },
+    "toastContext": {
+      "dismissNotification": "ማሳወቂያውን አሰናብት"
+    },
+    "vowelLayoutIcon": {
+      "ariaLabel": "የአናባቢ አቀማመጥ፦ {{vowels}}",
+      "newLayout": "አዲስ አቀማመጥ"
+    },
+    "vowelLayoutSystem": {
+      "beatOne": "{{count}} ምት",
+      "beatOther": "{{count}} ምቶች",
+      "colorsBody": "እያንዳንዱ ቀለም የተለየ የአናባቢ ድምፅን ይወክላል። ባለቀለሞቹ ክፍሎች የአናባቢዎቹን ቅደም ተከተል ያሳያሉ፦",
+      "colorsHeading": "ቀለሞች = የአናባቢ ድምፆች",
+      "gotIt": "ገባኝ!",
+      "howToAppear": "ምልክቶቹ በንባቡ ቦታ ከእያንዳንዱ ቃል አጠገብ ይታያሉ",
+      "howToClick": "የቃሉን ዝርዝር የአናባቢ ቅጥ ለማየት ማንኛውንም ምልክት ጠቅ ያድርጉ",
+      "howToGuide": "በሚያነቡበት ጊዜ ምልክቶቹን እንደ ምስላዊ መመሪያ ይጠቀሙ",
+      "howToHeading": "ምልክቶቹን እንዴት መጠቀም ይቻላል",
+      "howToNewDot": "\"NEW\" የሚል ነጥብ ያንን ቅጥ ገና አልተማሩትም ማለት ነው",
+      "shapes": {
+        "circle": "ክብ",
+        "diamond": "አልማዝ",
+        "square": "ካሬ",
+        "triangle": "ሦስት ማዕዘን"
+      },
+      "shapesBody": "ቅርጹ ቃሉ ስንት የአናባቢ ድምፆች (ምቶች) እንዳሉት ይነግርዎታል፦",
+      "shapesHeading": "ቅርጾች = የአናባቢ ድምፆች ብዛት",
+      "sounds": {
+        "A": "\"a\" (አ)",
+        "E": "\"e\" (ኤ)",
+        "I": "\"i\" (ኢ)",
+        "O": "\"o\" (ኦ)",
+        "U": "\"u\" (ኡ)",
+        "Y": "\"y\" (አይ)"
+      },
+      "subtitle": "ምስላዊ ሥርዓቱን መረዳት",
+      "title": "የአናባቢ ቅጦች",
+      "whatAreIconsBody": "ቃላት የአናባቢ ቅጦችን ይከተላሉ። እነዚህ ባለቀለም ምልክቶች የእያንዳንዱን ቃል የአናባቢ ቅደም ተከተል በዓይነ ሕሊና ለማየት እና ለመማር ይረዱዎታል። በእያንዳንዱ ቅርጽ አናት 12 ሰዓት ላይ ጀምሮ በሰዓት አቅጣጫ ይነበባሉ። በንባብ ልምምድ ወቅት እያንዳንዱ ምልክት ከዒላማው ጽሑፍ አጠገብ ይታያል።",
+      "whatAreIconsHeading": "እነዚህ ምልክቶች ምንድን ናቸው?"
+    },
+    "vowelLayoutTeaching": {
+      "close": "ዝጋ",
+      "gotIt": "ገባኝ! ✓",
+      "sequenceLabel": "የአናባቢ ቅደም ተከተል፦",
+      "sounds": {
+        "A": "\"a\" (አ)",
+        "E": "\"e\" (ኤ)",
+        "I": "\"i\" (ኢ)",
+        "O": "\"o\" (ኦ)",
+        "U": "\"u\" (ኡ)",
+        "Y": "\"y\" (አይ)"
+      },
+      "soundsHeading": "የአናባቢ ድምፆች፦",
+      "title": "{{sequence}} ቅጥ",
+      "tokenVowel": "{{token}} አናባቢ"
+    },
+    "weeklyRecapCard": {
+      "brand": "የፊደል ወንዝ",
+      "buildOne": "አንድ ይገንቡ!",
+      "dismiss": "አሰናብት",
+      "lettersPracticed": "የተለማመዷቸው ፊደላት",
+      "levelShort": "ደረጃ {{level}}",
+      "modes": {
+        "bridgeBuilder": "ድልድይ ገንቢ",
+        "deepScript": "ጥልቅ ጽሕፈት",
+        "letterRiver": "የፊደል ወንዝ",
+        "loosePlanks": "የተለቀቁ ሰሌዳዎች",
+        "unknown": "ያልታወቀ",
+        "vocabulary": "ቃላት"
+      },
+      "mostPlayed": "በብዛት የተጫወቱት",
+      "sessionsPlayed": "የተጫወቷቸው ክፍለ ጊዜዎች",
+      "starsEarned": "የተገኙ ኮከቦች",
+      "streak": "ተከታታይ",
+      "streakDays": "{{count}} ቀናት",
+      "subtitle": "የዚህ ሳምንት እድገትዎ",
+      "title": "ሳምንታዊ ማጠቃለያ"
+    },
+    "whyLetterRiver": {
+      "blocks": {
+        "letters": {
+          "description": "ፊደላት በወንዙ ሲፈሱ ይያዙ እና በተፈጥሯዊ መንገድ መለየትን ያዳብሩ።",
+          "title": "በጨዋታ ፊደላትን ይማሩ"
+        },
+        "reading": {
+          "description": "በራስዎ ፍጥነት ከፊደላት ወደ አረፍተ ነገሮች፣ ከዚያም ወደ እውነተኛ የንባብ ቅልጥፍና ይሂዱ።",
+          "title": "ወደ ንባብ እና ውይይት ይሸጋገሩ"
+        },
+        "words": {
+          "description": "በቃላት ጨዋታዎች እና በድልድይ ግንባታ ፈተናዎች ፊደላትን ወደ ቃላት ያጣምሩ።",
+          "title": "በተመራ ልምምድ ቃላትን ይገንቡ"
+        }
+      },
+      "dontShowAgain": "ይህን ዳግም አታሳይ",
+      "start": "እንጀምር!",
+      "subtitle": "ወደ ቅልጥፍና ሦስት እርምጃዎች",
+      "title": "የፊደል ወንዝ እንዴት እንደሚሠራ"
     }
   }
 }

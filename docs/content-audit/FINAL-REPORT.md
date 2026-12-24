@@ -1,7 +1,7 @@
 # Content Audit: Final Report (Phases 1–3)
 
 Phase 0 (scripted checks, scope, planted-error set) is in [PHASE0-REPORT.md](PHASE0-REPORT.md).
-Every applied, rejected and native-speaker item is listed in [phase3-changes.json](phase3-changes.json).
+Items still waiting on a native speaker are listed in [NATIVE-REVIEW.md](NATIVE-REVIEW.md); the per-item change log was summarized here and in the commit history.
 
 ## How it ran
 

@@ -13,7 +13,6 @@ import { additionalPackMetadataSupplementals } from './supplemental.packs.additi
 import { scenicHomeSupplementalDictionaries } from './supplemental.scenicHome.js';
 import { extraScenicHomeSupplementalDictionaries } from './supplemental.scenicHome.extra.js';
 import { scenicHomeConversationLabelOverrides } from './supplemental.scenicHome.conversationLabels.js';
-import { interfaceTranslations } from './supplemental.interface.js';
 
 function deepMergeSupplemental(...sources) {
   return sources.reduce((merged, source) => {
@@ -69,12 +68,6 @@ const supplementalDictionaries = {
   hindi: withScenicHome('hindi', mergeSupplementalPackMetadata('hindi', baseSupplementalDictionaries.hindi, additionalPackMetadataSupplementals.hindi)),
   bengali: withScenicHome('bengali', mergeSupplementalPackMetadata('bengali', baseSupplementalDictionaries.bengali, additionalPackMetadataSupplementals.bengali))
 };
-
-// Translations of strings that the code only defines with an inline English
-// default (t('key', 'English')). Applied last so they replace English copies.
-Object.entries(interfaceTranslations).forEach(([languageId, strings]) => {
-  supplementalDictionaries[languageId] = deepMergeSupplemental(supplementalDictionaries[languageId], strings);
-});
 
 const dictionaryModules = import.meta.glob('./*.json', { eager: true });
 

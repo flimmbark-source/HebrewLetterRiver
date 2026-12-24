@@ -69,7 +69,7 @@ Most of the untranslated strings are newer screens that pass an English default 
 ## Recommended order
 
 1. **Interface coverage:** extract the inline English defaults into `en.json`, then translate the missing ~290 keys per language, starting with the screens a beginner sees first (play-mode picker, vocabulary journey). The existing generator pattern (DeepL plus review) fits.
-2. **Native-speaker pass** on the 22 weak interface strings and the 6 open word items (`phase3-changes.json`).
+2. **Native-speaker pass** on the 22 weak interface strings and the 6 open word items ([NATIVE-REVIEW.md](NATIVE-REVIEW.md)).
 3. **Preview languages:** complete the alphabets, or keep Words and Sentences locked until the letters are taught.
 4. **Cafe Talk:** add sense notes to the headwords.
 5. **Conversation:** allow a per-sentence romanization override before adding sentences with gender or context homographs.

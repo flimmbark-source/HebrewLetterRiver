@@ -12,15 +12,15 @@ export const russianSupplementalDictionary = {
       close: 'Закрыть',
       letterRiver: {
         name: 'Река букв',
-        description: 'Лови буквы, пока они плывут по реке'
+        description: 'Ловите буквы, пока они плывут по реке'
       },
       vocabBuilder: {
         name: 'Конструктор словаря',
-        description: 'Играй, чтобы учить и повторять слова'
+        description: 'Играйте, чтобы учить и повторять слова'
       },
       deepScript: {
         name: 'Глубокое письмо',
-        description: 'Исследуй бесконечное подземелье со словами'
+        description: 'Исследуйте бесконечное подземелье со словами'
       }
     }
   },
@@ -56,16 +56,16 @@ export const russianSupplementalDictionary = {
   dailyReview: {
     title: 'Ежедневное повторение',
     allCaughtUp: 'Всё выполнено!',
-    checkBackTomorrow: 'Отличная работа. Возвращайся завтра.',
+    checkBackTomorrow: 'Отличная работа. Возвращайтесь завтра.',
     lettersDue_one: '{{count}} буква для повторения',
     lettersDue_other: '{{count}} букв для повторения',
     wordsDue_one: '{{count}} слово для практики',
     wordsDue_other: '{{count}} слов для практики',
-    focusOn: 'Сфокусируйся на: {{symbol}} ({{name}})'
+    focusOn: 'Сфокусируйтесь на: {{symbol}} ({{name}})'
   },
   streak: {
-    startJourney: 'Начни своё путешествие!',
-    greatStart: 'Отличное начало! Продолжай',
+    startJourney: 'Начните своё путешествие!',
+    greatStart: 'Отличное начало! Продолжайте',
     buildingMomentum: 'Ты набираешь темп!',
     onFire: 'Ты в ударе!',
     incredibleDedication: 'Невероятная настойчивость!',
@@ -90,22 +90,22 @@ export const russianSupplementalDictionary = {
     },
     vocabJourney: {
       title: 'Путь словаря',
-      startPath: 'Начни свой путь обучения',
+      startPath: 'Начните свой путь обучения',
       noPacks: 'Пока нет доступных наборов.',
       allPacks: 'Все наборы',
       currentPack: 'Текущий набор',
       currentGoal: 'Нажмите для подробностей',
-      learnEverydayWords: 'Выучи {{count}} повседневных слов',
-      tapForPackDetails: 'Нажми, чтобы увидеть детали набора',
+      learnEverydayWords: 'Выучите {{count}} повседневных слов',
+      tapForPackDetails: 'Нажмите, чтобы увидеть детали набора',
       openDetailsFor: 'Открыть детали для {{title}}',
       packDetails: 'Детали набора',
       closePackDetails: 'Закрыть детали набора',
       savePack: 'Сохранить набор',
-      continueLearningWords: 'Продолжай учить новые слова.',
+      continueLearningWords: 'Продолжайте учить новые слова.',
       recommendedNext: 'Рекомендуется дальше',
       moreWaysToLearn: 'Другие способы учиться',
       optionLoosePlanksTitle: 'Закрепление — Свободные доски',
-      optionLoosePlanksSubtitle: 'Закрепляй с целевой практикой.',
+      optionLoosePlanksSubtitle: 'Закрепляйте с целевой практикой.',
       optionReviewTitle: 'Повторение — Сегодняшнее повторение',
       optionReviewSubtitle: 'Повторяй слова для памяти.',
       optionDeepScriptTitle: 'Испытание — Глубокое письмо',

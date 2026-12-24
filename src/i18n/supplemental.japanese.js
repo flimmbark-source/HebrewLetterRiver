@@ -12,15 +12,15 @@ export const japaneseSupplementalDictionary = {
       close: '閉じる',
       letterRiver: {
         name: '文字の川',
-        description: '川を流れる文字をつかまえよう'
+        description: '川を流れる文字をつかまえましょう'
       },
       vocabBuilder: {
         name: '語彙ビルダー',
-        description: 'ゲームで語彙を学び、練習しよう'
+        description: 'ゲームで語彙を学び、練習しましょう'
       },
       deepScript: {
         name: 'ディープスクリプト',
-        description: '語彙の言葉で無限のダンジョンを探索しよう'
+        description: '語彙の言葉で無限のダンジョンを探索しましょう'
       }
     }
   },
@@ -64,7 +64,7 @@ export const japaneseSupplementalDictionary = {
     focusOn: '集中する文字: {{symbol}}（{{name}}）'
   },
   streak: {
-    startJourney: '旅を始めよう！',
+    startJourney: '旅を始めましょう！',
     greatStart: 'いいスタート！その調子',
     buildingMomentum: '勢いがついてきました！',
     onFire: '絶好調です！',
@@ -90,7 +90,7 @@ export const japaneseSupplementalDictionary = {
     },
     vocabJourney: {
       title: '語彙の旅',
-      startPath: '学習ルートを始めよう',
+      startPath: '学習ルートを始めましょう',
       noPacks: '利用できるパックはまだありません。',
       allPacks: 'すべてのパック',
       currentPack: '現在のパック',

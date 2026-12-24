@@ -11,7 +11,9 @@
       "play": "Играть",
       "achievements": "Достижения",
       "learn": "Учиться",
-      "settings": "Настройки"
+      "settings": "Настройки",
+      "primary": "Основная навигация",
+      "read": "Чтение"
     },
     "languagePicker": {
       "label": "Язык приложения",
@@ -26,6 +28,28 @@
     },
     "footer": {
       "resetNotice": "Сброс происходит ежедневно в 00:00 по Азии/Иерусалиму."
+    },
+    "languagePreview": "Превью",
+    "notFound": {
+      "body": "Открытая вами страница не относится к Реке букв. Вернитесь на главную, чтобы продолжить обучение.",
+      "eyebrow": "Страница не найдена",
+      "home": "На главную",
+      "title": "Такого поворота реки пока нет"
+    },
+    "playMode": {
+      "conversation": {
+        "description": "Практикуйте живые разговоры и читайте в контексте",
+        "name": "Разговор"
+      },
+      "deepScript": {
+        "description": "Исследуйте бесконечное подземелье со словами"
+      },
+      "letterRiver": {
+        "description": "Ловите буквы, пока они плывут по реке"
+      },
+      "vocabBuilder": {
+        "description": "Играйте, чтобы учить и повторять слова"
+      }
     }
   },
   "home": {
@@ -79,12 +103,47 @@
     "dailyQuests": {
       "title": "Ежедневные задания",
       "resetsAt": "Сброс в {{time}}"
+    },
+    "scenic": {
+      "aboutStage": "Что здесь изучают?",
+      "available": "Доступно",
+      "common": {
+        "continue": "Продолжить"
+      },
+      "deepScript": {
+        "reinforceSubtitle": "Закрепление: буквы, слова и предложения"
+      },
+      "lockedCta": "Продолжайте этап «{{stage}}»",
+      "lockedStatus": "Закрыто",
+      "lockedSubtitle": "Закрыто · {{requirement}}",
+      "plan": {
+        "core": "Основное",
+        "questsSubtitle": "Зарабатывайте звёзды за сегодняшние задания",
+        "questsTitle": "Ежедневные задания",
+        "reinforce": "Закрепление",
+        "reviewSubtitle": "Готово к повторению: {{count}}",
+        "reviewTitle": "Ежедневное повторение",
+        "warmup": "Разминка"
+      },
+      "reading": {
+        "detail": "Строение предложений и чтение с подсказками",
+        "planTitle": "Предложения и чтение",
+        "subtitle": "Читайте тексты из знакомых слов",
+        "title": "Предложения и чтение"
+      },
+      "testOut": "Уже знаете это? Пройдите тест",
+      "words": {
+        "continuePack": "Продолжить: {{pack}}",
+        "defaultPack": "ваш набор слов"
+      }
     }
   },
   "game": {
     "labels": {
       "level": "Уровень",
-      "score": "Счет"
+      "score": "Счет",
+      "bestStreak": "Лучшая серия",
+      "bestWave": "Лучшая волна"
     },
     "controls": {
       "leave": "Выйти из игры",
@@ -105,7 +164,10 @@
       "defaultModeLabel": "Основная практика",
       "defaultModeDescription": "Попрактикуйтесь в основном наборе персонажей.",
       "goal": "Цель",
-      "goalTooltip": "Пройдите этот уровень, чтобы выиграть игру!"
+      "goalTooltip": "Пройдите этот уровень, чтобы выиграть игру!",
+      "letterPreview": "Превью: пока этот курс учит {{taught}} из {{total}} букв.",
+      "letterPreviewOpen": "Превью: пока этот курс учит начальные символы ({{taught}}).",
+      "selectAtLeastOne": "Выберите хотя бы 1 вариант, прежде чем начать игру."
     },
     "modes": {
       "letters": {
@@ -212,6 +274,21 @@
         "label": "Фонетика",
         "description": "Практикуйте звуковые паттерны и произношение.",
         "noun": "звук"
+      },
+      "consonants-basic": {
+        "description": "Практикуйте א–ת без огласовок и конечных форм.",
+        "label": "Согласные",
+        "noun": "буква"
+      },
+      "final-forms": {
+        "description": "Практикуйте конечные формы букв: ך, ם, ן, ף, ץ",
+        "label": "Конечные формы",
+        "noun": "буква"
+      },
+      "niqqud": {
+        "description": "Практикуйте огласовки на букве-носителе.",
+        "label": "Гласные (огласовки)",
+        "noun": "гласный"
       }
     },
     "accessibility": {
@@ -307,8 +384,95 @@
     "title": "Учиться",
     "intro": "Погрузитесь в тщательно подобранные уроки, чтобы освоить каждую букву. Скоро здесь появятся свежие обучающие модули!",
     "body": "А до тех пор продолжайте исследовать реку и регулярно посещайте ее, чтобы получить практические занятия под руководством гида, советы по произношению и информацию о культуре.",
-    "cafeTalk": "Cafe Talk",
-    "cafeTalkDesc": "Essential conversational vocabulary for everyday communication."
+    "cafeTalk": "Разговоры в кафе",
+    "cafeTalkDesc": "Основная разговорная лексика для повседневного общения.",
+    "comingSoon": "Скоро здесь появятся новые материалы для практики!",
+    "contextualPack": {
+      "eyebrow": "Из Пути словаря",
+      "heading": "Чтение в контексте: {{pack}}",
+      "start": "Начать чтение в контексте",
+      "title": "Читать в контексте",
+      "unavailable": "Чтение в контексте для этого набора пока недоступно на выбранном языке."
+    },
+    "dictionary": {
+      "button": "Словарь",
+      "meaning": "Значение",
+      "noResults": "По запросу слов не найдено.",
+      "noWords": "В этом разделе нет слов.",
+      "practiceWord": "Тренировать слово",
+      "search": "Поиск слов...",
+      "title": "Словарь",
+      "translation": "Перевод",
+      "words": "слов"
+    },
+    "logbook": {
+      "subtitle": "Практикуйте живые разговоры, спускаясь вниз по реке.",
+      "title": "Речной бортовой журнал",
+      "todayRoutes": "Маршруты на сегодня"
+    },
+    "mode": {
+      "sentences": "Предложения",
+      "vocab": "Учить слова"
+    },
+    "noTexts": "Для этого языка пока нет текстов для чтения.",
+    "route": {
+      "begin": "Начать маршрут",
+      "chooseStop": "Выберите остановку маршрута",
+      "continue": "Продолжить",
+      "start": "Начать маршрут",
+      "stopLabel": "Остановка {{number}}"
+    },
+    "sentence": {
+      "card": {
+        "callToAction": "Практиковать предложения",
+        "progress": "пройдено"
+      },
+      "dictionary": "Словарная статья",
+      "dictionaryTab": "Словарь",
+      "difficulty": "Уровень {{level}}",
+      "freeResponsePlaceholder": "Введите свой перевод...",
+      "grade": {
+        "correct": "Верно",
+        "incorrect": "Неверно",
+        "partial": "Частично"
+      },
+      "gradeAction": "Оценить",
+      "gradeHint": "Введите перевод и нажмите «Оценить»",
+      "grammarBase": "Основа",
+      "grammarBaseMissing": "Начальная форма пока не найдена",
+      "grammarComingSoon": "Подробные заметки по грамматике скоро появятся.",
+      "grammarConfidence": "Уверенность",
+      "grammarFallback": "Морфологических подсказок пока нет.",
+      "grammarMeaning": "Общее значение",
+      "grammarMeaningFallback": "Подсказки по значению скоро появятся",
+      "grammarNotes": "Заметки",
+      "grammarOriginal": "Оригинал",
+      "grammarPlaceholder": "Грамматический разбор",
+      "grammarPrefixes": "Приставки",
+      "grammarSegments": "Части слова",
+      "grammarSuffixes": "Суффиксы",
+      "grammarTab": "Грамматика",
+      "guidedPlaceholder": "Составьте перевод...",
+      "lastResult": "Прошлый раз: {{result}}",
+      "listeningMode": "Сначала на слух",
+      "listeningPending": "Если есть аудио, сначала прозвучит оно. А пока нажмите, чтобы показать текст.",
+      "next": "Далее",
+      "noDictionary": "Словарная статья пока не найдена.",
+      "noResponse": "Нет ответа",
+      "noSentence": "Пока нет доступных предложений.",
+      "restartCard": "Начать карточку заново",
+      "resultsSummary": "Карточка пройдена! Вот ваши результаты.",
+      "resultsTitle": "Результаты практики предложений",
+      "showText": "Показать текст",
+      "translationPrompt": "Переведите это предложение",
+      "useHint": "Взять как подсказку",
+      "wordHelper": "Помощник по словам",
+      "yourAnswerLabel": "Ваш ответ"
+    },
+    "sentenceReadingTitle": "Чтение предложений",
+    "sentencesIntro": "Практикуйте целые предложения: нажимайте на слова для подсказки, а затем попробуйте перевести.",
+    "starter": "Для начинающих",
+    "starterDesc": "Идеально для новичков. Короткие простые тексты, чтобы заложить основу."
   },
   "settings": {
     "title": "Настройки",
@@ -865,6 +1029,60 @@
         "2": "Ремесленник Слов",
         "3": "Мастер Слов"
       }
+    },
+    "bridgeArchitect": {
+      "name": "Архитектор словаря",
+      "summary": "Завершите сессии в «Конструкторе словаря»: {{goal}}.",
+      "tiers": {
+        "1": "Укладчик досок",
+        "2": "Строитель словаря",
+        "3": "Главный архитектор"
+      }
+    },
+    "bridgePerfectionist": {
+      "name": "Словарный перфекционист",
+      "summary": "Завершите сессии в «Конструкторе словаря», не теряя сердец: {{goal}}.",
+      "tiers": {
+        "1": "Прочный фундамент",
+        "2": "Безупречная постройка",
+        "3": "Несокрушимый словарь"
+      }
+    },
+    "dungeonDelver": {
+      "name": "Исследователь подземелий",
+      "summary": "Победите в боях в «Глубоком письме»: {{goal}}.",
+      "tiers": {
+        "1": "Ученик писца",
+        "2": "Боец рун",
+        "3": "Хозяин подземелья"
+      }
+    },
+    "ironWill": {
+      "name": "Железная воля",
+      "summary": "Завершите победой забеги в «Глубоком письме»: {{goal}}.",
+      "tiers": {
+        "1": "Первое завоевание",
+        "2": "Бывалый воин",
+        "3": "Легендарный чемпион"
+      }
+    },
+    "runeVanquisher": {
+      "name": "Покоритель рун",
+      "summary": "Одолейте мини-боссов в «Глубоком письме»: {{goal}}.",
+      "tiers": {
+        "1": "Гроза боссов",
+        "2": "Крушитель рун",
+        "3": "Верховный покоритель"
+      }
+    },
+    "wordCollector": {
+      "name": "Собиратель слов",
+      "summary": "Пройдите слова в «Конструкторе словаря»: {{goal}}.",
+      "tiers": {
+        "1": "Начинающий собиратель",
+        "2": "Любитель слов",
+        "3": "Знаток лексикона"
+      }
     }
   },
   "daily": {
@@ -976,6 +1194,26 @@
       "doubleSession": {
         "title": "Двойная Сессия",
         "description": "Завершите две сессии сегодня."
+      },
+      "bridgePerfect": {
+        "description": "Завершите сессию в «Конструкторе словаря», не потеряв ни одного сердца.",
+        "title": "Идеальный словарь"
+      },
+      "bridgeSession": {
+        "description": "Завершите сессию в «Конструкторе словаря».",
+        "title": "Словарная переправа"
+      },
+      "bridgeWords": {
+        "description": "Пройдите 5 слов в «Конструкторе словаря».",
+        "title": "Строитель слов"
+      },
+      "deepScriptCombat": {
+        "description": "Победите в 3 боях в «Глубоком письме».",
+        "title": "Воин подземелий"
+      },
+      "deepScriptRun": {
+        "description": "Завершите победой забег в «Глубоком письме».",
+        "title": "Покоритель подземелий"
       }
     },
     "constraints": {
@@ -1126,7 +1364,10 @@
     "classic": "Классический",
     "special": "Особый",
     "polyglot": "Полиглот",
-    "dedication": "Преданность"
+    "dedication": "Преданность",
+    "bridgeBuilder": "Конструктор словаря",
+    "deepScript": "Глубокое письмо",
+    "letterRiver": "Река букв"
   },
   "dailyQuests": {
     "catch10Letters": {
@@ -1161,180 +1402,1489 @@
   "reading": {
     "cafeTalk": {
       "conversationGlue": {
-        "title": "Conversation Glue",
-        "subtitle": "Essential discourse markers and connectors"
+        "title": "Связки речи",
+        "subtitle": "Основные вводные слова и связки"
       },
       "timeSequencing": {
-        "title": "Time & Sequencing",
-        "subtitle": "Words for expressing when things happen"
+        "title": "Время и порядок",
+        "subtitle": "Слова о том, когда что происходит"
       },
       "peopleWords": {
-        "title": "People Words",
-        "subtitle": "Pronouns and references to people"
+        "title": "Слова о людях",
+        "subtitle": "Местоимения и обозначения людей"
       },
       "coreStoryVerbs": {
-        "title": "Core Story Verbs",
-        "subtitle": "Essential action verbs for storytelling"
+        "title": "Глаголы для рассказа",
+        "subtitle": "Главные глаголы действия для историй"
       },
       "lifeLogistics": {
-        "title": "Life Logistics",
-        "subtitle": "Daily life and practical words"
+        "title": "Бытовые дела",
+        "subtitle": "Повседневная жизнь и практичные слова"
       },
       "reactionsFeelings": {
-        "title": "Reactions & Feelings",
-        "subtitle": "Emotional responses and descriptions"
+        "title": "Реакции и чувства",
+        "subtitle": "Эмоциональные реакции и описания"
       },
       "everydayTopics": {
-        "title": "Everyday Topics",
-        "subtitle": "Common conversation topics and things"
+        "title": "Повседневные темы",
+        "subtitle": "Обычные темы разговора и предметы"
       }
     },
     "meaning": {
       "so": "так что; тогда",
-      "but": "but",
-      "well": "well",
-      "actually": "actually",
-      "maybe": "maybe",
-      "probably": "probably",
-      "basically": "basically",
-      "anyway": "anyway",
-      "also": "also",
-      "too": "too (also)",
-      "either": "either",
-      "neither": "neither",
-      "however": "however",
-      "therefore": "therefore",
-      "meanwhile": "meanwhile",
-      "besides": "besides",
-      "instead": "instead",
-      "otherwise": "otherwise",
-      "still": "still",
-      "yet": "yet",
-      "just": "just",
-      "even": "even",
-      "already": "already",
-      "almost": "almost",
-      "quite": "quite",
-      "now": "now",
-      "then": "then",
-      "when": "when",
-      "before": "before",
-      "after": "after",
-      "during": "during",
-      "while": "while",
-      "until": "until",
-      "since": "since",
-      "today": "today",
-      "yesterday": "yesterday",
-      "tomorrow": "tomorrow",
-      "soon": "soon",
-      "later": "later",
-      "early": "early",
-      "late": "late",
-      "always": "always",
-      "never": "never",
-      "sometimes": "sometimes",
-      "often": "often",
+      "but": "но",
+      "well": "ну",
+      "actually": "вообще-то; на самом деле",
+      "maybe": "может быть",
+      "probably": "наверное",
+      "basically": "в общем; по сути",
+      "anyway": "в любом случае",
+      "also": "также; ещё",
+      "too": "тоже",
+      "either": "или; либо",
+      "neither": "ни тот ни другой",
+      "however": "однако",
+      "therefore": "поэтому",
+      "meanwhile": "тем временем",
+      "besides": "кроме того",
+      "instead": "вместо этого; вместо",
+      "otherwise": "иначе",
+      "still": "всё ещё",
+      "yet": "ещё (не); пока",
+      "just": "только",
+      "even": "даже",
+      "already": "уже",
+      "almost": "почти",
+      "quite": "довольно",
+      "now": "сейчас",
+      "then": "тогда; потом",
+      "when": "когда",
+      "before": "раньше; до",
+      "after": "после",
+      "during": "во время",
+      "while": "пока; в то время как",
+      "until": "до; пока не",
+      "since": "с тех пор (как)",
+      "today": "сегодня",
+      "yesterday": "вчера",
+      "tomorrow": "завтра",
+      "soon": "скоро",
+      "later": "позже",
+      "early": "рано",
+      "late": "поздно",
+      "always": "всегда",
+      "never": "никогда",
+      "sometimes": "иногда",
+      "often": "часто",
       "I": "я",
-      "you": "you",
+      "you": "ты; вы",
       "he": "он",
-      "she": "she",
+      "she": "она",
       "we": "мы",
-      "they": "they",
-      "who": "who",
-      "someone": "someone",
-      "everyone": "everyone",
-      "nobody": "nobody",
-      "friend": "friend",
-      "family": "family",
-      "person": "person",
-      "people": "people",
-      "child": "child",
-      "parent": "parent",
-      "neighbor": "neighbor",
-      "stranger": "stranger",
+      "they": "они",
+      "who": "кто",
+      "someone": "кто-то",
+      "everyone": "все; каждый",
+      "nobody": "никто",
+      "friend": "друг; подруга",
+      "family": "семья",
+      "person": "человек",
+      "people": "люди; народ",
+      "child": "ребёнок",
+      "parent": "родитель",
+      "neighbor": "сосед",
+      "stranger": "незнакомец",
       "go": "идти",
-      "come": "come",
-      "see": "see",
-      "hear": "hear",
-      "say": "say",
-      "tell": "tell",
-      "ask": "ask",
-      "think": "think",
-      "know": "know",
-      "want": "want",
-      "need": "need",
-      "like": "like (verb)",
-      "love": "love",
-      "hate": "hate",
-      "make": "make",
+      "come": "приходить",
+      "see": "видеть",
+      "hear": "слышать",
+      "say": "говорить; сказать",
+      "tell": "рассказывать",
+      "ask": "спрашивать",
+      "think": "думать",
+      "know": "знать",
+      "want": "хотеть",
+      "need": "нужно; нуждаться",
+      "like": "нравиться",
+      "love": "любить",
+      "hate": "ненавидеть",
+      "make": "делать",
       "do": "делать",
-      "get": "get",
-      "give": "give",
-      "take": "take",
-      "find": "find",
-      "lose": "lose",
-      "try": "try",
-      "eat": "eat",
-      "drink": "drink",
-      "sleep": "sleep",
-      "work": "work",
-      "study": "study",
-      "home": "home",
-      "house": "house",
-      "place": "place",
-      "time": "time",
-      "day": "day",
-      "money": "money",
-      "buy": "buy",
-      "pay": "pay",
-      "help": "help",
-      "wait": "wait",
-      "leave": "leave",
-      "arrive": "arrive",
-      "start": "start",
-      "finish": "finish",
-      "stop": "stop",
-      "happy": "happy",
-      "sad": "sad",
-      "angry": "angry",
-      "scared": "scared",
-      "surprised": "surprised",
-      "tired": "tired",
-      "excited": "excited",
-      "bored": "bored",
-      "worried": "worried",
-      "confused": "confused",
-      "okay": "okay",
-      "fine": "fine",
-      "great": "great",
-      "bad": "bad",
-      "terrible": "terrible",
-      "wonderful": "wonderful",
-      "nice": "nice",
-      "beautiful": "beautiful",
-      "ugly": "ugly",
-      "strange": "strange",
-      "food": "food",
-      "water": "water",
-      "coffee": "coffee",
-      "weather": "weather",
-      "book": "book",
-      "phone": "phone",
-      "car": "car",
-      "street": "street",
-      "city": "city",
-      "country": "country",
-      "language": "language",
-      "word": "word",
-      "thing": "thing",
-      "something": "something",
-      "nothing": "nothing",
-      "everything": "everything",
-      "problem": "problem",
-      "question": "question",
-      "answer": "answer",
-      "idea": "idea"
+      "get": "получать",
+      "give": "давать",
+      "take": "брать",
+      "find": "находить",
+      "lose": "терять",
+      "try": "пытаться; пробовать",
+      "eat": "есть",
+      "drink": "пить",
+      "sleep": "спать",
+      "work": "работать",
+      "study": "учиться",
+      "home": "дом; домой",
+      "house": "дом",
+      "place": "место",
+      "time": "время",
+      "day": "день",
+      "money": "деньги",
+      "buy": "покупать",
+      "pay": "платить",
+      "help": "помогать",
+      "wait": "ждать",
+      "leave": "уходить; уезжать",
+      "arrive": "прибывать; приходить",
+      "start": "начинать",
+      "finish": "заканчивать",
+      "stop": "останавливать(ся)",
+      "happy": "счастливый",
+      "sad": "грустный",
+      "angry": "злой; сердитый",
+      "scared": "испуганный",
+      "surprised": "удивлённый",
+      "tired": "уставший",
+      "excited": "взволнованный; в восторге",
+      "bored": "скучающий",
+      "worried": "обеспокоенный",
+      "confused": "растерянный",
+      "okay": "ладно; хорошо",
+      "fine": "нормально; хорошо",
+      "great": "отличный; великолепный",
+      "bad": "плохой",
+      "terrible": "ужасный",
+      "wonderful": "замечательный",
+      "nice": "приятный; милый",
+      "beautiful": "красивый",
+      "ugly": "уродливый",
+      "strange": "странный",
+      "food": "еда",
+      "water": "вода",
+      "coffee": "кофе",
+      "weather": "погода",
+      "book": "книга",
+      "phone": "телефон",
+      "car": "машина",
+      "street": "улица",
+      "city": "город",
+      "country": "страна",
+      "language": "язык",
+      "word": "слово",
+      "thing": "вещь",
+      "something": "что-то",
+      "nothing": "ничего",
+      "everything": "всё",
+      "problem": "проблема",
+      "question": "вопрос",
+      "answer": "ответ",
+      "idea": "идея",
+      "boker": "утро",
+      "emet": "правда",
+      "erev": "вечер",
+      "goodbye": "до свидания; пока",
+      "hello": "здравствуйте; привет",
+      "ken": "да",
+      "lehitraot": "до свидания; увидимся",
+      "no": "нет",
+      "please": "пожалуйста",
+      "shalom": "привет; мир; пока",
+      "sorry": "извини; простите",
+      "todah": "спасибо",
+      "torah": "Тора; еврейский закон",
+      "tov": "хороший",
+      "yes": "да"
+    },
+    "accepted": "принимается",
+    "answer": "Ответ",
+    "back": "Назад",
+    "hideAnswer": "Скрыть ответ",
+    "instruction": "Напишите и нажмите «Пробел»",
+    "meaningNotPronunciation": "Это значение. Теперь напишите, как произносится слово.",
+    "mobileInstruction": "Напишите перевод и нажмите «Далее», чтобы продолжить",
+    "next": "Далее",
+    "results": {
+      "back": "Назад",
+      "meaning": "Значение",
+      "practiceWord": "Тренировать слово",
+      "title": "Результаты чтения",
+      "translation": "Перевод",
+      "tryAgain": "Ещё раз",
+      "yourAnswer": "Ваш ответ"
+    },
+    "showAnswer": "Показать ответ",
+    "streak": "Серия",
+    "textNotFound": "Текст для чтения не найден.",
+    "typeHere": "Введите перевод...",
+    "word": "Слово"
+  },
+  "bridgeBuilder": {
+    "vocabJourney": {
+      "continueLearningWords": "Продолжайте учить новые слова.",
+      "learnEverydayWords": "Выучите {{count}} повседневных слов",
+      "optionBridgeBuilderSubtitle": "Пополняйте словарный запас с пошаговыми уроками.",
+      "optionBridgeBuilderTitle": "Обучение — Строитель мостов",
+      "optionLoosePlanksSubtitle": "Закрепляйте с целевой практикой.",
+      "packActionContinue": "Продолжить",
+      "packActionReview": "Повторить",
+      "packActionStart": "Начать",
+      "packSceneDone": "Пройдено",
+      "packStatusComplete": "Завершён",
+      "packStatusCurrent": "Текущий",
+      "packStatusLocked": "Закрыт",
+      "packStatusNext": "Следующий",
+      "packsInSection": "Наборы в разделе «{{section}}»",
+      "pickPackInSection": "Выберите набор из этого раздела.",
+      "readInContextDone": "Сцена пройдена — можно сыграть снова в любое время.",
+      "sectionPackCount": "{{section}} · наборов: {{count}}",
+      "sectionPackDrawer": "Наборы: {{section}}",
+      "sectionPackTray": "Наборы в разделе «{{section}}»",
+      "showAllPacks": "Показать все наборы",
+      "startPath": "Начните свой путь обучения",
+      "tapForPackDetails": "Нажмите, чтобы увидеть детали набора",
+      "wordDetailsUnavailable": "Подробности недоступны"
+    }
+  },
+  "conversation": {
+    "beat": {
+      "almostThere": "Почти получилось!",
+      "correct": "Верно!",
+      "errorNoLine": "Реплика не найдена",
+      "errorUnknownModule": "Неизвестный тип задания",
+      "exit": "Выйти",
+      "keepGoing": "Продолжайте практиковаться!",
+      "next": "Продолжить",
+      "progress": "Шаг {{current}} из {{total}}",
+      "savePhrase": "Сохранить фразу для повторения",
+      "transcript": "Расшифровка",
+      "transcriptTitle": "Предыдущие шаги"
+    },
+    "brief": {
+      "back": "К сценариям",
+      "difficulty": "Сложность",
+      "goal1": "Узнавать и понимать частые фразы на иврите",
+      "goal2": "Тренировать правильное произношение",
+      "goal3": "Укрепить память и беглость набора",
+      "goal4": "Связывать слова на иврите с реальным употреблением",
+      "goals": "Цели обучения",
+      "modulesDescription": "Каждую фразу вы отработаете в этих упражнениях:",
+      "noRouteStops": "Для этого разговора пока нет остановок маршрута.",
+      "phrases": "Фразы",
+      "practiceModules": "Модули практики",
+      "start": "Начать практику",
+      "tip1": "Нажмите кнопку аудио, чтобы услышать произношение носителя",
+      "tip2": "Сохраняйте фразы, которые хотите повторить позже",
+      "tip3": "Не торопитесь — спешить некуда!",
+      "tips": "Советы",
+      "totalBeats": "Всего шагов"
+    },
+    "card": {
+      "description": "Практикуйте настоящие разговоры на иврите с интерактивными упражнениями",
+      "feature1": "Слушайте",
+      "feature2": "Говорите",
+      "feature3": "Печатайте",
+      "feature4": "Выбирайте",
+      "title": "Разговорная практика"
+    },
+    "list": {
+      "back": "Назад",
+      "beats": "шагов",
+      "continue": "Продолжить практику",
+      "difficulty": {
+        "easy": "Легко",
+        "hard": "Сложно",
+        "medium": "Средне"
+      },
+      "empty": "Пока нет доступных сценариев",
+      "intro": {
+        "description": "В каждом сценарии вы осваиваете полезные фразы, слушая, говоря и печатая.",
+        "title": "Учитесь в разговоре"
+      },
+      "phrases": "фраз",
+      "practiced": "отработано",
+      "progress": "Прогресс",
+      "start": "Начать учиться",
+      "subtitle": "Практикуйте разговоры на иврите из реальной жизни",
+      "subtitleDualRole": "Практикуйте обе стороны разговора",
+      "title": "Разговорная практика",
+      "titleDualRole": "Разговоры за обе роли",
+      "unavailable": "Для этого языка разговорная практика пока недоступна."
+    },
+    "modeSelector": {
+      "subtitle": "Выберите режим практики",
+      "title": "Разговорная практика"
+    },
+    "modules": {
+      "buildLine": {
+        "answerLabel": "Ваша реплика",
+        "check": "Проверить",
+        "emptyAnswer": "Нажимайте на слова ниже, чтобы составить предложение",
+        "hint": "Нажимайте на слова в правильном порядке.",
+        "instruction": "Составьте реплику",
+        "reset": "Сбросить",
+        "targetLabel": "Составьте фразу с этим смыслом",
+        "wordBankLabel": "Банк слов"
+      },
+      "chooseReply": {
+        "contextLabel": "Как бы вы ответили?",
+        "hideTransliterations": "Скрыть произношение",
+        "hint": "Выберите реплику, подходящую к этому моменту.",
+        "instruction": "Выберите ответ",
+        "showTransliterations": "Показать произношение"
+      },
+      "correct": "Верно!",
+      "guidedReplyChoice": {
+        "contextLabel": "Вы хотите сказать:",
+        "description": "Выберите правильную фразу на иврите из нескольких вариантов",
+        "hideTransliterations": "Скрыть транслитерацию",
+        "hint": "Выберите правильный ответ на иврите",
+        "instruction": "Выберите фразу на иврите",
+        "name": "Выберите ответ на иврите",
+        "showTransliterations": "Показать транслитерацию"
+      },
+      "incorrect": "Не совсем. Вот правильный ответ:",
+      "listenMeaningChoice": {
+        "description": "Послушайте фразу на иврите и выберите правильный перевод на английский",
+        "hint": "Включите аудио и выберите правильный перевод на английский",
+        "instruction": "Послушайте и выберите значение",
+        "name": "Слушайте и выбирайте значение",
+        "playHint": "Нажмите, чтобы услышать фразу на иврите"
+      },
+      "partial": "Почти! Сверьтесь с правильным ответом ниже.",
+      "readAndMatch": {
+        "hint": "Прочитайте всю фразу, затем выберите соответствие.",
+        "instruction": "Прочитайте и сопоставьте",
+        "submitHint": "Нажмите на выбранный ответ ещё раз, чтобы отправить"
+      },
+      "shadowRepeat": {
+        "description": "Послушайте и повторите фразу на иврите вслух",
+        "encouragement": "Повторение за диктором развивает мышечную память произношения",
+        "feedback": "Отличная тренировка!",
+        "hebrewLabel": "Иврит",
+        "hideText": "Скрыть текст",
+        "hint": "Прослушайте фразу и повторите её вслух",
+        "instruction": "Слушайте и повторяйте",
+        "name": "Повторяйте за диктором",
+        "playHint": "Слушайте столько раз, сколько нужно",
+        "pronunciationLabel": "Произношение",
+        "showText": "Показать текст-подсказку",
+        "skip": "Пока пропустить",
+        "success": "Сказано!"
+      },
+      "speechLineRecognition": {
+        "emptyTranscript": "Здесь появится произнесённая вами реплика.",
+        "error": "Не получилось чётко расслышать. Попробуйте ещё раз или пока пропустите.",
+        "heardLabel": "Услышано",
+        "heardResponse": "Услышано: {{transcript}}",
+        "hint": "Сначала послушайте, затем нажмите на микрофон и произнесите предложение на иврите.",
+        "instruction": "Произнесите реплику вслух",
+        "kicker": "Голосовая разминка",
+        "listening": "Слушаю...",
+        "matchGood": "Похоже, всё совпадает.",
+        "matchLow": "Пока не очень похоже.",
+        "matchPartial": "Близко. Возможно, не хватает некоторых слов.",
+        "missingWords": "Не хватает: {{words}}",
+        "skip": "Пропустить",
+        "skipped": "Голосовая попытка пропущена",
+        "startListening": "Начать говорить",
+        "stopListening": "Остановить запись",
+        "submit": "Использовать этот ответ",
+        "targetLabel": "Нужная реплика",
+        "unsupported": "Распознавание речи пока недоступно в этом браузере. Нажмите «Пропустить» или попробуйте Chrome/Edge на устройстве с доступом к микрофону."
+      },
+      "submit": "Отправить",
+      "typeInput": {
+        "contextLabel": "Вы хотите сказать:",
+        "correctAnswer": "Правильный ответ:",
+        "description": "Напишите фразу на иврите или транслитерацию",
+        "hebrew": "Иврит",
+        "hint": "Подсказка: послушайте аудио, чтобы разобраться с произношением",
+        "hintHebrew": "Напишите фразу на иврите",
+        "hintTranslit": "Напишите транслитерацию (произношение)",
+        "instruction": "Напишите ответ",
+        "name": "Напишите ответ",
+        "placeholderHebrew": "Пишите на иврите...",
+        "placeholderTranslit": "Введите транслитерацию...",
+        "switchToEnglish": "Показать английский",
+        "switchToHebrew": "Перейти на иврит",
+        "switchToTranslit": "Перейти на транслитерацию",
+        "transliteration": "Транслитерация"
+      }
+    },
+    "recap": {
+      "accuracy": "Точность",
+      "beatsCompleted": "Пройдено шагов",
+      "breakdown": "Разбор результатов",
+      "completed": "Занятие завершено",
+      "correct": "Верно",
+      "excellent": "Превосходно!",
+      "excellentMsg": "Вы отлично осваиваете эти фразы!",
+      "finish": "Завершить",
+      "good": "Хорошая работа!",
+      "goodMsg": "Продолжайте практиковаться, и всё будет получаться лучше!",
+      "great": "Отлично!",
+      "greatMsg": "У вас уверенный прогресс!",
+      "incorrect": "Неверно",
+      "keepGoing": "Не останавливайтесь!",
+      "keepGoingMsg": "Учёба требует времени — вы на верном пути!",
+      "partial": "Частично",
+      "phrasesPracticed": "Отработано фраз",
+      "practiceAgain": "Повторить практику",
+      "reviewSaved": "Повторить сохранённые",
+      "savedCount": "Сохранено фраз для повторения: {{count}}",
+      "savedPhrases": "Сохранённые фразы",
+      "reviewShort": "Повторить"
+    },
+    "scenarios": {
+      "at-home": {
+        "subtitle": "Говорите о доме и семье",
+        "title": "Дома"
+      },
+      "food-eating": {
+        "subtitle": "Заказывайте еду и говорите о блюдах",
+        "title": "Еда"
+      },
+      "greetings-introductions": {
+        "subtitle": "Здоровайтесь и знакомьтесь на иврите",
+        "title": "Приветствия и знакомство"
+      },
+      "numbers-time": {
+        "subtitle": "Называйте время и количество",
+        "title": "Числа и время"
+      }
+    }
+  },
+  "dailyReview": {
+    "checkBackTomorrow": "Отличная работа. Возвращайтесь завтра.",
+    "focusOn": "Сфокусируйтесь на: {{symbol}} ({{name}})"
+  },
+  "journey": {
+    "banner": {
+      "stage": "Этап {{number}} из {{total}} · {{label}}"
+    },
+    "chip": {
+      "reinforcement": "Закрепление · Все этапы",
+      "stage": "Этап {{number}} · {{label}}",
+      "stagesReadConversation": "Этапы 3–4 · Предложения и разговор"
+    },
+    "intro": {
+      "howTitle": "Как вы это освоите",
+      "laterCta": "Может, позже",
+      "modesTitle": "Игры этого этапа",
+      "playCta": "Играть",
+      "stageTitle": "Этап {{number}}: {{label}}",
+      "startCta": "Начать: {{label}}",
+      "unlockedBanner": "Открыт новый этап!",
+      "whatTitle": "Что вы изучите"
+    },
+    "modes": {
+      "bridgeBuilder": "Строитель мостов",
+      "conversation": "Cafe Talk",
+      "dailyReview": "Ежедневное повторение",
+      "deepScript": "Deep Script",
+      "letterRiver": "Река букв",
+      "loosePlanks": "Свободные доски",
+      "reading": "Сцены для чтения",
+      "sentences": "Практика предложений"
+    },
+    "nextStep": {
+      "nextUp": "Следующий этап: {{label}}",
+      "startCta": "Начать: {{label}}",
+      "unlockedTitle": "Можно двигаться дальше: этап «{{label}}» открыт!"
+    },
+    "reinforcement": {
+      "dailyReview": "Интервальное повторение всего изученного",
+      "deepScript": "Забеги по подземелью для закрепления букв, слов и предложений"
+    },
+    "stages": {
+      "conversation": {
+        "label": "Разговор",
+        "tagline": "Применяйте в диалоге"
+      },
+      "letters": {
+        "label": "Буквы",
+        "tagline": "Узнавайте алфавит"
+      },
+      "reading": {
+        "label": "Предложения и чтение",
+        "tagline": "Читайте и стройте предложения"
+      },
+      "words": {
+        "label": "Слова",
+        "tagline": "Произносите и пополняйте словарь"
+      }
+    },
+    "testOut": {
+      "failedBody": "Продолжайте практиковаться — скоро всё получится.",
+      "failedTitle": "Пока не совсем",
+      "passedBody": "Следующий этап теперь открыт.",
+      "passedTitle": "Тест пройден!"
+    },
+    "unlock": {
+      "conversation": {
+        "progress": "Пройдено сцен для чтения: {{current}} из {{target}}",
+        "remaining": "Сцен до открытия: {{remaining}}",
+        "requirement": "Пройдите сцены для чтения: {{target}}"
+      },
+      "letters": {
+        "requirement": "Доступно с самого начала"
+      },
+      "reading": {
+        "progress": "Пройдено наборов слов: {{current}} из {{target}}",
+        "remaining": "Наборов до открытия: {{remaining}}",
+        "requirement": "Пройдите наборы слов в Строителе мостов: {{target}}"
+      },
+      "words": {
+        "progress": "Отработано букв: {{current}} из {{target}}",
+        "remaining": "Букв до открытия: {{remaining}}",
+        "requirement": "Отработайте буквы в Реке букв: {{target}}"
+      }
+    }
+  },
+  "packScene": {
+    "brief": {
+      "back": "Назад",
+      "goalLabel": "Цель: ",
+      "sceneLabel": "Сцена",
+      "start": "Начать сцену",
+      "title": "Практика в контексте"
+    },
+    "buildLine": {
+      "answerPlaceholder": "Нажимайте на слова, чтобы составить ответ",
+      "continue": "Продолжить",
+      "correctMessage": "Хороший ответ.",
+      "tapHint": "Выберите слова для ответа.",
+      "tryAgain": "Ещё раз",
+      "tryAgainMessage": "Это не совсем тот ответ. Можно попробовать ещё раз или продолжить."
+    },
+    "chooseReply": {
+      "continue": "Продолжить",
+      "correctMessage": "Это подходит для этой сцены.",
+      "wrongMessage": "Это не подходит к данному моменту."
+    },
+    "recap": {
+      "finish": "Назад к пути",
+      "title": "Сцена пройдена!",
+      "youRecognised": "Узнанные слова",
+      "youUsed": "Использованные слова"
+    },
+    "scene": {
+      "exit": "Выйти из сцены"
+    },
+    "spotWords": {
+      "continue": "Продолжить",
+      "hint": "Нажимайте на слова из своего набора.",
+      "instruction": "Найдите знакомые слова",
+      "lineLabel": "Нажимайте на слова из набора, которые узнаёте",
+      "packWordsFound": "слов из набора найдено",
+      "tapHint": "Нажимайте на слова из этого набора, которые узнаёте."
+    },
+    "unavailable": {
+      "back": "Назад",
+      "missingLinesCount": "Ещё не переведено реплик: {{count}}."
+    }
+  },
+  "postGame": {
+    "actions": {
+      "home": "Домой",
+      "playAgain": "Играть снова"
+    },
+    "levelUp": {
+      "more": "Обновлено ещё букв: +{count}",
+      "nextReview": "Повтор через",
+      "title": "Обновление прогресса"
+    },
+    "missed": {
+      "hint": "Эти буквы будут чаще появляться в следующем занятии!",
+      "title": "Буквы для повторения"
+    },
+    "stats": {
+      "accuracyLabel": "Точность",
+      "heartsLabel": "Сердца",
+      "lettersLabel": "Буквы",
+      "scoreLabel": "Счёт"
+    },
+    "subtitle": "Отличная работа! Вот ваши результаты:",
+    "title": "Занятие завершено!"
+  },
+  "srs": {
+    "maturity": {
+      "learning": "Изучается",
+      "mature": "Зрелая",
+      "young": "Молодая"
+    }
+  },
+  "streak": {
+    "greatStart": "Отличное начало! Продолжайте",
+    "startJourney": "Начните своё путешествие!"
+  },
+  "ui": {
+    "achievementShareCard": {
+      "brand": "Река букв",
+      "continue": "Продолжить",
+      "dismiss": "Закрыть",
+      "languages": {
+        "amharic": "Амхарский",
+        "arabic": "Арабский",
+        "bengali": "Бенгальский",
+        "english": "Английский",
+        "french": "Французский",
+        "hebrew": "Иврит",
+        "hindi": "Хинди",
+        "japanese": "Японский",
+        "mandarin": "Мандаринский",
+        "portuguese": "Португальский",
+        "russian": "Русский",
+        "spanish": "Испанский"
+      },
+      "levelShort": "Ур. {{level}}",
+      "player": "Игрок"
+    },
+    "achievementsView": {
+      "allAchievements": "Все достижения ({{count}})",
+      "claimStars": "ЗАБРАТЬ +{{stars}}",
+      "claimableAwards": "Доступные награды",
+      "claimingReward": "Получаем награду...",
+      "completeMilestones": "Пройдите этапов: {{count}}.",
+      "completeOneMilestone": "Пройдите этапов: {{count}}.",
+      "currentMilestone": "ТЕКУЩИЙ ЭТАП • {{name}}",
+      "groups": {
+        "bridgeBuilder": "Строитель мостов",
+        "deepScript": "Глубокое письмо",
+        "letterRiver": "Река букв",
+        "moreAchievements": "Другие достижения"
+      },
+      "level": "Уровень {{level}}",
+      "mostRecent": "Последнее",
+      "noAchievements": "Достижений пока нет.",
+      "noClaimable": "Сейчас нет наград для получения.",
+      "noInProgress": "Пока нет этапов в процессе.",
+      "noInProgressSection": "В этом разделе нет этапов в процессе.",
+      "percentCompleted": "ВЫПОЛНЕНО {{percent}}%",
+      "polyglotPioneer": "Полиглот-пионер",
+      "polyglotPioneerSummary": "Пройдено 5 разных языковых путей.",
+      "upcomingMilestones": "Следующие этапы",
+      "xpToLevel": "{{current}} / {{total}} XP ДО УРОВНЯ {{level}}"
+    },
+    "app": {
+      "skipToContent": "Перейти к содержимому"
+    },
+    "archiveScreen": {
+      "addedToCombat": "Добавлено в следующий бой",
+      "collect": "Забрать",
+      "collected": "Собрано",
+      "insight": "Вы изучаете древние тексты и начинаете понимать закономерности букв.",
+      "title": "Зал архивов"
+    },
+    "battleTransition": {
+      "bossEncounter": "БИТВА С БОССОМ",
+      "encounter": "СХВАТКА"
+    },
+    "bridgeBuilderGame": {
+      "back": "Назад",
+      "bridgeCollapsed": "Мост рухнул!",
+      "bridgeComplete": "Мост построен!",
+      "bridgeGaveOut": "Мост не выдержал. Соберитесь с силами перед тем, как перейти в чат.",
+      "buildAgain": "Построить снова",
+      "continueToChat": "Перейти в чат",
+      "heartsLabel": "Жизни: {{hearts}} из {{maxHearts}}",
+      "next": "Далее",
+      "points": "Очки: {{count}}",
+      "pts": "очк."
+    },
+    "bridgeBuilderSetup": {
+      "alreadyKnow": "Уже немного знаете {{language}}?",
+      "backToGuided": "К пошаговому режиму",
+      "bridgeBuilder": "Строитель мостов",
+      "bridgeBuilderComplete": "«Строитель мостов» пройден",
+      "bridgeBuilderNotComplete": "«Строитель мостов» не пройден",
+      "complete": "Пройдено",
+      "continue": "Продолжить",
+      "continueDeepScript": "Продолжить: Глубокое письмо",
+      "continueVocabBuilder": "Продолжить: Конструктор словаря",
+      "deepScript": "Глубокое письмо",
+      "deepScriptComplete": "«Глубокое письмо» пройдено",
+      "deepScriptDone": "«Глубокое письмо» готово",
+      "deepScriptFloor": "Этаж «Глубокого письма»",
+      "deepScriptFloorDesc": "Этаж подземелья из слов этого набора",
+      "deepScriptNotComplete": "«Глубокое письмо» не пройдено",
+      "difficultyBand": {
+        "Advanced": "Продвинутый",
+        "Core": "Базовый",
+        "Starter": "Начальный"
+      },
+      "expertTitle": "Поиск и фильтры в библиотеке",
+      "floatingPlanksComplete": "«Плавучие доски» пройдены",
+      "floatingPlanksNotComplete": "«Плавучие доски» не пройдены",
+      "fullyCompleted": "Пройдено полностью",
+      "goalTitle": "Чем хотите заняться сегодня?",
+      "goals": {
+        "all": "Все цели",
+        "ask-questions": "Задавать вопросы",
+        "connect-ideas": "Связывать мысли",
+        "reading-patterns": "Модели чтения",
+        "sound-natural": "Звучать естественно",
+        "time-and-sequence": "Время и порядок"
+      },
+      "lastUsedDeepScript": "В прошлый раз: Глубокое письмо",
+      "lastUsedVocabBuilder": "В прошлый раз: Конструктор словаря",
+      "loosePlanks": "Свободные доски",
+      "minutes": "{{count}} мин",
+      "newCount": "Новых: {{count}}",
+      "notCompleted": "Не пройдено",
+      "packCheckComplete": "Проверка слов для «{{pack}}» завершена — продолжайте тренироваться!",
+      "packCount": "Наборов: {{count}}",
+      "partiallyCompleted": "Пройдено частично",
+      "planksDone": "Доски готовы",
+      "play": "Играть",
+      "primaryType": {
+        "connector": "связка",
+        "mixed": "смешанный",
+        "noun": "существительное",
+        "phrase": "фраза",
+        "reading-pattern": "модель чтения",
+        "verb": "глагол"
+      },
+      "progressDots": "Точки прогресса",
+      "quickWordCheck": "Быстрая проверка слов",
+      "quickWordCheckDesc": "Уже знаете эти слова? Пропустите вступление",
+      "quizCovered": "Охвачено тестом навыков",
+      "quizPassed": "Тест пройден!",
+      "readyForSentences": "Можно практиковать предложения: {{packs}}",
+      "reviewCount": "Повторить: {{count}}",
+      "reviewDueNow": "Пора повторить",
+      "reviewLocked": "Сначала пройдите набор, чтобы открыть повторение.",
+      "reviewSummary": "К повторению: {{due}} · слабых: {{weak}}",
+      "searchPlaceholder": "Поиск по наборам и целям",
+      "sentenceReady": "Готово для предложений!",
+      "skillCheckComplete": "Проверка навыков завершена — тренируйтесь дальше, чтобы подтвердить больше слов!",
+      "skillCheckDesc": "Пройдите быструю проверку и откройте наборы, которые уже освоены",
+      "sortDifficulty": "Сложность",
+      "sortRecommended": "Рекомендуемые",
+      "sortTime": "Самые короткие",
+      "start": "Начать",
+      "startDueReview": "Начать повторение",
+      "statusDone": "Готово",
+      "statusLocked": "Закрыт",
+      "statusNew": "Новый",
+      "statusStarted": "Начат",
+      "tabAdvancedTools": "Инструменты",
+      "tabAllPacks": "Все наборы",
+      "tabBrowseByGoal": "По целям",
+      "tabJourney": "Путь",
+      "vocabBuilder": "Конструктор словаря",
+      "vocabBuilderDesc": "Пошаговая практика по наборам",
+      "vocabularyViews": "Виды словаря",
+      "wordConfirmed": "Подтверждено проверкой навыков, слов: {{count}}",
+      "wordConfirmedInPack": "Подтверждено слов в «{{pack}}»: {{correct}}/{{total}}",
+      "wordCount": "Слов: {{count}}",
+      "wordsConfirmed": "Подтверждено проверкой навыков, слов: {{count}}",
+      "wordsConfirmedInPack": "Подтверждено слов в «{{pack}}»: {{correct}}/{{total}}"
+    },
+    "combatScreen": {
+      "battle": "Битва",
+      "chooseRune": "Выберите руну",
+      "consonants": "Согласные",
+      "generateLetter": "Создать букву",
+      "letterTray": "Лоток букв",
+      "loading": "Загрузка...",
+      "openGameMenu": "Открыть меню игры",
+      "overwhelmed": "Силы не равны...",
+      "proceed": "Дальше",
+      "vowels": "Гласные",
+      "wordVanquished": "Слово побеждено!"
+    },
+    "conversationRecap": {
+      "againShort": "Ещё раз"
+    },
+    "dailyView": {
+      "claimAll": "Забрать всё +{{stars}}",
+      "claimReward": "Забрать +{{reward}}",
+      "claimedOn": "Получено {{date}}",
+      "claimedToday": "Получено сегодня",
+      "claiming": "Получение…",
+      "complete": "Выполнено",
+      "inProgress": "В процессе",
+      "inProgressEllipsis": "В процессе…",
+      "keepGoing": "Продолжайте!",
+      "loading": "Загрузка ежедневных заданий…",
+      "modes": {
+        "bridgeBuilder": "Конструктор словаря",
+        "deepScript": "Глубокое письмо",
+        "letterRiver": "Река букв"
+      },
+      "questComplete": "Задание выполнено",
+      "questReward": "Награда за задание",
+      "rewardCollected": "Награда получена",
+      "tipFocus": "«Фокус» считает идеальные поимки с буквой {{letter}} — бросайте точно.",
+      "tipSpice": "«Специи» проверяют ваше условие: включите настройку до нажатия «Старт» и завершите сессию, чтобы выполнить задание.",
+      "tipWarmup": "«Разминка» выполняется, когда вы завершаете две полные игровые сессии.",
+      "tipsTitle": "Советы на сегодня"
+    },
+    "deepScriptMode": {
+      "gameMenu": "Меню игры",
+      "menu": "Меню",
+      "resume": "Продолжить",
+      "settings": "Настройки"
+    },
+    "dualRoleModeSelector": {
+      "back": "Назад",
+      "dualRoleDescription": "Учитесь, играя за обоих собеседников — A и B — в коротких диалогах. Ходы чередуются: то слушаете и говорите, то печатаете и выбираете.",
+      "dualRoleSubtitle": "Играйте за обе стороны диалога",
+      "dualRoleTitle": "Разговор за обе роли",
+      "featureAlternating": "Чередование пар заданий (Слушайте→Повторяйте, Печатайте→Выбирайте)",
+      "featureProgression": "Развитие, как в настоящем разговоре",
+      "featureReinforcement": "Закрепление новых фраз",
+      "featureShortSessions": "Короткие сфокусированные занятия (4 хода)",
+      "recommended": "★ РЕКОМЕНДУЕМ"
+    },
+    "dualRoleSession": {
+      "loading": "Загрузка разговора..."
+    },
+    "emptyState": {
+      "noAchievementsDescription": "Начните играть, чтобы получить первое достижение!",
+      "noAchievementsTitle": "Достижений пока нет",
+      "nothingToReviewDescription": "Отличная работа! Всё уже повторено.",
+      "nothingToReviewTitle": "Нечего повторять",
+      "questsCompleteDescription": "Возвращайтесь завтра за новыми заданиями.",
+      "questsCompleteTitle": "Все задания выполнены!",
+      "startPlaying": "Начать играть"
+    },
+    "errorBoundary": {
+      "crashed": "Произошёл сбой."
+    },
+    "explorationScreen": {
+      "bubbleMinigame": "Мини-игра: подбор пар в пузырях",
+      "clearMoreWords": "Пройдите ещё слов из набора: {{count}}, чтобы открылись Врата памяти.",
+      "clearOneMoreWord": "Пройдите ещё 1 слово из набора, чтобы открылись Врата памяти.",
+      "cleared": "ПРОЙДЕНО",
+      "compassNorth": "С",
+      "memorySeal": "Печать памяти запирает эту дверь. Набери 80%+ во Вратах памяти, чтобы войти.",
+      "openGameMenu": "Открыть меню игры",
+      "pillarObject": "Игровой объект: колонна",
+      "unexploredBehind": "Позади неисследованный проход",
+      "unexploredPassage": "Неисследованный проход"
+    },
+    "featureErrorBoundary": {
+      "tryAgain": "Повторить попытку",
+      "unableToLoad": "Не удалось загрузить: {{feature}}",
+      "unableToLoadFeature": "Не удалось загрузить эту функцию"
+    },
+    "firstSessionSuccess": {
+      "continue": "Продолжить",
+      "dailyQuests": "Возвращайтесь завтра за ежедневными заданиями",
+      "lettersLearned": "Изучено букв",
+      "message": "Первая сессия пройдена. Так держать!",
+      "starsEarned": "Заработано звёзд",
+      "title": "Отличное начало!",
+      "tryVocabBuilder": "Попробуйте «Конструктор словаря» для практики слов",
+      "whatsNext": "Что дальше"
+    },
+    "floatingCapsules": {
+      "completed": "Готово!",
+      "continue": "Продолжить",
+      "mismatches": "Неверные пары: {{count}}",
+      "showHint": "Подсказка",
+      "time": "Время: {{seconds}} с",
+      "wordsLearned": "Выученные слова:"
+    },
+    "gameContext": {
+      "adjustGoal": "Изменить цель",
+      "associationModeDescription": "В корзинах показаны картинки: перетащите букву к картинке, название которой начинается с её звука.",
+      "associationModeLabel": "Режим ассоциаций",
+      "associationModeTitle": "Режим ассоциаций",
+      "clickModeDescription": "Нажмите на букву, чтобы выбрать её, затем на корзину, чтобы положить её туда, — вместо перетаскивания. Так играть проще, если перетаскивать трудно.",
+      "clickModeLabel": "Режим кликов",
+      "clickModeTitle": "Режим кликов",
+      "close": "Закрыть",
+      "darkModeDescription": "Тёмная цветовая схема, от которой меньше устают глаза при слабом освещении.",
+      "darkModeLabel": "Тёмная тема",
+      "darkModeTitle": "Тёмная тема",
+      "decreaseGoal": "Уменьшить цель",
+      "fontDefault": "По умолчанию",
+      "fontLexendDyslexia": "Lexend / Noto Sans (удобен при дислексии)",
+      "gameFontDescription": "Выбирайте из разных шрифтов, в том числе удобных при дислексии. Некоторые шрифты специально сделаны так, чтобы буквы было легче различать.",
+      "gameFontLabel": "Шрифт игры",
+      "gameFontTitle": "Шрифт игры",
+      "gameSpeedDescription": "Определяет, как быстро буквы движутся по экрану. На низкой скорости больше времени, чтобы узнать и перетащить букву.",
+      "goalInformation": "Информация о цели",
+      "goalProgress": "Прогресс к цели",
+      "goalSettings": "Настройки цели",
+      "increaseGoal": "Увеличить цель",
+      "pauseGame": "Приостановить игру",
+      "randomLettersDescription": "Буквы появляются в случайном порядке, а не по алфавиту, — практика получается разнообразнее.",
+      "reducedMotionDescription": "Упрощает анимацию: без вращения и сложных траекторий, буквы движутся по прямой, и за ними легче следить.",
+      "showIntroductionsDescription": "Перед появлением каждой новой буквы показывает экран знакомства, чтобы выучить её до игры.",
+      "shuffle": "Перемешать",
+      "slowRiverDescription": "Буквы доплывают до центра экрана и остаются там, а не уплывают за край. Времени, чтобы узнать и разместить каждую, сколько угодно.",
+      "slowRiverLabel": "Режим медленной реки",
+      "slowRiverTitle": "Режим медленной реки"
+    },
+    "guardianSigilEncounter": {
+      "answerPool": "Варианты ответов стража",
+      "meaning": "Значение",
+      "title": "Печать стража",
+      "transliteration": "Транслитерация"
+    },
+    "inspectPanel": {
+      "close": "Закрыть",
+      "defaultText": {
+        "altar": "Алтарь из полированного обсидиана. Руны по краю мягко светятся, ожидая, когда им уделят внимание.",
+        "bookshelf": "Ряды древних текстов с потрескавшимися от времени корешками. Один том будто пульсирует слабым светом.",
+        "chest": "У стены стоит пыльный сундук. Внутри что-то блестит. Вы находите маленький целебный эликсир.",
+        "mural": "Настенная роспись: древние узоры корней ветвятся, словно огромное дерево.",
+        "other": "Вы внимательно осматриваете предмет.",
+        "scrollStand": "Свиток развёрнут на бронзовой подставке. Чернила всё ещё мерцают, будто только что нанесены.",
+        "sigil": "Перед вами в воздухе горит печать — вас ждёт словесное существо."
+      },
+      "take": "Взять"
+    },
+    "journeyMap": {
+      "completedStageAria": "{{stage}} (пройдено)",
+      "current": "Текущий",
+      "currentStageAria": "{{stage}} (текущий этап)",
+      "stages": {
+        "conversation": "Разговор",
+        "letters": "Буквы",
+        "reading": "Чтение",
+        "words": "Слова"
+      },
+      "title": "Путь обучения"
+    },
+    "kitSelectScreen": {
+      "beginExpedition": "Начать экспедицию",
+      "chooseSource": "Выберите источник слов",
+      "chooseType": "Выберите тип экспедиции",
+      "noSeenPacks": "Сначала сыграйте с набором в «Конструкторе словаря», чтобы открыть его здесь.",
+      "packSentencesDesc": "Слова из изученного набора",
+      "packWordsDesc": "Слова из подобранного набора",
+      "random": "Случайно",
+      "randomSeenPack": "Случайный знакомый набор",
+      "randomSentencesDesc": "Из всех изученных слов",
+      "randomWordsDesc": "Из всего запаса слов",
+      "sentenceExpedition": "Экспедиция предложений",
+      "sentences": "Предложения",
+      "sentencesDesc": "Составляйте предложения из блоков слов",
+      "sentencesLocked": "Пройдите словарный набор, чтобы открыть",
+      "title": "Глубокое письмо",
+      "wordExpedition": "Экспедиция слов",
+      "wordPack": "Набор слов",
+      "words": "Слова",
+      "wordsDesc": "Составляйте слова по буквам"
+    },
+    "loosePlanksGame": {
+      "back": "Назад",
+      "done": "Готово",
+      "next": "Далее",
+      "planksSecured": "Доски закреплены!",
+      "tapMatching": "Теперь нажмите на подходящую доску",
+      "tapToSelect": "Нажмите на доску, чтобы выбрать её"
+    },
+    "memoryGateMiniGame": {
+      "chooseMeaning": "Выберите правильное значение",
+      "chooseTransliteration": "Выберите правильную транслитерацию",
+      "correct": "Верно.",
+      "correctCheckMeaning": "Верно. Теперь проверьте значение.",
+      "correctCheckTransliteration": "Верно. Теперь проверьте транслитерацию.",
+      "gateUnsealed": "Врата открыты",
+      "mistakes": "Ошибки: {{count}}",
+      "notYet": "Пока нет. Это слово вернётся ближе к концу.",
+      "proceed": "Дальше",
+      "sealRejects": "Печать отвергает вашу попытку",
+      "success": "Успех: {{percent}}%",
+      "title": "Врата памяти",
+      "tryAgain": "Ещё раз"
+    },
+    "moduleCard": {
+      "back": "Назад",
+      "dictionary": "Словарь",
+      "grammar": "Грамматика",
+      "grammarPart": "Грамматика, часть {{number}}",
+      "locked": "Пройдите предыдущий модуль, чтобы открыть этот урок",
+      "matchEmojis": "Соедините слова с эмодзи",
+      "noSentences": "Нет доступных предложений",
+      "percentComplete": "Пройдено {{percent}}%",
+      "playGame": "Играть",
+      "practice": "Практика",
+      "practiceGrammar": "Отрабатывайте грамматику на словах из словаря",
+      "practiceVocabulary": "Отрабатывайте слова",
+      "sentenceCount": "Предложений: {{count}}",
+      "sentenceReading": "Чтение предложений",
+      "startGame": "Начать игру",
+      "startGrammar": "Начать грамматику",
+      "startReading": "Начать чтение",
+      "vocabPractice": "Практика слов",
+      "vocabularyPart": "Словарь, часть {{number}}"
+    },
+    "moduleDictionary": {
+      "close": "Закрыть",
+      "grammarCount": "Грамматика (слов: {{count}})",
+      "title": "Словарь: {{module}}",
+      "transliteration": "Транслитерация",
+      "vocabularyCount": "Лексика (слов: {{count}})"
+    },
+    "onboardingGoal": {
+      "goals": {
+        "beginner": {
+          "description": "Начните с нуля и выучите алфавит шаг за шагом.",
+          "title": "Я только начинаю"
+        },
+        "familiar": {
+          "description": "Я узнаю некоторые буквы и хочу продвинуться дальше.",
+          "title": "Я немного знаю"
+        },
+        "returning": {
+          "description": "Я знаю основы и хочу не терять форму.",
+          "title": "Хочу заниматься каждый день"
+        }
+      },
+      "subtitle": "Это поможет нам настроить ваше первое знакомство с приложением.",
+      "title": "Что привело вас сюда?"
+    },
+    "packVowelLayoutsIntro": {
+      "beatOne": "{{count}} слог",
+      "beatOther": "Слогов: {{count}}",
+      "empty": "В этом наборе пока нет отмеченных схем гласных.",
+      "instructions": "Нажмите на значок, чтобы изучить его схему гласных.",
+      "startPractice": "Начать практику",
+      "title": "Схемы гласных"
+    },
+    "paywallModal": {
+      "badges": {
+        "annual": "Выгоднее всего",
+        "lifetime": "Разово"
+      },
+      "features": {
+        "all_inclusive": "Безлимитный доступ ко всем режимам",
+        "bar_chart": "Расширенная статистика обучения",
+        "explore": "Безлимитные забеги в «Глубоком письме»",
+        "extension": "Открыты все словарные наборы"
+      },
+      "monthlyEquivalent": "($3.99/мес.)",
+      "notNow": "Не сейчас",
+      "plans": {
+        "annual": "Годовой",
+        "lifetime": "Навсегда",
+        "monthly": "Месячный"
+      },
+      "priceOneTime": "${{amount}} разово",
+      "pricePerMonth": "${{amount}}/мес.",
+      "pricePerYear": "${{amount}}/год",
+      "startPremium": "Оформить Premium",
+      "trialNote": "7 дней бесплатно. Отмена в любой момент.",
+      "unlockFeature": "Открыть: {{feature}}",
+      "upgrade": "Перейти на Premium"
+    },
+    "pillarMiniGame": {
+      "aligned": "Колонна выровнена",
+      "proceed": "Дальше",
+      "wordLabel": "Слово {{word}}"
+    },
+    "premiumValueScreen": {
+      "benefits": {
+        "bar_chart": {
+          "desc": "Подробный анализ ваших успехов",
+          "title": "Расширенная статистика"
+        },
+        "block": {
+          "desc": "Ничто не отвлекает от учёбы",
+          "title": "Без рекламы"
+        },
+        "explore": {
+          "desc": "Без дневного лимита забегов — исследуйте сколько хотите",
+          "title": "Безлимитное «Глубокое письмо»"
+        },
+        "extension": {
+          "desc": "Все наборы слов в «Строителе мостов»",
+          "title": "Все словарные наборы"
+        },
+        "favorite": {
+          "desc": "Помогите нам добавлять новые языки и функции",
+          "title": "Поддержка разработки"
+        },
+        "forum": {
+          "desc": "Отрабатывайте все сценарии диалогов",
+          "title": "Безлимитные разговоры"
+        },
+        "palette": {
+          "desc": "Настройте учебное пространство под себя",
+          "title": "Свои темы оформления"
+        },
+        "waves": {
+          "desc": "Всегда бесплатно — без каких-либо ограничений",
+          "title": "Безлимитная «Река букв»"
+        }
+      },
+      "bestValue": "Выгоднее всего",
+      "continueLearning": "Продолжить обучение",
+      "maybeLater": "Может быть, позже",
+      "monthlyEquivalent": "($3.99/мес.)",
+      "plans": {
+        "annual": "Годовой",
+        "lifetime": "Навсегда",
+        "monthly": "Месячный"
+      },
+      "priceOneTime": "${{amount}} разово",
+      "pricePerMonth": "${{amount}}/мес.",
+      "pricePerYear": "${{amount}}/год",
+      "startPremium": "Оформить Premium",
+      "subtitle": "Откройте все возможности обучения",
+      "thankYou": "Спасибо, что поддерживаете «Реку букв». Все функции открыты.",
+      "title": "Река букв Premium",
+      "trialNote": "7 дней бесплатно. Отмена в любой момент. Цены в долларах США.",
+      "youArePremium": "У вас Premium!"
+    },
+    "premiumWelcomeModal": {
+      "continue": "Продолжить",
+      "features": {
+        "bar_chart": "Расширенная статистика обучения готова",
+        "explore": "Безлимитные походы в подземелья «Глубокого письма»",
+        "extension": "Все словарные наборы теперь открыты",
+        "forum": "Доступны все сценарии разговоров"
+      },
+      "suggestion": "Загляните в новый словарный набор в «Строителе мостов» — все наборы уже открыты!",
+      "thankYou": "Спасибо, что поддерживаете «Реку букв». Вот что теперь открыто:",
+      "title": "Добро пожаловать в Premium!",
+      "tryThisFirst": "Начните с этого"
+    },
+    "profileEditorModal": {
+      "avatarOption": "Вариант аватара",
+      "cancel": "Отмена",
+      "chooseAvatar": "Выберите аватар",
+      "close": "Закрыть",
+      "displayName": "Отображаемое имя",
+      "save": "Сохранить",
+      "title": "Изменить профиль"
+    },
+    "progressContext": {
+      "allTiersComplete": "Все уровни пройдены! +{{stars}} ⭐ Доступно новое достижение.",
+      "claimErrorDescription": "Не удалось добавить звёзды в профиль. Попробуйте ещё раз.",
+      "claimErrorTitle": "Ошибка получения награды",
+      "claimFromQuest": "Заберите +{{count}} ⭐ за это задание!",
+      "claimedStars": "Получено +{{stars}} ⭐",
+      "dailyRewardClaimed": "Ежедневная награда получена",
+      "dailyRewardsClaimed": "Ежедневные награды получены",
+      "freezePurchased": "Куплена заморозка за звёзды: {{count}}. Серия защищена на 1 пропущенный день.",
+      "freezeTitle": "Заморозка включена!",
+      "freezeUsedFree": "Использована бесплатная заморозка. Серия защищена на 1 пропущенный день.",
+      "levelUpDescription": "Достигнут уровень {{level}}!",
+      "levelUpTitle": "Новый уровень!",
+      "mastered": "Освоено! +{{stars}} ⭐ Открыто новое достижение!",
+      "milestone100": "Вековое инферно",
+      "milestone14": "Двухнедельный огонь",
+      "milestone3": "Искра 3 дней",
+      "milestone30": "Месячное пламя",
+      "milestone7": "Недельное пламя",
+      "milestoneDescription": "Звёзды за серию дней ({{days}}): +{{stars}}!",
+      "questCompleteClaim": "Задание выполнено! Заберите награду.",
+      "questCompleteTitle": "{{title}}: выполнено",
+      "starsAdded": "+{{stars}} ⭐ добавлено в профиль",
+      "streakRestoredDescription": "Серия восстановлена за звёзды: {{count}}.",
+      "streakRestoredTitle": "Серия восстановлена!",
+      "tierNumber": "Уровень {{tier}}",
+      "tierReady": "Уровень {{tier}}: награда ждёт! +{{stars}} ⭐"
+    },
+    "pwaInstallPrompt": {
+      "description": "Добавьте на главный экран для быстрого доступа и игры без интернета!",
+      "install": "Установить",
+      "notNow": "Не сейчас",
+      "title": "Установить «Реку букв»"
+    },
+    "readingArea": {
+      "closeCorrectAnswer": "Почти! Правильный ответ:",
+      "perfect": "Идеально!",
+      "pressEnterNext": "Нажмите Enter, чтобы перейти к следующему предложению",
+      "reviewingPrevious": "Повторение предыдущего слова",
+      "typeFullSentence": "Напишите всё предложение...",
+      "vowelLayoutHint": "Подсказка по схеме гласных"
+    },
+    "reminderPrompt": {
+      "enable": "Включить",
+      "gentleNudge": "Мы будем мягко напоминать вам каждый день.",
+      "notNow": "Не сейчас",
+      "personalReminder": "Настройте личное напоминание, чтобы заниматься каждый день.",
+      "question": "Напоминать каждый день, чтобы не прерывать серию?"
+    },
+    "roomChoiceScreen": {
+      "choosePath": "Выберите свой путь",
+      "guardianAwaits": "Страж ждёт",
+      "retreat": "Отступить",
+      "roomProgress": "Комната {{current}} / {{total}}",
+      "won": "Побед: {{count}}"
+    },
+    "runEndScreen": {
+      "backToMenu": "Вернуться в меню",
+      "defeat": "Архив поглотил ещё одного искателя...",
+      "encountersCleared": "Пройдено схваток",
+      "expeditionComplete": "Экспедиция завершена!",
+      "floorCleared": "Этаж {{floor}} пройден!",
+      "guardianFallenDescend": "Страж повержен. Спуститесь на следующий этаж или вернитесь к мосту.",
+      "guardianFallenDone": "Страж повержен. Экспедиция по этому набору завершена.",
+      "newExpedition": "Новая экспедиция",
+      "nextFloor": "Следующий этаж",
+      "roomsExplored": "Исследовано комнат",
+      "runEnded": "Забег окончен",
+      "sentencesBuilt": "Составлено предложений",
+      "sentencesLost": "Предложения оказались слишком трудными...",
+      "sentencesWon": "Все предложения покорены. Отличная работа!",
+      "wordsDefeated": "Побеждено слов",
+      "wordsLearned": "Выучено слов"
+    },
+    "runStatusBar": {
+      "won": "Побед: {{count}}"
+    },
+    "sentenceCombatScreen": {
+      "connectorSlot": "Ячейка связки: нажмите, чтобы узнать значение",
+      "connectors": "Связки",
+      "expeditionComplete": "Экспедиция завершена!",
+      "finish": "Завершить",
+      "loading": "Загрузка...",
+      "openGameMenu": "Открыть меню игры",
+      "overwhelmed": "Силы не равны...",
+      "packWord": "слово из набора",
+      "packWords": "Слова набора",
+      "proceed": "Дальше",
+      "sentenceComplete": "Предложение готово!",
+      "wordBlocks": "Блоки слов",
+      "wordBreakdown": "Разбор по словам"
+    },
+    "sentenceIntroPopup": {
+      "skip": "Пропустить",
+      "skipAria": "Пропустить знакомство",
+      "title": "Выучите эти слова"
+    },
+    "sessionNextStep": {
+      "needsPracticeOne": "{{letters}}: нужно ещё потренироваться",
+      "needsPracticeOther": "{{letters}}: нужно ещё потренироваться",
+      "practicedImprovedOne": "Отработано букв: {{count}}, улучшено: {{improved}}",
+      "practicedImprovedOther": "Отработано букв: {{count}}, улучшено: {{improved}}",
+      "practicedOne": "Отработана {{count}} буква",
+      "practicedOther": "Отработано букв: {{count}}",
+      "whatsNext": "Что дальше"
+    },
+    "settingsView": {
+      "active": "АКТИВНО",
+      "appFontDescription": "Меняет только шрифт интерфейса приложения. Для текста в игровых режимах есть отдельная настройка «Шрифт игры».",
+      "appFontHeading": "Шрифт приложения",
+      "appFontLabel": "Шрифт приложения",
+      "appFontTitle": "Шрифт приложения",
+      "appLanguage": "Язык приложения",
+      "associationModeDescription": "Показывает картинки-подсказки, помогающие связывать буквы со звуками через зрительные ассоциации.",
+      "associationModeLabel": "Режим ассоциаций",
+      "associationModeTitle": "Режим ассоциаций",
+      "backToHome": "На главную",
+      "clickModeDescription": "Позволяет выбирать и размещать буквы нажатием вместо перетаскивания.",
+      "clickModeLabel": "Режим кликов",
+      "clickModeTitle": "Режим кликов",
+      "darkModeDescription": "Тёмная цветовая схема, от которой меньше устают глаза при слабом освещении.",
+      "darkModeLabel": "Тёмная тема",
+      "darkModeTitle": "Тёмная тема",
+      "fontDefault": "По умолчанию",
+      "fontShuffleDescription": "Во время игры меняет начертания букв случайным образом, чтобы вы узнавали их в разных шрифтах.",
+      "fontShuffleLabel": "Смена шрифтов",
+      "fontShuffleTitle": "Смена шрифтов",
+      "gameFontDescription": "Выбирайте из разных шрифтов, в том числе удобных при дислексии, чтобы читать было легче и комфортнее.",
+      "gameFontHeading": "Шрифт игры",
+      "gameFontLabel": "Шрифт игры",
+      "gameFontTitle": "Шрифт игры",
+      "gameSettings": "Настройки игры",
+      "gameSounds": "Звуки игры",
+      "imLearning": "Я учу",
+      "languagePreferences": "Языковые настройки",
+      "letterRiverSettings": "Настройки «Реки букв»",
+      "levelBadge": "УР. {{level}}",
+      "logOut": "Выйти",
+      "profileAvatar": "Аватар профиля",
+      "progress": "Прогресс",
+      "pronunciationAudio": "Озвучка произношения",
+      "randomLettersDescription": "Показывает буквы в случайном, а не фиксированном порядке — практика разнообразнее.",
+      "reducedMotionDescription": "Упрощает анимацию: картинка спокойнее, а следить за буквами легче.",
+      "showInfoFor": "{{name}}: показать информацию",
+      "showIntroductionsDescription": "Перед игрой показывает экран знакомства с каждой новой буквой, чтобы заранее узнать её звук и форму.",
+      "showVowelPointsDescription": "Показывает ивритские слова с огласовками (никуд), как в книгах для начинающих. Отключите, чтобы учиться читать иврит без огласовок, как в обычных текстах.",
+      "showVowelPointsTitle": "Огласовки иврита",
+      "slowRiverDescription": "Буквы дольше остаются на экране, так что есть время узнать и разместить каждую.",
+      "slowRiverLabel": "Режим медленной реки",
+      "slowRiverTitle": "Режим медленной реки",
+      "soundAudio": "Звук",
+      "startingLettersDescription": "Задаёт, сколько букв вводится в начале практики. Чем меньше, тем проще начать.",
+      "startingLettersLabel": "Букв на старте",
+      "startingLettersTitle": "Букв на старте",
+      "title": "Настройки",
+      "version": "River Mint Language App — версия {{version}}",
+      "volume": "Громкость",
+      "vowelPointsLabel": "Огласовки иврита",
+      "xpProgress": "{{current}} / {{total}} XP"
+    },
+    "shareButton": {
+      "copiedDescription": "Результат можно вставить и отправить.",
+      "copiedTitle": "Скопировано!",
+      "copyResult": "Копировать результат",
+      "couldNotShareDescription": "Лучше сделайте снимок экрана с карточкой!",
+      "couldNotShareTitle": "Не удалось поделиться",
+      "failedDescription": "Что-то пошло не так. Попробуйте ещё раз!",
+      "failedTitle": "Не удалось поделиться",
+      "share": "Поделиться",
+      "shared": "Отправлено!"
+    },
+    "shareCard": {
+      "accuracy": "Точность",
+      "brand": "Река букв",
+      "floors": "Этажи",
+      "languages": {
+        "amharic": "Амхарский",
+        "arabic": "Арабский",
+        "bengali": "Бенгальский",
+        "english": "Английский",
+        "french": "Французский",
+        "hebrew": "Иврит",
+        "hindi": "Хинди",
+        "japanese": "Японский",
+        "mandarin": "Мандаринский",
+        "portuguese": "Португальский",
+        "russian": "Русский",
+        "spanish": "Испанский"
+      },
+      "letters": "Буквы",
+      "modes": {
+        "bridgeBuilder": "Строитель мостов",
+        "deepScript": "Глубокое письмо",
+        "letterRiver": "Река букв"
+      },
+      "pack": "Набор",
+      "player": "Игрок",
+      "result": "Результат",
+      "score": "Счёт",
+      "streak": "Серия",
+      "words": "Слова"
+    },
+    "shrineScreen": {
+      "accept": "Принять благословение",
+      "blessed": "Благословение получено",
+      "subtitle": "Выберите благословение, которое возьмёте с собой",
+      "title": "Древнее святилище"
+    },
+    "skillCheck": {
+      "progress": "{{current}} из {{total}}",
+      "prompts": {
+        "letter": "Что это за буква?",
+        "sentence": "Что значит это предложение?",
+        "vocab": "Что значит это слово?"
+      },
+      "skip": "Пропустить",
+      "title": "Быстрая проверка навыков",
+      "types": {
+        "letter": "Буква",
+        "sentence": "Предложение",
+        "vocab": "Лексика"
+      }
+    },
+    "speakButton": {
+      "speak": "Озвучить",
+      "speakText": "Озвучить текст",
+      "speakWord": "Озвучить слово",
+      "speaking": "Воспроизведение..."
+    },
+    "streakMilestoneModal": {
+      "bonusStars": "Звёзды: +{{stars}}",
+      "claimLater": "Забрать позже",
+      "claimReward": "Забрать награду",
+      "claimed": "Получено!",
+      "streakAchieved": "Серия дней достигнута: {{days}}!"
+    },
+    "toastContext": {
+      "dismissNotification": "Закрыть уведомление"
+    },
+    "vowelLayoutIcon": {
+      "ariaLabel": "Схема гласных: {{vowels}}",
+      "newLayout": "Новая схема"
+    },
+    "vowelLayoutSystem": {
+      "beatOne": "{{count}} слог",
+      "beatOther": "Слогов: {{count}}",
+      "colorsBody": "Каждый цвет обозначает свой гласный звук. Цветные сегменты показывают порядок гласных:",
+      "colorsHeading": "Цвета = гласные звуки",
+      "gotIt": "Понятно!",
+      "howToAppear": "Значки появляются в области чтения рядом с каждым словом",
+      "howToClick": "Нажмите на любой значок, чтобы увидеть подробную схему гласных этого слова",
+      "howToGuide": "Используйте значки как наглядную подсказку при чтении",
+      "howToHeading": "Как пользоваться значками",
+      "howToNewDot": "Точка «NEW» значит, что эта схема ещё не изучена",
+      "shapes": {
+        "circle": "Круг",
+        "diamond": "Ромб",
+        "square": "Квадрат",
+        "triangle": "Треугольник"
+      },
+      "shapesBody": "Форма показывает, сколько гласных звуков (слогов) в слове:",
+      "shapesHeading": "Формы = число гласных звуков",
+      "sounds": {
+        "A": "«a» (а)",
+        "E": "«e» (э)",
+        "I": "«i» (и)",
+        "O": "«o» (о)",
+        "U": "«u» (у)",
+        "Y": "«y» (ай)"
+      },
+      "subtitle": "Как устроена визуальная система",
+      "title": "Схемы гласных",
+      "whatAreIconsBody": "В словах есть схемы гласных. Эти цветные значки помогают увидеть и запомнить порядок гласных в каждом слове. Они читаются по часовой стрелке, начиная с верхней точки фигуры (12 часов). Пока вы тренируетесь в чтении, значки стоят рядом с изучаемым текстом.",
+      "whatAreIconsHeading": "Что это за значки?"
+    },
+    "vowelLayoutTeaching": {
+      "close": "Закрыть",
+      "gotIt": "Понятно! ✓",
+      "sequenceLabel": "Порядок гласных:",
+      "sounds": {
+        "A": "«a» (а)",
+        "E": "«e» (э)",
+        "I": "«i» (и)",
+        "O": "«o» (о)",
+        "U": "«u» (у)",
+        "Y": "«y» (ай)"
+      },
+      "soundsHeading": "Гласные звуки:",
+      "title": "Схема {{sequence}}",
+      "tokenVowel": "Гласная {{token}}"
+    },
+    "weeklyRecapCard": {
+      "brand": "Река букв",
+      "buildOne": "Начните серию!",
+      "dismiss": "Закрыть",
+      "lettersPracticed": "Отработано букв",
+      "levelShort": "Ур. {{level}}",
+      "modes": {
+        "bridgeBuilder": "Строитель мостов",
+        "deepScript": "Глубокое письмо",
+        "letterRiver": "Река букв",
+        "loosePlanks": "Свободные доски",
+        "unknown": "Неизвестно",
+        "vocabulary": "Лексика"
+      },
+      "mostPlayed": "Чаще всего",
+      "sessionsPlayed": "Сыграно сессий",
+      "starsEarned": "Заработано звёзд",
+      "streak": "Серия",
+      "streakDays": "Дней: {{count}}",
+      "subtitle": "Ваш прогресс за эту неделю",
+      "title": "Итоги недели"
+    },
+    "whyLetterRiver": {
+      "blocks": {
+        "letters": {
+          "description": "Ловите буквы, пока они плывут по реке, и запоминайте их естественно.",
+          "title": "Учите буквы играя"
+        },
+        "reading": {
+          "description": "Идите от букв к предложениям и беглому чтению в своём темпе.",
+          "title": "Переходите к чтению и разговору"
+        },
+        "words": {
+          "description": "Складывайте буквы в слова в словарных играх и при строительстве мостов.",
+          "title": "Составляйте слова с пошаговой практикой"
+        }
+      },
+      "dontShowAgain": "Больше не показывать",
+      "start": "Начнём!",
+      "subtitle": "Три шага к беглому чтению",
+      "title": "Как работает «Река букв»"
     }
   }
 }

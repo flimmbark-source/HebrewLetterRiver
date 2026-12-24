@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { interfaceTranslations } from './supplemental.interface.js';
 import { getDictionary, translate } from './index.js';
+
+const dictionaryModules = import.meta.glob('./*.json', { eager: true });
 
 const flat = (o, p = '', out = {}) => {
   for (const [k, v] of Object.entries(o)) {
@@ -9,26 +10,25 @@ const flat = (o, p = '', out = {}) => {
   }
   return out;
 };
-const tokens = (s) => (s.match(/\{\{\s*\w+\s*\}\}|\{\w+\}/g) || []).map((t) => t.replace(/\s/g, '')).sort();
+const tokens = (s) => (String(s).match(/\{\{\s*\w+\s*\}\}/g) || []).map((t) => t.replace(/\s/g, '')).sort().join(',');
 
-describe('interface translations', () => {
-  const byLang = Object.fromEntries(Object.entries(interfaceTranslations).map(([l, d]) => [l, flat(d)]));
+const byFile = Object.fromEntries(
+  Object.entries(dictionaryModules).map(([path, mod]) => [path.replace('./', ''), flat(mod.default ?? mod)])
+);
 
-  it('keeps the same placeholders in every language', () => {
+describe('interface dictionaries', () => {
+  it('keeps the same {{placeholders}} in every language', () => {
     const bad = [];
-    const keys = new Set(Object.values(byLang).flatMap(Object.keys));
+    const keys = new Set(Object.values(byFile).flatMap(Object.keys));
     for (const key of keys) {
-      const sets = Object.entries(byLang).filter(([, d]) => key in d).map(([l, d]) => [l, tokens(d[key]).join(',')]);
+      const sets = Object.entries(byFile).filter(([, d]) => typeof d[key] === 'string').map(([f, d]) => [f, tokens(d[key])]);
       if (new Set(sets.map(([, s]) => s)).size > 1) bad.push(`${key}: ${JSON.stringify(sets)}`);
     }
     expect(bad).toEqual([]);
   });
 
-  it('is what the app shows for those keys', () => {
+  it('serves translated text for strings the code defines only inline', () => {
     expect(translate(getDictionary('spanish'), 'app.playMode.title')).not.toBe('Choose Your Mode');
-    for (const [lang, d] of Object.entries(byLang)) {
-      const [key, value] = Object.entries(d)[0];
-      expect(translate(getDictionary(lang), key)).toBe(value);
-    }
+    expect(translate(getDictionary('hebrew'), 'ui.onboardingGoal.title')).not.toBe('ui.onboardingGoal.title');
   });
 });

@@ -11,7 +11,9 @@
       "play": "খেলা",
       "achievements": "অর্জন",
       "learn": "শিখুন",
-      "settings": "সেটিংস"
+      "settings": "সেটিংস",
+      "primary": "প্রধান নেভিগেশন",
+      "read": "পড়ুন"
     },
     "languagePicker": {
       "label": "অ্যাপের ভাষা",
@@ -26,6 +28,36 @@
     },
     "footer": {
       "resetNotice": "রিসেট প্রতিদিন 00:00 এশিয়া/জেরুজালেমে হয়।"
+    },
+    "brand": {
+      "name": "লেটার রিভার"
+    },
+    "languagePreview": "প্রিভিউ",
+    "notFound": {
+      "body": "আপনি যে পেজটি খুলেছেন সেটি Letter River-এর অংশ নয়। শেখা চালিয়ে যেতে হোমে ফিরে যান।",
+      "eyebrow": "পেজ পাওয়া যায়নি",
+      "home": "হোমে যান",
+      "title": "নদীর এই বাঁকটি এখনও নেই"
+    },
+    "playMode": {
+      "close": "বন্ধ করুন",
+      "conversation": {
+        "description": "আসল কথোপকথন অনুশীলন করুন এবং প্রসঙ্গে পড়ুন",
+        "name": "কথোপকথন"
+      },
+      "deepScript": {
+        "description": "ডানজন রান, যা অক্ষর, শব্দ ও বাক্য পাকা করে",
+        "name": "Deep Script"
+      },
+      "letterRiver": {
+        "description": "নদীতে ভেসে আসা অক্ষর ধরুন",
+        "name": "লেটার রিভার"
+      },
+      "title": "আপনার মোড বেছে নিন",
+      "vocabBuilder": {
+        "description": "শব্দ শিখতে ও অনুশীলন করতে গেম খেলুন",
+        "name": "ভোক্যাব বিল্ডার"
+      }
     }
   },
   "home": {
@@ -79,12 +111,47 @@
     "dailyQuests": {
       "title": "দৈনিক অনুসন্ধান",
       "resetsAt": "{{time}}-এ পুনরায় সেট করে"
+    },
+    "scenic": {
+      "aboutStage": "এখানে আমি কী শিখব?",
+      "available": "খোলা আছে",
+      "common": {
+        "continue": "চালিয়ে যান"
+      },
+      "deepScript": {
+        "reinforceSubtitle": "পাকা করুন: অক্ষর, শব্দ ও বাক্য"
+      },
+      "lockedCta": "{{stage}}-এ এগিয়ে চলুন",
+      "lockedStatus": "লক করা",
+      "lockedSubtitle": "লক করা · {{requirement}}",
+      "plan": {
+        "core": "মূল",
+        "questsSubtitle": "আজকের কোয়েস্ট থেকে তারা জিতুন",
+        "questsTitle": "দৈনিক কোয়েস্ট",
+        "reinforce": "পাকা করুন",
+        "reviewSubtitle": "{{count}}টি আইটেম পুনরাবৃত্তির জন্য প্রস্তুত",
+        "reviewTitle": "দৈনিক পুনরাবৃত্তি",
+        "warmup": "ওয়ার্ম-আপ"
+      },
+      "reading": {
+        "detail": "বাক্যের গঠন ও গাইডেড পড়া",
+        "planTitle": "বাক্য ও পড়া",
+        "subtitle": "আপনার চেনা শব্দ দিয়ে তৈরি লেখা পড়ুন",
+        "title": "বাক্য ও পড়া"
+      },
+      "testOut": "আগে থেকেই জানেন? পরীক্ষা দিয়ে এগিয়ে যান",
+      "words": {
+        "continuePack": "{{pack}} চালিয়ে যান",
+        "defaultPack": "আপনার শব্দ প্যাক"
+      }
     }
   },
   "game": {
     "labels": {
       "level": "স্তর",
-      "score": "স্কোর"
+      "score": "স্কোর",
+      "bestStreak": "সেরা ধারাবাহিকতা",
+      "bestWave": "সেরা ওয়েভ"
     },
     "controls": {
       "leave": "খেলা ছেড়ে দিন",
@@ -105,7 +172,10 @@
       "defaultModeLabel": "মূল অনুশীলন",
       "defaultModeDescription": "অক্ষরের প্রধান সেট অনুশীলন করুন।",
       "goal": "লক্ষ্য",
-      "goalTooltip": "গেম জিততে এই লেভেলটি পরাজিত করুন!"
+      "goalTooltip": "গেম জিততে এই লেভেলটি পরাজিত করুন!",
+      "letterPreview": "প্রিভিউ: এই কোর্সে এখন পর্যন্ত {{total}}টির মধ্যে {{taught}}টি অক্ষর শেখানো হয়।",
+      "letterPreviewOpen": "প্রিভিউ: এই কোর্সে এখন পর্যন্ত {{taught}}টি প্রাথমিক অক্ষর শেখানো হয়।",
+      "selectAtLeastOne": "গেম শুরু করার আগে অন্তত 1টি অপশন বেছে নিন।"
     },
     "modes": {
       "letters": {
@@ -212,6 +282,21 @@
         "label": "ধ্বনিবিদ্যা",
         "description": "শব্দ প্যাটার্ন এবং উচ্চারণ অনুশীলন করুন।",
         "noun": "শব্দ"
+      },
+      "consonants-basic": {
+        "description": "নিক্কুদ ও শেষ রূপ ছাড়া א–ת অনুশীলন করুন।",
+        "label": "ব্যঞ্জনবর্ণ",
+        "noun": "অক্ষর"
+      },
+      "final-forms": {
+        "description": "অক্ষরের শেষ রূপ অনুশীলন করুন: ך, ם, ן, ף, ץ",
+        "label": "শেষ রূপ",
+        "noun": "অক্ষর"
+      },
+      "niqqud": {
+        "description": "বাহক অক্ষরের ওপর স্বর চিহ্ন অনুশীলন করুন।",
+        "label": "স্বরচিহ্ন (নিক্কুদ)",
+        "noun": "স্বর"
       }
     },
     "accessibility": {
@@ -307,8 +392,95 @@
     "title": "শিখুন",
     "intro": "প্রতিটি অক্ষর আয়ত্ত করতে কিউরেটেড পাঠে ডুব দিন। নতুন শেখার মডিউল শীঘ্রই এখানে উপস্থিত হবে!",
     "body": "ততক্ষণ পর্যন্ত, নদী অন্বেষণ চালিয়ে যান এবং নির্দেশিত অনুশীলন সেশন, উচ্চারণ টিপস এবং সাংস্কৃতিক অন্তর্দৃষ্টির জন্য নিয়মিত ফিরে দেখুন।",
-    "cafeTalk": "Cafe Talk",
-    "cafeTalkDesc": "Essential conversational vocabulary for everyday communication."
+    "cafeTalk": "ক্যাফের আড্ডা",
+    "cafeTalkDesc": "দৈনন্দিন কথাবার্তার জন্য জরুরি শব্দ।",
+    "comingSoon": "আরও অনুশীলনের জন্য শিগগিরই আবার দেখুন!",
+    "contextualPack": {
+      "eyebrow": "শব্দের যাত্রা থেকে",
+      "heading": "প্রসঙ্গে পড়ুন: {{pack}}",
+      "start": "প্রসঙ্গে পড়া শুরু করুন",
+      "title": "প্রসঙ্গে পড়ুন",
+      "unavailable": "বেছে নেওয়া ভাষায় এই প্যাকের প্রসঙ্গভিত্তিক পড়া এখনও নেই।"
+    },
+    "dictionary": {
+      "button": "অভিধান",
+      "meaning": "অর্থ",
+      "noResults": "আপনার খোঁজে কোনো শব্দ মেলেনি।",
+      "noWords": "এই সেকশনে কোনো শব্দ নেই।",
+      "practiceWord": "অনুশীলনের শব্দ",
+      "search": "শব্দ খুঁজুন...",
+      "title": "অভিধান",
+      "translation": "অনুবাদ",
+      "words": "শব্দ"
+    },
+    "logbook": {
+      "subtitle": "নদী বেয়ে এগোতে এগোতে আসল কথোপকথন অনুশীলন করুন।",
+      "title": "নদীর লগবুক",
+      "todayRoutes": "আজকের রুট"
+    },
+    "mode": {
+      "sentences": "বাক্য",
+      "vocab": "শব্দ অনুশীলন"
+    },
+    "noTexts": "এই ভাষার জন্য এখনও পড়ার কোনো লেখা নেই।",
+    "route": {
+      "begin": "রুট শুরু করুন",
+      "chooseStop": "রুট স্টপ বেছে নিন",
+      "continue": "চালিয়ে যান",
+      "start": "রুট শুরু করুন",
+      "stopLabel": "স্টপ {{number}}"
+    },
+    "sentence": {
+      "card": {
+        "callToAction": "বাক্য অনুশীলন খুলুন",
+        "progress": "অনুশীলিত"
+      },
+      "dictionary": "অভিধানের ভুক্তি",
+      "dictionaryTab": "অভিধান",
+      "difficulty": "স্তর {{level}}",
+      "freeResponsePlaceholder": "আপনার অনুবাদ টাইপ করুন...",
+      "grade": {
+        "correct": "সঠিক",
+        "incorrect": "ভুল",
+        "partial": "আংশিক সঠিক"
+      },
+      "gradeAction": "যাচাই করুন",
+      "gradeHint": "অনুবাদ টাইপ করুন, তারপর যাচাই করুন-এ ট্যাপ করুন",
+      "grammarBase": "মূল শব্দ",
+      "grammarBaseMissing": "মূল রূপ এখনও পাওয়া যায়নি",
+      "grammarComingSoon": "বিস্তারিত ব্যাকরণ নোট শিগগিরই আসছে।",
+      "grammarConfidence": "নিশ্চয়তা",
+      "grammarFallback": "এখনও শব্দের গঠন নিয়ে কোনো ইঙ্গিত নেই।",
+      "grammarMeaning": "সম্মিলিত অর্থ",
+      "grammarMeaningFallback": "অর্থের ইঙ্গিত শিগগিরই আসছে",
+      "grammarNotes": "নোট",
+      "grammarOriginal": "মূল",
+      "grammarPlaceholder": "ব্যাকরণ বিশ্লেষণ",
+      "grammarPrefixes": "উপসর্গ",
+      "grammarSegments": "অংশ",
+      "grammarSuffixes": "প্রত্যয়",
+      "grammarTab": "ব্যাকরণ",
+      "guidedPlaceholder": "আপনার অনুবাদ সাজান...",
+      "lastResult": "আগেরবার: {{result}}",
+      "listeningMode": "আগে শোনা",
+      "listeningPending": "অডিও থাকলে আগে সেটি বাজবে। আপাতত লেখা দেখতে ট্যাপ করুন।",
+      "next": "পরবর্তী",
+      "noDictionary": "অভিধানে এখনও কোনো ভুক্তি পাওয়া যায়নি।",
+      "noResponse": "কোনো উত্তর নেই",
+      "noSentence": "এখনও কোনো বাক্য নেই।",
+      "restartCard": "কার্ড আবার শুরু করুন",
+      "resultsSummary": "আপনি এই কার্ডটি শেষ করেছেন! আপনি যেমন করলেন।",
+      "resultsTitle": "বাক্য অনুশীলনের ফলাফল",
+      "showText": "লেখা দেখুন",
+      "translationPrompt": "এই বাক্যটি অনুবাদ করুন",
+      "useHint": "ইঙ্গিত হিসেবে নিন",
+      "wordHelper": "শব্দ সহায়ক",
+      "yourAnswerLabel": "আপনার উত্তর"
+    },
+    "sentenceReadingTitle": "বাক্য পড়া",
+    "sentencesIntro": "সাহায্যের জন্য শব্দে ট্যাপ করে পুরো বাক্য অনুশীলন করুন, তারপর অনুবাদের চেষ্টা করুন।",
+    "starter": "প্রাথমিক",
+    "starterDesc": "নতুনদের জন্য দারুণ। ভিত গড়তে ছোট, সহজ লেখা।"
   },
   "settings": {
     "title": "সেটিংস",
@@ -865,6 +1037,60 @@
         "2": "শব্দ কারিগর",
         "3": "শব্দ মাস্টার"
       }
+    },
+    "bridgeArchitect": {
+      "name": "শব্দ স্থপতি",
+      "summary": "ভোক্যাব বিল্ডারের {{goal}}টি সেশন সম্পূর্ণ করুন।",
+      "tiers": {
+        "1": "তক্তা পাতিয়ে",
+        "2": "শব্দ নির্মাতা",
+        "3": "মহান স্থপতি"
+      }
+    },
+    "bridgePerfectionist": {
+      "name": "শব্দে নিখুঁত",
+      "summary": "কোনো হার্ট না হারিয়ে ভোক্যাব বিল্ডারের {{goal}}টি সেশন সম্পূর্ণ করুন।",
+      "tiers": {
+        "1": "মজবুত ভিত",
+        "2": "নিখুঁত নির্মাণ",
+        "3": "অটুট শব্দভান্ডার"
+      }
+    },
+    "dungeonDelver": {
+      "name": "ডানজন অভিযাত্রী",
+      "summary": "Deep Script-এ {{goal}}টি লড়াই জিতুন।",
+      "tiers": {
+        "1": "শিক্ষানবিশ লিপিকার",
+        "2": "রুন যোদ্ধা",
+        "3": "ডানজন মাস্টার"
+      }
+    },
+    "ironWill": {
+      "name": "লৌহ সংকল্প",
+      "summary": "Deep Script-এর {{goal}}টি রান জয়সহ সম্পূর্ণ করুন।",
+      "tiers": {
+        "1": "প্রথম বিজয়",
+        "2": "অভিজ্ঞ যোদ্ধা",
+        "3": "কিংবদন্তি চ্যাম্পিয়ন"
+      }
+    },
+    "runeVanquisher": {
+      "name": "রুন বিজয়ী",
+      "summary": "Deep Script-এ {{goal}}টি মিনিবস হারান।",
+      "tiers": {
+        "1": "বস সংহারক",
+        "2": "রুন ভঙ্গকারী",
+        "3": "সর্বোচ্চ বিজয়ী"
+      }
+    },
+    "wordCollector": {
+      "name": "শব্দ সংগ্রাহক",
+      "summary": "ভোক্যাব বিল্ডারে {{goal}}টি শব্দ সম্পূর্ণ করুন।",
+      "tiers": {
+        "1": "নবীন সংগ্রাহক",
+        "2": "শব্দপ্রেমী",
+        "3": "অভিধান ওস্তাদ"
+      }
     }
   },
   "daily": {
@@ -976,6 +1202,26 @@
       "doubleSession": {
         "title": "দ্বিগুণ সেশন",
         "description": "আজ দুটি সেশন সম্পূর্ণ করুন।"
+      },
+      "bridgePerfect": {
+        "description": "কোনো হার্ট না হারিয়ে ভোক্যাব বিল্ডারের একটি সেশন সম্পূর্ণ করুন।",
+        "title": "নিখুঁত শব্দ"
+      },
+      "bridgeSession": {
+        "description": "ভোক্যাব বিল্ডারের একটি সেশন সম্পূর্ণ করুন।",
+        "title": "শব্দ সেতু পার"
+      },
+      "bridgeWords": {
+        "description": "ভোক্যাব বিল্ডারে 5টি শব্দ সম্পূর্ণ করুন।",
+        "title": "শব্দ নির্মাতা"
+      },
+      "deepScriptCombat": {
+        "description": "Deep Script-এ 3টি লড়াই জিতুন।",
+        "title": "ডানজন যোদ্ধা"
+      },
+      "deepScriptRun": {
+        "description": "Deep Script-এর একটি রান জয়সহ সম্পূর্ণ করুন।",
+        "title": "ডানজন বিজয়ী"
       }
     },
     "constraints": {
@@ -990,7 +1236,9 @@
     "player": "খেলোয়াড়",
     "patientPaddler": "ধৈর্যশীল প্যাডলার",
     "noneYet": "এখনও কিছু নেই",
-    "play": "খেলা"
+    "play": "খেলা",
+    "day": "দিন",
+    "days": "দিন"
   },
   "languageNames": {
     "hebrew": "হিব্রু",
@@ -1126,7 +1374,10 @@
     "classic": "ক্লাসিক",
     "special": "বিশেষ",
     "polyglot": "বহুভাষী",
-    "dedication": "নিষ্ঠা"
+    "dedication": "নিষ্ঠা",
+    "bridgeBuilder": "ভোক্যাব বিল্ডার",
+    "deepScript": "Deep Script",
+    "letterRiver": "লেটার রিভার"
   },
   "dailyQuests": {
     "catch10Letters": {
@@ -1161,180 +1412,1518 @@
   "reading": {
     "cafeTalk": {
       "conversationGlue": {
-        "title": "Conversation Glue",
-        "subtitle": "Essential discourse markers and connectors"
+        "title": "কথা জোড়ার শব্দ",
+        "subtitle": "জরুরি সংযোজক ও কথার শব্দ"
       },
       "timeSequencing": {
-        "title": "Time & Sequencing",
-        "subtitle": "Words for expressing when things happen"
+        "title": "সময় ও ক্রম",
+        "subtitle": "কোন ঘটনা কখন ঘটে তা বলার শব্দ"
       },
       "peopleWords": {
-        "title": "People Words",
-        "subtitle": "Pronouns and references to people"
+        "title": "মানুষ-সম্পর্কিত শব্দ",
+        "subtitle": "সর্বনাম ও মানুষকে বোঝানোর শব্দ"
       },
       "coreStoryVerbs": {
-        "title": "Core Story Verbs",
-        "subtitle": "Essential action verbs for storytelling"
+        "title": "গল্পের মূল ক্রিয়াপদ",
+        "subtitle": "গল্প বলার জরুরি ক্রিয়াপদ"
       },
       "lifeLogistics": {
-        "title": "Life Logistics",
-        "subtitle": "Daily life and practical words"
+        "title": "রোজকার কাজকর্ম",
+        "subtitle": "দৈনন্দিন জীবনের কাজের শব্দ"
       },
       "reactionsFeelings": {
-        "title": "Reactions & Feelings",
-        "subtitle": "Emotional responses and descriptions"
+        "title": "প্রতিক্রিয়া ও অনুভূতি",
+        "subtitle": "আবেগের প্রকাশ ও বর্ণনা"
       },
       "everydayTopics": {
-        "title": "Everyday Topics",
-        "subtitle": "Common conversation topics and things"
+        "title": "দৈনন্দিন বিষয়",
+        "subtitle": "কথাবার্তার সাধারণ বিষয় ও জিনিস"
       }
     },
     "meaning": {
       "so": "তাহলে; তাই",
-      "but": "but",
-      "well": "well",
-      "actually": "actually",
-      "maybe": "maybe",
-      "probably": "probably",
-      "basically": "basically",
-      "anyway": "anyway",
-      "also": "also",
-      "too": "too (also)",
-      "either": "either",
-      "neither": "neither",
-      "however": "however",
-      "therefore": "therefore",
-      "meanwhile": "meanwhile",
-      "besides": "besides",
-      "instead": "instead",
-      "otherwise": "otherwise",
-      "still": "still",
-      "yet": "yet",
-      "just": "just",
-      "even": "even",
-      "already": "already",
-      "almost": "almost",
-      "quite": "quite",
-      "now": "now",
-      "then": "then",
-      "when": "when",
-      "before": "before",
-      "after": "after",
-      "during": "during",
-      "while": "while",
-      "until": "until",
-      "since": "since",
-      "today": "today",
-      "yesterday": "yesterday",
-      "tomorrow": "tomorrow",
-      "soon": "soon",
-      "later": "later",
-      "early": "early",
-      "late": "late",
-      "always": "always",
-      "never": "never",
-      "sometimes": "sometimes",
-      "often": "often",
+      "but": "কিন্তু",
+      "well": "আচ্ছা",
+      "actually": "আসলে",
+      "maybe": "হয়তো",
+      "probably": "সম্ভবত",
+      "basically": "মূলত",
+      "anyway": "যাই হোক",
+      "also": "এছাড়াও",
+      "too": "-ও (এছাড়াও)",
+      "either": "অথবা; হয়",
+      "neither": "দুটির কোনোটিই নয়",
+      "however": "তবে",
+      "therefore": "তাই",
+      "meanwhile": "এর মধ্যে",
+      "besides": "তাছাড়া",
+      "instead": "তার বদলে",
+      "otherwise": "নইলে",
+      "still": "এখনও",
+      "yet": "এখনও",
+      "just": "শুধু",
+      "even": "এমনকি",
+      "already": "ইতিমধ্যে",
+      "almost": "প্রায়",
+      "quite": "বেশ",
+      "now": "এখন",
+      "then": "তখন",
+      "when": "কখন",
+      "before": "আগে",
+      "after": "পরে",
+      "during": "চলাকালীন",
+      "while": "যখন",
+      "until": "পর্যন্ত",
+      "since": "তখন থেকে",
+      "today": "আজ",
+      "yesterday": "গতকাল",
+      "tomorrow": "আগামীকাল",
+      "soon": "শিগগিরই",
+      "later": "পরে; পরবর্তীতে",
+      "early": "আগেভাগে; তাড়াতাড়ি",
+      "late": "দেরিতে",
+      "always": "সবসময়",
+      "never": "কখনও না",
+      "sometimes": "মাঝে মাঝে",
+      "often": "প্রায়ই",
       "I": "আমি",
-      "you": "you",
+      "you": "আপনি",
       "he": "সে (ছেলে)",
-      "she": "she",
+      "she": "সে (মেয়ে)",
       "we": "আমরা",
-      "they": "they",
-      "who": "who",
-      "someone": "someone",
-      "everyone": "everyone",
-      "nobody": "nobody",
-      "friend": "friend",
-      "family": "family",
-      "person": "person",
-      "people": "people",
-      "child": "child",
-      "parent": "parent",
-      "neighbor": "neighbor",
-      "stranger": "stranger",
+      "they": "তারা",
+      "who": "কে",
+      "someone": "কেউ একজন",
+      "everyone": "সবাই",
+      "nobody": "কেউ না",
+      "friend": "বন্ধু",
+      "family": "পরিবার",
+      "person": "ব্যক্তি",
+      "people": "মানুষজন",
+      "child": "শিশু",
+      "parent": "বাবা বা মা",
+      "neighbor": "প্রতিবেশী",
+      "stranger": "অচেনা লোক",
       "go": "যাওয়া",
-      "come": "come",
-      "see": "see",
-      "hear": "hear",
-      "say": "say",
-      "tell": "tell",
-      "ask": "ask",
-      "think": "think",
-      "know": "know",
-      "want": "want",
-      "need": "need",
-      "like": "like (verb)",
-      "love": "love",
-      "hate": "hate",
-      "make": "make",
+      "come": "আসা",
+      "see": "দেখা",
+      "hear": "শোনা",
+      "say": "বলা",
+      "tell": "জানানো",
+      "ask": "জিজ্ঞাসা করা",
+      "think": "ভাবা",
+      "know": "জানা",
+      "want": "চাওয়া",
+      "need": "দরকার হওয়া",
+      "like": "পছন্দ করা",
+      "love": "ভালোবাসা",
+      "hate": "ঘৃণা করা",
+      "make": "বানানো",
       "do": "করা",
-      "get": "get",
-      "give": "give",
-      "take": "take",
-      "find": "find",
-      "lose": "lose",
-      "try": "try",
-      "eat": "eat",
-      "drink": "drink",
-      "sleep": "sleep",
-      "work": "work",
-      "study": "study",
-      "home": "home",
-      "house": "house",
-      "place": "place",
-      "time": "time",
-      "day": "day",
-      "money": "money",
-      "buy": "buy",
-      "pay": "pay",
-      "help": "help",
-      "wait": "wait",
-      "leave": "leave",
-      "arrive": "arrive",
-      "start": "start",
-      "finish": "finish",
-      "stop": "stop",
-      "happy": "happy",
-      "sad": "sad",
-      "angry": "angry",
-      "scared": "scared",
-      "surprised": "surprised",
-      "tired": "tired",
-      "excited": "excited",
-      "bored": "bored",
-      "worried": "worried",
-      "confused": "confused",
-      "okay": "okay",
-      "fine": "fine",
-      "great": "great",
-      "bad": "bad",
-      "terrible": "terrible",
-      "wonderful": "wonderful",
-      "nice": "nice",
-      "beautiful": "beautiful",
-      "ugly": "ugly",
-      "strange": "strange",
-      "food": "food",
-      "water": "water",
-      "coffee": "coffee",
-      "weather": "weather",
-      "book": "book",
-      "phone": "phone",
-      "car": "car",
-      "street": "street",
-      "city": "city",
-      "country": "country",
-      "language": "language",
-      "word": "word",
-      "thing": "thing",
-      "something": "something",
-      "nothing": "nothing",
-      "everything": "everything",
-      "problem": "problem",
-      "question": "question",
-      "answer": "answer",
-      "idea": "idea"
+      "get": "পাওয়া",
+      "give": "দেওয়া",
+      "take": "নেওয়া",
+      "find": "খুঁজে পাওয়া",
+      "lose": "হারানো",
+      "try": "চেষ্টা করা",
+      "eat": "খাওয়া",
+      "drink": "পান করা",
+      "sleep": "ঘুমানো",
+      "work": "কাজ করা",
+      "study": "পড়াশোনা করা",
+      "home": "বাড়ি",
+      "house": "বাড়ি",
+      "place": "জায়গা",
+      "time": "সময়",
+      "day": "দিন",
+      "money": "টাকা",
+      "buy": "কেনা",
+      "pay": "টাকা দেওয়া",
+      "help": "সাহায্য করা",
+      "wait": "অপেক্ষা করা",
+      "leave": "চলে যাওয়া",
+      "arrive": "পৌঁছানো",
+      "start": "শুরু করা",
+      "finish": "শেষ করা",
+      "stop": "থামা",
+      "happy": "খুশি",
+      "sad": "দুঃখী",
+      "angry": "রাগান্বিত",
+      "scared": "ভীত",
+      "surprised": "অবাক",
+      "tired": "ক্লান্ত",
+      "excited": "উচ্ছ্বসিত",
+      "bored": "একঘেয়েমিতে ক্লান্ত",
+      "worried": "চিন্তিত",
+      "confused": "বিভ্রান্ত",
+      "okay": "ঠিক আছে",
+      "fine": "ভালোই",
+      "great": "দারুণ",
+      "bad": "খারাপ",
+      "terrible": "ভয়ানক",
+      "wonderful": "চমৎকার",
+      "nice": "ভালো; চমৎকার",
+      "beautiful": "সুন্দর",
+      "ugly": "কুৎসিত",
+      "strange": "অদ্ভুত",
+      "food": "খাবার",
+      "water": "জল",
+      "coffee": "কফি",
+      "weather": "আবহাওয়া",
+      "book": "বই",
+      "phone": "ফোন",
+      "car": "গাড়ি",
+      "street": "রাস্তা",
+      "city": "শহর",
+      "country": "দেশ",
+      "language": "ভাষা",
+      "word": "শব্দ",
+      "thing": "জিনিস",
+      "something": "কিছু একটা",
+      "nothing": "কিছুই না",
+      "everything": "সবকিছু",
+      "problem": "সমস্যা",
+      "question": "প্রশ্ন",
+      "answer": "উত্তর",
+      "idea": "ধারণা",
+      "boker": "সকাল",
+      "emet": "সত্য",
+      "erev": "সন্ধ্যা",
+      "goodbye": "বিদায়; বাই",
+      "hello": "হ্যালো; হাই",
+      "ken": "হ্যাঁ",
+      "lehitraot": "বিদায়; আবার দেখা হবে",
+      "no": "না",
+      "please": "অনুগ্রহ করে",
+      "shalom": "নমস্কার; শান্তি; বিদায়",
+      "sorry": "দুঃখিত; মাফ করবেন",
+      "todah": "ধন্যবাদ; অনেক ধন্যবাদ",
+      "torah": "তোরাহ; ইহুদি ধর্মবিধান",
+      "tov": "ভালো",
+      "yes": "হ্যাঁ"
+    },
+    "accepted": "এগুলোও চলবে",
+    "answer": "উত্তর",
+    "back": "ফিরে যান",
+    "hideAnswer": "উত্তর লুকান",
+    "instruction": "টাইপ করে Space চাপুন",
+    "meaningNotPronunciation": "এটা তো অর্থ। এবার শব্দটির উচ্চারণ লিখুন।",
+    "mobileInstruction": "অনুবাদ টাইপ করুন, তারপর এগোতে 'পরবর্তী' ট্যাপ করুন",
+    "next": "পরবর্তী",
+    "results": {
+      "back": "ফিরে যান",
+      "meaning": "অর্থ",
+      "practiceWord": "অনুশীলনের শব্দ",
+      "title": "পড়ার ফলাফল",
+      "translation": "অনুবাদ",
+      "tryAgain": "আবার চেষ্টা করুন",
+      "yourAnswer": "আপনার উত্তর"
+    },
+    "showAnswer": "উত্তর দেখুন",
+    "streak": "ধারা",
+    "textNotFound": "পড়ার লেখাটি পাওয়া যায়নি।",
+    "typeHere": "অনুবাদ টাইপ করুন...",
+    "word": "শব্দ"
+  },
+  "bridgeBuilder": {
+    "vocabJourney": {
+      "allPacks": "সব প্যাক",
+      "closePackDetails": "প্যাকের বিবরণ বন্ধ করুন",
+      "continueLearningWords": "নতুন শব্দ শিখতে থাকুন।",
+      "currentGoal": "আরও জানতে চাপুন",
+      "currentPack": "বর্তমান প্যাক",
+      "currentSectionProgress": "{{section}} · {{percent}}% সম্পূর্ণ",
+      "learnEverydayWords": "দৈনন্দিন {{count}}টি শব্দ শিখুন",
+      "loadingWords": "শব্দ লোড হচ্ছে...",
+      "missingPackContent": "বেছে নেওয়া অনুশীলনের ভাষায় এই প্যাকের কনটেন্ট এখনও নেই।",
+      "moreWaysToLearn": "শেখার আরও উপায়",
+      "noPacks": "এখনও কোনো প্যাক নেই।",
+      "openDetailsFor": "{{title}}-এর বিবরণ খুলুন",
+      "optionBridgeBuilderSubtitle": "গাইডেড পাঠে শব্দভান্ডার গড়ুন।",
+      "optionBridgeBuilderTitle": "শিখুন — ব্রিজ বিল্ডার",
+      "optionLoosePlanksSubtitle": "বাছাই করা অনুশীলনে পাকা করুন।",
+      "optionLoosePlanksTitle": "পাকা করুন — আলগা তক্তা",
+      "packActionContinue": "চালিয়ে যান",
+      "packActionReview": "আবার দেখুন",
+      "packActionStart": "শুরু করুন",
+      "packDetails": "প্যাকের বিবরণ",
+      "packLearningProgress": "প্যাক শেখার অগ্রগতি",
+      "packSceneDone": "সম্পন্ন",
+      "packStatusComplete": "সম্পূর্ণ",
+      "packStatusCurrent": "চলমান",
+      "packStatusLocked": "লক করা",
+      "packStatusNext": "পরবর্তী",
+      "packsInSection": "{{section}}-এর প্যাক",
+      "pickPackInSection": "এই সেকশন থেকে একটি প্যাক বেছে নিন।",
+      "readInContextDone": "দৃশ্য সম্পূর্ণ — যখন খুশি আবার খেলুন।",
+      "recommendedNext": "এরপর যা করতে পারেন",
+      "savePack": "প্যাক সেভ করুন",
+      "sectionPackCount": "{{section}} · {{count}}টি প্যাক",
+      "sectionPackDrawer": "{{section}}-এর প্যাক",
+      "sectionPackTray": "{{section}}-এর প্যাক",
+      "showAllPacks": "সব প্যাক দেখুন",
+      "startPath": "আপনার শেখার পথ শুরু করুন",
+      "statusComplete": "সম্পূর্ণ",
+      "statusCurrent": "চলমান",
+      "statusLocked": "লক করা",
+      "statusOpenPath": "খোলা পথ",
+      "tapForPackDetails": "প্যাকের বিবরণ দেখতে ট্যাপ করুন",
+      "title": "শব্দের যাত্রা",
+      "wordDetailsUnavailable": "বিবরণ নেই"
+    }
+  },
+  "conversation": {
+    "beat": {
+      "almostThere": "প্রায় হয়ে গেছে!",
+      "correct": "সঠিক!",
+      "errorNoLine": "লাইন পাওয়া যায়নি",
+      "errorUnknownModule": "অজানা মডিউলের ধরন",
+      "exit": "বেরিয়ে যান",
+      "keepGoing": "অনুশীলন চালিয়ে যান!",
+      "next": "এগিয়ে যান",
+      "progress": "পর্ব {{current}}/{{total}}",
+      "savePhrase": "বাক্যাংশ SRS-এ সেভ করুন",
+      "transcript": "ট্রান্সক্রিপ্ট",
+      "transcriptTitle": "আগের পর্ব"
+    },
+    "brief": {
+      "back": "পরিস্থিতির তালিকায় ফিরুন",
+      "difficulty": "কাঠিন্য",
+      "goal1": "প্রচলিত হিব্রু বাক্যাংশ চিনুন ও বুঝুন",
+      "goal2": "সঠিক উচ্চারণ অনুশীলন করুন",
+      "goal3": "মনে রাখা ও টাইপ করার সাবলীলতা বাড়ান",
+      "goal4": "হিব্রু শব্দকে বাস্তব ব্যবহারের সঙ্গে মেলান",
+      "goals": "শেখার লক্ষ্য",
+      "modulesDescription": "আপনি প্রতিটি বাক্যাংশ এই অনুশীলনগুলো দিয়ে চর্চা করবেন:",
+      "noRouteStops": "এই কথোপকথনের জন্য এখনও কোনো রুট স্টপ নেই।",
+      "phrases": "বাক্যাংশ",
+      "practiceModules": "অনুশীলন মডিউল",
+      "start": "অনুশীলন শুরু করুন",
+      "tip1": "নেটিভ উচ্চারণ শুনতে অডিও বোতাম চাপুন",
+      "tip2": "পরে আবার দেখতে চান এমন বাক্যাংশ সেভ করুন",
+      "tip3": "সময় নিন - কোনো তাড়া নেই!",
+      "tips": "টিপস",
+      "totalBeats": "মোট পর্ব"
+    },
+    "card": {
+      "description": "ইন্টারেক্টিভ অনুশীলনে বাস্তব জীবনের হিব্রু কথোপকথন চর্চা করুন",
+      "feature1": "শুনুন",
+      "feature2": "বলুন",
+      "feature3": "টাইপ করুন",
+      "feature4": "বেছে নিন",
+      "title": "কথোপকথন অনুশীলন"
+    },
+    "list": {
+      "back": "ফিরে যান",
+      "beats": "পর্ব",
+      "continue": "অনুশীলন চালিয়ে যান",
+      "difficulty": {
+        "easy": "সহজ",
+        "hard": "কঠিন",
+        "medium": "মাঝারি"
+      },
+      "empty": "এখনও কোনো পরিস্থিতি নেই",
+      "intro": {
+        "description": "প্রতিটি পরিস্থিতি শোনা, বলা ও টাইপ করার অনুশীলনে আপনাকে কাজের বাক্যাংশ শেখায়।",
+        "title": "কথোপকথনের মাধ্যমে শিখুন"
+      },
+      "phrases": "বাক্যাংশ",
+      "practiced": "অনুশীলন করা",
+      "progress": "অগ্রগতি",
+      "start": "শেখা শুরু করুন",
+      "subtitle": "বাস্তব জীবনের হিব্রু কথোপকথন অনুশীলন করুন",
+      "subtitleDualRole": "কথোপকথনের দুই পক্ষই অনুশীলন করুন",
+      "title": "কথোপকথন অনুশীলন",
+      "titleDualRole": "দুই ভূমিকার কথোপকথন",
+      "unavailable": "এই ভাষায় এখনও কথোপকথন অনুশীলন নেই।"
+    },
+    "modeSelector": {
+      "subtitle": "আপনার অনুশীলন মোড বেছে নিন",
+      "title": "কথোপকথন অনুশীলন"
+    },
+    "modules": {
+      "buildLine": {
+        "answerLabel": "আপনার লাইন",
+        "check": "যাচাই করুন",
+        "emptyAnswer": "বাক্য গড়তে নিচের শব্দগুলোতে ট্যাপ করুন",
+        "hint": "সঠিক ক্রমে শব্দগুলোতে ট্যাপ করুন।",
+        "instruction": "লাইনটি গড়ুন",
+        "reset": "রিসেট",
+        "targetLabel": "এই অর্থের বাক্য গড়ুন",
+        "wordBankLabel": "শব্দ ব্যাংক"
+      },
+      "chooseReply": {
+        "contextLabel": "আপনি কী উত্তর দেবেন?",
+        "hideTransliterations": "উচ্চারণ লুকান",
+        "hint": "এই মুহূর্তে মানানসই লাইনটি বেছে নিন।",
+        "instruction": "উত্তর বেছে নিন",
+        "showTransliterations": "উচ্চারণ দেখুন"
+      },
+      "correct": "সঠিক!",
+      "guidedReplyChoice": {
+        "contextLabel": "আপনি বলতে চান:",
+        "description": "কয়েকটি বিকল্প থেকে সঠিক হিব্রু বাক্যাংশ বেছে নিন",
+        "hideTransliterations": "প্রতিবর্ণীকরণ লুকান",
+        "hint": "সঠিক হিব্রু উত্তর বেছে নিন",
+        "instruction": "হিব্রু বাক্যাংশটি বেছে নিন",
+        "name": "হিব্রু উত্তর বাছুন",
+        "showTransliterations": "প্রতিবর্ণীকরণ দেখান"
+      },
+      "incorrect": "ঠিক হয়নি। সঠিক উত্তরটি হলো:",
+      "listenMeaningChoice": {
+        "description": "হিব্রু শুনে সঠিক ইংরেজি অনুবাদ বেছে নিন",
+        "hint": "অডিও চালিয়ে সঠিক ইংরেজি অনুবাদ বেছে নিন",
+        "instruction": "শুনুন এবং অর্থ বেছে নিন",
+        "name": "শুনে অর্থ বাছুন",
+        "playHint": "হিব্রু বাক্যাংশটি শুনতে ক্লিক করুন"
+      },
+      "partial": "প্রায় ঠিক! নিচে সঠিক উত্তর দেখুন।",
+      "readAndMatch": {
+        "hint": "পুরো লাইনটি পড়ুন, তারপর সঠিক মিলটি বেছে নিন।",
+        "instruction": "পড়ুন ও মেলান",
+        "submitHint": "জমা দিতে বেছে নেওয়া উত্তরে আবার ট্যাপ করুন"
+      },
+      "shadowRepeat": {
+        "description": "হিব্রু বাক্যাংশটি শুনে জোরে বলুন",
+        "encouragement": "শুনে সঙ্গে সঙ্গে বললে উচ্চারণের অভ্যাস পাকা হয়",
+        "feedback": "দারুণ অনুশীলন!",
+        "hebrewLabel": "হিব্রু",
+        "hideText": "লেখা লুকান",
+        "hint": "বাক্যাংশটি শুনুন এবং জোরে বলুন",
+        "instruction": "সাথে সাথে বলুন",
+        "name": "সঙ্গে সঙ্গে বলুন",
+        "playHint": "যতবার দরকার শুনুন",
+        "pronunciationLabel": "উচ্চারণ",
+        "showText": "সাহায্যের জন্য লেখা দেখুন",
+        "skip": "আপাতত বাদ দিন",
+        "success": "আমি বলেছি!"
+      },
+      "speechLineRecognition": {
+        "emptyTranscript": "আপনার বলা লাইনটি এখানে দেখা যাবে।",
+        "error": "ঠিকমতো শুনতে পাইনি। আরেকবার চেষ্টা করুন বা আপাতত বাদ দিন।",
+        "heardLabel": "আমি শুনেছি",
+        "heardResponse": "শোনা গেছে: {{transcript}}",
+        "hint": "আগে শুনুন, তারপর মাইক চেপে হিব্রু বাক্যটি বলুন।",
+        "instruction": "লাইনটি জোরে বলুন",
+        "kicker": "কণ্ঠের ওয়ার্ম-আপ",
+        "listening": "শুনছি...",
+        "matchGood": "মিলে গেছে বলেই মনে হচ্ছে।",
+        "matchLow": "এখনও তেমন মিলছে না।",
+        "matchPartial": "কাছাকাছি হয়েছে। কিছু শব্দ হয়তো বাদ গেছে।",
+        "missingWords": "বাদ পড়েছে: {{words}}",
+        "skip": "বাদ দিন",
+        "skipped": "বলার চেষ্টা বাদ দেওয়া হয়েছে",
+        "startListening": "বলা শুরু করুন",
+        "stopListening": "শোনা বন্ধ করুন",
+        "submit": "এই উত্তরটি নিন",
+        "targetLabel": "যে লাইনটি বলতে হবে",
+        "unsupported": "এই ব্রাউজারে ভয়েস রিকগনিশন এখনও নেই। আপাতত বাদ দিন, বা মাইক্রোফোন আছে এমন ডিভাইসে Chrome/Edge ব্যবহার করে দেখুন।"
+      },
+      "submit": "জমা দিন",
+      "typeInput": {
+        "contextLabel": "আপনি বলতে চান:",
+        "correctAnswer": "সঠিক উত্তর:",
+        "description": "হিব্রু বাক্যাংশ বা তার প্রতিবর্ণীকরণ টাইপ করুন",
+        "hebrew": "হিব্রু",
+        "hint": "টিপস: উচ্চারণে সাহায্যের জন্য অডিও শুনুন",
+        "hintHebrew": "হিব্রু বাক্যাংশটি টাইপ করুন",
+        "hintTranslit": "প্রতিবর্ণীকরণ (উচ্চারণ) টাইপ করুন",
+        "instruction": "উত্তর টাইপ করুন",
+        "name": "উত্তর টাইপ করুন",
+        "placeholderHebrew": "হিব্রুতে টাইপ করুন...",
+        "placeholderTranslit": "উচ্চারণ টাইপ করুন...",
+        "switchToEnglish": "ইংরেজি দেখুন",
+        "switchToHebrew": "হিব্রুতে যান",
+        "switchToTranslit": "প্রতিবর্ণীকরণে যান",
+        "transliteration": "প্রতিবর্ণীকরণ"
+      }
+    },
+    "recap": {
+      "accuracy": "নির্ভুলতা",
+      "beatsCompleted": "সম্পন্ন পর্ব",
+      "breakdown": "ফলাফলের বিশ্লেষণ",
+      "completed": "সেশন সম্পূর্ণ",
+      "correct": "সঠিক",
+      "excellent": "চমৎকার!",
+      "excellentMsg": "আপনি এই বাক্যাংশগুলো দারুণ আয়ত্ত করছেন!",
+      "finish": "শেষ করুন",
+      "good": "ভালো চেষ্টা!",
+      "goodMsg": "অনুশীলন চালিয়ে যান, আরও ভালো হবে!",
+      "great": "দারুণ কাজ!",
+      "greatMsg": "আপনি ভালোই এগোচ্ছেন!",
+      "incorrect": "ভুল",
+      "keepGoing": "চালিয়ে যান!",
+      "keepGoingMsg": "শিখতে সময় লাগে - আপনি ঠিক পথেই আছেন!",
+      "partial": "আংশিক",
+      "phrasesPracticed": "অনুশীলন করা বাক্যাংশ",
+      "practiceAgain": "আবার অনুশীলন করুন",
+      "reviewSaved": "সেভ করাগুলো আবার দেখুন",
+      "savedCount": "আপনি আবার দেখার জন্য {{count}}টি বাক্যাংশ সেভ করেছেন",
+      "savedPhrases": "সেভ করা বাক্যাংশ",
+      "reviewShort": "রিভিউ"
+    },
+    "scenarios": {
+      "at-home": {
+        "subtitle": "বাড়ি ও পরিবার নিয়ে কথা বলুন",
+        "title": "বাড়িতে"
+      },
+      "food-eating": {
+        "subtitle": "খাবার অর্ডার করুন ও খাওয়া নিয়ে কথা বলুন",
+        "title": "খাবার ও খাওয়াদাওয়া"
+      },
+      "greetings-introductions": {
+        "subtitle": "হিব্রুতে দেখা-সাক্ষাৎ ও সম্ভাষণ",
+        "title": "সম্ভাষণ ও পরিচয়"
+      },
+      "numbers-time": {
+        "subtitle": "সময় ও পরিমাণ প্রকাশ করুন",
+        "title": "সংখ্যা ও সময়"
+      }
+    }
+  },
+  "dailyReview": {
+    "allCaughtUp": "সব শেষ!",
+    "checkBackTomorrow": "দারুণ কাজ। কাল আবার আসুন।",
+    "focusOn": "মন দিন: {{symbol}} ({{name}})",
+    "title": "দৈনিক পুনরাবৃত্তি"
+  },
+  "journey": {
+    "banner": {
+      "stage": "ধাপ {{number}}/{{total}} · {{label}}"
+    },
+    "chip": {
+      "reinforcement": "ঝালাই · প্রতিটি ধাপ",
+      "stage": "ধাপ {{number}} · {{label}}",
+      "stagesReadConversation": "ধাপ 3–4 · বাক্য ও কথোপকথন"
+    },
+    "intro": {
+      "howTitle": "কীভাবে শিখবেন",
+      "laterCta": "পরে দেখব",
+      "modesTitle": "এই ধাপের গেম",
+      "playCta": "খেলুন",
+      "stageTitle": "ধাপ {{number}}: {{label}}",
+      "startCta": "{{label}} শুরু করুন",
+      "unlockedBanner": "নতুন ধাপ আনলক হয়েছে!",
+      "whatTitle": "কী শিখবেন"
+    },
+    "modes": {
+      "bridgeBuilder": "ব্রিজ বিল্ডার",
+      "conversation": "Cafe Talk",
+      "dailyReview": "দৈনিক পুনরাবৃত্তি",
+      "deepScript": "Deep Script",
+      "letterRiver": "লেটার রিভার",
+      "loosePlanks": "আলগা তক্তা",
+      "reading": "পড়ার দৃশ্য",
+      "sentences": "বাক্য অনুশীলন"
+    },
+    "nextStep": {
+      "nextUp": "পরবর্তী ধাপ: {{label}}",
+      "startCta": "{{label}} শুরু করুন",
+      "unlockedTitle": "আপনি এগোতে প্রস্তুত: {{label}} আনলক হয়েছে!"
+    },
+    "reinforcement": {
+      "dailyReview": "যা শিখেছেন তার সবকিছুর বিরতি দিয়ে পুনরাবৃত্তি",
+      "deepScript": "ডানজন রান, যা অক্ষর, শব্দ ও বাক্য পাকা করে"
+    },
+    "stages": {
+      "conversation": {
+        "label": "কথোপকথন",
+        "tagline": "সংলাপে ব্যবহার করুন"
+      },
+      "letters": {
+        "label": "অক্ষর",
+        "tagline": "বর্ণমালা চিনুন"
+      },
+      "reading": {
+        "label": "বাক্য ও পড়া",
+        "tagline": "বাক্য পড়ুন ও তৈরি করুন"
+      },
+      "words": {
+        "label": "শব্দ",
+        "tagline": "উচ্চারণ করুন, শব্দভান্ডার গড়ুন"
+      }
+    },
+    "testOut": {
+      "failedBody": "অনুশীলন চালিয়ে যান — শিগগিরই পেরে যাবেন।",
+      "failedTitle": "আরেকটু বাকি",
+      "passedBody": "পরের ধাপটি এখন আনলক হয়েছে।",
+      "passedTitle": "আপনি পাস করেছেন!"
+    },
+    "unlock": {
+      "conversation": {
+        "progress": "{{target}}টির মধ্যে {{current}}টি পড়ার দৃশ্য সম্পূর্ণ",
+        "remaining": "আনলক করতে আরও {{remaining}}টি দৃশ্য",
+        "requirement": "{{target}}টি পড়ার দৃশ্য সম্পূর্ণ করুন"
+      },
+      "letters": {
+        "requirement": "শুরু থেকেই খোলা"
+      },
+      "reading": {
+        "progress": "{{target}}টির মধ্যে {{current}}টি শব্দ প্যাক সম্পূর্ণ",
+        "remaining": "আনলক করতে আরও {{remaining}}টি প্যাক",
+        "requirement": "ব্রিজ বিল্ডারে {{target}}টি শব্দ প্যাক সম্পূর্ণ করুন"
+      },
+      "words": {
+        "progress": "{{target}}টির মধ্যে {{current}}টি অক্ষর অনুশীলন করা হয়েছে",
+        "remaining": "আনলক করতে আরও {{remaining}}টি অক্ষর",
+        "requirement": "লেটার রিভারে {{target}}টি অক্ষর অনুশীলন করুন"
+      }
+    }
+  },
+  "packScene": {
+    "brief": {
+      "back": "ফিরে যান",
+      "goalLabel": "লক্ষ্য: ",
+      "sceneLabel": "দৃশ্য",
+      "start": "দৃশ্য শুরু করুন",
+      "title": "প্রসঙ্গে অনুশীলন"
+    },
+    "buildLine": {
+      "answerPlaceholder": "উত্তর গড়তে শব্দে ট্যাপ করুন",
+      "continue": "এগিয়ে যান",
+      "correctMessage": "সুন্দর উত্তর।",
+      "tapHint": "আপনার উত্তরের শব্দগুলো বেছে নিন।",
+      "tryAgain": "আবার চেষ্টা করুন",
+      "tryAgainMessage": "উত্তরটা পুরোপুরি ঠিক হয়নি। আবার চেষ্টা করতে বা এগিয়ে যেতে পারেন।"
+    },
+    "chooseReply": {
+      "continue": "এগিয়ে যান",
+      "correctMessage": "দৃশ্যটিতে এটা ঠিক মানায়।",
+      "wrongMessage": "এই মুহূর্তে এটা মানায় না।"
+    },
+    "recap": {
+      "finish": "যাত্রায় ফিরুন",
+      "title": "দৃশ্য সম্পূর্ণ!",
+      "youRecognised": "আপনি চিনেছেন",
+      "youUsed": "আপনি ব্যবহার করেছেন"
+    },
+    "scene": {
+      "exit": "দৃশ্য থেকে বেরোন"
+    },
+    "spotWords": {
+      "continue": "এগিয়ে যান",
+      "hint": "আপনার প্যাকের শব্দগুলোতে ট্যাপ করুন।",
+      "instruction": "চেনা শব্দগুলো খুঁজুন",
+      "lineLabel": "আপনার প্যাকের যে শব্দ চেনেন, তাতে ট্যাপ করুন",
+      "packWordsFound": "প্যাকের শব্দ পাওয়া গেছে",
+      "tapHint": "এই প্যাকের যে শব্দগুলো চেনেন, সেগুলোতে ট্যাপ করুন।"
+    },
+    "unavailable": {
+      "back": "ফিরে যান",
+      "missingLinesCount": "{{count}}টি লাইনের অনুবাদ এখনও বাকি।"
+    }
+  },
+  "postGame": {
+    "actions": {
+      "home": "হোম",
+      "playAgain": "আবার খেলুন"
+    },
+    "levelUp": {
+      "more": "আরও +{count}টি অক্ষর আপডেট হয়েছে",
+      "nextReview": "আবার দেখা",
+      "title": "অগ্রগতির আপডেট"
+    },
+    "missed": {
+      "hint": "পরের সেশনে এই অক্ষরগুলো বেশি আসবে!",
+      "title": "আবার দেখার অক্ষর"
+    },
+    "stats": {
+      "accuracyLabel": "নির্ভুলতা",
+      "heartsLabel": "হার্ট",
+      "lettersLabel": "অক্ষর",
+      "scoreLabel": "স্কোর"
+    },
+    "subtitle": "দারুণ! আপনি যেমন করলেন:",
+    "title": "সেশন সম্পূর্ণ!"
+  },
+  "srs": {
+    "maturity": {
+      "learning": "শেখা চলছে",
+      "mature": "পাকা",
+      "young": "নতুন"
+    }
+  },
+  "streak": {
+    "greatStart": "দারুণ শুরু! চালিয়ে যান",
+    "incredibleDedication": "অসাধারণ নিষ্ঠা!",
+    "legendaryCommitment": "কিংবদন্তির মতো অধ্যবসায়!",
+    "personalBest": "নিজের সেরা: {{count}} দিন",
+    "repair": "ধারাবাহিকতা ফেরান (20 তারা)",
+    "restoreTo": "{{count}} দিনে ফিরিয়ে আনুন",
+    "startJourney": "আপনার যাত্রা শুরু করুন!",
+    "todayComplete": "আজ: সম্পূর্ণ",
+    "todayNotYet": "আজ: এখনও হয়নি"
+  },
+  "ui": {
+    "achievementShareCard": {
+      "brand": "লেটার রিভার",
+      "continue": "চালিয়ে যান",
+      "dismiss": "সরিয়ে দিন",
+      "languages": {
+        "amharic": "আমহারিক",
+        "arabic": "আরবি",
+        "bengali": "বাংলা",
+        "english": "ইংরেজি",
+        "french": "ফরাসি",
+        "hebrew": "হিব্রু",
+        "hindi": "হিন্দি",
+        "japanese": "জাপানি",
+        "mandarin": "ম্যান্ডারিন",
+        "portuguese": "পর্তুগিজ",
+        "russian": "রুশ",
+        "spanish": "স্প্যানিশ"
+      },
+      "levelShort": "লেভেল {{level}}",
+      "player": "খেলোয়াড়"
+    },
+    "achievementsView": {
+      "allAchievements": "সব অর্জন ({{count}})",
+      "claimStars": "+{{stars}} দাবি করুন",
+      "claimableAwards": "দাবি করার মতো পুরস্কার",
+      "claimingReward": "পুরস্কার দাবি করা হচ্ছে...",
+      "completeMilestones": "{{count}}টি মাইলস্টোন সম্পূর্ণ করুন।",
+      "completeOneMilestone": "{{count}}টি মাইলস্টোন সম্পূর্ণ করুন।",
+      "currentMilestone": "বর্তমান মাইলস্টোন • {{name}}",
+      "groups": {
+        "bridgeBuilder": "ব্রিজ বিল্ডার",
+        "deepScript": "Deep Script",
+        "letterRiver": "লেটার রিভার",
+        "moreAchievements": "আরও অর্জন"
+      },
+      "level": "লেভেল {{level}}",
+      "mostRecent": "সাম্প্রতিকতম",
+      "noAchievements": "এখনও কোনো অর্জন নেই।",
+      "noClaimable": "এই মুহূর্তে দাবি করার মতো কোনো অর্জন নেই।",
+      "noInProgress": "এখনও কোনো মাইলস্টোন চলছে না।",
+      "noInProgressSection": "এই সেকশনে কোনো মাইলস্টোন চলছে না।",
+      "percentCompleted": "{{percent}}% সম্পূর্ণ",
+      "polyglotPioneer": "বহুভাষী পথিকৃৎ",
+      "polyglotPioneerSummary": "৫টি আলাদা ভাষার পথ সম্পূর্ণ করেছেন।",
+      "upcomingMilestones": "আসন্ন মাইলস্টোন",
+      "xpToLevel": "লেভেল {{level}}-এর জন্য {{current}} / {{total}} XP"
+    },
+    "app": {
+      "skipToContent": "মূল কনটেন্টে যান"
+    },
+    "archiveScreen": {
+      "addedToCombat": "আপনার পরের লড়াইয়ে যোগ হয়েছে",
+      "collect": "সংগ্রহ করুন",
+      "collected": "সংগৃহীত",
+      "insight": "আপনি প্রাচীন পুঁথি পড়েন এবং অক্ষরের প্যাটার্ন বুঝতে শেখেন।",
+      "title": "মহাফেজ কক্ষ"
+    },
+    "battleTransition": {
+      "bossEncounter": "বসের মুখোমুখি",
+      "encounter": "মুখোমুখি"
+    },
+    "bridgeBuilderGame": {
+      "back": "ফিরে যান",
+      "bridgeCollapsed": "সেতু ভেঙে পড়েছে!",
+      "bridgeComplete": "সেতু সম্পূর্ণ!",
+      "bridgeGaveOut": "সেতুটি টিকল না। চ্যাটে যাওয়ার আগে আবার প্রস্তুত হয়ে নিন।",
+      "buildAgain": "আবার গড়ুন",
+      "continueToChat": "চ্যাটে যান",
+      "heartsLabel": "{{maxHearts}}টির মধ্যে {{hearts}}টি হার্ট",
+      "next": "পরবর্তী",
+      "points": "{{count}} পয়েন্ট",
+      "pts": "পয়েন্ট"
+    },
+    "bridgeBuilderSetup": {
+      "alreadyKnow": "কিছুটা {{language}} আগে থেকেই জানেন?",
+      "backToGuided": "গাইডেডে ফিরে যান",
+      "bridgeBuilder": "ব্রিজ বিল্ডার",
+      "bridgeBuilderComplete": "ব্রিজ বিল্ডার সম্পূর্ণ",
+      "bridgeBuilderNotComplete": "ব্রিজ বিল্ডার অসম্পূর্ণ",
+      "complete": "সম্পূর্ণ",
+      "continue": "চালিয়ে যান",
+      "continueDeepScript": "Deep Script চালিয়ে যান",
+      "continueVocabBuilder": "ভোক্যাব বিল্ডার চালিয়ে যান",
+      "deepScript": "Deep Script",
+      "deepScriptComplete": "Deep Script সম্পূর্ণ",
+      "deepScriptDone": "Deep Script হয়ে গেছে",
+      "deepScriptFloor": "Deep Script ফ্লোর",
+      "deepScriptFloorDesc": "এই প্যাক দিয়ে তৈরি একটি ডানজন ফ্লোর",
+      "deepScriptNotComplete": "Deep Script অসম্পূর্ণ",
+      "difficultyBand": {
+        "Advanced": "উন্নত",
+        "Core": "মূল",
+        "Starter": "প্রাথমিক"
+      },
+      "expertTitle": "আপনার লাইব্রেরিতে খুঁজুন ও ফিল্টার করুন",
+      "floatingPlanksComplete": "ভাসমান তক্তা সম্পূর্ণ",
+      "floatingPlanksNotComplete": "ভাসমান তক্তা অসম্পূর্ণ",
+      "fullyCompleted": "পুরোপুরি সম্পূর্ণ",
+      "goalTitle": "আজ আপনি কী করতে চান?",
+      "goals": {
+        "all": "সব লক্ষ্য",
+        "ask-questions": "প্রশ্ন করা",
+        "connect-ideas": "ভাবনা জোড়া",
+        "reading-patterns": "পড়ার প্যাটার্ন",
+        "sound-natural": "স্বাভাবিকভাবে বলা",
+        "time-and-sequence": "সময় ও ক্রম"
+      },
+      "lastUsedDeepScript": "শেষ ব্যবহার: Deep Script",
+      "lastUsedVocabBuilder": "শেষ ব্যবহার: ভোক্যাব বিল্ডার",
+      "loosePlanks": "আলগা তক্তা",
+      "minutes": "{{count}} মিনিট",
+      "newCount": "{{count}}টি নতুন",
+      "notCompleted": "অসম্পূর্ণ",
+      "packCheckComplete": "{{pack}}-এর শব্দ যাচাই সম্পূর্ণ — অনুশীলন চালিয়ে যান!",
+      "packCount": "{{count}}টি প্যাক",
+      "partiallyCompleted": "আংশিক সম্পূর্ণ",
+      "planksDone": "তক্তা শেষ",
+      "play": "খেলুন",
+      "primaryType": {
+        "connector": "সংযোজক",
+        "mixed": "মিশ্র",
+        "noun": "বিশেষ্য",
+        "phrase": "বাক্যাংশ",
+        "reading-pattern": "পড়ার প্যাটার্ন",
+        "verb": "ক্রিয়া"
+      },
+      "progressDots": "অগ্রগতির বিন্দু",
+      "quickWordCheck": "চটজলদি শব্দ যাচাই",
+      "quickWordCheckDesc": "এগুলো আগে থেকেই জানেন? পরিচিতি এড়িয়ে যান",
+      "quizCovered": "দক্ষতা যাচাই কুইজে ছিল",
+      "quizPassed": "কুইজে পাস!",
+      "readyForSentences": "বাক্য অনুশীলনের জন্য প্রস্তুত: {{packs}}",
+      "reviewCount": "{{count}}টি পুনরাবৃত্তি",
+      "reviewDueNow": "এখনই পুনরাবৃত্তি করুন",
+      "reviewLocked": "পুনরাবৃত্তি আনলক করতে আগে একটি প্যাক সম্পূর্ণ করুন।",
+      "reviewSummary": "{{due}}টি বাকি · {{weak}}টি দুর্বল আইটেম",
+      "searchPlaceholder": "প্যাক বা লক্ষ্য খুঁজুন",
+      "sentenceReady": "এখন বাক্যের জন্য প্রস্তুত!",
+      "skillCheckComplete": "দক্ষতা যাচাই সম্পূর্ণ — আরও শব্দ পাকা করতে অনুশীলন চালিয়ে যান!",
+      "skillCheckDesc": "যে প্যাকগুলো আয়ত্তে আছে, সেগুলো আনলক করতে চটজলদি দক্ষতা যাচাই দিন",
+      "sortDifficulty": "কঠিনতা",
+      "sortRecommended": "প্রস্তাবিত",
+      "sortTime": "সবচেয়ে কম সময়",
+      "start": "শুরু করুন",
+      "startDueReview": "বাকি পুনরাবৃত্তি শুরু করুন",
+      "statusDone": "শেষ",
+      "statusLocked": "লক করা",
+      "statusNew": "নতুন",
+      "statusStarted": "শুরু হয়েছে",
+      "tabAdvancedTools": "অ্যাডভান্সড টুল",
+      "tabAllPacks": "সব প্যাক",
+      "tabBrowseByGoal": "লক্ষ্য অনুযায়ী দেখুন",
+      "tabJourney": "যাত্রা",
+      "vocabBuilder": "ভোক্যাব বিল্ডার",
+      "vocabBuilderDesc": "ধাপে ধাপে প্যাক অনুশীলন",
+      "vocabularyViews": "শব্দভান্ডারের ভিউ",
+      "wordConfirmed": "আপনার দক্ষতা যাচাই থেকে {{count}}টি শব্দ নিশ্চিত হয়েছে",
+      "wordConfirmedInPack": "{{pack}}-এ {{correct}}/{{total}}টি শব্দ নিশ্চিত",
+      "wordCount": "{{count}}টি শব্দ",
+      "wordsConfirmed": "আপনার দক্ষতা যাচাই থেকে {{count}}টি শব্দ নিশ্চিত হয়েছে",
+      "wordsConfirmedInPack": "{{pack}}-এ {{correct}}/{{total}}টি শব্দ নিশ্চিত"
+    },
+    "combatScreen": {
+      "battle": "লড়াই",
+      "chooseRune": "একটি রুন বেছে নিন",
+      "consonants": "ব্যঞ্জনবর্ণ",
+      "generateLetter": "অক্ষর তৈরি করুন",
+      "letterTray": "অক্ষরের ট্রে",
+      "loading": "লোড হচ্ছে...",
+      "openGameMenu": "গেম মেনু খুলুন",
+      "overwhelmed": "কুলিয়ে ওঠা গেল না...",
+      "proceed": "এগিয়ে যান",
+      "vowels": "স্বরবর্ণ",
+      "wordVanquished": "শব্দ পরাস্ত!"
+    },
+    "conversationRecap": {
+      "againShort": "আবার"
+    },
+    "dailyView": {
+      "claimAll": "সব দাবি করুন +{{stars}}",
+      "claimReward": "+{{reward}} দাবি করুন",
+      "claimedOn": "{{date}} তারিখে দাবি করা",
+      "claimedToday": "আজ দাবি করা হয়েছে",
+      "claiming": "দাবি করা হচ্ছে…",
+      "complete": "সম্পূর্ণ",
+      "inProgress": "চলছে",
+      "inProgressEllipsis": "চলছে…",
+      "keepGoing": "চালিয়ে যান!",
+      "loading": "দৈনিক কোয়েস্ট লোড হচ্ছে…",
+      "modes": {
+        "bridgeBuilder": "ভোক্যাব বিল্ডার",
+        "deepScript": "Deep Script",
+        "letterRiver": "লেটার রিভার"
+      },
+      "questComplete": "কোয়েস্ট সম্পূর্ণ",
+      "questReward": "কোয়েস্টের পুরস্কার",
+      "rewardCollected": "পুরস্কার সংগ্রহ করা হয়েছে",
+      "tipFocus": "ফোকাসে {{letter}} থাকা নিখুঁত ক্যাচ গোনা হয় — সাবধানে সঠিক জায়গায় ফেলুন।",
+      "tipSpice": "মসলা আপনার শর্ত যাচাই করে — শুরু চাপার আগে সেটিংটি চালু করুন এবং কোয়েস্ট শেষ করতে একটি সেশন সম্পূর্ণ করুন।",
+      "tipWarmup": "দুটি পুরো গেম সেশন শেষ করলে ওয়ার্ম-আপ সম্পূর্ণ হয়।",
+      "tipsTitle": "আজকের রানের জন্য টিপস"
+    },
+    "deepScriptMode": {
+      "gameMenu": "গেম মেনু",
+      "menu": "মেনু",
+      "resume": "আবার শুরু করুন",
+      "settings": "সেটিংস"
+    },
+    "dualRoleModeSelector": {
+      "back": "ফিরে যান",
+      "dualRoleDescription": "ছোট কথোপকথনে বক্তা A ও বক্তা B দুজনের ভূমিকাতেই খেলে শিখুন। প্রতিটি পালা শোনা/বলা এবং টাইপ করা/বেছে নেওয়ার মধ্যে বদলায়।",
+      "dualRoleSubtitle": "সংলাপের দুই পক্ষই খেলুন",
+      "dualRoleTitle": "দুই ভূমিকার কথোপকথন",
+      "featureAlternating": "পালাক্রমে মডিউল জোড়া (শুনুন→সঙ্গে বলুন, টাইপ করুন→বেছে নিন)",
+      "featureProgression": "কথোপকথনের মতো অগ্রগতি",
+      "featureReinforcement": "নতুন বাক্যাংশ ঝালিয়ে নেওয়া",
+      "featureShortSessions": "ছোট, মনোযোগী সেশন (৪টি পালা)",
+      "recommended": "★ প্রস্তাবিত"
+    },
+    "dualRoleSession": {
+      "loading": "কথোপকথন লোড হচ্ছে..."
+    },
+    "emptyState": {
+      "noAchievementsDescription": "আপনার প্রথম অর্জন পেতে খেলা শুরু করুন!",
+      "noAchievementsTitle": "এখনও কোনো অর্জন নেই",
+      "nothingToReviewDescription": "দারুণ! আপনার সব শেষ।",
+      "nothingToReviewTitle": "পুনরাবৃত্তি করার কিছু নেই",
+      "questsCompleteDescription": "নতুন দৈনিক চ্যালেঞ্জের জন্য কাল আবার আসুন।",
+      "questsCompleteTitle": "সব কোয়েস্ট সম্পূর্ণ!",
+      "startPlaying": "খেলা শুরু করুন"
+    },
+    "errorBoundary": {
+      "crashed": "কিছু একটা ক্র্যাশ করেছে।"
+    },
+    "explorationScreen": {
+      "bubbleMinigame": "বাবল মেলানোর মিনিগেম",
+      "clearMoreWords": "মেমোরি গেট খোলার আগে প্যাকের আরও {{count}}টি শব্দ শেষ করুন।",
+      "clearOneMoreWord": "মেমোরি গেট খোলার আগে প্যাকের আরও ১টি শব্দ শেষ করুন।",
+      "cleared": "পার হয়েছে",
+      "compassNorth": "উ",
+      "memorySeal": "এই দরজায় স্মৃতির সিল লাগানো। ঢুকতে মেমোরি গেটে ৮০%+ স্কোর করুন।",
+      "openGameMenu": "গেম মেনু খুলুন",
+      "pillarObject": "স্তম্ভ গেম অবজেক্ট",
+      "unexploredBehind": "আপনার পিছনে অনাবিষ্কৃত পথ",
+      "unexploredPassage": "অনাবিষ্কৃত পথ"
+    },
+    "featureErrorBoundary": {
+      "tryAgain": "আবার চেষ্টা করুন",
+      "unableToLoad": "{{feature}} লোড করা যায়নি",
+      "unableToLoadFeature": "এই ফিচারটি লোড করা যায়নি"
+    },
+    "firstSessionSuccess": {
+      "continue": "চালিয়ে যান",
+      "dailyQuests": "আপনার দৈনিক কোয়েস্টের জন্য কাল আবার আসুন",
+      "lettersLearned": "শেখা অক্ষর",
+      "message": "আপনি আপনার প্রথম সেশন সম্পূর্ণ করেছেন। চালিয়ে যান!",
+      "starsEarned": "অর্জিত তারা",
+      "title": "দারুণ শুরু!",
+      "tryVocabBuilder": "শব্দ অনুশীলনের জন্য ভোক্যাব বিল্ডার চেষ্টা করুন",
+      "whatsNext": "এরপর কী"
+    },
+    "floatingCapsules": {
+      "completed": "সম্পূর্ণ!",
+      "continue": "চালিয়ে যান",
+      "mismatches": "ভুল জোড়া: {{count}}",
+      "showHint": "ইঙ্গিত দেখুন",
+      "time": "সময়: {{seconds}} সে.",
+      "wordsLearned": "শেখা শব্দ:"
+    },
+    "gameContext": {
+      "adjustGoal": "লক্ষ্য বদলান",
+      "associationModeDescription": "ঝুড়িতে ছবি দেখায়; যে ছবির নাম অক্ষরটির ধ্বনি দিয়ে শুরু, অক্ষরটি সেখানে টেনে আনুন।",
+      "associationModeLabel": "অ্যাসোসিয়েশন মোড",
+      "associationModeTitle": "অ্যাসোসিয়েশন মোড",
+      "clickModeDescription": "টেনে আনার বদলে অক্ষরে ক্লিক করে বেছে নিন, তারপর ঝুড়িতে ক্লিক করে রাখুন। টানতে অসুবিধা হলে এতে খেলা সহজ হয়।",
+      "clickModeLabel": "ক্লিক মোড",
+      "clickModeTitle": "ক্লিক মোড",
+      "close": "বন্ধ করুন",
+      "darkModeDescription": "গাঢ় রঙের থিমে যান, যা কম আলোতে চোখের জন্য আরামদায়ক।",
+      "darkModeLabel": "ডার্ক মোড",
+      "darkModeTitle": "ডার্ক মোড",
+      "decreaseGoal": "লক্ষ্য কমান",
+      "fontDefault": "ডিফল্ট",
+      "fontLexendDyslexia": "Lexend / Noto Sans (ডিসলেক্সিয়া-বান্ধব)",
+      "gameFontDescription": "ডিসলেক্সিয়া-বান্ধব অপশনসহ নানা ফন্ট থেকে বেছে নিন। কিছু ফন্ট অক্ষর সহজে আলাদা করে চেনার জন্যই তৈরি।",
+      "gameFontLabel": "গেম ফন্ট",
+      "gameFontTitle": "গেম ফন্ট",
+      "gameSpeedDescription": "স্ক্রিনে অক্ষর কত দ্রুত চলবে তা ঠিক করে। গতি কম হলে অক্ষর চেনা ও টেনে আনার বেশি সময় পাওয়া যায়।",
+      "goalInformation": "লক্ষ্যের তথ্য",
+      "goalProgress": "লক্ষ্যের অগ্রগতি",
+      "goalSettings": "লক্ষ্যের সেটিংস",
+      "increaseGoal": "লক্ষ্য বাড়ান",
+      "pauseGame": "গেম থামান",
+      "randomLettersDescription": "অক্ষর বর্ণমালার ক্রমে না এসে এলোমেলোভাবে আসে, ফলে অনুশীলনে বৈচিত্র্য আসে।",
+      "reducedMotionDescription": "ঘোরা ও জটিল চলন বাদ দিয়ে অ্যানিমেশন সরল করে; অক্ষর সোজা পথে চলে, তাই চোখে রাখা সহজ হয়।",
+      "showIntroductionsDescription": "গেমে প্রতিটি নতুন অক্ষর আসার আগে তার পরিচিতি স্ক্রিন দেখায়, যাতে খেলার আগেই অক্ষরটি শিখে নিতে পারেন।",
+      "shuffle": "এলোমেলো করুন",
+      "slowRiverDescription": "অক্ষর কিনারা দিয়ে ভেসে না গিয়ে স্ক্রিনের মাঝখানে এসে থেমে থাকে। ফলে প্রতিটি অক্ষর চিনে রাখার জন্য যত খুশি সময় পান।",
+      "slowRiverLabel": "ধীর নদী মোড",
+      "slowRiverTitle": "ধীর নদী মোড"
+    },
+    "guardianSigilEncounter": {
+      "answerPool": "রক্ষকের উত্তরের বিকল্প",
+      "meaning": "অর্থ",
+      "title": "রক্ষক চিহ্ন",
+      "transliteration": "উচ্চারণ"
+    },
+    "inspectPanel": {
+      "close": "বন্ধ করুন",
+      "defaultText": {
+        "altar": "পালিশ করা কালো পাথরের একটি বেদি। কিনারে খোদাই করা রুনগুলো মৃদু জ্বলছে, যেন আপনার মনোযোগের অপেক্ষায়।",
+        "bookshelf": "সারি সারি প্রাচীন পুঁথি, বয়সের ভারে বাঁধাই ফেটে গেছে। একটি খণ্ড থেকে যেন মৃদু আলো ধুকপুক করছে।",
+        "chest": "দেয়ালের পাশে একটি ধুলোমাখা সিন্দুক। ভিতরে কিছু চিকচিক করছে। আপনি শক্তি ফেরানোর ওষুধের একটি ছোট শিশি পেলেন।",
+        "mural": "একটি দেয়ালচিত্র, যাতে প্রাচীন ধাতুরূপের নকশা বিশাল গাছের মতো ডালপালা মেলেছে।",
+        "other": "আপনি জিনিসটি ভালো করে খুঁটিয়ে দেখলেন।",
+        "scrollStand": "ব্রোঞ্জের স্ট্যান্ডে মেলে রাখা একটি পাকানো পুঁথি। কালি এখনও চকচক করছে, যেন সদ্য লেখা।",
+        "sigil": "আপনার সামনে শূন্যে একটি চিহ্ন জ্বলছে — একটি শব্দ-প্রাণী অপেক্ষা করছে।"
+      },
+      "take": "নিন"
+    },
+    "journeyMap": {
+      "completedStageAria": "{{stage}} (সম্পূর্ণ)",
+      "current": "বর্তমান",
+      "currentStageAria": "{{stage}} (বর্তমান)",
+      "stages": {
+        "conversation": "কথোপকথন",
+        "letters": "অক্ষর",
+        "reading": "পড়া",
+        "words": "শব্দ"
+      },
+      "title": "শেখার যাত্রা"
+    },
+    "kitSelectScreen": {
+      "beginExpedition": "অভিযান শুরু করুন",
+      "chooseSource": "শব্দের উৎস বেছে নিন",
+      "chooseType": "অভিযানের ধরন বেছে নিন",
+      "noSeenPacks": "এখানে আনলক করতে আগে ভোক্যাব বিল্ডারে একটি প্যাক খেলুন।",
+      "packSentencesDesc": "শেখা কোনো প্যাকের শব্দ ব্যবহার করুন",
+      "packWordsDesc": "বাছাই করা প্যাক থেকে শব্দ নিন",
+      "random": "এলোমেলো",
+      "randomSeenPack": "দেখা যেকোনো প্যাক",
+      "randomSentencesDesc": "সব শেখা শব্দ থেকে",
+      "randomWordsDesc": "পুরো শব্দভান্ডার থেকে",
+      "sentenceExpedition": "বাক্য অভিযান",
+      "sentences": "বাক্য",
+      "sentencesDesc": "শব্দ ব্লক দিয়ে বাক্য গড়ুন",
+      "sentencesLocked": "আনলক করতে একটি শব্দভান্ডার প্যাক সম্পূর্ণ করুন",
+      "title": "Deep Script",
+      "wordExpedition": "শব্দ অভিযান",
+      "wordPack": "শব্দ প্যাক",
+      "words": "শব্দ",
+      "wordsDesc": "অক্ষর ধরে ধরে শব্দ বানান করুন"
+    },
+    "loosePlanksGame": {
+      "back": "ফিরে যান",
+      "done": "হয়ে গেছে",
+      "next": "পরবর্তী",
+      "planksSecured": "তক্তা পাকা হয়েছে!",
+      "tapMatching": "এবার মিলে যাওয়া তক্তায় ট্যাপ করুন",
+      "tapToSelect": "বেছে নিতে একটি তক্তায় ট্যাপ করুন"
+    },
+    "memoryGateMiniGame": {
+      "chooseMeaning": "সঠিক অর্থ বেছে নিন",
+      "chooseTransliteration": "সঠিক উচ্চারণ বেছে নিন",
+      "correct": "সঠিক।",
+      "correctCheckMeaning": "সঠিক। এবার অর্থ দেখুন।",
+      "correctCheckTransliteration": "সঠিক। এবার উচ্চারণ দেখুন।",
+      "gateUnsealed": "গেট খুলে গেছে",
+      "mistakes": "{{count}}টি ভুল",
+      "notYet": "এখনও হয়নি। শব্দটি শেষের দিকে আবার আসবে।",
+      "proceed": "এগিয়ে যান",
+      "sealRejects": "সিল আপনার চেষ্টা ফিরিয়ে দিল",
+      "success": "{{percent}}% সফল",
+      "title": "মেমোরি গেট",
+      "tryAgain": "আবার চেষ্টা করুন"
+    },
+    "moduleCard": {
+      "back": "ফিরে যান",
+      "dictionary": "অভিধান",
+      "grammar": "ব্যাকরণ",
+      "grammarPart": "ব্যাকরণ পর্ব {{number}}",
+      "locked": "এই পাঠটি আনলক করতে আগের মডিউল সম্পূর্ণ করুন",
+      "matchEmojis": "শব্দের সঙ্গে ইমোজি মেলান",
+      "noSentences": "কোনো বাক্য নেই",
+      "percentComplete": "{{percent}}% সম্পূর্ণ",
+      "playGame": "গেম খেলুন",
+      "practice": "অনুশীলন",
+      "practiceGrammar": "শব্দভান্ডারের শব্দ দিয়ে ব্যাকরণ অনুশীলন করুন",
+      "practiceVocabulary": "শব্দভান্ডারের শব্দ অনুশীলন করুন",
+      "sentenceCount": "{{count}}টি বাক্য",
+      "sentenceReading": "বাক্য পড়া",
+      "startGame": "গেম শুরু করুন",
+      "startGrammar": "ব্যাকরণ শুরু করুন",
+      "startReading": "পড়া শুরু করুন",
+      "vocabPractice": "শব্দভান্ডার অনুশীলন",
+      "vocabularyPart": "শব্দভান্ডার পর্ব {{number}}"
+    },
+    "moduleDictionary": {
+      "close": "বন্ধ করুন",
+      "grammarCount": "ব্যাকরণ ({{count}}টি শব্দ)",
+      "title": "{{module}} অভিধান",
+      "transliteration": "উচ্চারণ",
+      "vocabularyCount": "শব্দভান্ডার ({{count}}টি শব্দ)"
+    },
+    "onboardingGoal": {
+      "goals": {
+        "beginner": {
+          "description": "একদম গোড়া থেকে ধাপে ধাপে বর্ণমালা শিখুন।",
+          "title": "আমি একেবারে নতুন"
+        },
+        "familiar": {
+          "description": "আমি কিছু অক্ষর চিনি এবং আরও এগোতে চাই।",
+          "title": "অল্প কিছু জানি"
+        },
+        "returning": {
+          "description": "আমি মূল বিষয়গুলো জানি এবং চর্চা ধরে রাখতে চাই।",
+          "title": "রোজ অনুশীলন চাই"
+        }
+      },
+      "subtitle": "এতে আপনার প্রথম অভিজ্ঞতা আপনার মতো করে সাজাতে পারি।",
+      "title": "আপনি কী জন্য এসেছেন?"
+    },
+    "packVowelLayoutsIntro": {
+      "beatOne": "{{count}}টি বিট",
+      "beatOther": "{{count}}টি বিট",
+      "empty": "এই প্যাকে এখনও কোনো স্বর বিন্যাস ট্যাগ করা নেই।",
+      "instructions": "আইকনের স্বর প্যাটার্ন শিখতে তাতে ট্যাপ করুন।",
+      "startPractice": "অনুশীলন শুরু করুন",
+      "title": "স্বর প্যাটার্ন"
+    },
+    "paywallModal": {
+      "badges": {
+        "annual": "সেরা সাশ্রয়",
+        "lifetime": "এককালীন"
+      },
+      "features": {
+        "all_inclusive": "সব মোডে সীমাহীন অ্যাক্সেস",
+        "bar_chart": "শেখার বিস্তারিত পরিসংখ্যান",
+        "explore": "সীমাহীন Deep Script রান",
+        "extension": "সব শব্দভান্ডার প্যাক আনলক"
+      },
+      "monthlyEquivalent": "($3.99/মাস)",
+      "notNow": "এখন নয়",
+      "plans": {
+        "annual": "বার্ষিক",
+        "lifetime": "আজীবন",
+        "monthly": "মাসিক"
+      },
+      "priceOneTime": "${{amount}} এককালীন",
+      "pricePerMonth": "${{amount}}/মাস",
+      "pricePerYear": "${{amount}}/বছর",
+      "startPremium": "প্রিমিয়াম শুরু করুন",
+      "trialNote": "৭ দিনের ফ্রি ট্রায়াল। যেকোনো সময় বাতিল করুন।",
+      "unlockFeature": "{{feature}} আনলক করুন",
+      "upgrade": "প্রিমিয়ামে আপগ্রেড করুন"
+    },
+    "pillarMiniGame": {
+      "aligned": "স্তম্ভ সারিবদ্ধ হয়েছে",
+      "proceed": "এগিয়ে যান",
+      "wordLabel": "শব্দ {{word}}"
+    },
+    "premiumValueScreen": {
+      "benefits": {
+        "bar_chart": {
+          "desc": "আপনার শেখার অগ্রগতির গভীর বিশ্লেষণ",
+          "title": "বিস্তারিত পরিসংখ্যান"
+        },
+        "block": {
+          "desc": "কোনো বাধা নেই, শুধু শেখা",
+          "title": "বিজ্ঞাপনমুক্ত অভিজ্ঞতা"
+        },
+        "explore": {
+          "desc": "দৈনিক রানের কোনো সীমা নেই — যত খুশি ঘুরে দেখুন",
+          "title": "সীমাহীন Deep Script"
+        },
+        "extension": {
+          "desc": "ব্রিজ বিল্ডারের প্রতিটি শব্দ প্যাক আনলক করুন",
+          "title": "সব শব্দভান্ডার প্যাক"
+        },
+        "favorite": {
+          "desc": "নতুন ভাষা ও ফিচার যোগ করতে আমাদের সাহায্য করুন",
+          "title": "ডেভেলপমেন্টে সহায়তা করুন"
+        },
+        "forum": {
+          "desc": "সংলাপের প্রতিটি পরিস্থিতি অনুশীলন করুন",
+          "title": "সীমাহীন কথোপকথন"
+        },
+        "palette": {
+          "desc": "শেখার পরিবেশ নিজের মতো সাজান",
+          "title": "কাস্টম থিম"
+        },
+        "waves": {
+          "desc": "সবসময় বিনামূল্যে — কখনও কোনো সীমা নেই",
+          "title": "সীমাহীন লেটার রিভার"
+        }
+      },
+      "bestValue": "সেরা সাশ্রয়",
+      "continueLearning": "শেখা চালিয়ে যান",
+      "maybeLater": "পরে দেখব",
+      "monthlyEquivalent": "($3.99/মাস)",
+      "plans": {
+        "annual": "বার্ষিক",
+        "lifetime": "আজীবন",
+        "monthly": "মাসিক"
+      },
+      "priceOneTime": "${{amount}} এককালীন",
+      "pricePerMonth": "${{amount}}/মাস",
+      "pricePerYear": "${{amount}}/বছর",
+      "startPremium": "প্রিমিয়াম শুরু করুন",
+      "subtitle": "শেখার পুরো অভিজ্ঞতা আনলক করুন",
+      "thankYou": "লেটার রিভারকে সমর্থন করার জন্য ধন্যবাদ। সব ফিচার আনলক করা আছে।",
+      "title": "লেটার রিভার প্রিমিয়াম",
+      "trialNote": "৭ দিনের ফ্রি ট্রায়াল। যেকোনো সময় বাতিল করুন। দাম USD-তে।",
+      "youArePremium": "আপনি প্রিমিয়াম সদস্য!"
+    },
+    "premiumWelcomeModal": {
+      "continue": "চালিয়ে যান",
+      "features": {
+        "bar_chart": "শেখার বিস্তারিত পরিসংখ্যান প্রস্তুত",
+        "explore": "সীমাহীন Deep Script ডানজন রান",
+        "extension": "সব শব্দভান্ডার প্যাক এখন আনলক",
+        "forum": "কথোপকথনের প্রতিটি পরিস্থিতি খোলা"
+      },
+      "suggestion": "ব্রিজ বিল্ডারে একটি নতুন শব্দভান্ডার প্যাক দেখুন — সব প্যাক এখন আনলক!",
+      "thankYou": "লেটার রিভারকে সমর্থন করার জন্য ধন্যবাদ। এইমাত্র যা যা আনলক হলো:",
+      "title": "প্রিমিয়ামে স্বাগতম!",
+      "tryThisFirst": "আগে এটি চেষ্টা করুন"
+    },
+    "profileEditorModal": {
+      "avatarOption": "অবতার অপশন",
+      "cancel": "বাতিল",
+      "chooseAvatar": "অবতার বেছে নিন",
+      "close": "বন্ধ করুন",
+      "displayName": "প্রদর্শিত নাম",
+      "save": "সেভ করুন",
+      "title": "প্রোফাইল সম্পাদনা"
+    },
+    "progressContext": {
+      "allTiersComplete": "সব স্তর সম্পূর্ণ! +{{stars}} ⭐ এখন একটি নতুন অর্জন খুলেছে।",
+      "claimErrorDescription": "আপনার প্রোফাইলে তারা যোগ করা যায়নি। আবার চেষ্টা করুন।",
+      "claimErrorTitle": "পুরস্কার দাবি করতে সমস্যা",
+      "claimFromQuest": "এই কোয়েস্ট থেকে +{{count}} ⭐ দাবি করুন!",
+      "claimedStars": "+{{stars}} ⭐ পেয়েছেন",
+      "dailyRewardClaimed": "দৈনিক পুরস্কার পেয়েছেন",
+      "dailyRewardsClaimed": "দৈনিক পুরস্কারগুলো পেয়েছেন",
+      "freezePurchased": "{{count}}টি তারা দিয়ে একটি ফ্রিজ কিনেছেন। ১ দিন বাদ গেলেও আপনার ধারাবাহিকতা সুরক্ষিত।",
+      "freezeTitle": "ফ্রিজ চালু হয়েছে!",
+      "freezeUsedFree": "একটি ফ্রি ফ্রিজ ব্যবহার হয়েছে। ১ দিন বাদ গেলেও আপনার ধারাবাহিকতা সুরক্ষিত।",
+      "levelUpDescription": "আপনি লেভেল {{level}}-এ পৌঁছেছেন!",
+      "levelUpTitle": "লেভেল আপ!",
+      "mastered": "আয়ত্ত হয়েছে! +{{stars}} ⭐ নতুন অর্জন আনলক!",
+      "milestone100": "শতদিনের দাবানল",
+      "milestone14": "দুই সপ্তাহের আগুন",
+      "milestone3": "৩ দিনের স্ফুলিঙ্গ",
+      "milestone30": "মাসব্যাপী অগ্নিশিখা",
+      "milestone7": "সাপ্তাহিক শিখা",
+      "milestoneDescription": "আপনার {{days}} দিনের ধারাবাহিকতার জন্য +{{stars}}টি তারা!",
+      "questCompleteClaim": "কোয়েস্ট সম্পূর্ণ! আপনার পুরস্কার নিন।",
+      "questCompleteTitle": "{{title}} সম্পূর্ণ",
+      "starsAdded": "আপনার প্রোফাইলে +{{stars}} ⭐ যোগ হয়েছে",
+      "streakRestoredDescription": "{{count}}টি তারা দিয়ে আপনার ধারাবাহিকতা ফেরানো হয়েছে।",
+      "streakRestoredTitle": "ধারাবাহিকতা ফিরে এসেছে!",
+      "tierNumber": "স্তর {{tier}}",
+      "tierReady": "স্তর {{tier}}-এর পুরস্কার দাবির জন্য প্রস্তুত! +{{stars}} ⭐"
+    },
+    "pwaInstallPrompt": {
+      "description": "দ্রুত খুলতে ও অফলাইনে খেলতে হোম স্ক্রিনে যোগ করুন!",
+      "install": "ইনস্টল করুন",
+      "notNow": "এখন নয়",
+      "title": "লেটার রিভার ইনস্টল করুন"
+    },
+    "readingArea": {
+      "closeCorrectAnswer": "প্রায় হয়ে গিয়েছিল! সঠিক উত্তর:",
+      "perfect": "একদম ঠিক!",
+      "pressEnterNext": "পরের বাক্যে যেতে Enter চাপুন",
+      "reviewingPrevious": "আগের শব্দটি আবার দেখছেন",
+      "typeFullSentence": "পুরো বাক্যটি টাইপ করুন...",
+      "vowelLayoutHint": "স্বর বিন্যাসের ইঙ্গিত"
+    },
+    "reminderPrompt": {
+      "enable": "চালু করুন",
+      "gentleNudge": "আমরা প্রতিদিন আলতো করে মনে করিয়ে দেব।",
+      "notNow": "এখন নয়",
+      "personalReminder": "প্রতিদিন অনুশীলনের জন্য নিজের রিমাইন্ডার সেট করুন।",
+      "question": "ধারাবাহিকতা ধরে রাখতে দৈনিক রিমাইন্ডার চান?"
+    },
+    "roomChoiceScreen": {
+      "choosePath": "আপনার পথ বেছে নিন",
+      "guardianAwaits": "রক্ষক অপেক্ষা করছে",
+      "retreat": "পিছু হটুন",
+      "roomProgress": "কক্ষ {{current}} / {{total}}",
+      "won": "{{count}}টি জয়"
+    },
+    "runEndScreen": {
+      "backToMenu": "মেনুতে ফিরুন",
+      "defeat": "মহাফেজখানা আরেক অনুসন্ধানীকে গ্রাস করল...",
+      "encountersCleared": "জেতা মুখোমুখি",
+      "expeditionComplete": "অভিযান সম্পূর্ণ!",
+      "floorCleared": "ফ্লোর {{floor}} পার!",
+      "guardianFallenDescend": "রক্ষক পরাজিত। পরের ফ্লোরে নামুন অথবা সেতুতে ফিরে যান।",
+      "guardianFallenDone": "রক্ষক পরাজিত। এই প্যাকের অভিযান সম্পূর্ণ।",
+      "newExpedition": "নতুন অভিযান",
+      "nextFloor": "পরের ফ্লোর",
+      "roomsExplored": "ঘোরা কক্ষ",
+      "runEnded": "রান শেষ",
+      "sentencesBuilt": "গড়া বাক্য",
+      "sentencesLost": "বাক্যগুলো বেশ কঠিন ছিল...",
+      "sentencesWon": "সব বাক্য জয় করেছেন। সাবাশ!",
+      "wordsDefeated": "পরাস্ত শব্দ",
+      "wordsLearned": "শেখা শব্দ"
+    },
+    "runStatusBar": {
+      "won": "{{count}}টি জয়"
+    },
+    "sentenceCombatScreen": {
+      "connectorSlot": "সংযোজকের ঘর: অর্থ দেখতে ট্যাপ করুন",
+      "connectors": "সংযোজক",
+      "expeditionComplete": "অভিযান সম্পূর্ণ!",
+      "finish": "শেষ করুন",
+      "loading": "লোড হচ্ছে...",
+      "openGameMenu": "গেম মেনু খুলুন",
+      "overwhelmed": "কুলিয়ে ওঠা গেল না...",
+      "packWord": "প্যাকের শব্দ",
+      "packWords": "প্যাকের শব্দ",
+      "proceed": "এগিয়ে যান",
+      "sentenceComplete": "বাক্য সম্পূর্ণ!",
+      "wordBlocks": "শব্দ ব্লক",
+      "wordBreakdown": "শব্দে শব্দে বিশ্লেষণ"
+    },
+    "sentenceIntroPopup": {
+      "skip": "এড়িয়ে যান",
+      "skipAria": "পরিচিতি এড়িয়ে যান",
+      "title": "এই শব্দগুলো শিখুন"
+    },
+    "sessionNextStep": {
+      "needsPracticeOne": "{{letters}}-এর আরও অনুশীলন দরকার",
+      "needsPracticeOther": "{{letters}}-এর আরও অনুশীলন দরকার",
+      "practicedImprovedOne": "{{count}}টি অক্ষর অনুশীলন, {{improved}}টিতে উন্নতি",
+      "practicedImprovedOther": "{{count}}টি অক্ষর অনুশীলন, {{improved}}টিতে উন্নতি",
+      "practicedOne": "{{count}}টি অক্ষর অনুশীলন করেছেন",
+      "practicedOther": "{{count}}টি অক্ষর অনুশীলন করেছেন",
+      "whatsNext": "এরপর কী"
+    },
+    "settingsView": {
+      "active": "সক্রিয়",
+      "appFontDescription": "শুধু অ্যাপ ইন্টারফেসের ফন্ট বদলায়। গেম মোডের লেখায় আলাদা গেম ফন্ট সেটিং ব্যবহার হয়।",
+      "appFontHeading": "অ্যাপ ফন্ট",
+      "appFontLabel": "অ্যাপ ফন্ট",
+      "appFontTitle": "অ্যাপ ফন্ট",
+      "appLanguage": "অ্যাপের ভাষা",
+      "associationModeDescription": "ছবিভিত্তিক ইঙ্গিত দেখায়, যা দিয়ে অক্ষর ও ধ্বনি মিলিয়ে মনে রাখা সহজ হয়।",
+      "associationModeLabel": "অ্যাসোসিয়েশন মোড",
+      "associationModeTitle": "অ্যাসোসিয়েশন মোড",
+      "backToHome": "হোমে ফিরুন",
+      "clickModeDescription": "টেনে আনার বদলে ক্লিক করে অক্ষর বেছে রাখতে দেয়।",
+      "clickModeLabel": "ক্লিক মোড",
+      "clickModeTitle": "ক্লিক মোড",
+      "darkModeDescription": "গাঢ় রঙের থিমে যান, যা কম আলোতে চোখের জন্য আরামদায়ক।",
+      "darkModeLabel": "ডার্ক মোড",
+      "darkModeTitle": "ডার্ক মোড",
+      "fontDefault": "ডিফল্ট",
+      "fontShuffleDescription": "খেলার সময় অক্ষরের ফন্ট বদলাতে থাকে, যাতে নানা চেহারায় অক্ষর চিনতে পারেন।",
+      "fontShuffleLabel": "ফন্ট শাফল",
+      "fontShuffleTitle": "ফন্ট শাফল",
+      "gameFontDescription": "পড়ার সুবিধা ও আরামের জন্য ডিসলেক্সিয়া-বান্ধব অপশনসহ নানা ফন্ট থেকে বেছে নিন।",
+      "gameFontHeading": "গেম ফন্ট",
+      "gameFontLabel": "গেম ফন্ট",
+      "gameFontTitle": "গেম ফন্ট",
+      "gameSettings": "গেম সেটিংস",
+      "gameSounds": "গেমের শব্দ",
+      "imLearning": "আমি শিখছি",
+      "languagePreferences": "ভাষার পছন্দ",
+      "letterRiverSettings": "লেটার রিভার সেটিংস",
+      "levelBadge": "লেভেল {{level}}",
+      "logOut": "লগ আউট",
+      "profileAvatar": "প্রোফাইল অবতার",
+      "progress": "অগ্রগতি",
+      "pronunciationAudio": "উচ্চারণের অডিও",
+      "randomLettersDescription": "নির্দিষ্ট ক্রমের বদলে এলোমেলোভাবে অক্ষর দেখায়, ফলে অনুশীলনে বৈচিত্র্য আসে।",
+      "reducedMotionDescription": "অ্যানিমেশন কম জটিল করে, যাতে দেখতে আরাম লাগে ও চোখে রাখা সহজ হয়।",
+      "showInfoFor": "{{name}}: তথ্য দেখুন",
+      "showIntroductionsDescription": "খেলার আগে প্রতিটি নতুন অক্ষরের পরিচিতি স্ক্রিন দেখায়, যাতে আগে ধ্বনি ও আকৃতি দেখে নিতে পারেন।",
+      "showVowelPointsDescription": "শুরুর পাঠ্যবইয়ের মতো হিব্রু শব্দ স্বরচিহ্ন (নিক্কুদ) সহ দেখায়। দৈনন্দিন লেখার মতো স্বরচিহ্ন ছাড়া হিব্রু পড়ার অনুশীলন করতে এটি বন্ধ করুন।",
+      "showVowelPointsTitle": "হিব্রু স্বরচিহ্ন",
+      "slowRiverDescription": "অক্ষর স্ক্রিনে বেশিক্ষণ থাকে, তাই প্রতিটি চিনে রাখার বেশি সময় পান।",
+      "slowRiverLabel": "ধীর নদী মোড",
+      "slowRiverTitle": "ধীর নদী মোড",
+      "soundAudio": "সাউন্ড ও অডিও",
+      "startingLettersDescription": "অনুশীলনের শুরুতে কয়টি অক্ষর আসবে তা ঠিক করে। সংখ্যা কম হলে শুরু করা সহজ হতে পারে।",
+      "startingLettersLabel": "শুরুর অক্ষর",
+      "startingLettersTitle": "শুরুর অক্ষর",
+      "title": "সেটিংস",
+      "version": "River Mint Language App — ভার্সন {{version}}",
+      "volume": "ভলিউম",
+      "vowelPointsLabel": "হিব্রু স্বরচিহ্ন",
+      "xpProgress": "{{current}} / {{total}} XP"
+    },
+    "shareButton": {
+      "copiedDescription": "আপনার ফলাফল পেস্ট করে শেয়ার করার জন্য প্রস্তুত।",
+      "copiedTitle": "ক্লিপবোর্ডে কপি হয়েছে!",
+      "copyResult": "ফলাফল কপি করুন",
+      "couldNotShareDescription": "এর বদলে কার্ডটির স্ক্রিনশট নিয়ে দেখুন!",
+      "couldNotShareTitle": "শেয়ার করা যায়নি",
+      "failedDescription": "কিছু একটা সমস্যা হয়েছে। আবার চেষ্টা করুন!",
+      "failedTitle": "শেয়ার ব্যর্থ",
+      "share": "শেয়ার করুন",
+      "shared": "শেয়ার হয়েছে!"
+    },
+    "shareCard": {
+      "accuracy": "নির্ভুলতা",
+      "brand": "লেটার রিভার",
+      "floors": "ফ্লোর",
+      "languages": {
+        "amharic": "আমহারিক",
+        "arabic": "আরবি",
+        "bengali": "বাংলা",
+        "english": "ইংরেজি",
+        "french": "ফরাসি",
+        "hebrew": "হিব্রু",
+        "hindi": "হিন্দি",
+        "japanese": "জাপানি",
+        "mandarin": "ম্যান্ডারিন",
+        "portuguese": "পর্তুগিজ",
+        "russian": "রুশ",
+        "spanish": "স্প্যানিশ"
+      },
+      "letters": "অক্ষর",
+      "modes": {
+        "bridgeBuilder": "ব্রিজ বিল্ডার",
+        "deepScript": "Deep Script",
+        "letterRiver": "লেটার রিভার"
+      },
+      "pack": "প্যাক",
+      "player": "খেলোয়াড়",
+      "result": "ফলাফল",
+      "score": "স্কোর",
+      "streak": "ধারাবাহিকতা",
+      "words": "শব্দ"
+    },
+    "shrineScreen": {
+      "accept": "আশীর্বাদ গ্রহণ করুন",
+      "blessed": "আশীর্বাদ পেয়েছেন",
+      "subtitle": "সঙ্গে নিয়ে যেতে একটি আশীর্বাদ বেছে নিন",
+      "title": "প্রাচীন মন্দির"
+    },
+    "skillCheck": {
+      "progress": "{{total}}টির মধ্যে {{current}}",
+      "prompts": {
+        "letter": "এটি কোন অক্ষর?",
+        "sentence": "এই বাক্যটির অর্থ কী?",
+        "vocab": "এই শব্দটির অর্থ কী?"
+      },
+      "skip": "এড়িয়ে যান",
+      "title": "চটজলদি দক্ষতা যাচাই",
+      "types": {
+        "letter": "অক্ষর",
+        "sentence": "বাক্য",
+        "vocab": "শব্দভান্ডার"
+      }
+    },
+    "speakButton": {
+      "speak": "শুনুন",
+      "speakText": "লেখাটি শুনুন",
+      "speakWord": "শব্দটি শুনুন",
+      "speaking": "বলা হচ্ছে..."
+    },
+    "streakMilestoneModal": {
+      "bonusStars": "+{{stars}}টি তারা",
+      "claimLater": "পরে দাবি করুন",
+      "claimReward": "পুরস্কার নিন",
+      "claimed": "পেয়েছেন!",
+      "streakAchieved": "{{days}} দিনের ধারাবাহিকতা অর্জিত!"
+    },
+    "toastContext": {
+      "dismissNotification": "বিজ্ঞপ্তি সরান"
+    },
+    "vowelLayoutIcon": {
+      "ariaLabel": "স্বর বিন্যাস: {{vowels}}",
+      "newLayout": "নতুন বিন্যাস"
+    },
+    "vowelLayoutSystem": {
+      "beatOne": "{{count}}টি বিট",
+      "beatOther": "{{count}}টি বিট",
+      "colorsBody": "প্রতিটি রং আলাদা স্বরধ্বনি বোঝায়। রঙিন অংশগুলো পরপর স্বরের ক্রম দেখায়:",
+      "colorsHeading": "রং = স্বরধ্বনি",
+      "gotIt": "বুঝেছি!",
+      "howToAppear": "পড়ার অংশে প্রতিটি শব্দের পাশে আইকন দেখা যায়",
+      "howToClick": "কোনো শব্দের স্বর প্যাটার্ন বিস্তারিত দেখতে আইকনে ক্লিক করুন",
+      "howToGuide": "পড়ার সময় আইকনগুলোকে চোখের সহায়ক হিসেবে ব্যবহার করুন",
+      "howToHeading": "আইকন কীভাবে ব্যবহার করবেন",
+      "howToNewDot": "\"NEW\" বিন্দু মানে প্যাটার্নটি আপনি এখনও শেখেননি",
+      "shapes": {
+        "circle": "বৃত্ত",
+        "diamond": "রম্বস",
+        "square": "বর্গ",
+        "triangle": "ত্রিভুজ"
+      },
+      "shapesBody": "আকৃতি বলে দেয় শব্দে কয়টি স্বরধ্বনি (বিট) আছে:",
+      "shapesHeading": "আকৃতি = স্বরধ্বনির সংখ্যা",
+      "sounds": {
+        "A": "\"a\" (আ)",
+        "E": "\"e\" (এ)",
+        "I": "\"i\" (ই)",
+        "O": "\"o\" (ও)",
+        "U": "\"u\" (উ)",
+        "Y": "\"y\" (আই)"
+      },
+      "subtitle": "ভিজ্যুয়াল পদ্ধতিটি বুঝে নিন",
+      "title": "স্বর প্যাটার্ন",
+      "whatAreIconsBody": "শব্দ স্বর প্যাটার্ন মেনে চলে। রঙিন আইকনগুলো প্রতিটি শব্দের স্বরের ক্রম চোখে দেখে শিখতে সাহায্য করে। প্রতিটি আকৃতির উপরে ১২টার জায়গা থেকে শুরু করে ঘড়ির কাঁটার দিকে পড়তে হয়। পড়ার অনুশীলনের সময় প্রতিটি আইকন লেখার পাশে দেখা যায়।",
+      "whatAreIconsHeading": "এই আইকনগুলো কী?"
+    },
+    "vowelLayoutTeaching": {
+      "close": "বন্ধ করুন",
+      "gotIt": "বুঝেছি! ✓",
+      "sequenceLabel": "স্বরের ক্রম:",
+      "sounds": {
+        "A": "\"a\" (আ)",
+        "E": "\"e\" (এ)",
+        "I": "\"i\" (ই)",
+        "O": "\"o\" (ও)",
+        "U": "\"u\" (উ)",
+        "Y": "\"y\" (আই)"
+      },
+      "soundsHeading": "স্বরধ্বনি:",
+      "title": "{{sequence}} প্যাটার্ন",
+      "tokenVowel": "{{token}} স্বর"
+    },
+    "weeklyRecapCard": {
+      "brand": "লেটার রিভার",
+      "buildOne": "একটি গড়ুন!",
+      "dismiss": "সরিয়ে দিন",
+      "lettersPracticed": "অনুশীলন করা অক্ষর",
+      "levelShort": "লেভেল {{level}}",
+      "modes": {
+        "bridgeBuilder": "ব্রিজ বিল্ডার",
+        "deepScript": "Deep Script",
+        "letterRiver": "লেটার রিভার",
+        "loosePlanks": "আলগা তক্তা",
+        "unknown": "অজানা",
+        "vocabulary": "শব্দভান্ডার"
+      },
+      "mostPlayed": "সবচেয়ে বেশি খেলা",
+      "sessionsPlayed": "খেলা সেশন",
+      "starsEarned": "অর্জিত তারা",
+      "streak": "ধারাবাহিকতা",
+      "streakDays": "{{count}} দিন",
+      "subtitle": "এই সপ্তাহে আপনার অগ্রগতি",
+      "title": "সাপ্তাহিক সারসংক্ষেপ"
+    },
+    "whyLetterRiver": {
+      "blocks": {
+        "letters": {
+          "description": "নদীতে ভেসে আসা অক্ষর ধরুন, আর সহজেই চিনতে শিখুন।",
+          "title": "খেলতে খেলতে অক্ষর শিখুন"
+        },
+        "reading": {
+          "description": "নিজের গতিতে অক্ষর থেকে বাক্য, তারপর সাবলীল পড়ায় পৌঁছান।",
+          "title": "পড়া ও কথোপকথনে এগিয়ে যান"
+        },
+        "words": {
+          "description": "শব্দভান্ডার গেম ও সেতু গড়ার চ্যালেঞ্জে অক্ষর জুড়ে শব্দ বানান।",
+          "title": "গাইডেড অনুশীলনে শব্দ গড়ুন"
+        }
+      },
+      "dontShowAgain": "এটি আর দেখাবেন না",
+      "start": "চলুন শুরু করি!",
+      "subtitle": "সাবলীল হওয়ার তিন ধাপ",
+      "title": "লেটার রিভার কীভাবে কাজ করে"
     }
   }
 }

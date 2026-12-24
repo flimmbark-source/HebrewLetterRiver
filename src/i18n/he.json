@@ -25,7 +25,9 @@
       "play": "שחקו",
       "achievements": "הישגים",
       "learn": "לימוד",
-      "settings": "הגדרות"
+      "settings": "הגדרות",
+      "primary": "ניווט ראשי",
+      "read": "קריאה"
     },
     "languagePicker": {
       "label": "שפת הממשק",
@@ -40,6 +42,30 @@
     },
     "footer": {
       "resetNotice": "האיפוס מתרחש מדי יום בשעה 00:00 אזור זמן ירושלים."
+    },
+    "languagePreview": "תצוגה מקדימה",
+    "notFound": {
+      "body": "הדף שפתחתם אינו חלק מנהר האותיות. חזרו לדף הבית כדי להמשיך ללמוד.",
+      "eyebrow": "הדף לא נמצא",
+      "home": "לדף הבית",
+      "title": "הפיתול הזה בנהר עדיין לא קיים"
+    },
+    "playMode": {
+      "close": "סגרו",
+      "conversation": {
+        "description": "תרגלו שיחות אמיתיות וקראו בהקשר",
+        "name": "שיחה"
+      },
+      "deepScript": {
+        "description": "חקרו מבוך אינסופי בעזרת מילים מאוצר המילים"
+      },
+      "letterRiver": {
+        "description": "תפסו אותיות כשהן זורמות במורד הנהר"
+      },
+      "title": "בחרו מצב",
+      "vocabBuilder": {
+        "description": "שחקו כדי ללמוד ולתרגל אוצר מילים"
+      }
     }
   },
   "home": {
@@ -93,12 +119,50 @@
     "dailyQuests": {
       "title": "משימות יומיות",
       "resetsAt": "מתאפס ב-{{time}}"
+    },
+    "scenic": {
+      "aboutStage": "מה לומדים כאן?",
+      "available": "זמין",
+      "brand": "Letter River",
+      "common": {
+        "continue": "המשך"
+      },
+      "deepScript": {
+        "reinforceSubtitle": "חיזוק: אותיות, מילים ומשפטים"
+      },
+      "lockedCta": "המשך ב{{stage}}",
+      "lockedStatus": "נעול",
+      "lockedSubtitle": "נעול · {{requirement}}",
+      "plan": {
+        "core": "ליבה",
+        "questsSubtitle": "צברו כוכבים במשימות של היום",
+        "questsTitle": "משימות יומיות",
+        "reinforce": "חיזוק",
+        "reviewSubtitle": "{{count}} פריטים מוכנים לחזרה",
+        "reviewTitle": "חזרה יומית",
+        "warmup": "חימום"
+      },
+      "reading": {
+        "detail": "מבנה משפט וקריאה מודרכת",
+        "planTitle": "משפטים וקריאה",
+        "subtitle": "קראו טקסטים שבנויים ממילים שאתם מכירים",
+        "title": "משפטים וקריאה"
+      },
+      "testOut": "כבר יודעים את זה? עברו מבחן",
+      "words": {
+        "continuePack": "המשיכו את {{pack}}",
+        "defaultPack": "חבילת המילים שלכם",
+        "planTitle": "Bridge Builder",
+        "title": "Bridge Builder"
+      }
     }
   },
   "game": {
     "labels": {
       "level": "שלב",
-      "score": "ניקוד"
+      "score": "ניקוד",
+      "bestStreak": "רצף שיא",
+      "bestWave": "גל שיא"
     },
     "controls": {
       "leave": "יציאה מהמשחק",
@@ -120,7 +184,9 @@
       "defaultModeDescription": "תרגלו את מערך התווים המרכזי.",
       "selectAtLeastOne": "אנא בחרו לפחות אפשרות אחת לפני התחלת המשחק.",
       "goal": "יעד",
-      "goalTooltip": "נצחו שלב זה כדי לנצח את המשחק!"
+      "goalTooltip": "נצחו שלב זה כדי לנצח את המשחק!",
+      "letterPreview": "תצוגה מקדימה: הקורס הזה מלמד בינתיים {{taught}} מתוך {{total}} אותיות.",
+      "letterPreviewOpen": "תצוגה מקדימה: הקורס הזה מלמד בינתיים {{taught}} תווי פתיחה."
     },
     "modes": {
       "consonants-basic": {
@@ -340,8 +406,8 @@
     "readingModeDesc": "בחרו טקסט כדי לתרגל תרגום מילה במילה. הקלידו את התרגום ולחצו על רווח כדי להמשיך.",
     "noTexts": "אין טקסטים זמינים לשפה זו עדיין.",
     "comingSoon": "חזרו בקרוב לתוכן תרגול נוסף!",
-    "cafeTalk": "Cafe Talk",
-    "cafeTalkDesc": "Essential conversational vocabulary for everyday communication.",
+    "cafeTalk": "שיחת בית קפה",
+    "cafeTalkDesc": "אוצר מילים חיוני לתקשורת יומיומית.",
     "dictionary": {
       "button": "מילון",
       "title": "מילון",
@@ -352,7 +418,81 @@
       "meaning": "משמעות",
       "noResults": "לא נמצאו מילים התואמות את החיפוש.",
       "noWords": "אין מילים זמינות בקטע זה."
-    }
+    },
+    "contextualPack": {
+      "eyebrow": "מתוך מסע אוצר מילים",
+      "heading": "קריאה בהקשר: {{pack}}",
+      "start": "התחילו קריאה בהקשר",
+      "title": "קריאה בהקשר",
+      "unavailable": "קריאה בהקשר לחבילה הזו עדיין לא זמינה בשפה שנבחרה."
+    },
+    "logbook": {
+      "subtitle": "תרגלו שיחות אמיתיות תוך כדי שיט במורד הנהר.",
+      "title": "יומן הנהר",
+      "todayRoutes": "המסלולים של היום"
+    },
+    "mode": {
+      "sentences": "משפטים",
+      "vocab": "תרגול מילים"
+    },
+    "route": {
+      "begin": "התחילו מסלול",
+      "chooseStop": "בחרו תחנה במסלול",
+      "continue": "המשך",
+      "start": "התחילו מסלול",
+      "stopLabel": "תחנה {{number}}"
+    },
+    "sentence": {
+      "card": {
+        "callToAction": "פתחו תרגול משפטים",
+        "progress": "תורגלו"
+      },
+      "dictionary": "ערך מילוני",
+      "dictionaryTab": "מילון",
+      "difficulty": "דרג {{level}}",
+      "freeResponsePlaceholder": "הקלידו את התרגום שלכם...",
+      "grade": {
+        "correct": "נכון",
+        "incorrect": "לא נכון",
+        "partial": "חלקי"
+      },
+      "gradeAction": "בדקו",
+      "gradeHint": "הקלידו את התרגום ואז הקישו על \"בדקו\"",
+      "grammarBase": "בסיס",
+      "grammarBaseMissing": "צורת הבסיס עדיין לא נמצאה",
+      "grammarComingSoon": "הערות דקדוק מפורטות בקרוב.",
+      "grammarConfidence": "רמת ודאות",
+      "grammarFallback": "אין עדיין רמזים על מבנה המילה.",
+      "grammarMeaning": "משמעות משולבת",
+      "grammarMeaningFallback": "רמזי משמעות יגיעו בקרוב",
+      "grammarNotes": "הערות",
+      "grammarOriginal": "מקור",
+      "grammarPlaceholder": "פירוק דקדוקי",
+      "grammarPrefixes": "תחיליות",
+      "grammarSegments": "חלקים",
+      "grammarSuffixes": "סיומות",
+      "grammarTab": "דקדוק",
+      "guidedPlaceholder": "בנו את התרגום שלכם...",
+      "lastResult": "אחרון: {{result}}",
+      "listeningMode": "קודם להקשיב",
+      "listeningPending": "כשיש שמע, הוא יושמע קודם. בינתיים, הקישו כדי לחשוף את הטקסט.",
+      "next": "הבא",
+      "noDictionary": "עדיין לא נמצא ערך מילוני.",
+      "noResponse": "אין תשובה",
+      "noSentence": "אין עדיין משפט זמין.",
+      "restartCard": "התחילו את הכרטיס מחדש",
+      "resultsSummary": "סיימתם את הכרטיס! כך הלך לכם.",
+      "resultsTitle": "תוצאות תרגול המשפטים",
+      "showText": "הציגו טקסט",
+      "translationPrompt": "תרגמו את המשפט הזה",
+      "useHint": "השתמשו כרמז",
+      "wordHelper": "עוזר המילים",
+      "yourAnswerLabel": "התשובה שלכם"
+    },
+    "sentenceReadingTitle": "קריאת משפטים",
+    "sentencesIntro": "תרגלו משפטים שלמים: הקישו על מילים לקבלת עזרה, ואז נסו לתרגם.",
+    "starter": "למתחילים",
+    "starterDesc": "מושלם למתחילים. טקסטים קצרים ופשוטים לבניית הבסיס."
   },
   "reading": {
     "textNotFound": "טקסט לא נמצא.",
@@ -369,32 +509,32 @@
     "accepted": "מקובל",
     "cafeTalk": {
       "conversationGlue": {
-        "title": "Conversation Glue",
-        "subtitle": "Essential discourse markers and connectors"
+        "title": "דבק לשיחה",
+        "subtitle": "סמני שיח ומילות קישור חיוניים"
       },
       "timeSequencing": {
-        "title": "Time & Sequencing",
-        "subtitle": "Words for expressing when things happen"
+        "title": "זמן ורצף",
+        "subtitle": "מילים לתיאור מתי דברים קורים"
       },
       "peopleWords": {
-        "title": "People Words",
-        "subtitle": "Pronouns and references to people"
+        "title": "מילים על אנשים",
+        "subtitle": "כינויי גוף והתייחסויות לאנשים"
       },
       "coreStoryVerbs": {
-        "title": "Core Story Verbs",
-        "subtitle": "Essential action verbs for storytelling"
+        "title": "פעלי ליבה לסיפור",
+        "subtitle": "פעלי פעולה חיוניים לסיפור סיפורים"
       },
       "lifeLogistics": {
-        "title": "Life Logistics",
-        "subtitle": "Daily life and practical words"
+        "title": "ענייני היומיום",
+        "subtitle": "חיי יומיום ומילים שימושיות"
       },
       "reactionsFeelings": {
-        "title": "Reactions & Feelings",
-        "subtitle": "Emotional responses and descriptions"
+        "title": "תגובות ורגשות",
+        "subtitle": "תגובות רגשיות ותיאורים"
       },
       "everydayTopics": {
-        "title": "Everyday Topics",
-        "subtitle": "Common conversation topics and things"
+        "title": "נושאים יומיומיים",
+        "subtitle": "נושאי שיחה ודברים נפוצים"
       }
     },
     "meaning": {
@@ -558,6 +698,16 @@
       "sorry": "סליחה",
       "yes": "כן",
       "no": "לא"
+    },
+    "meaningNotPronunciation": "זו המשמעות. עכשיו הקלידו איך המילה נהגית.",
+    "results": {
+      "back": "חזרה",
+      "meaning": "משמעות",
+      "practiceWord": "מילת תרגול",
+      "title": "תוצאות קריאה",
+      "translation": "תרגום",
+      "tryAgain": "נסו שוב",
+      "yourAnswer": "התשובה שלכם"
     }
   },
   "settings": {
@@ -733,9 +883,9 @@
       "name": "אגדת השלבים",
       "summary": "הגיעו לשלב {{goal}} במפגש אחד",
       "tiers": {
-        "1": "Level 10",
-        "2": "Level 15",
-        "3": "Level 20"
+        "1": "שלב 10",
+        "2": "שלב 15",
+        "3": "שלב 20"
       }
     },
     "flameKeeper": {
@@ -1395,5 +1545,1283 @@
     "letterRiver": "נהר האותיות",
     "bridgeBuilder": "בונה מילים",
     "deepScript": "כתב עמוק"
+  },
+  "bridgeBuilder": {
+    "vocabJourney": {
+      "closePackDetails": "סגרו פרטי חבילה",
+      "continueLearningWords": "המשיכו ללמוד מילים חדשות.",
+      "currentGoal": "לחצו לפרטים נוספים",
+      "learnEverydayWords": "למדו {{count}} מילים יומיומיות",
+      "openDetailsFor": "פתחו פרטים עבור {{title}}",
+      "optionBridgeBuilderSubtitle": "בנו אוצר מילים בעזרת שיעורים מודרכים.",
+      "optionBridgeBuilderTitle": "לימוד — בונה אוצר מילים",
+      "optionLoosePlanksSubtitle": "חזקו בעזרת תרגול ממוקד.",
+      "packActionContinue": "המשך",
+      "packActionReview": "תרגול חוזר",
+      "packActionStart": "התחילו",
+      "packSceneDone": "הושלם",
+      "packStatusComplete": "הושלם",
+      "packStatusCurrent": "נוכחית",
+      "packStatusLocked": "נעולה",
+      "packStatusNext": "הבאה",
+      "packsInSection": "חבילות ב{{section}}",
+      "pickPackInSection": "בחרו חבילה מהקטע הזה.",
+      "readInContextDone": "הסצנה הושלמה — אפשר לשחק שוב בכל עת.",
+      "savePack": "שמרו חבילה",
+      "sectionPackCount": "{{section}} · {{count}} חבילות",
+      "sectionPackDrawer": "חבילות {{section}}",
+      "sectionPackTray": "חבילות ב{{section}}",
+      "showAllPacks": "הציגו את כל החבילות",
+      "startPath": "התחילו את מסלול הלמידה שלכם",
+      "tapForPackDetails": "הקישו כדי לראות פרטי חבילה",
+      "wordDetailsUnavailable": "הפרטים אינם זמינים"
+    }
+  },
+  "conversation": {
+    "beat": {
+      "almostThere": "כמעט שם!",
+      "correct": "נכון!",
+      "errorNoLine": "השורה לא נמצאה",
+      "errorUnknownModule": "סוג תרגיל לא מוכר",
+      "exit": "יציאה",
+      "keepGoing": "המשיכו לתרגל!",
+      "next": "המשך",
+      "progress": "צעד {{current}} מתוך {{total}}",
+      "savePhrase": "שמרו ביטוי לחזרה (SRS)",
+      "transcript": "תמליל",
+      "transcriptTitle": "צעדים קודמים"
+    },
+    "brief": {
+      "back": "חזרה לתרחישים",
+      "difficulty": "רמת קושי",
+      "goal1": "לזהות ולהבין ביטויים נפוצים בעברית",
+      "goal2": "לתרגל הגייה נכונה",
+      "goal3": "לחזק את הזיכרון ואת שטף ההקלדה",
+      "goal4": "לקשר מילים בעברית לשימוש בחיים האמיתיים",
+      "goals": "מטרות הלמידה",
+      "modulesDescription": "תתרגלו כל ביטוי בעזרת התרגילים האלה:",
+      "noRouteStops": "אין עדיין תחנות במסלול לשיחה הזו.",
+      "phrases": "ביטויים",
+      "practiceModules": "תרגילים",
+      "start": "התחילו תרגול",
+      "tip1": "לחצו על כפתור השמע כדי לשמוע הגייה של דוברים ילידיים",
+      "tip2": "שמרו ביטויים שתרצו לחזור עליהם אחר כך",
+      "tip3": "קחו את הזמן - אין צורך למהר!",
+      "tips": "טיפים",
+      "totalBeats": "סך הצעדים"
+    },
+    "card": {
+      "description": "תרגלו שיחות בעברית מהחיים האמיתיים בעזרת תרגילים אינטראקטיביים",
+      "feature1": "הקשבה",
+      "feature2": "דיבור",
+      "feature3": "הקלדה",
+      "feature4": "בחירה",
+      "title": "תרגול שיחה"
+    },
+    "list": {
+      "back": "חזרה",
+      "beats": "צעדים",
+      "continue": "המשיכו לתרגל",
+      "difficulty": {
+        "easy": "קל",
+        "hard": "קשה",
+        "medium": "בינוני"
+      },
+      "empty": "אין עדיין תרחישים זמינים",
+      "intro": {
+        "description": "כל תרחיש מלמד ביטויים שימושיים באמצעות תרגילי הקשבה, דיבור והקלדה.",
+        "title": "ללמוד דרך שיחה"
+      },
+      "phrases": "ביטויים",
+      "practiced": "תורגלו",
+      "progress": "התקדמות",
+      "start": "התחילו ללמוד",
+      "subtitle": "תרגלו שיחות בעברית מהחיים האמיתיים",
+      "subtitleDualRole": "תרגלו את שני הצדדים בשיחה",
+      "title": "תרגול שיחה",
+      "titleDualRole": "שיחות בשני תפקידים",
+      "unavailable": "אין עדיין תרגול שיחה לשפה הזו."
+    },
+    "modeSelector": {
+      "subtitle": "בחרו את מצב התרגול",
+      "title": "תרגול שיחה"
+    },
+    "modules": {
+      "buildLine": {
+        "answerLabel": "השורה שלכם",
+        "check": "בדקו",
+        "emptyAnswer": "הקישו על האריחים למטה כדי לבנות את המשפט",
+        "hint": "הקישו על המילים בסדר הנכון.",
+        "instruction": "בנו את השורה",
+        "reset": "איפוס",
+        "targetLabel": "בנו את המשמעות הזו",
+        "wordBankLabel": "מאגר מילים"
+      },
+      "chooseReply": {
+        "contextLabel": "איך תגיבו?",
+        "hideTransliterations": "הסתירו הגייה",
+        "hint": "בחרו את השורה שמתאימה לרגע הזה.",
+        "instruction": "בחרו את התשובה",
+        "showTransliterations": "הציגו הגייה"
+      },
+      "correct": "נכון!",
+      "guidedReplyChoice": {
+        "contextLabel": "אתם רוצים לומר:",
+        "description": "בחרו את הביטוי הנכון בעברית מבין כמה אפשרויות",
+        "hideTransliterations": "הסתירו תעתיק",
+        "hint": "בחרו את התשובה הנכונה בעברית",
+        "instruction": "בחרו את הביטוי בעברית",
+        "name": "בחרו תשובה בעברית",
+        "showTransliterations": "הציגו תעתיק"
+      },
+      "incorrect": "לא בדיוק. הנה התשובה הנכונה:",
+      "listenMeaningChoice": {
+        "description": "הקשיבו לעברית ובחרו את התרגום הנכון לאנגלית",
+        "hint": "הפעילו את השמע ובחרו את התרגום הנכון לאנגלית",
+        "instruction": "הקשיבו ובחרו את המשמעות",
+        "name": "הקשיבו ובחרו משמעות",
+        "playHint": "לחצו כדי לשמוע את הביטוי בעברית"
+      },
+      "partial": "קרוב! בדקו את התשובה הנכונה למטה.",
+      "readAndMatch": {
+        "hint": "קראו את השורה המלאה ובחרו את ההתאמה.",
+        "instruction": "קראו והתאימו",
+        "submitHint": "הקישו שוב על התשובה שנבחרה כדי לשלוח"
+      },
+      "shadowRepeat": {
+        "description": "הקשיבו לביטוי בעברית וחזרו עליו בקול",
+        "encouragement": "חזרה אחרי הדובר עוזרת לבנות זיכרון שרירי להגייה",
+        "feedback": "תרגול מעולה!",
+        "hebrewLabel": "עברית",
+        "hideText": "הסתירו טקסט",
+        "hint": "הקשיבו לביטוי וחזרו עליו בקול",
+        "instruction": "הקשיבו וחזרו",
+        "name": "הקשיבו וחזרו",
+        "playHint": "הקשיבו כמה פעמים שצריך",
+        "pronunciationLabel": "הגייה",
+        "showText": "הציגו טקסט לעזרה",
+        "skip": "דלגו בינתיים",
+        "success": "אמרתי את זה!"
+      },
+      "speechLineRecognition": {
+        "emptyTranscript": "השורה שתאמרו תופיע כאן.",
+        "error": "לא הצלחתי לשמוע בבירור. נסו שוב או דלגו בינתיים.",
+        "heardLabel": "שמעתי",
+        "heardResponse": "שמעתי: {{transcript}}",
+        "hint": "הקשיבו קודם, ואז לחצו על המיקרופון ואמרו את המשפט בעברית.",
+        "instruction": "אמרו את השורה בקול",
+        "kicker": "חימום קולי",
+        "listening": "מקשיב...",
+        "matchGood": "זה נשמע מתאים.",
+        "matchLow": "זה עדיין לא נשמע קרוב.",
+        "matchPartial": "קרוב. אולי חסרות כמה מילים.",
+        "missingWords": "חסר: {{words}}",
+        "skip": "דלגו",
+        "skipped": "ניסיון הדיבור דולג",
+        "startListening": "התחילו לדבר",
+        "stopListening": "הפסיקו להקשיב",
+        "submit": "השתמשו בתשובה הזו",
+        "targetLabel": "שורת היעד",
+        "unsupported": "זיהוי דיבור עדיין לא זמין בדפדפן הזה. דלגו בינתיים, או נסו ב-Chrome/Edge במכשיר עם גישה למיקרופון."
+      },
+      "submit": "שלחו",
+      "typeInput": {
+        "contextLabel": "אתם רוצים לומר:",
+        "correctAnswer": "התשובה הנכונה:",
+        "description": "הקלידו את הביטוי בעברית או בתעתיק",
+        "hebrew": "עברית",
+        "hint": "טיפ: הקשיבו לשמע כדי לקבל עזרה בהגייה",
+        "hintHebrew": "הקלידו את הביטוי בעברית",
+        "hintTranslit": "הקלידו את התעתיק (ההגייה)",
+        "instruction": "הקלידו את התשובה",
+        "name": "הקלידו את התשובה",
+        "placeholderHebrew": "הקלידו בעברית...",
+        "placeholderTranslit": "הקלידו את התעתיק...",
+        "switchToEnglish": "הציגו אנגלית",
+        "switchToHebrew": "עברו לעברית",
+        "switchToTranslit": "עברו לתעתיק",
+        "transliteration": "תעתיק"
+      }
+    },
+    "recap": {
+      "accuracy": "דיוק",
+      "beatsCompleted": "צעדים שהושלמו",
+      "breakdown": "פירוט הביצועים",
+      "completed": "המפגש הושלם",
+      "correct": "נכון",
+      "excellent": "מצוין!",
+      "excellentMsg": "אתם משתלטים על הביטויים האלה!",
+      "finish": "סיום",
+      "good": "מאמץ יפה!",
+      "goodMsg": "המשיכו לתרגל ותשתפרו!",
+      "great": "עבודה נהדרת!",
+      "greatMsg": "אתם מתקדמים יפה!",
+      "incorrect": "שגוי",
+      "keepGoing": "המשיכו כך!",
+      "keepGoingMsg": "למידה לוקחת זמן - אתם בדרך הנכונה!",
+      "partial": "חלקי",
+      "phrasesPracticed": "ביטויים שתורגלו",
+      "practiceAgain": "תרגלו שוב",
+      "reviewSaved": "חזרו על השמורים",
+      "savedCount": "שמרתם {{count}} ביטויים לחזרה",
+      "savedPhrases": "ביטויים שמורים",
+      "reviewShort": "חזרה"
+    },
+    "scenarios": {
+      "at-home": {
+        "subtitle": "לדבר על הבית והמשפחה",
+        "title": "בבית"
+      },
+      "food-eating": {
+        "subtitle": "להזמין אוכל ולדבר על ארוחות",
+        "title": "אוכל וארוחות"
+      },
+      "greetings-introductions": {
+        "subtitle": "להכיר ולברך בעברית",
+        "title": "ברכות והיכרות"
+      },
+      "numbers-time": {
+        "subtitle": "לבטא זמן וכמויות",
+        "title": "מספרים וזמן"
+      }
+    }
+  },
+  "dailyReview": {
+    "checkBackTomorrow": "עבודה מצוינת. חזרו מחר.",
+    "focusOn": "התמקדו ב־{{symbol}} ({{name}})"
+  },
+  "journey": {
+    "banner": {
+      "stage": "שלב {{number}} מתוך {{total}} · {{label}}"
+    },
+    "chip": {
+      "reinforcement": "חיזוק · בכל שלב",
+      "stage": "שלב {{number}} · {{label}}",
+      "stagesReadConversation": "שלבים 3–4 · משפטים ושיחה"
+    },
+    "intro": {
+      "howTitle": "איך לומדים את זה",
+      "laterCta": "אולי אחר כך",
+      "modesTitle": "המשחקים בשלב הזה",
+      "playCta": "שחקו",
+      "stageTitle": "שלב {{number}}: {{label}}",
+      "startCta": "התחילו {{label}}",
+      "unlockedBanner": "שלב חדש נפתח!",
+      "whatTitle": "מה לומדים"
+    },
+    "modes": {
+      "bridgeBuilder": "Bridge Builder",
+      "conversation": "שיחת קפה",
+      "dailyReview": "חזרה יומית",
+      "deepScript": "Deep Script",
+      "letterRiver": "Letter River",
+      "loosePlanks": "קורות משוחררות",
+      "reading": "סצנות קריאה",
+      "sentences": "תרגול משפטים"
+    },
+    "nextStep": {
+      "nextUp": "השלב הבא: {{label}}",
+      "startCta": "התחילו {{label}}",
+      "unlockedTitle": "אתם מוכנים להתקדם: {{label}} נפתח!"
+    },
+    "reinforcement": {
+      "dailyReview": "חזרה מרווחת על כל מה שלמדתם",
+      "deepScript": "ריצות מבוך שמחזקות אותיות, מילים ומשפטים"
+    },
+    "stages": {
+      "conversation": {
+        "label": "שיחה",
+        "tagline": "להשתמש בזה בדיאלוג"
+      },
+      "letters": {
+        "label": "אותיות",
+        "tagline": "זיהוי האלף-בית"
+      },
+      "reading": {
+        "label": "משפטים וקריאה",
+        "tagline": "קריאה ובניית משפטים"
+      },
+      "words": {
+        "label": "מילים",
+        "tagline": "הגייה ובניית אוצר מילים"
+      }
+    },
+    "testOut": {
+      "failedBody": "המשיכו לתרגל — בקרוב תגיעו לשם.",
+      "failedTitle": "עוד לא לגמרי",
+      "passedBody": "השלב הבא פתוח עכשיו.",
+      "passedTitle": "עברתם!"
+    },
+    "unlock": {
+      "conversation": {
+        "progress": "הושלמו {{current}} מתוך {{target}} סצנות קריאה",
+        "remaining": "עוד {{remaining}} סצנות לפתיחה",
+        "requirement": "השלימו {{target}} סצנות קריאה"
+      },
+      "letters": {
+        "requirement": "זמין מההתחלה"
+      },
+      "reading": {
+        "progress": "הושלמו {{current}} מתוך {{target}} חבילות מילים",
+        "remaining": "עוד {{remaining}} חבילות לפתיחה",
+        "requirement": "השלימו {{target}} חבילות מילים ב-Bridge Builder"
+      },
+      "words": {
+        "progress": "תורגלו {{current}} מתוך {{target}} אותיות",
+        "remaining": "עוד {{remaining}} אותיות לפתיחה",
+        "requirement": "תרגלו {{target}} אותיות ב-Letter River"
+      }
+    }
+  },
+  "packScene": {
+    "brief": {
+      "back": "חזרה",
+      "goalLabel": "מטרה: ",
+      "sceneLabel": "סצנה",
+      "start": "התחילו סצנה",
+      "title": "תרגול בהקשר"
+    },
+    "buildLine": {
+      "answerPlaceholder": "הקישו על מילים כדי לבנות את התשובה",
+      "continue": "המשך",
+      "correctMessage": "תשובה יפה.",
+      "tapHint": "בחרו את המילים לתשובה שלכם.",
+      "tryAgain": "נסו שוב",
+      "tryAgainMessage": "זו לא בדיוק התשובה. אפשר לנסות שוב או להמשיך."
+    },
+    "chooseReply": {
+      "continue": "המשך",
+      "correctMessage": "זה מתאים לסצנה.",
+      "wrongMessage": "זה לא מתאים לרגע הזה."
+    },
+    "recap": {
+      "finish": "חזרה למסע",
+      "title": "הסצנה הושלמה!",
+      "youRecognised": "זיהיתם",
+      "youUsed": "השתמשתם במילים"
+    },
+    "scene": {
+      "exit": "יציאה מהסצנה"
+    },
+    "spotWords": {
+      "continue": "המשך",
+      "hint": "הקישו על המילים מהחבילה שלכם.",
+      "instruction": "מצאו את המילים שאתם מכירים",
+      "lineLabel": "הקישו על מילים שאתם מזהים מהחבילה שלכם",
+      "packWordsFound": "מילים מהחבילה נמצאו",
+      "tapHint": "הקישו על המילים שאתם מזהים מהחבילה הזו."
+    },
+    "unavailable": {
+      "back": "חזרה",
+      "missingLinesCount": "{{count}} שורות עדיין לא תורגמו."
+    }
+  },
+  "postGame": {
+    "actions": {
+      "home": "בית",
+      "playAgain": "שחקו שוב"
+    },
+    "levelUp": {
+      "more": "+{count} אותיות נוספות עודכנו",
+      "nextReview": "חזרה בעוד",
+      "title": "עדכון התקדמות"
+    },
+    "missed": {
+      "hint": "האותיות האלה יופיעו יותר במפגש הבא שלכם!",
+      "title": "אותיות לחזרה"
+    },
+    "stats": {
+      "accuracyLabel": "דיוק",
+      "heartsLabel": "לבבות",
+      "lettersLabel": "אותיות",
+      "scoreLabel": "ניקוד"
+    },
+    "subtitle": "עבודה מצוינת! כך הלך לכם:",
+    "title": "המפגש הושלם!"
+  },
+  "srs": {
+    "maturity": {
+      "learning": "בלמידה",
+      "mature": "בשל",
+      "young": "צעיר"
+    }
+  },
+  "streak": {
+    "greatStart": "התחלה מצוינת! המשיכו כך",
+    "repair": "תקנו רצף (20 כוכבים)",
+    "restoreTo": "שחזרו ל־{{count}} ימים",
+    "startJourney": "התחילו את המסע שלכם!"
+  },
+  "ui": {
+    "achievementShareCard": {
+      "brand": "Letter River",
+      "continue": "המשך",
+      "dismiss": "סגירה",
+      "languages": {
+        "amharic": "אמהרית",
+        "arabic": "ערבית",
+        "bengali": "בנגלית",
+        "english": "אנגלית",
+        "french": "צרפתית",
+        "hebrew": "עברית",
+        "hindi": "הינדי",
+        "japanese": "יפנית",
+        "mandarin": "מנדרינית",
+        "portuguese": "פורטוגזית",
+        "russian": "רוסית",
+        "spanish": "ספרדית"
+      },
+      "levelShort": "רמה {{level}}",
+      "player": "שחקן"
+    },
+    "achievementsView": {
+      "allAchievements": "כל ההישגים ({{count}})",
+      "claimStars": "קבלו +{{stars}}",
+      "claimableAwards": "פרסים לאיסוף",
+      "claimingReward": "אוספים את הפרס...",
+      "completeMilestones": "השלימו {{count}} אבני דרך.",
+      "completeOneMilestone": "השלימו {{count}} אבן דרך.",
+      "currentMilestone": "אבן הדרך הנוכחית • {{name}}",
+      "groups": {
+        "bridgeBuilder": "Bridge Builder",
+        "deepScript": "כתב עמוק",
+        "letterRiver": "נהר האותיות",
+        "moreAchievements": "הישגים נוספים"
+      },
+      "level": "שלב {{level}}",
+      "mostRecent": "האחרונים",
+      "noAchievements": "אין עדיין הישגים זמינים.",
+      "noClaimable": "אין כרגע הישגים לאיסוף.",
+      "noInProgress": "אין עדיין אבני דרך בתהליך.",
+      "noInProgressSection": "אין אבני דרך בתהליך בקטע הזה.",
+      "percentCompleted": "{{percent}}% הושלמו",
+      "polyglotPioneer": "חלוץ רב־לשוני",
+      "polyglotPioneerSummary": "הושלמו 5 מסלולי שפה שונים.",
+      "upcomingMilestones": "אבני הדרך הבאות",
+      "xpToLevel": "{{current}} / {{total}} XP לשלב {{level}}"
+    },
+    "app": {
+      "skipToContent": "דילוג לתוכן"
+    },
+    "archiveScreen": {
+      "addedToCombat": "נוסף לקרב הבא שלכם",
+      "collect": "איסוף",
+      "collected": "נאסף",
+      "insight": "אתם לומדים את הכתבים העתיקים ומבינים טוב יותר את דפוסי האותיות.",
+      "title": "אולם הארכיון"
+    },
+    "battleTransition": {
+      "bossEncounter": "קרב בוס",
+      "encounter": "היתקלות"
+    },
+    "bridgeBuilderGame": {
+      "back": "חזרה",
+      "bridgeCollapsed": "הגשר קרס!",
+      "bridgeComplete": "הגשר הושלם!",
+      "bridgeGaveOut": "הגשר לא החזיק. התארגנו מחדש לפני שתעברו לשיחה.",
+      "buildAgain": "בנו שוב",
+      "continueToChat": "המשך לשיחה",
+      "heartsLabel": "{{hearts}} מתוך {{maxHearts}} לבבות",
+      "next": "הבא",
+      "points": "{{count}} נקודות",
+      "pts": "נק׳"
+    },
+    "bridgeBuilderSetup": {
+      "alreadyKnow": "כבר יודעים קצת {{language}}?",
+      "backToGuided": "חזרה למסלול המודרך",
+      "bridgeBuilder": "Bridge Builder",
+      "bridgeBuilderComplete": "Bridge Builder הושלם",
+      "bridgeBuilderNotComplete": "Bridge Builder לא הושלם",
+      "complete": "הושלם",
+      "continue": "המשך",
+      "continueDeepScript": "המשך כתב עמוק",
+      "continueVocabBuilder": "המשך בונה אוצר מילים",
+      "deepScript": "כתב עמוק",
+      "deepScriptComplete": "כתב עמוק הושלם",
+      "deepScriptDone": "כתב עמוק הושלם",
+      "deepScriptFloor": "קומה בכתב עמוק",
+      "deepScriptFloorDesc": "קומת מבוך שנבנתה מהחבילה הזו",
+      "deepScriptNotComplete": "כתב עמוק לא הושלם",
+      "difficultyBand": {
+        "Advanced": "מתקדמים",
+        "Core": "ליבה",
+        "Starter": "התחלה"
+      },
+      "expertTitle": "חיפוש וסינון בספרייה שלכם",
+      "floatingPlanksComplete": "קרשים צפים הושלם",
+      "floatingPlanksNotComplete": "קרשים צפים לא הושלם",
+      "fullyCompleted": "הושלם במלואו",
+      "goalTitle": "מה תרצו לעשות היום?",
+      "goals": {
+        "all": "כל המטרות",
+        "ask-questions": "לשאול שאלות",
+        "connect-ideas": "לחבר רעיונות",
+        "reading-patterns": "דפוסי קריאה",
+        "sound-natural": "להישמע טבעי",
+        "time-and-sequence": "זמן ורצף"
+      },
+      "lastUsedDeepScript": "בשימוש אחרון: כתב עמוק",
+      "lastUsedVocabBuilder": "בשימוש אחרון: בונה אוצר מילים",
+      "loosePlanks": "קורות משוחררות",
+      "minutes": "{{count}} דק׳",
+      "newCount": "{{count}} חדשות",
+      "notCompleted": "לא הושלם",
+      "packCheckComplete": "בדיקת המילים של {{pack}} הושלמה — המשיכו לתרגל!",
+      "packCount": "{{count}} חבילות",
+      "partiallyCompleted": "הושלם חלקית",
+      "planksDone": "הקורות הושלמו",
+      "play": "שחקו",
+      "primaryType": {
+        "connector": "מילת קישור",
+        "mixed": "מעורב",
+        "noun": "שם עצם",
+        "phrase": "צירוף",
+        "reading-pattern": "דפוס קריאה",
+        "verb": "פועל"
+      },
+      "progressDots": "נקודות התקדמות",
+      "quickWordCheck": "בדיקת מילים מהירה",
+      "quickWordCheckDesc": "כבר מכירים אותן? דלגו על ההקדמה",
+      "quizCovered": "נכלל בחידון בדיקת המיומנות",
+      "quizPassed": "עברתם את החידון!",
+      "readyForSentences": "מוכנים לתרגול משפטים: {{packs}}",
+      "reviewCount": "{{count}} לחזרה",
+      "reviewDueNow": "הגיע זמן לחזרה",
+      "reviewLocked": "השלימו חבילה כדי לפתוח חזרה.",
+      "reviewSummary": "{{due}} לחזרה · {{weak}} פריטים חלשים",
+      "searchPlaceholder": "חיפוש חבילות או מטרות",
+      "sentenceReady": "מוכנים למשפטים!",
+      "skillCheckComplete": "בדיקת המיומנות הושלמה — המשיכו לתרגל כדי לאשר עוד מילים!",
+      "skillCheckDesc": "עברו בדיקת מיומנות קצרה כדי לפתוח חבילות שאתם כבר שולטים בהן",
+      "sortDifficulty": "קושי",
+      "sortRecommended": "מומלץ",
+      "sortTime": "הזמן הקצר ביותר",
+      "start": "התחלה",
+      "startDueReview": "התחילו חזרה",
+      "statusDone": "הושלם",
+      "statusLocked": "נעול",
+      "statusNew": "חדש",
+      "statusStarted": "התחלתם",
+      "tabAdvancedTools": "כלים מתקדמים",
+      "tabAllPacks": "כל החבילות",
+      "tabBrowseByGoal": "עיון לפי מטרה",
+      "tabJourney": "המסע",
+      "vocabBuilder": "בונה אוצר מילים",
+      "vocabBuilderDesc": "תרגול מובנה לפי חבילות",
+      "vocabularyViews": "תצוגות אוצר מילים",
+      "wordConfirmed": "{{count}} מילה אושרה בבדיקת המיומנות",
+      "wordConfirmedInPack": "{{correct}}/{{total}} מילה אושרה ב{{pack}}",
+      "wordCount": "{{count}} מילים",
+      "wordsConfirmed": "{{count}} מילים אושרו בבדיקת המיומנות",
+      "wordsConfirmedInPack": "{{correct}}/{{total}} מילים אושרו ב{{pack}}"
+    },
+    "combatScreen": {
+      "battle": "קרב",
+      "chooseRune": "בחרו רונה",
+      "consonants": "עיצורים",
+      "generateLetter": "יצירת אות",
+      "letterTray": "מגש אותיות",
+      "loading": "טוען...",
+      "openGameMenu": "פתיחת תפריט המשחק",
+      "overwhelmed": "הוכרעתם...",
+      "proceed": "המשך",
+      "vowels": "תנועות",
+      "wordVanquished": "המילה הובסה!"
+    },
+    "conversationRecap": {
+      "againShort": "שוב"
+    },
+    "dailyView": {
+      "claimAll": "קבלו הכול +{{stars}}",
+      "claimReward": "קבלו +{{reward}}",
+      "claimedOn": "נאסף ב־{{date}}",
+      "claimedToday": "נאסף היום",
+      "claiming": "אוסף…",
+      "complete": "הושלם",
+      "inProgress": "בתהליך",
+      "inProgressEllipsis": "בתהליך…",
+      "keepGoing": "המשיכו כך!",
+      "loading": "טוען משימות יומיות…",
+      "modes": {
+        "bridgeBuilder": "בונה אוצר מילים",
+        "deepScript": "כתב עמוק",
+        "letterRiver": "נהר האותיות"
+      },
+      "questComplete": "המשימה הושלמה",
+      "questReward": "פרס המשימה",
+      "rewardCollected": "הפרס נאסף",
+      "tipFocus": "משימת המיקוד סופרת תפיסות מושלמות של {{letter}} — הניחו בדיוק.",
+      "tipSpice": "משימת התבלין בודקת את האילוץ שלכם — הפעילו את ההגדרה לפני ההתחלה וסיימו מפגש כדי להשלים אותה.",
+      "tipWarmup": "משימת החימום מושלמת כשמסיימים שני מפגשי משחק מלאים.",
+      "tipsTitle": "טיפים להיום"
+    },
+    "deepScriptMode": {
+      "gameMenu": "תפריט המשחק",
+      "menu": "תפריט",
+      "resume": "המשך",
+      "settings": "הגדרות"
+    },
+    "dualRoleModeSelector": {
+      "back": "חזרה",
+      "dualRoleDescription": "למדו בעזרת משחק בתפקידים של דובר א׳ ודובר ב׳ בשיחות קצרות. כל תור מתחלף בין האזנה ודיבור לבין הקלדה ובחירה.",
+      "dualRoleSubtitle": "שחקו את שני הצדדים בדיאלוג",
+      "dualRoleTitle": "שיחה בשני תפקידים",
+      "featureAlternating": "זוגות תרגילים מתחלפים (האזנה←חזרה, הקלדה←בחירה)",
+      "featureProgression": "התקדמות כמו בשיחה אמיתית",
+      "featureReinforcement": "חיזוק לביטויים חדשים",
+      "featureShortSessions": "מפגשים קצרים וממוקדים (4 תורות)",
+      "recommended": "★ מומלץ"
+    },
+    "dualRoleSession": {
+      "loading": "טוען שיחה..."
+    },
+    "emptyState": {
+      "noAchievementsDescription": "התחילו לשחק כדי לזכות בהישג הראשון!",
+      "noAchievementsTitle": "אין עדיין הישגים",
+      "nothingToReviewDescription": "עבודה נהדרת! אתם מעודכנים בהכול.",
+      "nothingToReviewTitle": "אין מה לחזור עליו",
+      "questsCompleteDescription": "חזרו מחר לאתגרים יומיים חדשים.",
+      "questsCompleteTitle": "כל המשימות הושלמו!",
+      "startPlaying": "התחילו לשחק"
+    },
+    "errorBoundary": {
+      "crashed": "משהו קרס."
+    },
+    "explorationScreen": {
+      "bubbleMinigame": "מיני־משחק התאמת בועות",
+      "clearMoreWords": "השלימו עוד {{count}} מילים מהחבילה כדי ששער הזיכרון ייפתח.",
+      "clearOneMoreWord": "השלימו עוד מילה אחת מהחבילה כדי ששער הזיכרון ייפתח.",
+      "cleared": "נוקה",
+      "compassNorth": "צ",
+      "memorySeal": "חותם זיכרון חוסם את הדלת. השיגו 80%+ בשער הזיכרון כדי להיכנס.",
+      "openGameMenu": "פתיחת תפריט המשחק",
+      "pillarObject": "אובייקט משחק: עמוד",
+      "unexploredBehind": "מעבר שטרם נחקר מאחוריכם",
+      "unexploredPassage": "מעבר שטרם נחקר"
+    },
+    "featureErrorBoundary": {
+      "tryAgain": "נסו שוב",
+      "unableToLoad": "לא ניתן לטעון את {{feature}}",
+      "unableToLoadFeature": "לא ניתן לטעון את התכונה הזו"
+    },
+    "firstSessionSuccess": {
+      "continue": "המשך",
+      "dailyQuests": "חזרו מחר למשימות היומיות",
+      "lettersLearned": "אותיות שנלמדו",
+      "message": "השלמתם את המפגש הראשון. המשיכו כך!",
+      "starsEarned": "כוכבים שהרווחתם",
+      "title": "התחלה מצוינת!",
+      "tryVocabBuilder": "נסו את בונה אוצר המילים לתרגול מילים",
+      "whatsNext": "מה הלאה"
+    },
+    "floatingCapsules": {
+      "completed": "הושלם!",
+      "continue": "המשך",
+      "mismatches": "אי־התאמות: {{count}}",
+      "showHint": "הציגו רמז",
+      "time": "זמן: {{seconds}} שנ׳",
+      "wordsLearned": "מילים שנלמדו:"
+    },
+    "gameContext": {
+      "adjustGoal": "שינוי היעד",
+      "associationModeDescription": "הסלים מציגים תמונות; גררו אל התמונה שמתחילה בצליל של האות.",
+      "associationModeLabel": "מצב אסוציאציה",
+      "associationModeTitle": "מצב אסוציאציה",
+      "clickModeDescription": "לחצו על אות כדי לבחור אותה, ואז על סל כדי להניח אותה, במקום לגרור. כך קל יותר לשחק אם הגרירה קשה לכם.",
+      "clickModeLabel": "מצב לחיצה",
+      "clickModeTitle": "מצב לחיצה",
+      "close": "סגירה",
+      "darkModeDescription": "מעבר לערכת צבעים כהה שנוחה יותר לעיניים בתאורה חלשה.",
+      "darkModeLabel": "מצב כהה",
+      "darkModeTitle": "מצב כהה",
+      "decreaseGoal": "הקטנת היעד",
+      "fontDefault": "ברירת מחדל",
+      "fontLexendDyslexia": "Lexend / Noto Sans (ידידותי לדיסלקציה)",
+      "gameFontDescription": "בחרו מבין גופנים שונים, כולל אפשרויות ידידותיות לדיסלקציה. חלק מהגופנים תוכננו במיוחד כדי להקל על ההבחנה בין אותיות.",
+      "gameFontLabel": "גופן המשחק",
+      "gameFontTitle": "גופן המשחק",
+      "gameSpeedDescription": "קובע כמה מהר האותיות נעות על המסך. מהירות נמוכה נותנת יותר זמן לזהות ולגרור אותיות.",
+      "goalInformation": "מידע על היעד",
+      "goalProgress": "התקדמות ביעד",
+      "goalSettings": "הגדרות היעד",
+      "increaseGoal": "הגדלת היעד",
+      "pauseGame": "השהיית המשחק",
+      "randomLettersDescription": "האותיות מופיעות בסדר אקראי במקום בסדר האלף־בית הרגיל, לתרגול מגוון.",
+      "reducedMotionDescription": "מפשט את האנימציות: ללא סיבובים ותנועה מורכבת, כך שהאותיות נעות בקווים ישרים וקל לעקוב אחריהן.",
+      "showIntroductionsDescription": "מציג מסך היכרות לכל אות חדשה לפני שהיא מופיעה במשחק, כדי ללמוד אותה לפני שמשחקים.",
+      "shuffle": "ערבוב",
+      "slowRiverDescription": "האותיות נעות למרכז המסך ונשארות שם במקום לזרום אל מחוץ לקצה. כך יש לכם זמן בלתי מוגבל לזהות ולהניח כל אות.",
+      "slowRiverLabel": "מצב נהר איטי",
+      "slowRiverTitle": "מצב נהר איטי"
+    },
+    "guardianSigilEncounter": {
+      "answerPool": "מאגר התשובות של השומר",
+      "meaning": "משמעות",
+      "title": "חותם השומר",
+      "transliteration": "תעתיק"
+    },
+    "inspectPanel": {
+      "close": "סגירה",
+      "defaultText": {
+        "altar": "מזבח מאובסידיאן מלוטש. רונות שחרוטות בשוליו זוהרות ברכות ומחכות לקצת תשומת לב.",
+        "bookshelf": "שורות של כתבים עתיקים, שדרותיהם סדוקות מרוב שנים. נראה שאחד הכרכים פועם באור חלש.",
+        "chest": "תיבה מאובקת עומדת ליד הקיר. משהו נוצץ בתוכה. מצאתם שיקוי ריפוי קטן.",
+        "mural": "ציור קיר של תבניות שורשים עתיקות שמתפצלות כמו עץ גדול.",
+        "other": "אתם בוחנים את החפץ מקרוב.",
+        "scrollStand": "מגילה פרושה על מעמד ארד. הדיו עדיין מנצנצת כאילו נכתבה זה עתה.",
+        "sigil": "חותם בוער באוויר לפניכם — יצור־מילה מחכה."
+      },
+      "take": "לקיחה"
+    },
+    "journeyMap": {
+      "completedStageAria": "{{stage}} (הושלם)",
+      "current": "נוכחי",
+      "currentStageAria": "{{stage}} (נוכחי)",
+      "stages": {
+        "conversation": "שיחה",
+        "letters": "אותיות",
+        "reading": "קריאה",
+        "words": "מילים"
+      },
+      "title": "מסע הלמידה"
+    },
+    "kitSelectScreen": {
+      "beginExpedition": "יציאה למשלחת",
+      "chooseSource": "בחרו את מקור המילים",
+      "chooseType": "בחרו את סוג המשלחת",
+      "noSeenPacks": "שחקו קודם בחבילה בבונה אוצר המילים כדי לפתוח אותה כאן.",
+      "packSentencesDesc": "מילים מחבילה שלמדתם",
+      "packWordsDesc": "מילים מחבילה נבחרת",
+      "random": "אקראי",
+      "randomSeenPack": "חבילה אקראית שראיתם",
+      "randomSentencesDesc": "מתוך כל המילים שלמדתם",
+      "randomWordsDesc": "מתוך מאגר המילים המלא",
+      "sentenceExpedition": "משלחת משפטים",
+      "sentences": "משפטים",
+      "sentencesDesc": "בנו משפטים מאריחי מילים",
+      "sentencesLocked": "השלימו חבילת מילים כדי לפתוח",
+      "title": "כתב עמוק",
+      "wordExpedition": "משלחת מילים",
+      "wordPack": "חבילת מילים",
+      "words": "מילים",
+      "wordsDesc": "אייתו מילים אות אחר אות"
+    },
+    "loosePlanksGame": {
+      "back": "חזרה",
+      "done": "סיום",
+      "next": "הבא",
+      "planksSecured": "הקורות אובטחו!",
+      "tapMatching": "עכשיו הקישו על הקורה המתאימה",
+      "tapToSelect": "הקישו על קורה כדי לבחור אותה"
+    },
+    "memoryGateMiniGame": {
+      "chooseMeaning": "בחרו את המשמעות הנכונה",
+      "chooseTransliteration": "בחרו את התעתיק הנכון",
+      "correct": "נכון.",
+      "correctCheckMeaning": "נכון. עכשיו בדקו את המשמעות.",
+      "correctCheckTransliteration": "נכון. עכשיו בדקו את התעתיק.",
+      "gateUnsealed": "השער נפתח",
+      "mistakes": "{{count}} טעויות",
+      "notYet": "עדיין לא. המילה תחזור לקראת הסוף.",
+      "proceed": "המשך",
+      "sealRejects": "החותם דוחה את הניסיון",
+      "success": "{{percent}}% הצלחה",
+      "title": "שער הזיכרון",
+      "tryAgain": "נסו שוב"
+    },
+    "moduleCard": {
+      "back": "חזרה",
+      "dictionary": "מילון",
+      "grammar": "דקדוק",
+      "grammarPart": "דקדוק, חלק {{number}}",
+      "locked": "השלימו את היחידה הקודמת כדי לפתוח את השיעור",
+      "matchEmojis": "התאימו מילים לאימוג׳י שלהן",
+      "noSentences": "אין משפטים זמינים",
+      "percentComplete": "{{percent}}% הושלמו",
+      "playGame": "שחקו",
+      "practice": "תרגול",
+      "practiceGrammar": "תרגלו דקדוק עם מילות אוצר המילים",
+      "practiceVocabulary": "תרגלו מילות אוצר מילים",
+      "sentenceCount": "{{count}} משפטים",
+      "sentenceReading": "קריאת משפטים",
+      "startGame": "התחילו משחק",
+      "startGrammar": "התחילו דקדוק",
+      "startReading": "התחילו לקרוא",
+      "vocabPractice": "תרגול אוצר מילים",
+      "vocabularyPart": "אוצר מילים, חלק {{number}}"
+    },
+    "moduleDictionary": {
+      "close": "סגירה",
+      "grammarCount": "דקדוק ({{count}} מילים)",
+      "title": "מילון {{module}}",
+      "transliteration": "תעתיק",
+      "vocabularyCount": "אוצר מילים ({{count}} מילים)"
+    },
+    "onboardingGoal": {
+      "goals": {
+        "beginner": {
+          "description": "התחילו מאפס ולמדו את האלף־בית צעד אחר צעד.",
+          "title": "חדשים לגמרי"
+        },
+        "familiar": {
+          "description": "אני מזהה חלק מהאותיות ורוצה להתקדם.",
+          "title": "אני יודע/ת קצת"
+        },
+        "returning": {
+          "description": "אני מכיר/ה את הבסיס ורוצה להישאר בכושר.",
+          "title": "אני רוצה תרגול יומי"
+        }
+      },
+      "subtitle": "זה עוזר לנו להתאים לכם את החוויה הראשונה.",
+      "title": "מה מביא אתכם לכאן?"
+    },
+    "packVowelLayoutsIntro": {
+      "beatOne": "{{count}} פעימה",
+      "beatOther": "{{count}} פעימות",
+      "empty": "אין עדיין תבניות תנועה מתויגות בחבילה הזו.",
+      "instructions": "הקישו על סמל כדי ללמוד את תבנית התנועות שלו.",
+      "startPractice": "התחילו תרגול",
+      "title": "תבניות תנועה"
+    },
+    "paywallModal": {
+      "badges": {
+        "annual": "המשתלם ביותר",
+        "lifetime": "תשלום חד־פעמי"
+      },
+      "features": {
+        "all_inclusive": "גישה בלתי מוגבלת לכל המצבים",
+        "bar_chart": "סטטיסטיקות למידה מתקדמות",
+        "explore": "ריצות כתב עמוק ללא הגבלה",
+        "extension": "כל חבילות אוצר המילים פתוחות"
+      },
+      "monthlyEquivalent": "($3.99 לחודש)",
+      "notNow": "לא עכשיו",
+      "plans": {
+        "annual": "שנתי",
+        "lifetime": "לכל החיים",
+        "monthly": "חודשי"
+      },
+      "priceOneTime": "${{amount}} חד־פעמי",
+      "pricePerMonth": "${{amount}} לחודש",
+      "pricePerYear": "${{amount}} לשנה",
+      "startPremium": "התחילו פרימיום",
+      "trialNote": "7 ימי ניסיון חינם. אפשר לבטל בכל עת.",
+      "unlockFeature": "פתחו את {{feature}}",
+      "upgrade": "שדרגו לפרימיום"
+    },
+    "pillarMiniGame": {
+      "aligned": "העמוד יושר",
+      "proceed": "המשך",
+      "wordLabel": "מילה {{word}}"
+    },
+    "premiumValueScreen": {
+      "benefits": {
+        "bar_chart": {
+          "desc": "תובנות מעמיקות על התקדמות הלמידה שלכם",
+          "title": "סטטיסטיקות מתקדמות"
+        },
+        "block": {
+          "desc": "בלי הפרעות, רק למידה",
+          "title": "ללא פרסומות"
+        },
+        "explore": {
+          "desc": "בלי הגבלת ריצות יומית — חקרו ללא סוף",
+          "title": "כתב עמוק ללא הגבלה"
+        },
+        "extension": {
+          "desc": "פתחו את כל חבילות המילים ב-Bridge Builder",
+          "title": "כל חבילות אוצר המילים"
+        },
+        "favorite": {
+          "desc": "עזרו לנו להוסיף שפות ותכונות חדשות",
+          "title": "תמכו בפיתוח"
+        },
+        "forum": {
+          "desc": "תרגלו כל תרחיש של דיאלוג",
+          "title": "שיחות ללא הגבלה"
+        },
+        "palette": {
+          "desc": "התאימו אישית את סביבת הלמידה",
+          "title": "ערכות נושא מותאמות אישית"
+        },
+        "waves": {
+          "desc": "תמיד בחינם — בלי שום הגבלה",
+          "title": "נהר האותיות ללא הגבלה"
+        }
+      },
+      "bestValue": "המשתלם ביותר",
+      "continueLearning": "המשיכו ללמוד",
+      "maybeLater": "אולי אחר כך",
+      "monthlyEquivalent": "($3.99 לחודש)",
+      "plans": {
+        "annual": "שנתי",
+        "lifetime": "לכל החיים",
+        "monthly": "חודשי"
+      },
+      "priceOneTime": "${{amount}} חד־פעמי",
+      "pricePerMonth": "${{amount}} לחודש",
+      "pricePerYear": "${{amount}} לשנה",
+      "startPremium": "התחילו פרימיום",
+      "subtitle": "פתחו את חוויית הלמידה המלאה",
+      "thankYou": "תודה שאתם תומכים בנהר האותיות. כל התכונות פתוחות.",
+      "title": "נהר האותיות פרימיום",
+      "trialNote": "7 ימי ניסיון חינם. אפשר לבטל בכל עת. המחירים בדולרים אמריקאיים.",
+      "youArePremium": "יש לכם פרימיום!"
+    },
+    "premiumWelcomeModal": {
+      "continue": "המשך",
+      "features": {
+        "bar_chart": "סטטיסטיקות למידה מתקדמות מוכנות",
+        "explore": "ריצות מבוך ללא הגבלה בכתב עמוק",
+        "extension": "כל חבילות אוצר המילים פתוחות עכשיו",
+        "forum": "כל תרחישי השיחה זמינים"
+      },
+      "suggestion": "גלו חבילת אוצר מילים חדשה ב-Bridge Builder — כל החבילות פתוחות עכשיו!",
+      "thankYou": "תודה שאתם תומכים בנהר האותיות. הנה מה שנפתח עכשיו:",
+      "title": "ברוכים הבאים לפרימיום!",
+      "tryThisFirst": "נסו את זה קודם"
+    },
+    "profileEditorModal": {
+      "avatarOption": "אפשרות אווטאר",
+      "cancel": "ביטול",
+      "chooseAvatar": "בחירת אווטאר",
+      "close": "סגירה",
+      "displayName": "שם תצוגה",
+      "save": "שמירה",
+      "title": "עריכת פרופיל"
+    },
+    "progressContext": {
+      "allTiersComplete": "כל הדרגות הושלמו! +{{stars}} ⭐ הישג חדש זמין כעת.",
+      "claimErrorDescription": "לא הצלחנו להוסיף את הכוכבים לפרופיל. נסו שוב.",
+      "claimErrorTitle": "שגיאה באיסוף הפרס",
+      "claimFromQuest": "קבלו +{{count}} ⭐ מהמשימה הזו!",
+      "claimedStars": "נאספו +{{stars}} ⭐",
+      "dailyRewardClaimed": "הפרס היומי נאסף",
+      "dailyRewardsClaimed": "הפרסים היומיים נאספו",
+      "freezePurchased": "רכשתם הקפאה תמורת {{count}} כוכבים. הרצף שלכם מוגן ליום אחד שהוחמץ.",
+      "freezeTitle": "ההקפאה הופעלה!",
+      "freezeUsedFree": "השתמשתם בהקפאה חינמית. הרצף שלכם מוגן ליום אחד שהוחמץ.",
+      "levelUpDescription": "הגעתם לשלב {{level}}!",
+      "levelUpTitle": "עליתם שלב!",
+      "mastered": "שליטה מלאה! +{{stars}} ⭐ הישג חדש נפתח!",
+      "milestone100": "תבערת המאה",
+      "milestone14": "אש של שבועיים",
+      "milestone3": "ניצוץ של 3 ימים",
+      "milestone30": "להבה חודשית",
+      "milestone7": "להבה שבועית",
+      "milestoneDescription": "+{{stars}} כוכבים על רצף של {{days}} ימים!",
+      "questCompleteClaim": "המשימה הושלמה! אספו את הפרס.",
+      "questCompleteTitle": "{{title}} הושלמה",
+      "starsAdded": "+{{stars}} ⭐ נוספו לפרופיל",
+      "streakRestoredDescription": "הרצף שלכם שוקם תמורת {{count}} כוכבים.",
+      "streakRestoredTitle": "הרצף שוחזר!",
+      "tierNumber": "דרגה {{tier}}",
+      "tierReady": "דרגה {{tier}} מוכנה לאיסוף! +{{stars}} ⭐"
+    },
+    "pwaInstallPrompt": {
+      "description": "הוסיפו למסך הבית לגישה מהירה ולמשחק לא מקוון!",
+      "install": "התקנה",
+      "notNow": "לא עכשיו",
+      "title": "התקינו את נהר האותיות"
+    },
+    "readingArea": {
+      "closeCorrectAnswer": "קרוב! התשובה הנכונה היא:",
+      "perfect": "מושלם!",
+      "pressEnterNext": "לחצו Enter כדי להמשיך למשפט הבא",
+      "reviewingPrevious": "חזרה על המילה הקודמת",
+      "typeFullSentence": "הקלידו את המשפט המלא...",
+      "vowelLayoutHint": "רמז לתבנית התנועות"
+    },
+    "reminderPrompt": {
+      "enable": "הפעלה",
+      "gentleNudge": "נשלח תזכורת עדינה בכל יום.",
+      "notNow": "לא עכשיו",
+      "personalReminder": "הגדירו תזכורת אישית לתרגול בכל יום.",
+      "question": "רוצים תזכורת יומית כדי לשמור על הרצף?"
+    },
+    "roomChoiceScreen": {
+      "choosePath": "בחרו את הדרך",
+      "guardianAwaits": "השומר מחכה",
+      "retreat": "נסיגה",
+      "roomProgress": "חדר {{current}} / {{total}}",
+      "won": "{{count}} ניצחונות"
+    },
+    "runEndScreen": {
+      "backToMenu": "חזרה לתפריט",
+      "defeat": "הארכיון תפס עוד מחפש...",
+      "encountersCleared": "היתקלויות שנוקו",
+      "expeditionComplete": "המשלחת הושלמה!",
+      "floorCleared": "קומה {{floor}} נוקתה!",
+      "guardianFallenDescend": "השומר נפל. רדו לקומה הבאה או חזרו לגשר.",
+      "guardianFallenDone": "השומר נפל. משלחת החבילה הזו הושלמה.",
+      "newExpedition": "משלחת חדשה",
+      "nextFloor": "לקומה הבאה",
+      "roomsExplored": "חדרים שנחקרו",
+      "runEnded": "הריצה הסתיימה",
+      "sentencesBuilt": "משפטים שנבנו",
+      "sentencesLost": "המשפטים היו מאתגרים מדי...",
+      "sentencesWon": "כל המשפטים נכבשו. כל הכבוד!",
+      "wordsDefeated": "מילים שהובסו",
+      "wordsLearned": "מילים שנלמדו"
+    },
+    "runStatusBar": {
+      "won": "{{count}} ניצחונות"
+    },
+    "sentenceCombatScreen": {
+      "connectorSlot": "משבצת מילת קישור: הקישו לגילוי המשמעות",
+      "connectors": "מילות קישור",
+      "expeditionComplete": "המשלחת הושלמה!",
+      "finish": "סיום",
+      "loading": "טוען...",
+      "openGameMenu": "פתיחת תפריט המשחק",
+      "overwhelmed": "הוכרעתם...",
+      "packWord": "מילה מהחבילה",
+      "packWords": "מילות החבילה",
+      "proceed": "המשך",
+      "sentenceComplete": "המשפט הושלם!",
+      "wordBlocks": "אריחי מילים",
+      "wordBreakdown": "פירוט מילה אחר מילה"
+    },
+    "sentenceIntroPopup": {
+      "skip": "דילוג",
+      "skipAria": "דילוג על ההקדמה",
+      "title": "למדו את המילים האלה"
+    },
+    "sessionNextStep": {
+      "needsPracticeOne": "{{letters}}: צריך עוד תרגול",
+      "needsPracticeOther": "{{letters}}: צריך עוד תרגול",
+      "practicedImprovedOne": "תורגלה {{count}} אות, {{improved}} השתפרו",
+      "practicedImprovedOther": "תורגלו {{count}} אותיות, {{improved}} השתפרו",
+      "practicedOne": "תורגלה {{count}} אות",
+      "practicedOther": "תורגלו {{count}} אותיות",
+      "whatsNext": "מה הלאה"
+    },
+    "settingsView": {
+      "active": "פעיל",
+      "appFontDescription": "משנה רק את גופן הממשק של האפליקציה. לטקסט במצבי המשחק יש הגדרה נפרדת של גופן המשחק.",
+      "appFontHeading": "גופן האפליקציה",
+      "appFontLabel": "גופן האפליקציה",
+      "appFontTitle": "גופן האפליקציה",
+      "appLanguage": "שפת האפליקציה",
+      "associationModeDescription": "מציג רמזים בתמונות שעוזרים להתאים בין אות לצליל בעזרת אסוציאציות חזותיות.",
+      "associationModeLabel": "מצב אסוציאציה",
+      "associationModeTitle": "מצב אסוציאציה",
+      "backToHome": "חזרה לדף הבית",
+      "clickModeDescription": "מאפשר לבחור ולהניח אותיות בלחיצה במקום בגרירה.",
+      "clickModeLabel": "מצב לחיצה",
+      "clickModeTitle": "מצב לחיצה",
+      "darkModeDescription": "מעבר לערכת צבעים כהה שנוחה יותר לעיניים בתאורה חלשה.",
+      "darkModeLabel": "מצב כהה",
+      "darkModeTitle": "מצב כהה",
+      "fontDefault": "ברירת מחדל",
+      "fontShuffleDescription": "משנה באקראי את סגנון גופן האותיות בזמן המשחק, כדי לזהות אותן בצורות טיפוגרפיות שונות.",
+      "fontShuffleLabel": "ערבוב גופנים",
+      "fontShuffleTitle": "ערבוב גופנים",
+      "gameFontDescription": "בחרו מבין גופנים שונים, כולל אפשרויות ידידותיות לדיסלקציה, לשיפור הקריאות והנוחות.",
+      "gameFontHeading": "גופן המשחק",
+      "gameFontLabel": "גופן המשחק",
+      "gameFontTitle": "גופן המשחק",
+      "gameSettings": "הגדרות משחק",
+      "gameSounds": "צלילי משחק",
+      "imLearning": "אני לומד/ת",
+      "languagePreferences": "העדפות שפה",
+      "letterRiverSettings": "הגדרות נהר האותיות",
+      "levelBadge": "רמה {{level}}",
+      "logOut": "התנתקות",
+      "profileAvatar": "אווטאר הפרופיל",
+      "progress": "התקדמות",
+      "pronunciationAudio": "שמע הגייה",
+      "randomLettersDescription": "מציג אותיות בסדר אקראי במקום בסדר קבוע, לתרגול מגוון יותר.",
+      "reducedMotionDescription": "מפחית את מורכבות האנימציה, לחוויה רגועה יותר ולמעקב קל יותר.",
+      "showInfoFor": "{{name}}: הצגת מידע",
+      "showIntroductionsDescription": "מציג מסך היכרות לכל אות חדשה לפני המשחק, כדי להכיר מראש את הצלילים והצורות.",
+      "showVowelPointsDescription": "מציג מילים בעברית עם ניקוד, כמו בספרים למתחילים. כבו כדי לתרגל קריאה בעברית לא מנוקדת, כמו בטקסטים יומיומיים.",
+      "showVowelPointsTitle": "ניקוד בעברית",
+      "slowRiverDescription": "משאיר את האותיות על המסך זמן רב יותר, כך שיש יותר זמן לזהות ולהניח כל אחת.",
+      "slowRiverLabel": "מצב נהר איטי",
+      "slowRiverTitle": "מצב נהר איטי",
+      "soundAudio": "צליל ושמע",
+      "startingLettersDescription": "קובע כמה אותיות מוצגות בתחילת התרגול. ערך נמוך יכול להקל על ההתחלה.",
+      "startingLettersLabel": "אותיות התחלה",
+      "startingLettersTitle": "אותיות התחלה",
+      "title": "הגדרות",
+      "version": "אפליקציית השפות River Mint — גרסה {{version}}",
+      "volume": "עוצמת שמע",
+      "vowelPointsLabel": "ניקוד בעברית",
+      "xpProgress": "{{current}} / {{total}} XP"
+    },
+    "shareButton": {
+      "copiedDescription": "התוצאה מוכנה להדבקה ולשיתוף.",
+      "copiedTitle": "הועתק ללוח!",
+      "copyResult": "העתקת התוצאה",
+      "couldNotShareDescription": "נסו לצלם את הכרטיס במקום זאת!",
+      "couldNotShareTitle": "לא ניתן לשתף",
+      "failedDescription": "משהו השתבש. נסו שוב!",
+      "failedTitle": "השיתוף נכשל",
+      "share": "שיתוף",
+      "shared": "שותף!"
+    },
+    "shareCard": {
+      "accuracy": "דיוק",
+      "brand": "Letter River",
+      "floors": "קומות",
+      "languages": {
+        "amharic": "אמהרית",
+        "arabic": "ערבית",
+        "bengali": "בנגלית",
+        "english": "אנגלית",
+        "french": "צרפתית",
+        "hebrew": "עברית",
+        "hindi": "הינדי",
+        "japanese": "יפנית",
+        "mandarin": "מנדרינית",
+        "portuguese": "פורטוגזית",
+        "russian": "רוסית",
+        "spanish": "ספרדית"
+      },
+      "letters": "אותיות",
+      "modes": {
+        "bridgeBuilder": "Bridge Builder",
+        "deepScript": "כתב עמוק",
+        "letterRiver": "נהר האותיות"
+      },
+      "pack": "חבילה",
+      "player": "שחקן",
+      "result": "תוצאה",
+      "score": "ניקוד",
+      "streak": "רצף",
+      "words": "מילים"
+    },
+    "shrineScreen": {
+      "accept": "קבלו את הברכה",
+      "blessed": "התברכתם",
+      "subtitle": "בחרו ברכה להמשך הדרך",
+      "title": "מקדש עתיק"
+    },
+    "skillCheck": {
+      "progress": "{{current}} מתוך {{total}}",
+      "prompts": {
+        "letter": "איזו אות זו?",
+        "sentence": "מה פירוש המשפט הזה?",
+        "vocab": "מה פירוש המילה הזו?"
+      },
+      "skip": "דילוג",
+      "title": "בדיקת מיומנות מהירה",
+      "types": {
+        "letter": "אות",
+        "sentence": "משפט",
+        "vocab": "אוצר מילים"
+      }
+    },
+    "speakButton": {
+      "speak": "הקראה",
+      "speakText": "הקראת הטקסט",
+      "speakWord": "הקראת המילה",
+      "speaking": "מקריא..."
+    },
+    "streakMilestoneModal": {
+      "bonusStars": "+{{stars}} כוכבים",
+      "claimLater": "אחר כך",
+      "claimReward": "קבלו את הפרס",
+      "claimed": "נאסף!",
+      "streakAchieved": "השגתם רצף של {{days}} ימים!"
+    },
+    "toastContext": {
+      "dismissNotification": "סגירת ההתראה"
+    },
+    "vowelLayoutIcon": {
+      "ariaLabel": "תבנית תנועות: {{vowels}}",
+      "newLayout": "תבנית חדשה"
+    },
+    "vowelLayoutSystem": {
+      "beatOne": "{{count}} פעימה",
+      "beatOther": "{{count}} פעימות",
+      "colorsBody": "כל צבע מייצג צליל תנועה אחר. המקטעים הצבעוניים מראים את רצף התנועות לפי הסדר:",
+      "colorsHeading": "צבעים = צלילי תנועות",
+      "gotIt": "הבנתי!",
+      "howToAppear": "הסמלים מופיעים באזור הקריאה, ליד כל מילה",
+      "howToClick": "לחצו על סמל כדי לראות את תבנית התנועות המפורטת של המילה",
+      "howToGuide": "השתמשו בסמלים כמדריך חזותי בזמן הקריאה",
+      "howToHeading": "איך משתמשים בסמלים",
+      "howToNewDot": "נקודה עם \"NEW\" פירושה שעוד לא למדתם את התבנית",
+      "shapes": {
+        "circle": "עיגול",
+        "diamond": "מעוין",
+        "square": "ריבוע",
+        "triangle": "משולש"
+      },
+      "shapesBody": "הצורה מראה כמה צלילי תנועה (פעימות) יש במילה:",
+      "shapesHeading": "צורות = מספר צלילי התנועה",
+      "sounds": {
+        "A": "\"a\" (אָה)",
+        "E": "\"e\" (אֶה)",
+        "I": "\"i\" (אִי)",
+        "O": "\"o\" (אוֹ)",
+        "U": "\"u\" (אוּ)",
+        "Y": "\"y\" (אַיְ)"
+      },
+      "subtitle": "להבין את השיטה החזותית",
+      "title": "תבניות תנועה",
+      "whatAreIconsBody": "למילים יש תבניות תנועה. הסמלים הצבעוניים עוזרים לראות וללמוד את רצף התנועות בכל מילה. קוראים אותם עם כיוון השעון, מראש הצורה, בשעה 12. כל סמל מופיע ליד הטקסט בזמן תרגול הקריאה.",
+      "whatAreIconsHeading": "מהם הסמלים האלה?"
+    },
+    "vowelLayoutTeaching": {
+      "close": "סגירה",
+      "gotIt": "הבנתי! ✓",
+      "sequenceLabel": "רצף התנועות:",
+      "sounds": {
+        "A": "\"a\" (אָה)",
+        "E": "\"e\" (אֶה)",
+        "I": "\"i\" (אִי)",
+        "O": "\"o\" (אוֹ)",
+        "U": "\"u\" (אוּ)",
+        "Y": "\"y\" (אַיְ)"
+      },
+      "soundsHeading": "צלילי התנועות:",
+      "title": "תבנית {{sequence}}",
+      "tokenVowel": "תנועת {{token}}"
+    },
+    "weeklyRecapCard": {
+      "brand": "Letter River",
+      "buildOne": "בנו רצף!",
+      "dismiss": "סגירה",
+      "lettersPracticed": "אותיות שתורגלו",
+      "levelShort": "רמה {{level}}",
+      "modes": {
+        "bridgeBuilder": "Bridge Builder",
+        "deepScript": "כתב עמוק",
+        "letterRiver": "נהר האותיות",
+        "loosePlanks": "קורות משוחררות",
+        "unknown": "לא ידוע",
+        "vocabulary": "אוצר מילים"
+      },
+      "mostPlayed": "המשוחק ביותר",
+      "sessionsPlayed": "מפגשים ששוחקו",
+      "starsEarned": "כוכבים שהרווחתם",
+      "streak": "רצף",
+      "streakDays": "{{count}} ימים",
+      "subtitle": "ההתקדמות שלכם השבוע",
+      "title": "סיכום שבועי"
+    },
+    "whyLetterRiver": {
+      "blocks": {
+        "letters": {
+          "description": "תפסו אותיות כשהן זורמות במורד הנהר ולמדו לזהות אותן בטבעיות.",
+          "title": "לומדים אותיות תוך כדי משחק"
+        },
+        "reading": {
+          "description": "מאותיות למשפטים ולקריאה שוטפת ממש, בקצב שלכם.",
+          "title": "מתקדמים לקריאה ולשיחה"
+        },
+        "words": {
+          "description": "צרפו אותיות למילים בעזרת משחקי אוצר מילים ואתגרי בניית גשרים.",
+          "title": "בונים מילים בתרגול מודרך"
+        }
+      },
+      "dontShowAgain": "אל תציגו שוב",
+      "start": "בואו נתחיל!",
+      "subtitle": "שלושה צעדים לשליטה בשפה",
+      "title": "איך עובד נהר האותיות"
+    }
   }
 }
